@@ -84,6 +84,7 @@ sealed class Screen {
     data object Review : Screen()
     data object Lab : Screen()
     data object Library : Screen()
+    data class AssignmentView(val id: String) : Screen()
     data object ProgressView : Screen()
     data object Settings : Screen()
 }
@@ -167,6 +168,14 @@ fun AppRoot() {
                 Screen.Review -> ReviewScreen(modifier, progress, speaker)
                 Screen.Lab -> LabScreen(modifier, speaker)
                 Screen.Library -> LibraryScreen(modifier, speaker)
+                is Screen.AssignmentView -> AssignmentScreen(
+                    modifier = modifier,
+                    assignmentId = current.id,
+                    progress = progress,
+                    speaker = speaker,
+                    onBack = { pop() },
+                    onOpenLibrary = { push(Screen.Library) },
+                )
                 Screen.ProgressView -> ProgressScreen(
                     modifier = modifier,
                     progress = progress,

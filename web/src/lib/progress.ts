@@ -2,8 +2,13 @@
 
 type Card = { key: string; interval: number; ease: number; due: number; reps: number };
 
+/** One answer, kept per lesson block and item for weakness tracking. */
+type ItemResult = { ok: boolean; at: number };
+
 type State = {
   done: string[];
+  results: Record<string, ItemResult>;
+  assignments: string[];
   streak: number;
   lastDay: string;
   minutes: number;
@@ -16,6 +21,8 @@ const KEY = "fala-brasil-v1";
 
 const empty: State = {
   done: [],
+  results: {},
+  assignments: [],
   streak: 0,
   lastDay: "",
   minutes: 0,
@@ -39,7 +46,15 @@ export function loadState(): State {
     const raw = localStorage.getItem(KEY);
     if (!raw) return { ...empty };
     const parsed = JSON.parse(raw) as Partial<State>;
-    return { ...empty, ...parsed, cards: parsed.cards ?? {}, drafts: parsed.drafts ?? {} };
+    return {
+      ...empty,
+      ...parsed,
+      done: parsed.done ?? [],
+      results: parsed.results ?? {},
+      assignments: parsed.assignments ?? [],
+      cards: parsed.cards ?? {},
+      drafts: parsed.drafts ?? {},
+    };
   } catch {
     return { ...empty };
   }
@@ -57,15 +72,71 @@ export function isComplete(lessonId: string): boolean {
   return completedLessons().has(lessonId);
 }
 
+/** One activity per day counts, whether it was a lesson or the homework. */
+function touchStreak(state: State) {
+  if (state.lastDay === today()) return;
+  state.streak = state.lastDay === yesterday() ? state.streak + 1 : 1;
+  state.lastDay = today();
+}
+
 export function markComplete(lessonId: string) {
   const state = loadState();
   if (state.done.includes(lessonId)) return;
   state.done.push(lessonId);
   state.minutes += 12;
-  if (state.lastDay !== today()) {
-    state.streak = state.lastDay === yesterday() ? state.streak + 1 : 1;
-    state.lastDay = today();
+  touchStreak(state);
+  save(state);
+}
+
+/* --- per-item results -------------------------------------------------- */
+
+/** A drill answer is stored under "lessonId|blockIndex|itemIndex"; the latest wins. */
+export function recordResult(lessonId: string, blockIndex: number, itemIndex: number, ok: boolean) {
+  const state = loadState();
+  state.results[`${lessonId}|${blockIndex}|${itemIndex}`] = { ok, at: Date.now() };
+  save(state);
+}
+
+export function lessonResults(lessonId: string): Record<string, ItemResult> {
+  const prefix = `${lessonId}|`;
+  const out: Record<string, ItemResult> = {};
+  for (const [key, value] of Object.entries(loadState().results)) {
+    if (!key.startsWith(prefix)) continue;
+    out[key.slice(prefix.length)] = value;
   }
+  return out;
+}
+
+/* --- homework ---------------------------------------------------------- */
+
+export function assignmentsDone(): Set<string> {
+  return new Set(loadState().assignments);
+}
+
+export function isAssignmentDone(id: string): boolean {
+  return assignmentsDone().has(id);
+}
+
+export function markAssignmentDone(id: string, minutes: number) {
+  const state = loadState();
+  if (state.assignments.includes(id)) return;
+  state.assignments.push(id);
+  state.minutes += Math.max(1, Math.round(minutes));
+  touchStreak(state);
+  save(state);
+}
+
+/**
+ * A missed homework word becomes a card that is due immediately, so it shows up
+ * in the next review session instead of waiting for its first sighting.
+ */
+export function seedWord(word: { pt: string; en: string }, stage?: number, level?: string) {
+  // Cards stay flat; stage and level live in the content, not in the schedule.
+  void stage;
+  void level;
+  const key = `hw:${word.pt}`;
+  const state = loadState();
+  state.cards[key] = { key, interval: 0, ease: 2.5, due: Date.now(), reps: 0 };
   save(state);
 }
 

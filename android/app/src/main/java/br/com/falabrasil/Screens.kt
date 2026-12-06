@@ -1,5 +1,8 @@
 package br.com.falabrasil
 
+import android.content.Intent
+import android.net.Uri
+import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -125,6 +128,36 @@ fun HomeScreen(
                     Spacer(Modifier.height(6.dp))
                     val fraction = if (totalLessons == 0) 0f else done.toFloat() / totalLessons
                     LinearProgressIndicator(progress = { fraction }, modifier = Modifier.fillMaxWidth())
+                }
+            }
+        }
+        item {
+            val homework = Content.assignments.firstOrNull { !progress.isAssignmentDone(it.id) }
+            if (homework != null) {
+                Card(onClick = { onOpen(Screen.AssignmentView(homework.id)) }) {
+                    Column(Modifier.padding(14.dp)) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text(Strings.s("hw.title"), fontWeight = FontWeight.Bold)
+                            Spacer(Modifier.size(8.dp))
+                            Text(
+                                Strings.s("hw.stage", "n" to homework.stage),
+                                style = MaterialTheme.typography.labelSmall,
+                            )
+                        }
+                        Spacer(Modifier.height(4.dp))
+                        Text(
+                            homework.title,
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.Bold,
+                        )
+                        Text(homework.by, style = MaterialTheme.typography.bodySmall)
+                        Spacer(Modifier.height(6.dp))
+                        Text(
+                            Strings.s("hw.start"),
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.primary,
+                        )
+                    }
                 }
             }
         }
@@ -285,7 +318,10 @@ fun ReviewScreen(modifier: Modifier = Modifier, progress: Progress, speaker: Spe
     var revealed by remember { mutableStateOf(false) }
     var correct by remember { mutableStateOf(0) }
 
-    val entries = remember(due) { Content.vocabulary.filter { due.contains(it.key) } }
+    // Seeded homework cards live outside the vocabulary list, so resolve from both.
+    val pool = remember { Content.vocabulary + Content.assignmentWords }
+    val byKey = remember(pool) { pool.associateBy { it.key } }
+    val entries = remember(due) { due.mapNotNull { byKey[it] } }
 
     Column(modifier.fillMaxSize().padding(16.dp)) {
         Text(Strings.s("review.title"), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
@@ -627,6 +663,230 @@ fun SettingsScreen(modifier: Modifier = Modifier, progress: Progress, speaker: S
                 }
             }
             Text(Strings.s("settings.languageNote"), style = MaterialTheme.typography.labelSmall)
+        }
+    }
+}
+
+/**
+ * Homework: consume the media elsewhere (or in the library), then answer three
+ * questions from memory. A missed question seeds its word into the review deck;
+ * finishing the check counts as the day's activity.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun AssignmentScreen(
+    modifier: Modifier = Modifier,
+    assignmentId: String,
+    progress: Progress,
+    speaker: Speaker,
+    onBack: () -> Unit,
+    onOpenLibrary: () -> Unit,
+) {
+    val context = LocalContext.current
+    val assignment = remember(assignmentId) { Content.assignmentById(assignmentId) }
+    var picks by remember(assignmentId) { mutableStateOf<Map<Int, Int>>(emptyMap()) }
+    var done by remember(assignmentId) { mutableStateOf(progress.isAssignmentDone(assignmentId)) }
+
+    Column(modifier.fillMaxSize()) {
+        TopAppBar(
+            title = {
+                Text(
+                    assignment?.title ?: Strings.s("hw.title"),
+                    fontWeight = FontWeight.Bold,
+                    maxLines = 1,
+                )
+            },
+            navigationIcon = {
+                IconButton(onClick = onBack) {
+                    Icon(Icons.Filled.ArrowBack, contentDescription = Strings.s("common.back"))
+                }
+            },
+        )
+
+        if (assignment == null) {
+            Column(Modifier.padding(16.dp)) {
+                Text(Strings.s("hw.empty"), style = MaterialTheme.typography.bodyMedium)
+            }
+            return@Column
+        }
+
+        val questions = assignment.questions
+        val answered = questions.isNotEmpty() && picks.size == questions.size
+        val correct = questions.indices.count { picks[it] == questions[it].answer }
+        val missed = questions.indices.count { picks[it] != null && picks[it] != questions[it].answer }
+
+        LazyColumn(
+            Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            item {
+                if (done) {
+                    Text(
+                        Strings.s("hw.done"),
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        Strings.s("hw.finished"),
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold,
+                    )
+                    Spacer(Modifier.height(8.dp))
+                }
+                Text(Strings.s("hw.stage", "n" to assignment.stage), style = MaterialTheme.typography.labelSmall)
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    assignment.title,
+                    style = MaterialTheme.typography.headlineSmall,
+                    fontWeight = FontWeight.Bold,
+                )
+                Text(assignment.by, style = MaterialTheme.typography.bodySmall)
+            }
+
+            item {
+                Card {
+                    Column(Modifier.padding(14.dp)) {
+                        Text(Strings.s("hw.task"), fontWeight = FontWeight.Bold)
+                        Spacer(Modifier.height(4.dp))
+                        Text(assignment.task, style = MaterialTheme.typography.bodyMedium)
+                        if (assignment.focus.isNotBlank()) {
+                            Spacer(Modifier.height(8.dp))
+                            Text(Strings.s("hw.focus"), style = MaterialTheme.typography.labelSmall)
+                            Text(assignment.focus, style = MaterialTheme.typography.bodySmall)
+                        }
+                    }
+                }
+            }
+
+            item {
+                Card {
+                    Column(Modifier.padding(14.dp)) {
+                        if (assignment.source.kind == "app") {
+                            Button(onClick = onOpenLibrary, modifier = Modifier.fillMaxWidth()) {
+                                Text(assignment.source.label.ifBlank { Strings.s("hw.open") })
+                            }
+                        } else {
+                            Button(
+                                onClick = {
+                                    val url = assignment.source.url
+                                    if (url.isNotBlank()) {
+                                        try {
+                                            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+                                        } catch (e: Exception) {
+                                            Toast.makeText(context, url, Toast.LENGTH_LONG).show()
+                                        }
+                                    }
+                                },
+                                modifier = Modifier.fillMaxWidth(),
+                            ) {
+                                Text(assignment.source.label.ifBlank { Strings.s("hw.open") })
+                            }
+                        }
+                        Spacer(Modifier.height(6.dp))
+                        Text(Strings.s("hw.rights"), style = MaterialTheme.typography.labelSmall)
+                    }
+                }
+            }
+
+            if (done) {
+                item {
+                    Text(Strings.s("hw.streak"), style = MaterialTheme.typography.bodySmall)
+                    Spacer(Modifier.height(8.dp))
+                    OutlinedButton(onClick = onBack, modifier = Modifier.fillMaxWidth()) {
+                        Text(Strings.s("common.back"))
+                    }
+                }
+            } else {
+                item {
+                    Text(
+                        Strings.s("hw.check"),
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold,
+                    )
+                    Text(Strings.s("hw.checkHint"), style = MaterialTheme.typography.bodySmall)
+                }
+
+                questions.forEachIndexed { qi, question ->
+                    item {
+                        val chosen = picks[qi]
+                        Card(Modifier.fillMaxWidth()) {
+                            Column(Modifier.padding(14.dp)) {
+                                Text(question.q, fontWeight = FontWeight.Bold)
+                                Spacer(Modifier.height(6.dp))
+                                question.choices.forEachIndexed { ci, choice ->
+                                    if (chosen == null) {
+                                        OutlinedButton(
+                                            onClick = {
+                                                picks = picks + (qi to ci)
+                                                if (ci != question.answer) {
+                                                    val word = question.word
+                                                    if (word.pt.isNotBlank()) progress.seedCard("hw:${word.pt}")
+                                                }
+                                            },
+                                            modifier = Modifier.fillMaxWidth(),
+                                        ) { Text(choice) }
+                                    } else {
+                                        val marker = when (ci) {
+                                            question.answer -> "✓"
+                                            chosen -> "✗"
+                                            else -> "·"
+                                        }
+                                        Text("$marker $choice", style = MaterialTheme.typography.bodyMedium)
+                                    }
+                                }
+                                if (chosen != null) {
+                                    Spacer(Modifier.height(6.dp))
+                                    val wasRight = chosen == question.answer
+                                    Text(
+                                        if (wasRight) Strings.s("lesson.correctShort") else Strings.s("lesson.answerIs"),
+                                        style = MaterialTheme.typography.labelMedium,
+                                        color = if (wasRight) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error,
+                                    )
+                                    if (question.why.isNotBlank()) {
+                                        Text(question.why, style = MaterialTheme.typography.bodySmall)
+                                    }
+                                    if (question.word.pt.isNotBlank()) {
+                                        TextButton(onClick = { speaker.speak(question.word.pt) }) {
+                                            Text(Strings.s("common.listen"))
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                if (answered) {
+                    item {
+                        Card(Modifier.fillMaxWidth()) {
+                            Column(Modifier.padding(14.dp)) {
+                                Text(
+                                    Strings.s("hw.result", "n" to correct, "total" to questions.size),
+                                    style = MaterialTheme.typography.titleMedium,
+                                    fontWeight = FontWeight.Bold,
+                                )
+                                Spacer(Modifier.height(4.dp))
+                                Text(
+                                    if (missed > 0) Strings.s("hw.missed", "n" to missed) else Strings.s("hw.perfect"),
+                                    style = MaterialTheme.typography.bodySmall,
+                                )
+                                Text(Strings.s("hw.streak"), style = MaterialTheme.typography.bodySmall)
+                                Spacer(Modifier.height(10.dp))
+                                Button(
+                                    onClick = {
+                                        progress.markAssignmentDone(assignment.id, assignment.minutes)
+                                        done = true
+                                        onBack()
+                                    },
+                                    modifier = Modifier.fillMaxWidth(),
+                                ) { Text(Strings.s("hw.finish")) }
+                            }
+                        }
+                    }
+                }
+            }
         }
     }
 }

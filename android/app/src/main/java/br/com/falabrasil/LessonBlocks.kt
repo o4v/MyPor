@@ -2,6 +2,7 @@ package br.com.falabrasil
 
 import android.Manifest
 import android.content.pm.PackageManager
+import android.speech.SpeechRecognizer
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
@@ -24,6 +25,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
@@ -32,7 +34,9 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -55,6 +59,7 @@ import br.com.falabrasil.data.Block
 import br.com.falabrasil.data.Content
 import br.com.falabrasil.data.Progress
 import br.com.falabrasil.data.Strings
+import kotlin.math.ceil
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -67,6 +72,11 @@ fun LessonScreen(
     onBack: () -> Unit,
 ) {
     val lesson = Content.stageById(stageId)?.lessons?.firstOrNull { it.id == lessonId }
+    val context = LocalContext.current
+    val speechAvailable = remember { SpeechRecognizer.isRecognitionAvailable(context) }
+    var resultsVersion by remember { mutableStateOf(0) }
+    var attempt by remember { mutableStateOf(0) }
+    var completed by remember(lessonId) { mutableStateOf(progress.isComplete(lessonId)) }
 
     Column(modifier.fillMaxSize()) {
         TopAppBar(
@@ -86,6 +96,33 @@ fun LessonScreen(
             Text(Strings.s("lesson.unavailable"), Modifier.padding(16.dp))
             return@Column
         }
+        // Which answers count toward the lesson: the quiz and the four drills.
+        // Speaking is only scored when this device can actually recognise speech;
+        // otherwise its items are left out of the total rather than faked.
+        val expectedKeys = buildList {
+            lesson.blocks.forEachIndexed { blockIndex, block ->
+                when (block.type) {
+                    "quiz" -> block.questions.indices.forEach { add("$blockIndex|$it") }
+                    "fill", "translate" -> block.items.indices.forEach { add("$blockIndex|$it") }
+                    "speak" -> if (speechAvailable) block.items.indices.forEach { add("$blockIndex|$it") }
+                }
+            }
+        }
+        val results = remember(lesson.id, resultsVersion) { progress.lessonResults(lesson.id) }
+        val expected = expectedKeys.size
+        val answered = expectedKeys.count { results.containsKey(it) }
+        val correct = expectedKeys.count { results[it] == true }
+        val needed = ceil(expected * 0.8).toInt()
+        val passed = expected > 0 && answered == expected && correct >= needed
+        val hasSpeak = lesson.blocks.any { it.type == "speak" }
+
+        LaunchedEffect(passed) {
+            if (passed && !completed) {
+                progress.markComplete(lesson.id)
+                completed = true
+            }
+        }
+
         LazyColumn(
             Modifier.fillMaxSize(),
             contentPadding = PaddingValues(16.dp),
@@ -101,22 +138,83 @@ fun LessonScreen(
                     }
                 }
             }
-            items(lesson.blocks) { block ->
-                BlockCard(block, speaker, progress, lesson.id)
+            items(lesson.blocks.size) { index ->
+                val block = lesson.blocks[index]
+                // `attempt` remounts the drills so "Try again" starts clean.
+                key(attempt) {
+                    BlockCard(block, index, speaker, progress, lesson.id) { blockIndex, itemIndex, ok ->
+                        progress.recordResult(lesson.id, blockIndex, itemIndex, ok)
+                        resultsVersion += 1
+                    }
+                }
             }
             item {
                 Spacer(Modifier.height(8.dp))
-                Button(
-                    onClick = {
-                        progress.markComplete(lesson.id)
-                        onBack()
-                    },
-                    modifier = Modifier.fillMaxWidth(),
-                ) {
-                    Text(
-                        if (progress.isComplete(lesson.id)) Strings.s("lesson.completedBack")
-                        else Strings.s("lesson.markComplete")
-                    )
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    if (expected > 0 && (answered > 0 || !completed)) {
+                        Text(
+                            Strings.s("lesson.score") + " " +
+                                Strings.s("lesson.scoreOf", "c" to correct, "t" to expected),
+                            fontWeight = FontWeight.Bold,
+                        )
+                        LinearProgressIndicator(
+                            progress = { if (expected == 0) 0f else correct.toFloat() / expected.toFloat() },
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                        if (passed || completed) {
+                            Text(Strings.s("lesson.passed"), fontWeight = FontWeight.Bold)
+                        } else if (answered < expected) {
+                            Text(
+                                Strings.s("lesson.answerAll"),
+                                style = MaterialTheme.typography.labelSmall,
+                            )
+                            Text(
+                                Strings.s("lesson.passMark", "n" to needed, "t" to expected),
+                                style = MaterialTheme.typography.labelSmall,
+                            )
+                        } else {
+                            Text(
+                                Strings.s("lesson.notPassed", "n" to needed, "t" to expected),
+                                style = MaterialTheme.typography.labelSmall,
+                            )
+                        }
+                        if (hasSpeak && !speechAvailable) {
+                            Text(
+                                Strings.s("lesson.speakUnscored"),
+                                style = MaterialTheme.typography.labelSmall,
+                            )
+                        }
+                    }
+
+                    Button(
+                        onClick = {
+                            if (expected == 0 && !completed) {
+                                progress.markComplete(lesson.id)
+                                completed = true
+                            }
+                            onBack()
+                        },
+                        enabled = completed || passed || expected == 0,
+                        modifier = Modifier.fillMaxWidth(),
+                    ) {
+                        Text(
+                            if (expected == 0) Strings.s("lesson.markComplete")
+                            else Strings.s("lesson.passedBack")
+                        )
+                    }
+
+                    if (expected > 0 && !passed) {
+                        OutlinedButton(
+                            onClick = {
+                                progress.clearLessonResults(lesson.id)
+                                attempt += 1
+                                resultsVersion += 1
+                            },
+                            modifier = Modifier.fillMaxWidth(),
+                        ) {
+                            Text(Strings.s("lesson.tryAgain"))
+                        }
+                    }
                 }
             }
         }
@@ -124,7 +222,14 @@ fun LessonScreen(
 }
 
 @Composable
-private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lessonId: String) {
+private fun BlockCard(
+    block: Block,
+    blockIndex: Int,
+    speaker: Speaker,
+    progress: Progress,
+    lessonId: String,
+    onResult: (Int, Int, Boolean) -> Unit,
+) {
     when (block.type) {
         "note" -> SectionCard(block.title) {
             Text(block.text, style = MaterialTheme.typography.bodyMedium)
@@ -213,7 +318,7 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
 
         "listen" -> ListenBlock(block, speaker)
 
-        "speak" -> SpeakBlock(block, speaker)
+        "speak" -> SpeakBlock(block, blockIndex, speaker, onResult)
 
         "read" -> SectionCard(block.title) {
             Text(block.pt, style = MaterialTheme.typography.bodyMedium)
@@ -234,11 +339,11 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
 
         "write" -> WriteBlock(block, progress, lessonId)
 
-        "quiz" -> QuizBlock(block)
+        "quiz" -> QuizBlock(block, blockIndex, onResult)
 
-        "fill" -> FillBlock(block)
+        "fill" -> FillBlock(block, blockIndex, onResult)
 
-        "translate" -> TranslateBlock(block)
+        "translate" -> TranslateBlock(block, blockIndex, onResult)
 
         "checkpoint" -> SectionCard(block.title ?: Strings.s("lesson.checkpoint")) {
             block.checklist.forEach { Text("• $it", style = MaterialTheme.typography.bodyMedium) }
@@ -321,7 +426,11 @@ private fun WriteBlock(block: Block, progress: Progress, lessonId: String) {
 }
 
 @Composable
-private fun QuizBlock(block: Block) {
+private fun QuizBlock(
+    block: Block,
+    blockIndex: Int,
+    onResult: (Int, Int, Boolean) -> Unit,
+) {
     val answers = remember(block) { mutableStateMapOf<Int, Int>() }
     SectionCard(block.title ?: Strings.s("lesson.quiz")) {
         block.questions.forEachIndexed { index, question ->
@@ -337,7 +446,12 @@ private fun QuizBlock(block: Block) {
                     else -> "○"
                 }
                 OutlinedButton(
-                    onClick = { if (chosen == null) answers[index] = choiceIndex },
+                    onClick = {
+                        if (chosen == null) {
+                            answers[index] = choiceIndex
+                            onResult(blockIndex, index, choiceIndex == question.answer)
+                        }
+                    },
                     modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp),
                 ) {
                     Text("$prefix $choice", style = MaterialTheme.typography.bodySmall)
@@ -352,9 +466,14 @@ private fun QuizBlock(block: Block) {
 }
 
 @Composable
-private fun SpeakBlock(block: Block, speaker: Speaker) {
+private fun SpeakBlock(
+    block: Block,
+    blockIndex: Int,
+    speaker: Speaker,
+    onResult: (Int, Int, Boolean) -> Unit,
+) {
     SectionCard(block.title.ifBlank { Strings.s("lesson.speakTitle") }) {
-        block.items.forEach { item ->
+        block.items.forEachIndexed { index, item ->
             Column(Modifier.padding(vertical = 8.dp)) {
                 Text(item.pt, fontWeight = FontWeight.Bold)
                 if (item.en.isNotBlank()) Text(item.en, style = MaterialTheme.typography.bodySmall)
@@ -362,7 +481,7 @@ private fun SpeakBlock(block: Block, speaker: Speaker) {
                     TextButton(onClick = { speaker.speak(item.pt) }) { Text(Strings.s("common.listen")) }
                     TextButton(onClick = { speaker.speak(item.pt, slow = true) }) { Text(Strings.s("common.slow")) }
                 }
-                PracticeButton(target = item.pt)
+                PracticeButton(target = item.pt) { ok -> onResult(blockIndex, index, ok) }
             }
         }
         Text(
@@ -373,7 +492,7 @@ private fun SpeakBlock(block: Block, speaker: Speaker) {
 }
 
 @Composable
-private fun PracticeButton(target: String) {
+private fun PracticeButton(target: String, onResult: (Boolean) -> Unit) {
     val context = LocalContext.current
     val recognizer = remember { Recognizer(context) }
     DisposableEffect(recognizer) { onDispose { recognizer.destroy() } }
@@ -401,6 +520,14 @@ private fun PracticeButton(target: String) {
     }
 
     val heard = recognizer.transcript
+    LaunchedEffect(heard) {
+        if (heard.isNotBlank()) {
+            val matches = SpeechMatch.compare(target, heard)
+            val ok = matches.isNotEmpty() &&
+                SpeechMatch.matched(matches).toFloat() / matches.size >= 0.6f
+            onResult(ok)
+        }
+    }
     if (heard.isNotBlank()) {
         val matches = SpeechMatch.compare(target, heard)
         val okColor = Color(0xFF3DD68C)
@@ -427,7 +554,11 @@ private fun PracticeButton(target: String) {
 }
 
 @Composable
-private fun FillBlock(block: Block) {
+private fun FillBlock(
+    block: Block,
+    blockIndex: Int,
+    onResult: (Int, Int, Boolean) -> Unit,
+) {
     val values = remember { mutableStateMapOf<Int, String>() }
     val checked = remember { mutableStateMapOf<Int, Boolean>() }
     SectionCard(block.title.ifBlank { Strings.s("lesson.fillTitle") }) {
@@ -463,7 +594,13 @@ private fun FillBlock(block: Block) {
                 if (after.isNotBlank()) Text(after, fontWeight = FontWeight.Bold)
                 if (item.en.isNotBlank()) Text(item.en, style = MaterialTheme.typography.labelSmall)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                    OutlinedButton(onClick = { checked[index] = true }, enabled = !isChecked && value.isNotBlank()) {
+                    OutlinedButton(
+                        onClick = {
+                            checked[index] = true
+                            onResult(blockIndex, index, accepted.any { SpeechMatch.sameText(it, value) })
+                        },
+                        enabled = !isChecked && value.isNotBlank(),
+                    ) {
                         Text(Strings.s("common.check"))
                     }
                     if (isChecked) {
@@ -482,7 +619,11 @@ private fun FillBlock(block: Block) {
 }
 
 @Composable
-private fun TranslateBlock(block: Block) {
+private fun TranslateBlock(
+    block: Block,
+    blockIndex: Int,
+    onResult: (Int, Int, Boolean) -> Unit,
+) {
     val drafts = remember { mutableStateMapOf<Int, String>() }
     val checked = remember { mutableStateMapOf<Int, Boolean>() }
     SectionCard(block.title.ifBlank { Strings.s("lesson.translateTitle") }) {
@@ -507,10 +648,24 @@ private fun TranslateBlock(block: Block) {
                     modifier = Modifier.fillMaxWidth(),
                 )
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedButton(onClick = { checked[index] = true }, enabled = !isChecked && draft.isNotBlank()) {
+                    OutlinedButton(
+                        onClick = {
+                            checked[index] = true
+                            val matches = SpeechMatch.compare(expected, draft)
+                            val ok = matches.isNotEmpty() &&
+                                SpeechMatch.matched(matches).toFloat() / matches.size >= 0.6f
+                            onResult(blockIndex, index, ok)
+                        },
+                        enabled = !isChecked && draft.isNotBlank(),
+                    ) {
                         Text(Strings.s("common.check"))
                     }
-                    TextButton(onClick = { drafts[index] = expected; checked[index] = true }) { Text(Strings.s("lesson.showAnswerBtn")) }
+                    TextButton(onClick = {
+                        drafts[index] = expected
+                        checked[index] = true
+                        // Revealing the answer is not an answer: it scores nothing.
+                        onResult(blockIndex, index, false)
+                    }) { Text(Strings.s("lesson.showAnswerBtn")) }
                 }
                 if (isChecked) {
                     val matches = SpeechMatch.compare(expected, draft)

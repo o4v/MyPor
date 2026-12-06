@@ -1,0 +1,486 @@
+{
+  "intro": "One piece of real Brazilian Portuguese per stage: a song, a film or a text. Consume it first, then answer three questions from memory. A missed question puts its word into your review deck, and finishing the homework counts toward your streak.",
+  "rights": "Assignments only link out to legal sources. No lyrics, subtitles or footage are stored in this app.",
+  "assignments": [
+    {
+      "id": "s01-reading-rotina-da-ana",
+      "stage": 1,
+      "level": "A1",
+      "kind": "reading",
+      "ref": "rotina-da-ana",
+      "title": "A rotina da Ana",
+      "by": "short story · A1 · 3 min",
+      "minutes": 6,
+      "task": "Read the story once without the translation. Then close it and answer from memory.",
+      "focus": "Present-tense routine verbs: acordo, tomo, vou, faço",
+      "source": {
+        "kind": "app",
+        "label": "Read it in Extra → Reading",
+        "url": ""
+      },
+      "questions": [
+        {
+          "q": "A que horas Ana acorda?",
+          "choices": ["Às seis.", "Às seis e meia.", "Às sete.", "Às onze."],
+          "answer": 1,
+          "why": "'Eu acordo às seis e meia' — meia = half past.",
+          "word": { "pt": "acordar", "en": "to wake up", "example": "Eu acordo às seis e meia." }
+        },
+        {
+          "q": "Como Ana vai para o trabalho?",
+          "choices": ["De carro.", "A pé.", "De ônibus.", "De trem."],
+          "answer": 2,
+          "why": "'Vou para o trabalho de ônibus' — de + transport.",
+          "word": { "pt": "de ônibus", "en": "by bus", "example": "Eu vou de ônibus para o centro." }
+        },
+        {
+          "q": "O que Ana faz no domingo?",
+          "choices": ["Estuda português.", "Almoça com a mãe.", "Vai à praia.", "Trabalha na loja."],
+          "answer": 1,
+          "why": "'A gente almoça juntas no domingo' — with her mother.",
+          "word": { "pt": "fim de semana", "en": "weekend", "example": "Nos fins de semana, eu descanso." }
+        }
+      ]
+    },
+    {
+      "id": "s02-song-chega-de-saudade",
+      "stage": 2,
+      "level": "A1",
+      "kind": "song",
+      "ref": "joao-gilberto-chega-de-saudade",
+      "title": "Chega de Saudade",
+      "by": "João Gilberto · 1959",
+      "minutes": 8,
+      "task": "Listen twice with nothing in front of you. Do not look the lyrics up — answer from what you hear.",
+      "focus": "Vowel clarity, soft final -e, short complete sentences",
+      "source": {
+        "kind": "link",
+        "label": "Play on Spotify",
+        "url": "https://open.spotify.com/search/Chega%20de%20Saudade%20Jo%C3%A3o%20Gilberto"
+      },
+      "questions": [
+        {
+          "q": "O título é 'Chega de Saudade'. O que 'chega de' quer dizer aqui?",
+          "choices": ["Chega! Vá embora.", "Já basta de…", "Ele chegou de…", "Chegou a saudade."],
+          "answer": 1,
+          "why": "'Chega de X' = enough of X, I can't take more.",
+          "word": { "pt": "chega de", "en": "enough of", "example": "Chega de conversa, vamos trabalhar." }
+        },
+        {
+          "q": "Qual é a ideia mais próxima de 'saudade'?",
+          "choices": ["medo do futuro", "vontade de algo que está longe", "raiva de alguém", "pressa"],
+          "answer": 1,
+          "why": "Saudade is longing for something or someone absent — there is no single English word.",
+          "word": { "pt": "saudade", "en": "longing for something absent", "example": "Que saudade de casa!" }
+        },
+        {
+          "q": "Nesta gravação, como a voz de João Gilberto soa?",
+          "choices": ["Alta e muito rápida", "Baixa e quase falada", "Gritada", "Em coro"],
+          "answer": 1,
+          "why": "He sings conversationally, so every word stays audible — that is why the track works at A1.",
+          "word": { "pt": "quase", "en": "almost", "example": "Ele canta quase falando." }
+        }
+      ]
+    },
+    {
+      "id": "s03-film-o-menino-e-o-mundo",
+      "stage": 3,
+      "level": "A2",
+      "kind": "film",
+      "ref": "o-menino-e-o-mundo",
+      "title": "O Menino e o Mundo",
+      "by": "Alê Abreu · 2013 · animation",
+      "minutes": 20,
+      "task": "Watch twenty minutes with Portuguese subtitles off, if you can. Let the images carry the meaning; you are training the habit, not catching every word.",
+      "focus": "Short sung phrases and simple nouns; listening without subtitles",
+      "source": {
+        "kind": "link",
+        "label": "Find where to watch",
+        "url": "https://www.justwatch.com/br/busca?q=O%20Menino%20e%20o%20Mundo"
+      },
+      "questions": [
+        {
+          "q": "O filme tem quase nenhum diálogo. O que conta a história?",
+          "choices": ["as legendas", "as imagens e as músicas", "uma narração em off", "textos na tela"],
+          "answer": 1,
+          "why": "That is exactly why it is the suggested first film: nothing is too fast and nothing is too dense.",
+          "word": { "pt": "imagem", "en": "image, picture", "example": "As imagens contam a história." }
+        },
+        {
+          "q": "No título, 'mundo' quer dizer:",
+          "choices": ["cidade", "o planeta, tudo o que existe", "país", "bairro"],
+          "answer": 1,
+          "why": "O menino e o mundo — the boy and the world.",
+          "word": { "pt": "mundo", "en": "world", "example": "O menino e o mundo." }
+        },
+        {
+          "q": "O guia do curso indica este filme como primeiro porque:",
+          "choices": ["fala muito rápido", "quase não tem diálogo, então nada é rápido demais", "é legendado em inglês", "é curto"],
+          "answer": 1,
+          "why": "Minimal dialogue plus sung phrases — meaning comes from images.",
+          "word": { "pt": "diálogo", "en": "dialogue", "example": "O filme tem pouco diálogo." }
+        }
+      ]
+    },
+    {
+      "id": "s04-song-o-leaozinho",
+      "stage": 4,
+      "level": "A2",
+      "kind": "song",
+      "ref": "caetano-veloso-o-leaozinho",
+      "title": "O Leãozinho",
+      "by": "Caetano Veloso · 1977",
+      "minutes": 7,
+      "task": "Listen twice. The chorus repeats the same short line — catch it the second time.",
+      "focus": "Diminutives in -inho, affectionate address, simple present",
+      "source": {
+        "kind": "link",
+        "label": "Play on Spotify",
+        "url": "https://open.spotify.com/search/O%20Le%C3%A3ozinho%20Caetano%20Veloso"
+      },
+      "questions": [
+        {
+          "q": "O título usa o diminutivo '-inho' em 'leãozinho'. Que efeito ele tem aqui?",
+          "choices": ["deixa a palavra formal", "mostra carinho e pequenez", "muda o sentido para 'leão grande'", "indica plural"],
+          "answer": 1,
+          "why": "-inho is affection and smallness, not grammar formality: leão → leãozinho.",
+          "word": { "pt": "leãozinho", "en": "little lion (affectionate)", "example": "Que cachorrinho fofo!" }
+        },
+        {
+          "q": "'Eu gosto do leãozinho' — por que 'do' e não 'o'?",
+          "choices": ["porque 'gostar' pede a preposição 'de'", "porque é plural", "porque é feminino", "porque é uma pergunta"],
+          "answer": 0,
+          "why": "Gostar de algo: eu gosto do (de + o) leãozinho.",
+          "word": { "pt": "gostar de", "en": "to like (something)", "example": "Eu gosto muito do Rio." }
+        },
+        {
+          "q": "Caetano é baiano. O que você deve ouvir na pronúncia dele?",
+          "choices": ["o 's' chiado como no Rio", "consoantes suaves, sem chiado", "o 'r' muito forte", "vogais fechadas como em Portugal"],
+          "answer": 1,
+          "why": "Bahian speech softens consonants; the carioca 's' is the chiado.",
+          "word": { "pt": "baiano", "en": "from Bahia", "example": "Caetano é baiano, de Santo Amaro." }
+        }
+      ]
+    },
+    {
+      "id": "s05-song-as-rosas-nao-falam",
+      "stage": 5,
+      "level": "B1",
+      "kind": "song",
+      "ref": "cartola-as-rosas-nao-falam",
+      "title": "As Rosas Não Falam",
+      "by": "Cartola · 1976",
+      "minutes": 8,
+      "task": "Listen once for the mood, then again for the verbs. Cartola sings slowly — the words are meant to be heard.",
+      "focus": "Imperfect tense in narration, personification, nasal ã",
+      "source": {
+        "kind": "link",
+        "label": "Play on Spotify",
+        "url": "https://open.spotify.com/search/As%20Rosas%20N%C3%A3o%20Falam%20Cartola"
+      },
+      "questions": [
+        {
+          "q": "Qual destas formas está no imperfeito?",
+          "choices": ["falam", "falavam", "falarão", "falem"],
+          "answer": 1,
+          "why": "falavam = they used to speak. The imperfect sets a scene in the past.",
+          "word": { "pt": "imperfeito", "en": "imperfect past", "example": "As rosas falavam comigo." }
+        },
+        {
+          "q": "O título personifica as rosas. 'Personificar' é:",
+          "choices": ["dar qualidades humanas a uma coisa", "falar em voz alta", "fazer uma pergunta", "repetir uma palavra"],
+          "answer": 0,
+          "why": "Roses that could speak are personified — a very common move in Brazilian song.",
+          "word": { "pt": "rosa", "en": "rose", "example": "As rosas não falam." }
+        },
+        {
+          "q": "'Devagar' é o contrário de:",
+          "choices": ["rápido", "baixo", "triste", "cedo"],
+          "answer": 0,
+          "why": "Devagar = slowly. Cartola's delivery is the point: slow enough to hear the endings.",
+          "word": { "pt": "devagar", "en": "slowly", "example": "Fale devagar, por favor." }
+        }
+      ]
+    },
+    {
+      "id": "s06-film-o-auto-da-compadecida",
+      "stage": 6,
+      "level": "B1",
+      "kind": "film",
+      "ref": "o-auto-da-compadecida",
+      "title": "O Auto da Compadecida",
+      "by": "Guel Arraes · 2000",
+      "minutes": 25,
+      "task": "Watch the first half hour with Portuguese subtitles. The plot is clear enough that a missed joke will not lose you.",
+      "focus": "Northeastern accent and rapid verbal humour",
+      "source": {
+        "kind": "link",
+        "label": "Find where to watch",
+        "url": "https://www.justwatch.com/br/busca?q=O%20Auto%20da%20Compadecida"
+      },
+      "questions": [
+        {
+          "q": "A história se passa no sertão da Paraíba. 'Sertão' é:",
+          "choices": ["a praia", "o interior seco do Nordeste", "a capital", "a floresta"],
+          "answer": 1,
+          "why": "Sertão: the dry inland Northeast — a setting and a whole register of vocabulary.",
+          "word": { "pt": "sertão", "en": "dry backlands of the Northeast", "example": "Meu avô nasceu no sertão." }
+        },
+        {
+          "q": "Chicó e João Grilo são os dois:",
+          "choices": ["vilões", "protagonistas", "narradores", "diretores"],
+          "answer": 1,
+          "why": "The pair carries the film; most of the dialogue happens between them.",
+          "word": { "pt": "protagonista", "en": "main character", "example": "João Grilo é o protagonista." }
+        },
+        {
+          "q": "Segundo o guia do curso, o humor é rápido, mas:",
+          "choices": ["o enredo é claro o bastante para seguir mesmo perdendo uma piada", "quase não há diálogo", "tudo é cantado", "o filme é mudo"],
+          "answer": 0,
+          "why": "That is why it works before you can catch every word.",
+          "word": { "pt": "piada", "en": "joke", "example": "Eu não entendi a piada." }
+        }
+      ]
+    },
+    {
+      "id": "s07-song-como-nossos-pais",
+      "stage": 7,
+      "level": "B2",
+      "kind": "song",
+      "ref": "elis-regina-como-nossos-pais",
+      "title": "Como Nossos Pais",
+      "by": "Elis Regina · 1976",
+      "minutes": 9,
+      "task": "Listen once. Then listen again and notice how many questions the singer asks you.",
+      "focus": "Generational vocabulary, rhetorical questions, emotional build",
+      "source": {
+        "kind": "link",
+        "label": "Play on Spotify",
+        "url": "https://open.spotify.com/search/Como%20Nossos%20Pais%20Elis%20Regina"
+      },
+      "questions": [
+        {
+          "q": "No título, 'como' significa:",
+          "choices": ["do mesmo jeito que", "porque", "assim que", "como? (pergunta)"],
+          "answer": 0,
+          "why": "Como Nossos Pais = the way our parents did.",
+          "word": { "pt": "como", "en": "like, the way", "example": "Faça como eu." }
+        },
+        {
+          "q": "A canção faz perguntas retóricas. Pergunta retórica é a que:",
+          "choices": ["espera uma resposta", "não espera resposta, serve para fazer pensar", "é sempre irônica", "é uma ordem"],
+          "answer": 1,
+          "why": "Nobody answers — the question is the argument.",
+          "word": { "pt": "retórico", "en": "rhetorical", "example": "Foi uma pergunta retórica." }
+        },
+        {
+          "q": "'As coisas precisam mudar' em inglês:",
+          "choices": ["Things need to change.", "Things changed.", "Things are changing.", "Things will never change."],
+          "answer": 0,
+          "why": "precisar de = to need. Precisam is third person plural.",
+          "word": { "pt": "precisar", "en": "to need", "example": "Eu preciso de ajuda." }
+        }
+      ]
+    },
+    {
+      "id": "s08-reading-dom-casmurro",
+      "stage": 8,
+      "level": "B2",
+      "kind": "reading",
+      "ref": "dom-casmurro-abertura",
+      "title": "Dom Casmurro — o começo",
+      "by": "Machado de Assis · 1899 · public domain",
+      "minutes": 10,
+      "task": "Read the opening twice: first for the story, then for how the narrator talks about himself.",
+      "focus": "19th-century narrative register, imperfect past, irony",
+      "source": {
+        "kind": "app",
+        "label": "Read it in Extra → Reading",
+        "url": ""
+      },
+      "questions": [
+        {
+          "q": "Por que os vizinhos passaram a chamá-lo de Dom Casmurro?",
+          "choices": ["porque recitou versos", "porque tem hábitos reclusos e calados", "porque é poeta", "porque viaja de trem"],
+          "answer": 1,
+          "why": "Vizinhos que não gostam dos hábitos reclusos e calados deram curso à alcunha.",
+          "word": { "pt": "recluso", "en": "reclusive, withdrawn", "example": "Ele vive recluso em casa." }
+        },
+        {
+          "q": "Conhecer alguém 'de vista e de chapéu' quer dizer:",
+          "choices": ["ser amigo íntimo", "conhecer só de ver, sem conversar", "conhecer da escola", "ser parente"],
+          "answer": 1,
+          "why": "You recognise the face and the hat, nothing more — a lovely, very Brazilian phrase.",
+          "word": { "pt": "de vista", "en": "by sight only", "example": "Eu conheço ele de vista." }
+        },
+        {
+          "q": "'Alcunha' é:",
+          "choices": ["um apelido", "uma cidade", "um elogio", "um capítulo"],
+          "answer": 0,
+          "why": "Alcunha = nickname, slightly literary; apelido is the everyday word.",
+          "word": { "pt": "alcunha", "en": "nickname (literary)", "example": "A alcunha pegou." }
+        }
+      ]
+    },
+    {
+      "id": "s09-film-cidade-de-deus",
+      "stage": 9,
+      "level": "C1",
+      "kind": "film",
+      "ref": "cidade-de-deus",
+      "title": "Cidade de Deus",
+      "by": "Fernando Meirelles · 2002",
+      "minutes": 30,
+      "task": "Watch half an hour with Portuguese subtitles. Do not pause for words — follow the story.",
+      "focus": "Overlapping voices, slang, nicknames, rapid-fire narration",
+      "source": {
+        "kind": "link",
+        "label": "Find where to watch",
+        "url": "https://www.justwatch.com/br/busca?q=Cidade%20de%20Deus"
+      },
+      "questions": [
+        {
+          "q": "O guia chama este filme de 'teste de estresse'. Por quê?",
+          "choices": ["é muito longo", "vozes sobrepostas, gírias e narração rápida", "é mudo", "é em inglês"],
+          "answer": 1,
+          "why": "Once you can follow it, unscripted carioca conversation stops being frightening.",
+          "word": { "pt": "gíria", "en": "slang", "example": "Isso é gíria de rua." }
+        },
+        {
+          "q": "O filme cobre várias décadas. A narrativa:",
+          "choices": ["é linear e lenta", "volta e avança no tempo", "é um único flashback", "não tem narrador"],
+          "answer": 1,
+          "why": "Two timelines run together — following them is half the listening exercise.",
+          "word": { "pt": "época", "en": "era, period of time", "example": "Naquela época eu era criança." }
+        },
+        {
+          "q": "Zé Pequeno e Bené são:",
+          "choices": ["apelidos", "sobrenomes", "bairros", "títulos de música"],
+          "answer": 0,
+          "why": "Apelido = nickname; the film runs on them.",
+          "word": { "pt": "apelido", "en": "nickname", "example": "Meu apelido é Zé." }
+        }
+      ]
+    },
+    {
+      "id": "s10-song-construcao",
+      "stage": 10,
+      "level": "C1",
+      "kind": "song",
+      "ref": "chico-buarque-construcao",
+      "title": "Construção",
+      "by": "Chico Buarque · 1971",
+      "minutes": 9,
+      "task": "Listen once without text. The rhythm itself is the lesson — notice where the stress lands at the end of each line.",
+      "focus": "Word stress at its most extreme: lines ending on proparoxytones",
+      "source": {
+        "kind": "link",
+        "label": "Play on Spotify",
+        "url": "https://open.spotify.com/search/Constru%C3%A7%C3%A3o%20Chico%20Buarque"
+      },
+      "questions": [
+        {
+          "q": "As linhas de 'Construção' terminam em palavras:",
+          "choices": ["oxítonas", "paroxítonas", "proparoxítonas", "monossílabas"],
+          "answer": 2,
+          "why": "Proparoxytone = stress on the antepenultimate syllable (última, trágica, sólida).",
+          "word": { "pt": "proparoxítona", "en": "word stressed on the antepenultimate syllable", "example": "Trágica é proparoxítona." }
+        },
+        {
+          "q": "Toda palavra proparoxítona em português é:",
+          "choices": ["acentuada", "átona", "monossílaba", "oxítona"],
+          "answer": 0,
+          "why": "No exceptions: proparoxytones always carry an accent mark.",
+          "word": { "pt": "acento", "en": "accent mark", "example": "Lâmpada tem acento." }
+        },
+        {
+          "q": "A canção conta a morte de um trabalhador. O tom é de:",
+          "choices": ["comédia", "denúncia social", "festa", "romance"],
+          "answer": 1,
+          "why": "The song is a protest; the formal perfection is the point of the anger.",
+          "word": { "pt": "denúncia", "en": "denunciation, protest", "example": "A música é uma denúncia." }
+        }
+      ]
+    },
+    {
+      "id": "s11-film-bacurau",
+      "stage": 11,
+      "level": "C2",
+      "kind": "film",
+      "ref": "bacurau",
+      "title": "Bacurau",
+      "by": "Kleber Mendonça Filho & Juliano Dornelles · 2019",
+      "minutes": 30,
+      "task": "Watch half an hour. Expect to need the transcript more than once — that is the assignment, not a failure.",
+      "focus": "Thick sertanejo speech, misdirection, political allegory",
+      "source": {
+        "kind": "link",
+        "label": "Find where to watch",
+        "url": "https://www.justwatch.com/br/busca?q=Bacurau"
+      },
+      "questions": [
+        {
+          "q": "O filme alterna para o inglês em algumas cenas. Isso quer dizer que você vai ouvir:",
+          "choices": ["só português", "algumas cenas em inglês", "só inglês", "nada"],
+          "answer": 1,
+          "why": "The switch is deliberate — it marks who holds power in the story.",
+          "word": { "pt": "alternar", "en": "to alternate, switch", "example": "O filme alterna entre línguas." }
+        },
+        {
+          "q": "Chamar o filme de 'alegoria política' significa que a história:",
+          "choices": ["é documental e real", "fala do presente por meio de símbolos", "é sobre o passado", "é uma comédia romântica"],
+          "answer": 1,
+          "why": "An allegory says one thing and means another, usually about power.",
+          "word": { "pt": "alegoria", "en": "allegory", "example": "O filme é uma alegoria do Brasil." }
+        },
+        {
+          "q": "O sotaque do sertão é descrito no guia como:",
+          "choices": ["leve e neutro", "carregado", "igual ao de São Paulo", "igual ao de Portugal"],
+          "answer": 1,
+          "why": "Carregado = thick, heavy. This is the hardest accent in the course.",
+          "word": { "pt": "carregado", "en": "thick (accent), heavy", "example": "Ele tem um sotaque carregado." }
+        }
+      ]
+    },
+    {
+      "id": "s12-song-geni-e-o-zepelim",
+      "stage": 12,
+      "level": "C2",
+      "kind": "song",
+      "ref": "chico-buarque-geni-e-o-zepelim",
+      "title": "Geni e o Zepelim",
+      "by": "Chico Buarque · 1978",
+      "minutes": 10,
+      "task": "Listen once for the story, then again for the irony. Notice who is being praised and why.",
+      "focus": "Narrative ballad, social vocabulary, irony and moral judgement",
+      "source": {
+        "kind": "link",
+        "label": "Play on Spotify",
+        "url": "https://open.spotify.com/search/Geni%20e%20o%20Zepelim%20Chico%20Buarque"
+      },
+      "questions": [
+        {
+          "q": "A canção usa ironia. Aqui, ironia serve para:",
+          "choices": ["elogiar de verdade", "criticar fingindo elogiar", "contar uma piada simples", "descrever a paisagem"],
+          "answer": 1,
+          "why": "The town praises Geni only while it needs her — the praise is the accusation.",
+          "word": { "pt": "ironia", "en": "irony", "example": "Ele disse com ironia." }
+        },
+        {
+          "q": "O vocabulário da canção é sobretudo:",
+          "choices": ["técnico e científico", "social e moral", "infantil", "jurídico formal"],
+          "answer": 1,
+          "why": "It is a moral fable about who a community protects and who it discards.",
+          "word": { "pt": "julgamento", "en": "judgement", "example": "A cidade fez um julgamento." }
+        },
+        {
+          "q": "No título, 'zepelim' é:",
+          "choices": ["um navio aéreo", "um pássaro", "uma cidade", "um carro"],
+          "answer": 0,
+          "why": "A zeppelin — the machine that arrives and changes the town's behaviour.",
+          "word": { "pt": "zepelim", "en": "zeppelin, airship", "example": "O zepelim chegou à cidade." }
+        }
+      ]
+    }
+  ]
+}

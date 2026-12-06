@@ -3,6 +3,8 @@ import pronJson from "../../../content/pronunciation.json";
 import musicJson from "../../../content/music.json";
 import filmsJson from "../../../content/films.json";
 import readingJson from "../../../content/reading.json";
+import assignmentsJson from "../../../content/assignments.json";
+import type { Assignment, AssignmentLibrary, AssignmentWord } from "./types";
 import type {
   Course,
   FilmLibrary,
@@ -33,6 +35,12 @@ export const pronunciation = pronJson as unknown as PronLibrary;
 export const music = musicJson as unknown as MusicLibrary;
 export const films = filmsJson as unknown as FilmLibrary;
 export const reading = readingJson as unknown as ReadingLibrary;
+export const assignmentLibrary = assignmentsJson as unknown as AssignmentLibrary;
+export const assignments: Assignment[] = assignmentLibrary.assignments ?? [];
+
+export function assignmentForStage(stageId: number): Assignment | undefined {
+  return assignments.find((assignment) => assignment.stage === stageId);
+}
 
 export const stages: StageRef[] = course.stages ?? [];
 
@@ -87,3 +95,21 @@ export const vocabulary: VocabEntry[] = (() => {
   }
   return out;
 })();
+
+/** Words from homework checks. They join the review deck when a question is missed. */
+export const assignmentWords: VocabEntry[] = assignments.flatMap((assignment) =>
+  (assignment.questions ?? [])
+    .map((question) => question.word)
+    .filter((word): word is AssignmentWord => Boolean(word?.pt && word?.en))
+    .map((word) => ({
+      key: `hw:${word.pt}`,
+      pt: word.pt,
+      en: word.en,
+      pos: "",
+      gender: "",
+      example: word.example ?? "",
+      exampleEn: "",
+      stage: assignment.stage,
+      level: assignment.level,
+    })),
+);

@@ -1,9 +1,15 @@
 import { useState } from "react";
-import { vocabulary } from "../lib/content";
+import { assignmentWords, vocabulary } from "../lib/content";
 import { dueOrNew, grade } from "../lib/progress";
 import { useT } from "../lib/i18n";
 import { Section, SpeakButtons } from "../components/ui";
 import type { VocabEntry } from "../lib/types";
+
+/** Course words plus homework words, so a missed homework card can be shown. */
+const deckEntries = new Map<string, VocabEntry>();
+for (const entry of [...vocabulary, ...assignmentWords]) {
+  if (!deckEntries.has(entry.key)) deckEntries.set(entry.key, entry);
+}
 
 export default function Review() {
   const t = useT();
@@ -13,7 +19,7 @@ export default function Review() {
   const [tally, setTally] = useState({ good: 0, again: 0 });
 
   const entries: VocabEntry[] = keys
-    .map((key) => vocabulary.find((entry) => entry.key === key))
+    .map((key) => deckEntries.get(key))
     .filter((entry): entry is VocabEntry => Boolean(entry));
 
   const current = entries[index];

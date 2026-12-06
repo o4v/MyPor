@@ -6,7 +6,16 @@ import { SpeakButtons } from "./ui";
 
 type Phase = "idle" | "listening" | "done" | "error";
 
-export function PracticeRow({ pt, en }: { pt: string; en?: string }) {
+export function PracticeRow({
+  pt,
+  en,
+  onResult,
+}: {
+  pt: string;
+  en?: string;
+  /** Called once per recognition result; true when most words matched. */
+  onResult?: (ok: boolean) => void;
+}) {
   const t = useT();
   const [phase, setPhase] = useState<Phase>("idle");
   const [heard, setHeard] = useState("");
@@ -29,9 +38,12 @@ export function PracticeRow({ pt, en }: { pt: string; en?: string }) {
         setMessage(t("lesson.nothingHeard"));
         return;
       }
+      const heardMatches = compareWords(pt, text);
       setHeard(text);
-      setMatches(compareWords(pt, text));
+      setMatches(heardMatches);
       setPhase("done");
+      const spoken = scoreOf(heardMatches);
+      onResult?.(spoken.total > 0 && spoken.matched / spoken.total >= 0.6);
     } catch (error) {
       setPhase("error");
       setMessage(error instanceof SpeechError ? error.message : t("lesson.recognitionFailed"));

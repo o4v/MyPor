@@ -2,11 +2,12 @@ import { useEffect, useState } from "react";
 import Home from "./views/Home";
 import CourseMap, { StageView } from "./views/Course";
 import LessonView from "./views/Lesson";
+import AssignmentView from "./views/Assignment";
 import Review from "./views/Review";
 import Lab from "./views/Lab";
 import LibraryView from "./views/Library";
 import ProgressView from "./views/Progress";
-import { lessonById, stageById } from "./lib/content";
+import { assignments, lessonById, stageById } from "./lib/content";
 import { onVoicesChanged } from "./lib/tts";
 import { useT } from "./lib/i18n";
 
@@ -15,6 +16,7 @@ export type Screen =
   | { name: "course" }
   | { name: "stage"; stageId: number }
   | { name: "lesson"; stageId: number; lessonId: string }
+  | { name: "assignment"; id: string }
   | { name: "review" }
   | { name: "lab" }
   | { name: "library" }
@@ -46,6 +48,8 @@ export default function App() {
         const { lesson } = lessonById(screen.stageId, screen.lessonId);
         return lesson?.title ?? t("lesson.fallback");
       }
+      case "assignment":
+        return assignments.find((a) => a.id === screen.id)?.title ?? t("hw.title");
       case "progress":
         return t("progress.title");
       default:
@@ -96,6 +100,9 @@ export default function App() {
         )}
         {current.name === "lesson" && (
           <LessonView stageId={current.stageId} lessonId={current.lessonId} onDone={back} />
+        )}
+        {current.name === "assignment" && (
+          <AssignmentView id={current.id} onOpen={push} onDone={back} />
         )}
         {current.name === "review" && <Review />}
         {current.name === "lab" && <Lab />}

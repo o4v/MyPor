@@ -19,7 +19,13 @@ function splitBlank(text: string): [string, string] {
   return [text.slice(0, index).trimEnd(), text.slice(index + 3).trimStart()];
 }
 
-export function Fill({ block }: { block: Block }) {
+export function Fill({
+  block,
+  onResult,
+}: {
+  block: Block;
+  onResult?: (itemIndex: number, ok: boolean) => void;
+}) {
   const t = useT();
   const items = itemsOf(block.items);
   const [values, setValues] = useState<Record<number, string>>({});
@@ -75,7 +81,11 @@ export function Fill({ block }: { block: Block }) {
                 <button
                   className="btn small"
                   disabled={isChecked || !value.trim()}
-                  onClick={() => setChecked({ ...checked, [i]: true })}
+                  onClick={() => {
+                    const answered = accepted.some((answer) => sameText(answer, value));
+                    setChecked({ ...checked, [i]: true });
+                    onResult?.(i, answered);
+                  }}
                 >
                   {t("common.check")}
                 </button>
@@ -94,7 +104,13 @@ export function Fill({ block }: { block: Block }) {
   );
 }
 
-export function Translate({ block }: { block: Block }) {
+export function Translate({
+  block,
+  onResult,
+}: {
+  block: Block;
+  onResult?: (itemIndex: number, ok: boolean) => void;
+}) {
   const t = useT();
   const items = itemsOf(block.items);
   const [drafts, setDrafts] = useState<Record<number, string>>({});
@@ -132,7 +148,11 @@ export function Translate({ block }: { block: Block }) {
                 <button
                   className="btn small"
                   disabled={isChecked || !draft.trim()}
-                  onClick={() => setChecked({ ...checked, [i]: true })}
+                  onClick={() => {
+                    const result = scoreOf(compareWords(expected ?? "", draft));
+                    setChecked({ ...checked, [i]: true });
+                    onResult?.(i, result.total > 0 && result.matched / result.total >= 0.6);
+                  }}
                 >
                   {t("common.check")}
                 </button>
@@ -141,6 +161,8 @@ export function Translate({ block }: { block: Block }) {
                   onClick={() => {
                     setDrafts({ ...drafts, [i]: expected ?? "" });
                     setChecked({ ...checked, [i]: true });
+                    // Revealing the answer is not a correct attempt.
+                    onResult?.(i, false);
                   }}
                 >
                   {t("lesson.showAnswerBtn")}

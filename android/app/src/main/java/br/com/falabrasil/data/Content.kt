@@ -186,6 +186,45 @@ data class VocabEntry(
     val level: String,
 )
 
+/* --- homework assignments ---------------------------------------------- */
+
+/** Where the learner consumes the media: an external legal source, or the app itself. */
+data class AssignmentSource(
+    val kind: String = "",
+    val label: String = "",
+    val url: String = "",
+)
+
+/** The word a question tests; a missed answer puts it into the review deck. */
+data class AssignmentWord(
+    val pt: String = "",
+    val en: String = "",
+    val example: String = "",
+)
+
+data class AssignmentQuestion(
+    val q: String = "",
+    val choices: List<String> = emptyList(),
+    val answer: Int = 0,
+    val why: String = "",
+    val word: AssignmentWord = AssignmentWord(),
+)
+
+data class Assignment(
+    val id: String,
+    val stage: Int,
+    val level: String,
+    val kind: String,
+    val ref: String,
+    val title: String,
+    val by: String,
+    val minutes: Int,
+    val task: String,
+    val focus: String,
+    val source: AssignmentSource,
+    val questions: List<AssignmentQuestion>,
+)
+
 /* ---------------------------------------------------------------------------
  * Repository
  * ------------------------------------------------------------------------- */
@@ -214,6 +253,14 @@ object Content {
     var vocabulary: List<VocabEntry> = emptyList()
         private set
 
+    /** Homework: one song, film or reading per stage, with its comprehension check. */
+    var assignments: List<Assignment> = emptyList()
+        private set
+
+    /** Words tested by homework questions, keyed "hw:<pt>" so a miss can seed a card. */
+    var assignmentWords: List<VocabEntry> = emptyList()
+        private set
+
     fun load(context: Context) {
         val assets = context.assets
         index = readJson(assets, "content/course.json")?.let { parseIndex(it) }
@@ -222,8 +269,11 @@ object Content {
         music = readJson(assets, "content/music.json")?.let { parseMusic(it) }
         films = readJson(assets, "content/films.json")?.let { parseFilms(it) }
         reading = readJson(assets, "content/reading.json")?.let { parseReading(it) }
+        assignments = readJson(assets, "content/assignments.json")?.let { parseAssignments(it) }
+            ?: emptyList()
         audioClips = readJson(assets, "content/audio/manifest.json")?.let { parseClips(it) } ?: emptyMap()
         vocabulary = collectVocabulary()
+        assignmentWords = collectAssignmentWords()
     }
 
     /**
@@ -251,6 +301,10 @@ object Content {
     fun stageById(id: Int): Stage? = stageCache[id]
 
     fun stageCount(id: Int): Int = stageCache[id]?.lessons?.size ?: 0
+
+    fun assignmentForStage(stageId: Int): Assignment? = assignments.firstOrNull { it.stage == stageId }
+
+    fun assignmentById(id: String): Assignment? = assignments.firstOrNull { it.id == id }
 
     fun completedInStage(id: Int, progress: Progress): Int =
         stageCache[id]?.lessons?.count { progress.isComplete(it.id) } ?: 0
@@ -451,6 +505,67 @@ object Content {
             )
         },
     )
+
+    private fun parseAssignments(o: JsonObject) = o.objects("assignments") { a ->
+        Assignment(
+            id = a.optString("id"),
+            stage = a.optInt("stage"),
+            level = a.optString("level"),
+            kind = a.optString("kind"),
+            ref = a.optString("ref"),
+            title = a.optString("title"),
+            by = a.optString("by"),
+            minutes = a.optInt("minutes", 5),
+            task = a.optString("task"),
+            focus = a.optString("focus"),
+            source = a.getAsJsonObject("source")?.let { s ->
+                AssignmentSource(
+                    kind = s.optString("kind"),
+                    label = s.optString("label"),
+                    url = s.optString("url"),
+                )
+            } ?: AssignmentSource(),
+            questions = a.objects("questions") { q ->
+                AssignmentQuestion(
+                    q = q.optString("q"),
+                    choices = q.strings("choices"),
+                    answer = q.optInt("answer"),
+                    why = q.optString("why"),
+                    word = q.getAsJsonObject("word")?.let { w ->
+                        AssignmentWord(
+                            pt = w.optString("pt"),
+                            en = w.optString("en"),
+                            example = w.optString("example"),
+                        )
+                    } ?: AssignmentWord(),
+                )
+            },
+        )
+    }
+
+    /** Homework words join the deck under a "hw:" key, one entry per word. */
+    private fun collectAssignmentWords(): List<VocabEntry> {
+        val byKey = LinkedHashMap<String, VocabEntry>()
+        assignments.forEach { assignment ->
+            assignment.questions.forEach questions@{ question ->
+                val word = question.word
+                if (word.pt.isBlank() || word.en.isBlank()) return@questions
+                val key = "hw:${word.pt}"
+                byKey[key] = VocabEntry(
+                    key = key,
+                    pt = word.pt,
+                    en = word.en,
+                    pos = "",
+                    gender = "",
+                    example = word.example,
+                    exampleEn = "",
+                    stage = assignment.stage,
+                    level = assignment.level,
+                )
+            }
+        }
+        return byKey.values.toList()
+    }
 
     private fun collectVocabulary(): List<VocabEntry> = buildList {
         index.stages.filter { it.isReady }.forEach { ref ->

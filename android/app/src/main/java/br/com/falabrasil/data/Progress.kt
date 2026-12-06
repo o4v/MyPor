@@ -35,6 +35,39 @@ class Progress(context: Context) {
         addMinutes(12)
     }
 
+    /* --- homework assignments ------------------------------------------ */
+
+    fun assignmentsDone(): Set<String> {
+        val raw = prefs.getString(KEY_ASSIGNMENTS, null) ?: return emptySet()
+        return try {
+            gson.fromJson<Set<String>>(raw, object : TypeToken<Set<String>>() {}.type) ?: emptySet()
+        } catch (e: Exception) {
+            emptySet()
+        }
+    }
+
+    fun isAssignmentDone(id: String): Boolean = assignmentsDone().contains(id)
+
+    /** Homework counts as the day's activity, exactly like finishing a lesson. */
+    fun markAssignmentDone(id: String, minutes: Int) {
+        val done = assignmentsDone().toMutableSet()
+        if (!done.add(id)) return
+        prefs.edit().putString(KEY_ASSIGNMENTS, gson.toJson(done)).apply()
+        touchDay()
+        addMinutes(minutes)
+    }
+
+    /**
+     * A missed homework word becomes a card due right now, so it appears in the
+     * next review session. Cards carry no text: the word is resolved from
+     * Content.assignmentWords by its "hw:<pt>" key.
+     */
+    fun seedCard(key: String) {
+        val all = cards().toMutableMap()
+        all[key] = Card(key = key)
+        prefs.edit().putString(KEY_CARDS, gson.toJson(all)).apply()
+    }
+
     /* --- streak / study time ------------------------------------------- */
 
     private fun today(): String {
@@ -91,13 +124,11 @@ class Progress(context: Context) {
     fun dueCards(limit: Int = 20): List<String> {
         val now = System.currentTimeMillis()
         val known = cards()
-        return Content.vocabulary
-            .map { it.key }
-            .filter { key ->
-                val card = known[key]
-                card == null || card.due <= now
-            }
-            .take(limit)
+        // Seeded homework cards are not part of the vocabulary list, so any card
+        // that is due counts, then unseen vocabulary follows as new words.
+        val due = known.values.filter { it.due <= now }.map { it.key }
+        val unseen = Content.vocabulary.map { it.key }.filter { known[it] == null }
+        return (due + unseen).distinct().take(limit)
     }
 
     /** quality: 0 = again, 1 = hard, 2 = good, 3 = easy */
@@ -120,6 +151,40 @@ class Progress(context: Context) {
 
     fun learnedCount(): Int = cards().size
 
+    /* --- per-item results (weakness tracking) --------------------------- */
+
+    private fun results(): Map<String, Boolean> {
+        val raw = prefs.getString(KEY_RESULTS, null) ?: return emptyMap()
+        return try {
+            gson.fromJson<Map<String, Boolean>>(raw, object : TypeToken<Map<String, Boolean>>() {}.type)
+                ?: emptyMap()
+        } catch (e: Exception) {
+            emptyMap()
+        }
+    }
+
+    /** Every drill answer, keyed "lessonId|blockIndex|itemIndex". Latest answer wins. */
+    fun recordResult(lessonId: String, blockIndex: Int, itemIndex: Int, ok: Boolean) {
+        val all = results().toMutableMap()
+        all["$lessonId|$blockIndex|$itemIndex"] = ok
+        prefs.edit().putString(KEY_RESULTS, gson.toJson(all)).apply()
+    }
+
+    /** That lesson's results with the "lessonId|" prefix stripped. */
+    fun lessonResults(lessonId: String): Map<String, Boolean> {
+        val prefix = "$lessonId|"
+        return results()
+            .filterKeys { it.startsWith(prefix) }
+            .mapKeys { it.key.removePrefix(prefix) }
+    }
+
+    /** Used by "Try again": the learner starts the drills over. */
+    fun clearLessonResults(lessonId: String) {
+        val prefix = "$lessonId|"
+        val kept = results().filterKeys { !it.startsWith(prefix) }
+        prefs.edit().putString(KEY_RESULTS, gson.toJson(kept)).apply()
+    }
+
     /* --- writing drafts ------------------------------------------------- */
 
     fun saveDraft(lessonId: String, text: String) {
@@ -135,5 +200,7 @@ class Progress(context: Context) {
         const val KEY_MINUTES = "minutes"
         const val KEY_GOAL = "goal_minutes"
         const val KEY_CARDS = "cards"
+        const val KEY_RESULTS = "item_results"
+        const val KEY_ASSIGNMENTS = "assignments_done"
     }
 }

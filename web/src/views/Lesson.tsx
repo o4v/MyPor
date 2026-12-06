@@ -1,8 +1,15 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { lessonById } from "../lib/content";
-import { getDraft, isComplete, markComplete, saveDraft } from "../lib/progress";
+import {
+  getDraft,
+  isComplete,
+  lessonResults,
+  markComplete,
+  recordResult,
+  saveDraft,
+} from "../lib/progress";
 import { say } from "../lib/audio";
-import { Section, SpeakButtons } from "../components/ui";
+import { Bar, Section, SpeakButtons } from "../components/ui";
 import { PracticeRow } from "../components/Practice";
 import { Fill, Translate } from "../components/Exercises";
 import { recognitionSupported } from "../lib/speech";
@@ -199,14 +206,25 @@ function Listen({ block }: { block: Block }) {
   );
 }
 
-function Speak({ block }: { block: Block }) {
+function Speak({
+  block,
+  onResult,
+}: {
+  block: Block;
+  onResult?: (itemIndex: number, ok: boolean) => void;
+}) {
   const t = useT();
   const title = block.title && !GENERIC_SPEAK.has(block.title) ? block.title : t("lesson.speakTitle");
   return (
     <Section title={title}>
       <div className="divide">
         {itemsOf(block.items).map((item, i) => (
-          <PracticeRow key={i} pt={item.pt ?? ""} en={item.en} />
+          <PracticeRow
+            key={i}
+            pt={item.pt ?? ""}
+            en={item.en}
+            onResult={(ok) => onResult?.(i, ok)}
+          />
         ))}
       </div>
       <p className="footer-note" style={{ marginBottom: 0 }}>
@@ -318,7 +336,13 @@ function QuestionCard({
   );
 }
 
-function Quiz({ block }: { block: Block }) {
+function Quiz({
+  block,
+  onResult,
+}: {
+  block: Block;
+  onResult?: (itemIndex: number, ok: boolean) => void;
+}) {
   const t = useT();
   const [answers, setAnswers] = useState<Record<number, number>>({});
   return (
@@ -329,7 +353,10 @@ function Quiz({ block }: { block: Block }) {
           question={question}
           index={i}
           chosen={answers[i]}
-          onChoose={(choice) => setAnswers((prev) => ({ ...prev, [i]: choice }))}
+          onChoose={(choice) => {
+            setAnswers((prev) => ({ ...prev, [i]: choice }));
+            onResult?.(i, choice === question.answer);
+          }}
         />
       ))}
     </Section>
@@ -365,7 +392,17 @@ function Note({ block }: { block: Block }) {
   );
 }
 
-function BlockView({ block, lessonId }: { block: Block; lessonId: string }) {
+function BlockView({
+  block,
+  lessonId,
+  blockIndex,
+  onResult,
+}: {
+  block: Block;
+  lessonId: string;
+  blockIndex: number;
+  onResult: (blockIndex: number, itemIndex: number, ok: boolean) => void;
+}) {
   switch (block.type) {
     case "note":
       return <Note block={block} />;
@@ -382,17 +419,19 @@ function BlockView({ block, lessonId }: { block: Block; lessonId: string }) {
     case "listen":
       return <Listen block={block} />;
     case "speak":
-      return <Speak block={block} />;
+      return <Speak block={block} onResult={(itemIndex, ok) => onResult(blockIndex, itemIndex, ok)} />;
     case "read":
       return <Read block={block} />;
     case "write":
       return <Write block={block} lessonId={lessonId} />;
     case "quiz":
-      return <Quiz block={block} />;
+      return <Quiz block={block} onResult={(itemIndex, ok) => onResult(blockIndex, itemIndex, ok)} />;
     case "fill":
-      return <Fill block={block} />;
+      return <Fill block={block} onResult={(itemIndex, ok) => onResult(blockIndex, itemIndex, ok)} />;
     case "translate":
-      return <Translate block={block} />;
+      return (
+        <Translate block={block} onResult={(itemIndex, ok) => onResult(blockIndex, itemIndex, ok)} />
+      );
     case "checkpoint":
       return <Checkpoint block={block} />;
     default:
@@ -418,6 +457,44 @@ export default function LessonView({
   const t = useT();
   const { stage, lesson }: { stage?: { title: string }; lesson?: Lesson } = lessonById(stageId, lessonId);
   const complete = isComplete(lessonId);
+  const speech = recognitionSupported();
+  const [, setTick] = useState(0);
+  const [attempt, setAttempt] = useState(0);
+  const [completedNow, setCompletedNow] = useState(false);
+
+  // Every item the learner has to get through before the lesson can be earned.
+  const expectedKeys: string[] = [];
+  (lesson?.blocks ?? []).forEach((block, blockIndex) => {
+    const count =
+      block.type === "quiz"
+        ? (block.questions ?? []).length
+        : block.type === "fill" || block.type === "translate"
+          ? itemsOf(block.items).length
+          : block.type === "speak" && speech
+            ? itemsOf(block.items).length
+            : 0;
+    for (let itemIndex = 0; itemIndex < count; itemIndex += 1) {
+      expectedKeys.push(`${blockIndex}|${itemIndex}`);
+    }
+  });
+
+  const results = lesson ? lessonResults(lesson.id) : {};
+  const expected = expectedKeys.length;
+  const answered = expectedKeys.filter((key) => results[key] !== undefined).length;
+  const correct = expectedKeys.filter((key) => results[key]?.ok === true).length;
+  const need = Math.ceil(expected * 0.8);
+  const passed = expected > 0 && answered >= expected && correct >= need;
+  const done = complete || completedNow;
+  const speakItems = (lesson?.blocks ?? []).reduce(
+    (sum, block) => sum + (block.type === "speak" ? itemsOf(block.items).length : 0),
+    0,
+  );
+
+  useEffect(() => {
+    if (!lesson || !passed || done) return;
+    markComplete(lesson.id);
+    setCompletedNow(true);
+  }, [lesson, passed, done]);
 
   if (!lesson) {
     return (
@@ -428,6 +505,11 @@ export default function LessonView({
       </Section>
     );
   }
+
+  const handleResult = (blockIndex: number, itemIndex: number, ok: boolean) => {
+    recordResult(lesson.id, blockIndex, itemIndex, ok);
+    setTick((n) => n + 1);
+  };
 
   return (
     <>
@@ -450,19 +532,73 @@ export default function LessonView({
         </Section>
       ) : null}
 
-      {lesson.blocks.map((block, i) => (
-        <BlockView key={i} block={block} lessonId={lesson.id} />
-      ))}
+      <div key={attempt}>
+        {lesson.blocks.map((block, i) => (
+          <BlockView
+            key={i}
+            block={block}
+            lessonId={lesson.id}
+            blockIndex={i}
+            onResult={handleResult}
+          />
+        ))}
+      </div>
 
-      <button
-        className="btn block"
-        onClick={() => {
-          markComplete(lesson.id);
-          onDone();
-        }}
-      >
-        {complete ? t("lesson.completedBack") : t("lesson.markComplete")}
-      </button>
+      {expected === 0 ? (
+        <button
+          className="btn block"
+          onClick={() => {
+            markComplete(lesson.id);
+            setCompletedNow(true);
+            onDone();
+          }}
+        >
+          {done ? t("lesson.completedBack") : t("lesson.markComplete")}
+        </button>
+      ) : (
+        <Section title={t("lesson.score")}>
+          <div className="row spread small">
+            <span>{t("lesson.scoreOf", { c: correct, t: expected })}</span>
+            <span className="muted mono">{Math.round((correct / expected) * 100)}%</span>
+          </div>
+          <div style={{ marginTop: 8 }}>
+            <Bar value={correct} max={expected} />
+          </div>
+          <p className="tiny muted" style={{ marginTop: 8 }}>
+            {t("lesson.passMark", { n: need, t: expected })}
+          </p>
+          {!speech && speakItems > 0 ? (
+            <p className="tiny muted" style={{ margin: "0 0 8px" }}>
+              {t("lesson.speakUnscored")}
+            </p>
+          ) : null}
+
+          {done ? (
+            <>
+              <p className="small ok-text" style={{ margin: "4px 0 8px" }}>
+                {t("lesson.passed")}
+              </p>
+              <button className="btn block" onClick={onDone}>
+                {t("lesson.passedBack")}
+              </button>
+            </>
+          ) : (
+            <>
+              <button className="btn block" disabled>
+                {t("lesson.markComplete")}
+              </button>
+              <p className="small muted" style={{ margin: "6px 0" }}>
+                {answered < expected
+                  ? t("lesson.answerAll")
+                  : t("lesson.notPassed", { n: need, t: expected })}
+              </p>
+              <button className="btn ghost small" onClick={() => setAttempt((n) => n + 1)}>
+                {t("lesson.tryAgain")}
+              </button>
+            </>
+          )}
+        </Section>
+      )}
     </>
   );
 }

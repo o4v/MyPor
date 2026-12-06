@@ -1,5 +1,5 @@
-import { course, getStage, stages, totalLessons, vocabulary } from "../lib/content";
-import { completedLessons, stats } from "../lib/progress";
+import { assignments, course, getStage, stages, totalLessons, vocabulary } from "../lib/content";
+import { completedLessons, isAssignmentDone, stats } from "../lib/progress";
 import { hasBrazilianVoice } from "../lib/tts";
 import { useT } from "../lib/i18n";
 import { Bar, Section, Stat } from "../components/ui";
@@ -29,6 +29,7 @@ export default function Home({ onOpen }: { onOpen: (screen: Screen) => void }) {
   const state = stats();
   const total = totalLessons();
   const next = nextLesson();
+  const homework = assignments.find((assignment) => !isAssignmentDone(assignment.id));
 
   return (
     <>
@@ -80,6 +81,31 @@ export default function Home({ onOpen }: { onOpen: (screen: Screen) => void }) {
           </p>
         </Section>
       )}
+
+      <Section title={t("hw.title")}>
+        {homework ? (
+          <>
+            <div className="row spread">
+              <div>
+                <div className="pt-line">{homework.title}</div>
+                <div className="small muted">{homework.by}</div>
+              </div>
+              <span className="badge">{t("hw.stage", { n: homework.stage })}</span>
+            </div>
+            <button
+              className="btn block"
+              style={{ marginTop: 10 }}
+              onClick={() => onOpen({ name: "assignment", id: homework.id })}
+            >
+              {t("hw.start")}
+            </button>
+          </>
+        ) : (
+          <p className="small muted" style={{ margin: 0 }}>
+            {t("hw.empty")}
+          </p>
+        )}
+      </Section>
 
       <div className="grid2">
         <button className="btn ghost" onClick={() => onOpen({ name: "review" })}>

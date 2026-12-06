@@ -149,6 +149,35 @@ export type ReadingText = {
 
 export type ReadingLibrary = { intro: string; texts: ReadingText[] };
 
+export type AssignmentWord = { pt: string; en: string; example?: string };
+
+export type AssignmentQuestion = {
+  q: string;
+  choices?: string[];
+  answer: number;
+  why?: string;
+  word: AssignmentWord;
+};
+
+export type AssignmentSource = { kind: "link" | "app"; label: string; url?: string };
+
+export type Assignment = {
+  id: string;
+  stage: number;
+  level: string;
+  kind: "song" | "film" | "reading";
+  ref: string;
+  title: string;
+  by: string;
+  minutes: number;
+  task: string;
+  focus?: string;
+  source: AssignmentSource;
+  questions: AssignmentQuestion[];
+};
+
+export type AssignmentLibrary = { intro: string; rights?: string; assignments: Assignment[] };
+
 export type VocabEntry = {
   key: string;
   pt: string;

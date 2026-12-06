@@ -252,5 +252,50 @@
   "settings.languageNote": {
     "en": "The lessons stay in Portuguese either way.",
     "pt": "As lições continuam em português de qualquer forma."
-  }
+  },
+  "hw.title": { "en": "Homework", "pt": "Tarefa de casa" },
+  "hw.stage": { "en": "Homework · stage {n}", "pt": "Tarefa · etapa {n}" },
+  "hw.new": { "en": "New", "pt": "Nova" },
+  "hw.done": { "en": "Done", "pt": "Feita" },
+  "hw.task": { "en": "Before you start", "pt": "Antes de começar" },
+  "hw.focus": { "en": "Focus", "pt": "Foco" },
+  "hw.open": { "en": "Open the source", "pt": "Abrir a fonte" },
+  "hw.rights": {
+    "en": "Opens elsewhere. No lyrics or footage are stored here.",
+    "pt": "Abre em outro lugar. Nenhuma letra ou imagem é armazenada aqui."
+  },
+  "hw.check": { "en": "Comprehension check", "pt": "Checagem de compreensão" },
+  "hw.checkHint": {
+    "en": "Answer from memory. A missed word goes into your review deck.",
+    "pt": "Responda de memória. Uma palavra errada entra na sua revisão."
+  },
+  "hw.finish": { "en": "Finish homework", "pt": "Concluir tarefa" },
+  "hw.result": { "en": "You got {n} of {total}", "pt": "Você acertou {n} de {total}" },
+  "hw.missed": { "en": "{n} words added to review", "pt": "{n} palavras na revisão" },
+  "hw.perfect": { "en": "Nothing missed — nothing to add.", "pt": "Nada errado — nada a adicionar." },
+  "hw.streak": { "en": "This counts toward today's streak.", "pt": "Isto conta para a sequência de hoje." },
+  "hw.finished": { "en": "Homework finished", "pt": "Tarefa concluída" },
+  "hw.reviewWords": { "en": "Review the words", "pt": "Revisar as palavras" },
+  "hw.next": { "en": "Next homework", "pt": "Próxima tarefa" },
+  "hw.empty": { "en": "No homework for this stage yet.", "pt": "Ainda não há tarefa para esta etapa." },
+  "hw.start": { "en": "Start", "pt": "Começar" },
+  "hw.answer": { "en": "Answer", "pt": "Resposta" },
+  "lesson.score": { "en": "Score", "pt": "Pontuação" },
+  "lesson.scoreOf": { "en": "{c} of {t}", "pt": "{c} de {t}" },
+  "lesson.passMark": {
+    "en": "{n} of {t} correct finishes the lesson",
+    "pt": "{n} de {t} corretas conclui a lição"
+  },
+  "lesson.passed": { "en": "Lesson passed", "pt": "Lição aprovada" },
+  "lesson.notPassed": {
+    "en": "Not enough yet — {n} of {t} correct finishes the lesson.",
+    "pt": "Ainda não — {n} de {t} conclui a lição."
+  },
+  "lesson.answerAll": { "en": "Answer every question to finish.", "pt": "Responda todas as perguntas para concluir." },
+  "lesson.tryAgain": { "en": "Try again", "pt": "Tentar de novo" },
+  "lesson.speakUnscored": {
+    "en": "Speaking is not scored here — no microphone recognised.",
+    "pt": "A fala não é pontuada aqui — nenhum microfone reconhecido."
+  },
+  "lesson.passedBack": { "en": "Passed — back", "pt": "Aprovada — voltar" }
 }
