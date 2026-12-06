@@ -1,0 +1,194 @@
+{
+  "intro": "Portuguese is written more regularly than English, but it has sounds English does not: nasal vowels, a palatal lh and nh, and an r with four different behaviours. Work through these sections out loud. Every row plays Brazilian Portuguese audio — use the slow button first, then match it at normal speed.",
+  "sections": [
+    {
+      "id": "alphabet",
+      "title": "O alfabeto",
+      "blurb": "26 letters. The names are not the English ones, and some letters carry sounds you must learn separately.",
+      "groups": [
+        {
+          "title": "Vogais",
+          "rows": [
+            { "label": "A a", "word": "água", "ipa": "ˈa.ɡwɐ", "tip": "name: á" },
+            { "label": "E e", "word": "escola", "ipa": "isˈkɔ.lɐ", "tip": "name: é" },
+            { "label": "I i", "word": "ilha", "ipa": "ˈi.ʎɐ", "tip": "name: i" },
+            { "label": "O o", "word": "olho", "ipa": "ˈo.ʎu", "tip": "name: ó" },
+            { "label": "U u", "word": "uva", "ipa": "ˈu.vɐ", "tip": "name: u" }
+          ]
+        },
+        {
+          "title": "Consoantes",
+          "rows": [
+            { "label": "B b", "word": "bola", "ipa": "ˈbo.lɐ", "tip": "name: bê" },
+            { "label": "C c", "word": "casa", "ipa": "ˈka.zɐ", "tip": "name: cê — k before a, o, u; s before e, i" },
+            { "label": "D d", "word": "dedo", "ipa": "ˈde.du", "tip": "name: dê" },
+            { "label": "F f", "word": "faca", "ipa": "ˈfa.kɐ", "tip": "name: efe" },
+            { "label": "G g", "word": "gato", "ipa": "ˈɡa.tu", "tip": "name: gê — hard before a, o, u; zh before e, i" },
+            { "label": "H h", "word": "hotel", "ipa": "oˈtɛw", "tip": "name: agá — always silent" },
+            { "label": "J j", "word": "janela", "ipa": "ʒaˈnɛ.lɐ", "tip": "name: jota" },
+            { "label": "K k", "word": "quilo", "ipa": "ˈki.lu", "tip": "name: cá" },
+            { "label": "L l", "word": "lua", "ipa": "ˈlu.ɐ", "tip": "name: ele" },
+            { "label": "M m", "word": "mão", "ipa": "mɐ̃w̃", "tip": "name: eme" },
+            { "label": "N n", "word": "nada", "ipa": "ˈna.dɐ", "tip": "name: ene" },
+            { "label": "P p", "word": "pão", "ipa": "pɐ̃w̃", "tip": "name: pê" },
+            { "label": "Q q", "word": "queijo", "ipa": "ˈkej.ʒu", "tip": "name: quê" },
+            { "label": "R r", "word": "rato", "ipa": "ˈʁa.tu", "tip": "name: erre" },
+            { "label": "S s", "word": "sol", "ipa": "sɔw", "tip": "name: esse" },
+            { "label": "T t", "word": "teto", "ipa": "ˈte.tu", "tip": "name: tê" },
+            { "label": "V v", "word": "vaca", "ipa": "ˈva.kɐ", "tip": "name: vê" },
+            { "label": "W w", "word": "web", "ipa": "wɛb", "tip": "name: dáblio" },
+            { "label": "X x", "word": "xícara", "ipa": "ˈʃi.ka.ɾɐ", "tip": "name: xis" },
+            { "label": "Y y", "word": "yoga", "ipa": "ˈjo.ɡɐ", "tip": "name: ípsilon" },
+            { "label": "Z z", "word": "zebra", "ipa": "ˈze.bɾɐ", "tip": "name: zê" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vowels",
+      "title": "As vogais",
+      "blurb": "Five letters, more than five sounds. Open é / ó and closed ê / ô distinguish words.",
+      "groups": [
+        {
+          "title": "As cinco vogais",
+          "rows": [
+            { "label": "a", "word": "casa", "ipa": "ˈka.zɐ", "tip": "like the a in father, short; final a relaxes to uh" },
+            { "label": "e aberto", "word": "pé", "ipa": "pɛ", "tip": "like the e in bed" },
+            { "label": "e fechado", "word": "você", "ipa": "voˈse", "tip": "like the first e in they, no glide" },
+            { "label": "i", "word": "dia", "ipa": "ˈdʒi.ɐ", "tip": "like ee in see, short" },
+            { "label": "o aberto", "word": "avó", "ipa": "aˈvɔ", "tip": "like the o in door, short" },
+            { "label": "o fechado", "word": "avô", "ipa": "aˈvo", "tip": "like the o in go, no glide" },
+            { "label": "u", "word": "uva", "ipa": "ˈu.vɐ", "tip": "like oo in food, short" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nasal",
+      "title": "As vogais nasais",
+      "blurb": "The sound that makes Portuguese unmistakable. Air goes through the nose; no n or ng follows.",
+      "groups": [
+        {
+          "title": "Nasais escritas e implícitas",
+          "rows": [
+            { "label": "ã", "word": "irmã", "ipa": "iʁˈmɐ̃", "tip": "sister" },
+            { "label": "ão", "word": "pão", "ipa": "pɐ̃w̃", "tip": "bread" },
+            { "label": "ãe", "word": "mãe", "ipa": "mɐ̃j̃", "tip": "mother" },
+            { "label": "õe", "word": "limões", "ipa": "liˈmõj̃s", "tip": "lemons" },
+            { "label": "em final", "word": "bem", "ipa": "bẽj̃", "tip": "well" },
+            { "label": "en", "word": "tempo", "ipa": "ˈtẽ.pu", "tip": "time, weather" },
+            { "label": "im", "word": "sim", "ipa": "sĩ", "tip": "yes" },
+            { "label": "om", "word": "bom", "ipa": "bõ", "tip": "good" },
+            { "label": "um", "word": "um", "ipa": "ũ", "tip": "one" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consonants",
+      "title": "Consoantes e dígrafos",
+      "blurb": "ç sounds like s, ch like sh, lh like the lli in million, nh like the ny in canyon.",
+      "groups": [
+        {
+          "title": "Dígrafos",
+          "rows": [
+            { "label": "ç", "word": "coração", "ipa": "ko.ɾaˈsɐ̃w̃", "tip": "always s, before a, o, u" },
+            { "label": "ch", "word": "chave", "ipa": "ˈʃa.vi", "tip": "sh as in shop" },
+            { "label": "lh", "word": "filho", "ipa": "ˈfi.ʎu", "tip": "single palatal l" },
+            { "label": "nh", "word": "banho", "ipa": "ˈbɐ̃.ɲu", "tip": "single palatal n" },
+            { "label": "ss", "word": "passo", "ipa": "ˈpa.su", "tip": "always s, never z" }
+          ]
+        },
+        {
+          "title": "G, J e X",
+          "rows": [
+            { "label": "j", "word": "janela", "ipa": "ʒaˈnɛ.lɐ", "tip": "like the s in measure" },
+            { "label": "g + e/i", "word": "gente", "ipa": "ˈʒẽ.tʃi", "tip": "same sound as j" },
+            { "label": "g + a/o/u", "word": "gato", "ipa": "ˈɡa.tu", "tip": "hard g" },
+            { "label": "x = sh", "word": "xícara", "ipa": "ˈʃi.ka.ɾɐ", "tip": "most common x" },
+            { "label": "x = s", "word": "próximo", "ipa": "ˈpɾɔ.si.mu", "tip": "next" },
+            { "label": "x = ks", "word": "táxi", "ipa": "ˈtak.si", "tip": "taxi" },
+            { "label": "x = z", "word": "êxito", "ipa": "ˈe.zi.tu", "tip": "success" }
+          ]
+        },
+        {
+          "title": "D e T antes de i",
+          "rows": [
+            { "label": "di", "word": "dia", "ipa": "ˈdʒi.ɐ", "tip": "d softens to j" },
+            { "label": "ti", "word": "tia", "ipa": "ˈtʃi.ɐ", "tip": "t softens to ch" },
+            { "label": "de final", "word": "cidade", "ipa": "siˈda.dʒi", "tip": "city" },
+            { "label": "te final", "word": "leite", "ipa": "ˈlej.tʃi", "tip": "milk" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "title": "A família do R",
+      "blurb": "One letter, four behaviours: throaty h at the start and in rr, a light tap between vowels, a light r in clusters, and a regional final r.",
+      "groups": [
+        {
+          "title": "Posições do r",
+          "rows": [
+            { "label": "r inicial", "word": "rato", "ipa": "ˈʁa.tu", "tip": "throaty, as in Rio" },
+            { "label": "rr", "word": "carro", "ipa": "ˈka.ʁu", "tip": "long throaty r" },
+            { "label": "r entre vogais", "word": "caro", "ipa": "ˈka.ɾu", "tip": "single tap, like the tt in butter" },
+            { "label": "r + consoante", "word": "prato", "ipa": "ˈpɾa.tu", "tip": "light tap" },
+            { "label": "r final", "word": "falar", "ipa": "faˈlaʁ", "tip": "throaty in Rio, light r in São Paulo, often dropped in the Northeast" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "title": "Acento e tonicidade",
+      "blurb": "Written accents mark stress and vowel quality. Three rules cover almost every word.",
+      "groups": [
+        {
+          "title": "Palavras acentuadas",
+          "rows": [
+            { "label": "oxítona", "word": "café", "ipa": "kaˈfɛ", "tip": "stress on the last syllable" },
+            { "label": "paroxítona", "word": "fácil", "ipa": "ˈfa.siw", "tip": "stress on the second-to-last" },
+            { "label": "proparoxítona", "word": "médico", "ipa": "ˈmɛ.dʒi.ku", "tip": "always accented" },
+            { "label": "circunflexo", "word": "ônibus", "ipa": "ˈo.ni.bus", "tip": "bus" },
+            { "label": "til", "word": "manhã", "ipa": "maˈɲɐ̃", "tip": "morning" },
+            { "label": "crase", "word": "à praia", "ipa": "a ˈpɾaj.ɐ", "tip": "a + a contraction" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connected",
+      "title": "A fala conectada",
+      "blurb": "What actually comes out of a Brazilian mouth at speed: reduced vowels, dropped syllables, merged words.",
+      "groups": [
+        {
+          "title": "Reduções",
+          "rows": [
+            { "label": "-o final", "word": "gato", "ipa": "ˈɡa.tu", "tip": "cat — final o becomes u" },
+            { "label": "-e final", "word": "noite", "ipa": "ˈnoj.tʃi", "tip": "night — final e becomes i" },
+            { "label": "vogal átona", "word": "menino", "ipa": "miˈni.nu", "tip": "boy — unstressed vowels close" },
+            { "label": "para", "word": "pra", "ipa": "pɾa", "tip": "spoken form of para" },
+            { "label": "está", "word": "tá", "ipa": "ta", "tip": "spoken form of está" },
+            { "label": "estou", "word": "tô", "ipa": "to", "tip": "spoken form of estou" },
+            { "label": "você", "word": "cê", "ipa": "se", "tip": "spoken form of você" }
+          ]
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    { "a": "avó", "b": "avô", "hint": "grandmother / grandfather — open ó versus closed ô" },
+    { "a": "vovó", "b": "vovô", "hint": "granny / grandpa" },
+    { "a": "pão", "b": "pau", "hint": "bread / stick — nasal versus oral" },
+    { "a": "mãe", "b": "mais", "hint": "mother / more — nasal ãe versus oral ai" },
+    { "a": "caro", "b": "carro", "hint": "expensive / car — tap versus throaty r" },
+    { "a": "muro", "b": "murro", "hint": "wall / punch" },
+    { "a": "molho", "b": "molo", "hint": "sauce / I soften — lh versus l" },
+    { "a": "banho", "b": "bano", "hint": "bath / they ban — nh versus n" },
+    { "a": "sede", "b": "sede", "hint": "thirst (open e) / headquarters (closed e)" },
+    { "a": "corte", "b": "corte", "hint": "court (open o) / I cut (closed o)" },
+    { "a": "caça", "b": "casa", "hint": "hunt / house — same sound, different spelling" },
+    { "a": "são", "b": "sal", "hint": "they are / salt — nasal diphthong versus al" }
+  ]
+}
