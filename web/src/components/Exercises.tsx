@@ -1,7 +1,12 @@
 import { useState } from "react";
 import { compareWords, sameText, scoreOf } from "../lib/match";
+import { useT } from "../lib/i18n";
 import { Section } from "./ui";
 import type { Block, Item } from "../lib/types";
+
+/** Titles used by the generic drills; anything else is lesson-specific content. */
+const GENERIC_FILL = new Set(["Complete as frases", "Complete", "Complete the sentences"]);
+const GENERIC_TRANSLATE = new Set(["Traduza", "Translate"]);
 
 function itemsOf(value: Item[] | string[] | undefined): Item[] {
   if (!value) return [];
@@ -15,12 +20,14 @@ function splitBlank(text: string): [string, string] {
 }
 
 export function Fill({ block }: { block: Block }) {
+  const t = useT();
   const items = itemsOf(block.items);
   const [values, setValues] = useState<Record<number, string>>({});
   const [checked, setChecked] = useState<Record<number, boolean>>({});
+  const title = block.title && !GENERIC_FILL.has(block.title) ? block.title : t("lesson.fillTitle");
 
   return (
-    <Section title={block.title ?? "Complete as frases"}>
+    <Section title={title}>
       <div className="divide">
         {items.map((item, i) => {
           const value = values[i] ?? "";
@@ -70,11 +77,11 @@ export function Fill({ block }: { block: Block }) {
                   disabled={isChecked || !value.trim()}
                   onClick={() => setChecked({ ...checked, [i]: true })}
                 >
-                  Conferir
+                  {t("common.check")}
                 </button>
                 {isChecked ? (
                   <span className={`tiny ${correct ? "ok-text" : "miss-text"}`}>
-                    {correct ? "Certo!" : `Resposta: ${item.answer}`}
+                    {correct ? t("lesson.correctShort") : t("lesson.answerIs", { answer: item.answer ?? "" })}
                   </span>
                 ) : null}
               </div>
@@ -88,12 +95,15 @@ export function Fill({ block }: { block: Block }) {
 }
 
 export function Translate({ block }: { block: Block }) {
+  const t = useT();
   const items = itemsOf(block.items);
   const [drafts, setDrafts] = useState<Record<number, string>>({});
   const [checked, setChecked] = useState<Record<number, boolean>>({});
+  const title =
+    block.title && !GENERIC_TRANSLATE.has(block.title) ? block.title : t("lesson.translateTitle");
 
   return (
-    <Section title={block.title ?? "Traduza"}>
+    <Section title={title}>
       <div className="divide">
         {items.map((item, i) => {
           const toPortuguese = item.direction === "en-pt";
@@ -103,16 +113,19 @@ export function Translate({ block }: { block: Block }) {
           const isChecked = checked[i] === true;
           const matches = isChecked ? compareWords(expected ?? "", draft) : [];
           const score = scoreOf(matches);
+          const placeholder = t(toPortuguese ? "lesson.writePlaceholder" : "lesson.writePlaceholderEn");
 
           return (
             <div key={i} style={{ padding: "10px 0" }}>
-              <div className="tiny muted">{toPortuguese ? "Traduza para o português" : "Traduza para o inglês"}</div>
+              <div className="tiny muted">
+                {toPortuguese ? t("lesson.translateToPt") : t("lesson.translateToEn")}
+              </div>
               <div className="pt-line">{prompt}</div>
               <textarea
                 rows={2}
                 value={draft}
                 disabled={isChecked}
-                placeholder={toPortuguese ? "Escreva em português…" : "Write in English…"}
+                placeholder={placeholder}
                 onChange={(event) => setDrafts({ ...drafts, [i]: event.target.value })}
               />
               <div className="row" style={{ gap: 6, marginTop: 6 }}>
@@ -121,7 +134,7 @@ export function Translate({ block }: { block: Block }) {
                   disabled={isChecked || !draft.trim()}
                   onClick={() => setChecked({ ...checked, [i]: true })}
                 >
-                  Conferir
+                  {t("common.check")}
                 </button>
                 <button
                   className="btn ghost small"
@@ -130,7 +143,7 @@ export function Translate({ block }: { block: Block }) {
                     setChecked({ ...checked, [i]: true });
                   }}
                 >
-                  Ver resposta
+                  {t("lesson.showAnswerBtn")}
                 </button>
               </div>
               {isChecked ? (
@@ -143,7 +156,11 @@ export function Translate({ block }: { block: Block }) {
                     ))}
                   </div>
                   <div className="tiny muted">
-                    {score.matched} de {score.total} palavras esperadas · resposta: “{expected}”
+                    {t("lesson.wordsExpected", {
+                      matched: score.matched,
+                      total: score.total,
+                      answer: expected ?? "",
+                    })}
                   </div>
                 </>
               ) : null}

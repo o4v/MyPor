@@ -8,6 +8,7 @@ import LibraryView from "./views/Library";
 import ProgressView from "./views/Progress";
 import { lessonById, stageById } from "./lib/content";
 import { onVoicesChanged } from "./lib/tts";
+import { useT } from "./lib/i18n";
 
 export type Screen =
   | { name: "home" }
@@ -19,37 +20,38 @@ export type Screen =
   | { name: "library" }
   | { name: "progress" };
 
-const TABS: { screen: Screen; label: string; icon: string }[] = [
-  { screen: { name: "home" }, label: "Início", icon: "◆" },
-  { screen: { name: "course" }, label: "Curso", icon: "▤" },
-  { screen: { name: "review" }, label: "Revisar", icon: "↻" },
-  { screen: { name: "lab" }, label: "Sons", icon: "◉" },
-  { screen: { name: "library" }, label: "Extra", icon: "✦" },
-];
-
-function titleFor(screen: Screen): string {
-  switch (screen.name) {
-    case "stage": {
-      const { ref } = stageById(screen.stageId);
-      return ref ? `Etapa ${ref.id}` : "Etapa";
-    }
-    case "lesson": {
-      const { lesson } = lessonById(screen.stageId, screen.lessonId);
-      return lesson?.title ?? "Lição";
-    }
-    case "progress":
-      return "Progresso";
-    default:
-      return "";
-  }
-}
-
 export default function App() {
+  const t = useT();
   const [stack, setStack] = useState<Screen[]>([{ name: "home" }]);
   // voices arrive asynchronously; a bump re-renders anything that reads them
   const [, setVoiceTick] = useState(0);
 
   useEffect(() => onVoicesChanged(() => setVoiceTick((n) => n + 1)), []);
+
+  const tabs: { screen: Screen; label: string; icon: string }[] = [
+    { screen: { name: "home" }, label: t("nav.home"), icon: "◆" },
+    { screen: { name: "course" }, label: t("nav.course"), icon: "▤" },
+    { screen: { name: "review" }, label: t("nav.review"), icon: "↻" },
+    { screen: { name: "lab" }, label: t("nav.sounds"), icon: "◉" },
+    { screen: { name: "library" }, label: t("nav.extra"), icon: "✦" },
+  ];
+
+  function titleFor(screen: Screen): string {
+    switch (screen.name) {
+      case "stage": {
+        const { ref } = stageById(screen.stageId);
+        return ref ? t("course.stageFallback", { id: ref.id }) : t("common.stage");
+      }
+      case "lesson": {
+        const { lesson } = lessonById(screen.stageId, screen.lessonId);
+        return lesson?.title ?? t("lesson.fallback");
+      }
+      case "progress":
+        return t("progress.title");
+      default:
+        return "";
+    }
+  }
 
   const current = stack[stack.length - 1];
   const push = (screen: Screen) => setStack((prev) => [...prev, screen]);
@@ -67,7 +69,7 @@ export default function App() {
       <header className="header">
         {nested ? (
           <>
-            <button className="btn ghost small" onClick={back} aria-label="Voltar">
+            <button className="btn ghost small" onClick={back} aria-label={t("common.back")}>
               ←
             </button>
             <h1>{titleFor(current)}</h1>
@@ -104,9 +106,9 @@ export default function App() {
       {!nested && (
         <nav className="nav">
           <div className="nav-inner">
-            {TABS.map((tab) => (
+            {tabs.map((tab) => (
               <button
-                key={tab.label}
+                key={tab.icon}
                 onClick={() => root(tab.screen)}
                 aria-current={current.name === tab.screen.name ? "page" : undefined}
               >

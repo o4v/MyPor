@@ -1,12 +1,14 @@
 import { pronunciation } from "../lib/content";
 import { say } from "../lib/audio";
+import { useT } from "../lib/i18n";
 import { Section, SpeakButtons } from "../components/ui";
 
 export default function Lab() {
+  const t = useT();
   return (
     <>
       <div>
-        <h1 className="h1">Laboratório de sons</h1>
+        <h1 className="h1">{t("lab.title")}</h1>
         <p className="muted small" style={{ margin: "4px 0 0" }}>
           {pronunciation.intro}
         </p>
@@ -46,10 +48,9 @@ export default function Lab() {
         </Section>
       ))}
 
-      <Section title="Pares mínimos">
+      <Section title={t("lab.minimalPairs")}>
         <p className="small muted" style={{ marginTop: 0 }}>
-          Duas palavras que diferem em um único som. Ouça as duas em sequência e reproduza a
-          diferença — é o exercício que mais rápido corrige a pronúncia.
+          {t("lab.pairsBody")}
         </p>
         <div className="divide">
           {pronunciation.minimalPairs.map((pair, i) => (

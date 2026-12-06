@@ -1,11 +1,13 @@
 import { useState } from "react";
 import { listen, recognitionSupported, SpeechError } from "../lib/speech";
 import { compareWords, scoreOf, type WordMatch } from "../lib/match";
+import { useT } from "../lib/i18n";
 import { SpeakButtons } from "./ui";
 
 type Phase = "idle" | "listening" | "done" | "error";
 
 export function PracticeRow({ pt, en }: { pt: string; en?: string }) {
+  const t = useT();
   const [phase, setPhase] = useState<Phase>("idle");
   const [heard, setHeard] = useState("");
   const [matches, setMatches] = useState<WordMatch[]>([]);
@@ -24,7 +26,7 @@ export function PracticeRow({ pt, en }: { pt: string; en?: string }) {
       const text = await listen();
       if (!text) {
         setPhase("error");
-        setMessage("Não ouvi nada. Tente de novo mais perto do microfone.");
+        setMessage(t("lesson.nothingHeard"));
         return;
       }
       setHeard(text);
@@ -32,7 +34,7 @@ export function PracticeRow({ pt, en }: { pt: string; en?: string }) {
       setPhase("done");
     } catch (error) {
       setPhase("error");
-      setMessage(error instanceof SpeechError ? error.message : "Não foi possível reconhecer a fala.");
+      setMessage(error instanceof SpeechError ? error.message : t("lesson.recognitionFailed"));
     }
   }
 
@@ -48,11 +50,11 @@ export function PracticeRow({ pt, en }: { pt: string; en?: string }) {
           onClick={record}
           disabled={!supported || phase === "listening"}
         >
-          {phase === "listening" ? "Ouvindo…" : "Praticar"}
+          {phase === "listening" ? t("lesson.listening") : t("lesson.practice")}
         </button>
       </div>
 
-      {phase === "listening" ? <div className="tiny muted">Fale a frase inteira.</div> : null}
+      {phase === "listening" ? <div className="tiny muted">{t("lesson.sayWholePhrase")}</div> : null}
 
       {phase === "done" ? (
         <>
@@ -64,18 +66,14 @@ export function PracticeRow({ pt, en }: { pt: string; en?: string }) {
             ))}
           </div>
           <div className="tiny muted">
-            {score.matched} de {score.total} palavras reconhecidas · ouvi: “{heard}”
+            {t("lesson.recognised", { matched: score.matched, total: score.total })} ·{" "}
+            {t("lesson.heard", { text: heard })}
           </div>
         </>
       ) : null}
 
       {phase === "error" ? <div className="tiny muted">{message}</div> : null}
-      {!supported ? (
-        <div className="tiny muted">
-          Este navegador não oferece reconhecimento de fala. Chrome ou Edge no computador funcionam; no celular, use
-          o app Android.
-        </div>
-      ) : null}
+      {!supported ? <div className="tiny muted">{t("lesson.noSpeechBrowser")}</div> : null}
     </div>
   );
 }

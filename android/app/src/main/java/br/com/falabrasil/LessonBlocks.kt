@@ -54,6 +54,7 @@ import br.com.falabrasil.audio.Speaker
 import br.com.falabrasil.data.Block
 import br.com.falabrasil.data.Content
 import br.com.falabrasil.data.Progress
+import br.com.falabrasil.data.Strings
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -71,18 +72,18 @@ fun LessonScreen(
         TopAppBar(
             title = {
                 Text(
-                    lesson?.title ?: "Lição",
+                    lesson?.title ?: Strings.s("lesson.fallback"),
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                     fontWeight = FontWeight.Bold,
                 )
             },
             navigationIcon = {
-                IconButton(onClick = onBack) { Icon(Icons.Filled.ArrowBack, contentDescription = "Voltar") }
+                IconButton(onClick = onBack) { Icon(Icons.Filled.ArrowBack, contentDescription = Strings.s("common.back")) }
             },
         )
         if (lesson == null) {
-            Text("Esta lição ainda não está disponível.", Modifier.padding(16.dp))
+            Text(Strings.s("lesson.unavailable"), Modifier.padding(16.dp))
             return@Column
         }
         LazyColumn(
@@ -94,7 +95,7 @@ fun LessonScreen(
                 item {
                     Card {
                         Column(Modifier.padding(14.dp)) {
-                            Text("Objetivos", fontWeight = FontWeight.Bold)
+                            Text(Strings.s("lesson.objectives"), fontWeight = FontWeight.Bold)
                             lesson.objectives.forEach { Text("• $it", style = MaterialTheme.typography.bodySmall) }
                         }
                     }
@@ -112,7 +113,10 @@ fun LessonScreen(
                     },
                     modifier = Modifier.fillMaxWidth(),
                 ) {
-                    Text(if (progress.isComplete(lesson.id)) "Concluída — voltar" else "Marcar como concluída")
+                    Text(
+                        if (progress.isComplete(lesson.id)) Strings.s("lesson.completedBack")
+                        else Strings.s("lesson.markComplete")
+                    )
                 }
             }
         }
@@ -124,21 +128,21 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
     when (block.type) {
         "note" -> SectionCard(block.title) {
             Text(block.text, style = MaterialTheme.typography.bodyMedium)
-            if (block.text.isNotBlank()) TextButton(onClick = { speaker.speak(block.text) }) { Text("Ouvir") }
+            if (block.text.isNotBlank()) TextButton(onClick = { speaker.speak(block.text) }) { Text(Strings.s("common.listen")) }
         }
 
-        "phrases" -> SectionCard(block.title ?: "Frases") {
+        "phrases" -> SectionCard(block.title.ifBlank { Strings.s("section.phrases") }) {
             block.items.forEach { item ->
                 PhraseRow(item.pt, item.en, item.note, speaker)
             }
         }
 
-        "vocab" -> SectionCard(block.title ?: "Vocabulário") {
+        "vocab" -> SectionCard(block.title.ifBlank { Strings.s("section.vocab") }) {
             block.items.forEach { item ->
                 Column(Modifier.padding(vertical = 6.dp)) {
                     Row {
                         Text(item.pt, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
-                        TextButton(onClick = { speaker.speak(item.pt) }) { Text("Ouvir") }
+                        TextButton(onClick = { speaker.speak(item.pt) }) { Text(Strings.s("common.listen")) }
                     }
                     Text(
                         buildString {
@@ -174,7 +178,7 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
             if (block.text.isNotBlank()) Text(block.text, style = MaterialTheme.typography.bodySmall)
         }
 
-        "sounds" -> SectionCard(block.title ?: "Sons") {
+        "sounds" -> SectionCard(block.title ?: Strings.s("nav.sounds")) {
             if (block.note.isNotBlank()) Text(block.note, style = MaterialTheme.typography.bodySmall)
             block.items.forEach { item ->
                 Column(Modifier.padding(vertical = 6.dp)) {
@@ -187,15 +191,15 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
                             if (item.ipa.isNotBlank()) Text("/${item.ipa}/", style = MaterialTheme.typography.labelSmall)
                             if (item.tip.isNotBlank()) Text(item.tip, style = MaterialTheme.typography.bodySmall)
                         }
-                        TextButton(onClick = { speaker.speak(item.word.ifBlank { item.pt }) }) { Text("Ouvir") }
-                        TextButton(onClick = { speaker.speak(item.word.ifBlank { item.pt }, slow = true) }) { Text("Lento") }
+                        TextButton(onClick = { speaker.speak(item.word.ifBlank { item.pt }) }) { Text(Strings.s("common.listen")) }
+                        TextButton(onClick = { speaker.speak(item.word.ifBlank { item.pt }, slow = true) }) { Text(Strings.s("common.slow")) }
                     }
                     HorizontalDivider()
                 }
             }
         }
 
-        "minimalPairs" -> SectionCard(block.title ?: "Pares mínimos") {
+        "minimalPairs" -> SectionCard(block.title ?: Strings.s("lab.minimalPairs")) {
             block.pairs.forEach { pair ->
                 Column(Modifier.padding(vertical = 4.dp)) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -213,12 +217,12 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
 
         "read" -> SectionCard(block.title) {
             Text(block.pt, style = MaterialTheme.typography.bodyMedium)
-            TextButton(onClick = { speaker.speak(block.pt) }) { Text("Ouvir o texto") }
+            TextButton(onClick = { speaker.speak(block.pt) }) { Text(Strings.s("lesson.listenToText")) }
             HorizontalDivider(Modifier.padding(vertical = 6.dp))
             Text(block.en, style = MaterialTheme.typography.bodySmall)
             if (block.glossary.isNotEmpty()) {
                 Spacer(Modifier.height(8.dp))
-                Text("Glossário", fontWeight = FontWeight.Bold, style = MaterialTheme.typography.labelSmall)
+                Text(Strings.s("lesson.glossary"), fontWeight = FontWeight.Bold, style = MaterialTheme.typography.labelSmall)
                 block.glossary.forEach { Text("${it.pt} — ${it.en}", style = MaterialTheme.typography.bodySmall) }
             }
             block.reading.forEach { q ->
@@ -236,7 +240,7 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
 
         "translate" -> TranslateBlock(block)
 
-        "checkpoint" -> SectionCard(block.title ?: "Checkpoint") {
+        "checkpoint" -> SectionCard(block.title ?: Strings.s("lesson.checkpoint")) {
             block.checklist.forEach { Text("• $it", style = MaterialTheme.typography.bodyMedium) }
         }
 
@@ -264,8 +268,8 @@ private fun PhraseRow(pt: String, en: String, note: String, speaker: Speaker) {
     Column(Modifier.padding(vertical = 6.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(pt, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
-            TextButton(onClick = { speaker.speak(pt) }) { Text("Ouvir") }
-            TextButton(onClick = { speaker.speak(pt, slow = true) }) { Text("Lento") }
+            TextButton(onClick = { speaker.speak(pt) }) { Text(Strings.s("common.listen")) }
+            TextButton(onClick = { speaker.speak(pt, slow = true) }) { Text(Strings.s("common.slow")) }
         }
         Text(en, style = MaterialTheme.typography.bodySmall)
         if (note.isNotBlank()) Text(note, style = MaterialTheme.typography.labelSmall)
@@ -275,23 +279,23 @@ private fun PhraseRow(pt: String, en: String, note: String, speaker: Speaker) {
 @Composable
 private fun ListenBlock(block: Block, speaker: Speaker) {
     var revealed by remember { mutableStateOf(false) }
-    SectionCard(block.title ?: "Escuta") {
+    SectionCard(block.title ?: Strings.s("type.listening")) {
         block.items.forEach { item ->
             Column(Modifier.padding(vertical = 6.dp)) {
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    TextButton(onClick = { speaker.speak(item.pt) }) { Text("Ouvir") }
-                    TextButton(onClick = { speaker.speak(item.pt, slow = true) }) { Text("Lento") }
+                    TextButton(onClick = { speaker.speak(item.pt) }) { Text(Strings.s("common.listen")) }
+                    TextButton(onClick = { speaker.speak(item.pt, slow = true) }) { Text(Strings.s("common.slow")) }
                 }
                 if (revealed) {
                     Text(item.pt, fontWeight = FontWeight.Bold)
                     Text(item.en, style = MaterialTheme.typography.bodySmall)
                 } else {
-                    Text("Transcrição escondida — ouça primeiro.", style = MaterialTheme.typography.labelSmall)
+                    Text(Strings.s("lesson.transcriptHidden"), style = MaterialTheme.typography.labelSmall)
                 }
             }
         }
         OutlinedButton(onClick = { revealed = !revealed }) {
-            Text(if (revealed) "Esconder transcrição" else "Mostrar transcrição")
+            Text(if (revealed) Strings.s("lesson.hideTranscript") else Strings.s("lesson.showTranscript"))
         }
     }
 }
@@ -299,7 +303,7 @@ private fun ListenBlock(block: Block, speaker: Speaker) {
 @Composable
 private fun WriteBlock(block: Block, progress: Progress, lessonId: String) {
     var text by remember { mutableStateOf(progress.draft(lessonId)) }
-    SectionCard(block.title.ifBlank { "Escreva" }) {
+    SectionCard(block.title.ifBlank { Strings.s("lesson.writeTitle") }) {
         Text(block.prompt, style = MaterialTheme.typography.bodyMedium)
         if (block.hint.isNotBlank()) Text(block.hint, style = MaterialTheme.typography.labelSmall)
         Spacer(Modifier.height(8.dp))
@@ -312,14 +316,14 @@ private fun WriteBlock(block: Block, progress: Progress, lessonId: String) {
             modifier = Modifier.fillMaxWidth(),
             minLines = 4,
         )
-        Text("${wordCount(text)} palavras", style = MaterialTheme.typography.labelSmall)
+        Text(Strings.s("lesson.wordsCount", "n" to wordCount(text)), style = MaterialTheme.typography.labelSmall)
     }
 }
 
 @Composable
 private fun QuizBlock(block: Block) {
     val answers = remember(block) { mutableStateMapOf<Int, Int>() }
-    SectionCard(block.title ?: "Quiz") {
+    SectionCard(block.title ?: Strings.s("lesson.quiz")) {
         block.questions.forEachIndexed { index, question ->
             Text("${index + 1}. ${question.q}", fontWeight = FontWeight.Bold, style = MaterialTheme.typography.bodyMedium)
             Spacer(Modifier.height(4.dp))
@@ -349,21 +353,20 @@ private fun QuizBlock(block: Block) {
 
 @Composable
 private fun SpeakBlock(block: Block, speaker: Speaker) {
-    SectionCard(block.title.ifBlank { "Fale em voz alta" }) {
+    SectionCard(block.title.ifBlank { Strings.s("lesson.speakTitle") }) {
         block.items.forEach { item ->
             Column(Modifier.padding(vertical = 8.dp)) {
                 Text(item.pt, fontWeight = FontWeight.Bold)
                 if (item.en.isNotBlank()) Text(item.en, style = MaterialTheme.typography.bodySmall)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    TextButton(onClick = { speaker.speak(item.pt) }) { Text("Ouvir") }
-                    TextButton(onClick = { speaker.speak(item.pt, slow = true) }) { Text("Lento") }
+                    TextButton(onClick = { speaker.speak(item.pt) }) { Text(Strings.s("common.listen")) }
+                    TextButton(onClick = { speaker.speak(item.pt, slow = true) }) { Text(Strings.s("common.slow")) }
                 }
                 PracticeButton(target = item.pt)
             }
         }
         Text(
-            "O microfone mostra quais palavras foram reconhecidas: isso mede se o reconhecedor entendeu você, " +
-                "não é uma nota de sotaque.",
+            Strings.s("lesson.recognitionNote"),
             style = MaterialTheme.typography.labelSmall,
         )
     }
@@ -378,14 +381,14 @@ private fun PracticeButton(target: String) {
 
     if (!recognizer.available()) {
         Text(
-            "Sem reconhecimento de fala em pt-BR neste aparelho. Use Ouvir e repita em voz alta.",
+            Strings.s("lesson.noSpeechDevice"),
             style = MaterialTheme.typography.labelSmall,
         )
         return
     }
 
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-        if (granted) recognizer.start() else denied = "Permissão do microfone negada."
+        if (granted) recognizer.start() else denied = Strings.s("lesson.micDenied")
     }
 
     OutlinedButton(onClick = {
@@ -394,7 +397,7 @@ private fun PracticeButton(target: String) {
             PackageManager.PERMISSION_GRANTED
         if (allowed) recognizer.start() else permission.launch(Manifest.permission.RECORD_AUDIO)
     }) {
-        Text(if (recognizer.listening) "Ouvindo…" else "Praticar")
+        Text(if (recognizer.listening) Strings.s("lesson.listening") else Strings.s("lesson.practice"))
     }
 
     val heard = recognizer.transcript
@@ -414,7 +417,8 @@ private fun PracticeButton(target: String) {
             style = MaterialTheme.typography.bodyMedium,
         )
         Text(
-            "${SpeechMatch.matched(matches)} de ${matches.size} palavras reconhecidas · ouvi: “$heard”",
+            Strings.s("lesson.recognised", "matched" to SpeechMatch.matched(matches), "total" to matches.size) +
+                " · " + Strings.s("lesson.heard", "text" to heard),
             style = MaterialTheme.typography.labelSmall,
         )
     }
@@ -426,7 +430,7 @@ private fun PracticeButton(target: String) {
 private fun FillBlock(block: Block) {
     val values = remember { mutableStateMapOf<Int, String>() }
     val checked = remember { mutableStateMapOf<Int, Boolean>() }
-    SectionCard(block.title.ifBlank { "Complete as frases" }) {
+    SectionCard(block.title.ifBlank { Strings.s("lesson.fillTitle") }) {
         block.items.forEachIndexed { index, item ->
             val value = values[index].orEmpty()
             val isChecked = checked[index] == true
@@ -460,11 +464,12 @@ private fun FillBlock(block: Block) {
                 if (item.en.isNotBlank()) Text(item.en, style = MaterialTheme.typography.labelSmall)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                     OutlinedButton(onClick = { checked[index] = true }, enabled = !isChecked && value.isNotBlank()) {
-                        Text("Conferir")
+                        Text(Strings.s("common.check"))
                     }
                     if (isChecked) {
                         Text(
-                            if (correct) "Certo!" else "Resposta: ${item.answer}",
+                            if (correct) Strings.s("lesson.correctShort")
+                            else Strings.s("lesson.answerIs", "answer" to item.answer),
                             style = MaterialTheme.typography.labelSmall,
                             color = if (correct) Color(0xFF3DD68C) else MaterialTheme.colorScheme.error,
                         )
@@ -480,7 +485,7 @@ private fun FillBlock(block: Block) {
 private fun TranslateBlock(block: Block) {
     val drafts = remember { mutableStateMapOf<Int, String>() }
     val checked = remember { mutableStateMapOf<Int, Boolean>() }
-    SectionCard(block.title.ifBlank { "Traduza" }) {
+    SectionCard(block.title.ifBlank { Strings.s("lesson.translateTitle") }) {
         block.items.forEachIndexed { index, item ->
             val toPortuguese = item.direction == "en-pt"
             val prompt = if (toPortuguese) item.en else item.pt
@@ -490,7 +495,7 @@ private fun TranslateBlock(block: Block) {
 
             Column(Modifier.padding(vertical = 8.dp)) {
                 Text(
-                    if (toPortuguese) "Traduza para o português" else "Traduza para o inglês",
+                    if (toPortuguese) Strings.s("lesson.translateToPt") else Strings.s("lesson.translateToEn"),
                     style = MaterialTheme.typography.labelSmall,
                 )
                 Text(prompt, fontWeight = FontWeight.Bold)
@@ -503,9 +508,9 @@ private fun TranslateBlock(block: Block) {
                 )
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedButton(onClick = { checked[index] = true }, enabled = !isChecked && draft.isNotBlank()) {
-                        Text("Conferir")
+                        Text(Strings.s("common.check"))
                     }
-                    TextButton(onClick = { drafts[index] = expected; checked[index] = true }) { Text("Ver resposta") }
+                    TextButton(onClick = { drafts[index] = expected; checked[index] = true }) { Text(Strings.s("lesson.showAnswerBtn")) }
                 }
                 if (isChecked) {
                     val matches = SpeechMatch.compare(expected, draft)
@@ -523,7 +528,12 @@ private fun TranslateBlock(block: Block) {
                         style = MaterialTheme.typography.bodyMedium,
                     )
                     Text(
-                        "${SpeechMatch.matched(matches)} de ${matches.size} palavras esperadas · resposta: “$expected”",
+                        Strings.s(
+                            "lesson.wordsExpected",
+                            "matched" to SpeechMatch.matched(matches),
+                            "total" to matches.size,
+                            "answer" to expected,
+                        ),
                         style = MaterialTheme.typography.labelSmall,
                     )
                 }

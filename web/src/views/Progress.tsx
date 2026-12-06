@@ -10,9 +10,12 @@ import {
   setRate,
   speak,
 } from "../lib/tts";
+import { setLang, useLang, useT } from "../lib/i18n";
 import { Bar, Section, Stat } from "../components/ui";
 
 export default function ProgressView({ onBack }: { onBack: () => void }) {
+  const t = useT();
+  const lang = useLang();
   const state = stats();
   const done = completedLessons();
   const total = totalLessons();
@@ -22,16 +25,38 @@ export default function ProgressView({ onBack }: { onBack: () => void }) {
 
   return (
     <>
-      <h1 className="h1">Progresso</h1>
+      <h1 className="h1">{t("progress.title")}</h1>
 
       <div className="grid2">
-        <Stat label="Sequência" value={`${state.streak} dias`} />
-        <Stat label="Tempo de estudo" value={`${state.minutes} min`} />
-        <Stat label="Lições concluídas" value={`${state.done}/${total}`} />
-        <Stat label="Palavras no baralho" value={state.learned} />
+        <Stat label={t("progress.streak")} value={t("home.streakValue", { n: state.streak })} />
+        <Stat label={t("progress.time")} value={`${state.minutes} min`} />
+        <Stat label={t("progress.lessonsDone")} value={`${state.done}/${total}`} />
+        <Stat label={t("progress.deck")} value={state.learned} />
       </div>
 
-      <Section title="Por etapa">
+      <Section title={t("settings.language")}>
+        <div className="grid2">
+          <button
+            className={lang === "en" ? "btn" : "btn ghost"}
+            aria-pressed={lang === "en"}
+            onClick={() => setLang("en")}
+          >
+            {t("settings.english")}
+          </button>
+          <button
+            className={lang === "pt" ? "btn" : "btn ghost"}
+            aria-pressed={lang === "pt"}
+            onClick={() => setLang("pt")}
+          >
+            {t("settings.portuguese")}
+          </button>
+        </div>
+        <p className="footer-note" style={{ margin: "8px 0 0" }}>
+          {t("settings.languageNote")}
+        </p>
+      </Section>
+
+      <Section title={t("progress.byStage")}>
         {stages.map((ref) => {
           const stage = getStage(ref);
           if (!stage?.lessons.length) return null;
@@ -40,7 +65,7 @@ export default function ProgressView({ onBack }: { onBack: () => void }) {
             <div key={ref.id} style={{ marginBottom: 10 }}>
               <div className="row spread small">
                 <span>
-                  <span className="badge">{ref.level}</span> Etapa {ref.id} — {ref.title}
+                  <span className="badge">{ref.level}</span> {t("common.stage")} {ref.id} — {ref.title}
                 </span>
                 <span className="tiny muted mono">
                   {complete}/{stage.lessons.length}
@@ -54,10 +79,10 @@ export default function ProgressView({ onBack }: { onBack: () => void }) {
         })}
       </Section>
 
-      <Section title="Meta diária">
+      <Section title={t("progress.dailyGoal")}>
         <div className="row spread small">
-          <span>{goal} minutos</span>
-          <span className="tiny muted">{vocabulary.length} palavras disponíveis</span>
+          <span>{t("progress.minutesValue", { n: goal })}</span>
+          <span className="tiny muted">{t("progress.wordsAvailable", { n: vocabulary.length })}</span>
         </div>
         <input
           type="range"
@@ -73,14 +98,12 @@ export default function ProgressView({ onBack }: { onBack: () => void }) {
         />
       </Section>
 
-      <Section title="Voz">
+      <Section title={t("progress.voice")}>
         <p className="small muted" style={{ marginTop: 0 }}>
-          {hasBrazilianVoice()
-            ? `Voz pt-BR em uso: ${currentVoiceName()}`
-            : "Nenhuma voz pt-BR encontrada neste navegador."}
+          {hasBrazilianVoice() ? t("progress.voiceInUse", { name: currentVoiceName() }) : t("progress.noVoice")}
         </p>
         <div className="row spread small">
-          <span>Velocidade</span>
+          <span>{t("progress.speed")}</span>
           <span className="mono">{rate.toFixed(2)}x</span>
         </div>
         <input
@@ -117,12 +140,12 @@ export default function ProgressView({ onBack }: { onBack: () => void }) {
           style={{ marginTop: 10 }}
           onClick={() => speak("Olá! Eu estou aprendendo português brasileiro.")}
         >
-          Testar a voz
+          {t("progress.testVoice")}
         </button>
       </Section>
 
       <button className="btn ghost block" onClick={onBack}>
-        Voltar
+        {t("progress.back")}
       </button>
     </>
   );

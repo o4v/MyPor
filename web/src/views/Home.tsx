@@ -1,6 +1,7 @@
 import { course, getStage, stages, totalLessons, vocabulary } from "../lib/content";
 import { completedLessons, stats } from "../lib/progress";
 import { hasBrazilianVoice } from "../lib/tts";
+import { useT } from "../lib/i18n";
 import { Bar, Section, Stat } from "../components/ui";
 import type { Screen } from "../App";
 
@@ -24,6 +25,7 @@ function nextLesson(): { stageId: number; lessonId: string; title: string; stage
 }
 
 export default function Home({ onOpen }: { onOpen: (screen: Screen) => void }) {
+  const t = useT();
   const state = stats();
   const total = totalLessons();
   const next = nextLesson();
@@ -38,23 +40,21 @@ export default function Home({ onOpen }: { onOpen: (screen: Screen) => void }) {
       </div>
 
       <div className="grid3">
-        <Stat label="Sequência" value={`${state.streak}d`} />
-        <Stat label="Minutos" value={state.minutes} />
-        <Stat label="Palavras" value={state.learned} />
+        <Stat label={t("home.streak")} value={t("home.streakValue", { n: state.streak })} />
+        <Stat label={t("home.minutes")} value={state.minutes} />
+        <Stat label={t("home.words")} value={state.learned} />
       </div>
 
-      <Section title="Seu progresso">
+      <Section title={t("home.progress")}>
         <div className="row spread small">
-          <span>
-            {state.done} de {total} lições
-          </span>
+          <span>{t("home.progressLine", { done: state.done, total })}</span>
           <span className="muted mono">{total ? Math.round((state.done / total) * 100) : 0}%</span>
         </div>
         <div style={{ marginTop: 8 }}>
           <Bar value={state.done} max={total} />
         </div>
         <p className="footer-note" style={{ marginTop: 10, marginBottom: 0 }}>
-          {vocabulary.length} palavras no baralho de revisão · meta de {state.goal} min por dia
+          {t("home.deckLine", { count: vocabulary.length, goal: state.goal })}
         </p>
       </Section>
 
@@ -65,8 +65,8 @@ export default function Home({ onOpen }: { onOpen: (screen: Screen) => void }) {
           onClick={() => onOpen({ name: "lesson", stageId: next.stageId, lessonId: next.lessonId })}
         >
           <div className="row spread">
-            <span className="badge soft">Continuar</span>
-            <span className="tiny muted">Etapa {next.stageId}</span>
+            <span className="badge soft">{t("home.continue")}</span>
+            <span className="tiny muted">{t("course.stageFallback", { id: next.stageId })}</span>
           </div>
           <div className="h2" style={{ marginTop: 8 }}>
             {next.title}
@@ -74,36 +74,35 @@ export default function Home({ onOpen }: { onOpen: (screen: Screen) => void }) {
           <div className="small muted">{next.stageTitle}</div>
         </button>
       ) : (
-        <Section title="Tudo em dia">
+        <Section title={t("home.allDone")}>
           <p className="small muted" style={{ margin: 0 }}>
-            Você concluiu todas as lições disponíveis. As próximas etapas estão sendo escritas.
+            {t("home.allDoneBody")}
           </p>
         </Section>
       )}
 
       <div className="grid2">
         <button className="btn ghost" onClick={() => onOpen({ name: "review" })}>
-          Revisar palavras
+          {t("home.reviewWords")}
         </button>
         <button className="btn ghost" onClick={() => onOpen({ name: "progress" })}>
-          Ver progresso
+          {t("home.viewProgress")}
         </button>
       </div>
 
       {!hasBrazilianVoice() && (
-        <Section title="Voz pt-BR não encontrada">
+        <Section title={t("home.noVoiceTitle")}>
           <p className="small" style={{ margin: 0 }}>
-            Este navegador não expôs nenhuma voz de português do Brasil. Instale uma voz em
-            Configurações do sistema → Idioma e voz, ou use o Chrome, que traz vozes do Google.
+            {t("home.noVoiceBody")}
           </p>
         </Section>
       )}
 
-      <Section title="Como usar">
+      <Section title={t("home.howTo")}>
         <ul className="small" style={{ margin: 0, paddingLeft: 18 }}>
-          <li>Toque em Ouvir para cada frase em português; use 0.6x quando um som parecer rápido.</li>
-          <li>Faça a revisão todos os dias — é ela que move as palavras para a memória longa.</li>
-          <li>Leia em voz alta. O curso é sobre produzir som, não só reconhecer texto.</li>
+          <li>{t("home.howTo1")}</li>
+          <li>{t("home.howTo2")}</li>
+          <li>{t("home.howTo3")}</li>
         </ul>
       </Section>
     </>

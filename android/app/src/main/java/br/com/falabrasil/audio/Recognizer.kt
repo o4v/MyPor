@@ -9,6 +9,7 @@ import android.speech.SpeechRecognizer
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import br.com.falabrasil.data.Strings
 
 /**
  * One-shot pt-BR recognition for microphone practice.
@@ -40,7 +41,7 @@ class Recognizer(private val context: Context) {
             listening = true
         } catch (e: Exception) {
             listening = false
-            error = "Não foi possível abrir o microfone."
+            error = Strings.s("lesson.micOpenFailed")
         }
     }
 
@@ -80,14 +81,14 @@ class Recognizer(private val context: Context) {
             listening = false
             error = when (errorCode) {
                 SpeechRecognizer.ERROR_NO_MATCH, SpeechRecognizer.ERROR_SPEECH_TIMEOUT ->
-                    "Não ouvi nada. Tente de novo mais perto do microfone."
+                    Strings.s("lesson.nothingHeard")
                 SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
-                    "Permissão do microfone negada."
+                    Strings.s("lesson.micDenied")
                 SpeechRecognizer.ERROR_NETWORK, SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
-                    "Este reconhecedor precisa de conexão com a internet."
+                    Strings.s("lesson.network")
                 SpeechRecognizer.ERROR_RECOGNIZER_BUSY ->
-                    "O reconhecedor está ocupado. Tente de novo."
-                else -> "Não foi possível reconhecer a fala."
+                    Strings.s("lesson.busy")
+                else -> Strings.s("lesson.recognitionFailed")
             }
         }
 

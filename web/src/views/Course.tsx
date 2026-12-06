@@ -1,16 +1,18 @@
 import { getStage, stages } from "../lib/content";
 import { completedLessons } from "../lib/progress";
+import { useT } from "../lib/i18n";
 import { Bar } from "../components/ui";
 
 export default function CourseMap({ onOpenStage }: { onOpenStage: (id: number) => void }) {
+  const t = useT();
   const done = completedLessons();
 
   return (
     <>
       <div>
-        <h1 className="h1">O curso</h1>
+        <h1 className="h1">{t("course.title")}</h1>
         <p className="muted small" style={{ margin: "4px 0 0" }}>
-          12 etapas, de A1 a C2. Cada etapa termina em um checkpoint.
+          {t("course.subtitle")}
         </p>
       </div>
 
@@ -41,12 +43,12 @@ export default function CourseMap({ onOpenStage }: { onOpenStage: (id: number) =
               <div style={{ marginTop: 10 }}>
                 <Bar value={complete} max={lessons.length} />
                 <div className="tiny muted" style={{ marginTop: 4 }}>
-                  {complete} / {lessons.length} lições
+                  {t("course.lessonCount", { done: complete, total: lessons.length })}
                 </div>
               </div>
             ) : (
               <div className="tiny muted" style={{ marginTop: 8 }}>
-                Roteiro pronto — conteúdo em produção
+                {t("course.outline")}
               </div>
             )}
           </button>
@@ -65,6 +67,7 @@ export function StageView({
   onOpenLesson: (lessonId: string) => void;
   onBack: () => void;
 }) {
+  const t = useT();
   const ref = stages.find((s) => s.id === stageId);
   const stage = ref ? getStage(ref) : undefined;
   const done = completedLessons();
@@ -72,14 +75,14 @@ export function StageView({
   if (!stage || !stage.lessons.length) {
     return (
       <>
-        <h1 className="h1">{ref?.title ?? `Etapa ${stageId}`}</h1>
+        <h1 className="h1">{ref?.title ?? t("course.stageFallback", { id: stageId })}</h1>
         <section className="card">
           <p className="small" style={{ margin: 0 }}>
-            {ref?.goal ?? "Esta etapa está sendo escrita."}
+            {ref?.goal ?? t("course.stageMissing")}
           </p>
         </section>
         <button className="btn ghost block" onClick={onBack}>
-          Voltar ao mapa
+          {t("course.backToMap")}
         </button>
       </>
     );
@@ -112,7 +115,8 @@ export function StageView({
               <div>
                 <div className="pt-line">{lesson.title}</div>
                 <div className="tiny muted">
-                  {lesson.type} · {lesson.minutes} min · {lesson.blocks.length} blocos
+                  {t(`type.${lesson.type}`)} · {lesson.minutes} {t("common.minutesShort")} ·{" "}
+                  {lesson.blocks.length} {t("common.blocks")}
                 </div>
               </div>
               <span className="tiny" style={{ color: complete ? "var(--ok)" : "var(--muted)" }}>

@@ -33,12 +33,15 @@ import androidx.compose.ui.platform.LocalContext
 import br.com.falabrasil.audio.Speaker
 import br.com.falabrasil.data.Content
 import br.com.falabrasil.data.Progress
+import br.com.falabrasil.data.Strings
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // Before the first frame, so no screen can render a raw dictionary key.
+        Strings.init(this)
         setContent { FalaBrasilTheme { AppRoot() } }
     }
 }
@@ -85,14 +88,15 @@ sealed class Screen {
     data object Settings : Screen()
 }
 
-private data class TabSpec(val label: String, val icon: ImageVector, val screen: Screen)
+/** Labels are dictionary keys so the tab bar follows the interface language. */
+private data class TabSpec(val labelKey: String, val icon: ImageVector, val screen: Screen)
 
 private val Tabs = listOf(
-    TabSpec("Início", Icons.Filled.Home, Screen.Home),
-    TabSpec("Curso", Icons.Filled.Menu, Screen.CourseMap),
-    TabSpec("Revisar", Icons.Filled.Refresh, Screen.Review),
-    TabSpec("Sons", Icons.Filled.PlayArrow, Screen.Lab),
-    TabSpec("Extra", Icons.Filled.Star, Screen.Library),
+    TabSpec("nav.home", Icons.Filled.Home, Screen.Home),
+    TabSpec("nav.course", Icons.Filled.Menu, Screen.CourseMap),
+    TabSpec("nav.review", Icons.Filled.Refresh, Screen.Review),
+    TabSpec("nav.sounds", Icons.Filled.PlayArrow, Screen.Lab),
+    TabSpec("nav.extra", Icons.Filled.Star, Screen.Library),
 )
 
 @Composable
@@ -126,11 +130,12 @@ fun AppRoot() {
             if (stack.size == 1) {
                 NavigationBar {
                     Tabs.forEach { tab ->
+                        val label = Strings.s(tab.labelKey)
                         NavigationBarItem(
                             selected = current == tab.screen,
                             onClick = { root(tab.screen) },
-                            icon = { Icon(tab.icon, contentDescription = tab.label) },
-                            label = { Text(tab.label) },
+                            icon = { Icon(tab.icon, contentDescription = label) },
+                            label = { Text(label) },
                         )
                     }
                 }

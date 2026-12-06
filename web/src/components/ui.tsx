@@ -1,14 +1,16 @@
 import type { ReactNode } from "react";
 import { say } from "../lib/audio";
+import { useT } from "../lib/i18n";
 
 export function SpeakButtons({ text }: { text: string }) {
+  const t = useT();
   if (!text) return null;
   return (
     <span className="row" style={{ gap: 4 }}>
-      <button className="btn ghost small" onClick={() => say(text)} aria-label="Ouvir">
-        Ouvir
+      <button className="btn ghost small" onClick={() => say(text)} aria-label={t("common.listen")}>
+        {t("common.listen")}
       </button>
-      <button className="btn ghost small" onClick={() => say(text, true)} aria-label="Ouvir devagar">
+      <button className="btn ghost small" onClick={() => say(text, true)} aria-label={t("common.slow")}>
         0.6x
       </button>
     </span>

@@ -1,27 +1,29 @@
 import { useState } from "react";
 import { films, music, reading } from "../lib/content";
+import { useT } from "../lib/i18n";
 import { Section, SpeakButtons } from "../components/ui";
 
 type Tab = "music" | "films" | "reading";
 
 export default function LibraryView() {
+  const t = useT();
   const [tab, setTab] = useState<Tab>("music");
 
   return (
     <>
       <div>
-        <h1 className="h1">Bibliotecas</h1>
+        <h1 className="h1">{t("library.title")}</h1>
         <p className="muted small" style={{ margin: "4px 0 0" }}>
-          Música, filmes e leitura para ouvir português de verdade.
+          {t("library.subtitle")}
         </p>
       </div>
 
       <div className="tabbar" role="tablist">
         {(
           [
-            ["music", "Música"],
-            ["films", "Filmes"],
-            ["reading", "Leitura"],
+            ["music", t("library.music")],
+            ["films", t("library.films")],
+            ["reading", t("library.reading")],
           ] as [Tab, string][]
         ).map(([id, label]) => (
           <button key={id} role="tab" aria-selected={tab === id} onClick={() => setTab(id)}>
@@ -32,7 +34,7 @@ export default function LibraryView() {
 
       {tab === "music" && (
         <>
-          <Section title="Como usar">
+          <Section title={t("library.howTo")}>
             <p className="small" style={{ margin: 0 }}>
               {music.intro}
             </p>
@@ -68,7 +70,7 @@ export default function LibraryView() {
 
       {tab === "films" && (
         <>
-          <Section title="Método de estudo">
+          <Section title={t("library.method")}>
             <ol className="small" style={{ margin: 0, paddingLeft: 18 }}>
               {films.method.map((step, i) => (
                 <li key={i}>{step}</li>
@@ -94,12 +96,12 @@ export default function LibraryView() {
               {film.note ? <p className="small" style={{ margin: "8px 0 0" }}>{film.note}</p> : null}
               {film.themes?.length ? (
                 <p className="tiny muted" style={{ margin: "4px 0 0" }}>
-                  Temas: {film.themes.join(", ")}
+                  {t("library.themes")}: {film.themes.join(", ")}
                 </p>
               ) : null}
               {film.subtitles ? (
                 <p className="tiny muted" style={{ margin: "4px 0 0" }}>
-                  Legendas: {film.subtitles}
+                  {t("library.subtitles")}: {film.subtitles}
                 </p>
               ) : null}
             </div>
@@ -109,7 +111,7 @@ export default function LibraryView() {
 
       {tab === "reading" && (
         <>
-          <Section title="Como usar">
+          <Section title={t("library.howTo")}>
             <p className="small" style={{ margin: 0 }}>
               {reading.intro}
             </p>
@@ -121,7 +123,7 @@ export default function LibraryView() {
                   <div className="pt-line">{text.title}</div>
                   <div className="tiny muted">
                     {text.level} · {text.kind}
-                    {text.minutes ? ` · ${text.minutes} min` : ""}
+                    {text.minutes ? ` · ${text.minutes} ${t("common.minutesShort")}` : ""}
                   </div>
                 </div>
                 <span className="badge">{text.mode}</span>
@@ -138,7 +140,7 @@ export default function LibraryView() {
                 </>
               ) : (
                 <p className="small muted" style={{ margin: "10px 0 0" }}>
-                  Texto protegido por direitos autorais — leia na sua edição e use as notas abaixo.
+                  {t("library.copyrighted")}
                 </p>
               )}
 
@@ -152,7 +154,7 @@ export default function LibraryView() {
 
               {text.en ? (
                 <details style={{ marginTop: 10 }}>
-                  <summary className="small muted">Tradução</summary>
+                  <summary className="small muted">{t("library.translation")}</summary>
                   <p className="small muted" style={{ margin: "6px 0 0", whiteSpace: "pre-wrap" }}>
                     {text.en}
                   </p>
@@ -161,7 +163,9 @@ export default function LibraryView() {
 
               {text.glossary?.length ? (
                 <details style={{ marginTop: 8 }}>
-                  <summary className="small muted">Glossário ({text.glossary.length})</summary>
+                  <summary className="small muted">
+                    {t("library.glossary")} ({text.glossary.length})
+                  </summary>
                   <div style={{ marginTop: 6 }}>
                     {text.glossary.map((g, i) => (
                       <div key={i} className="small">
@@ -174,7 +178,9 @@ export default function LibraryView() {
 
               {text.questions?.length ? (
                 <details style={{ marginTop: 8 }}>
-                  <summary className="small muted">Perguntas ({text.questions.length})</summary>
+                  <summary className="small muted">
+                    {t("library.questions")} ({text.questions.length})
+                  </summary>
                   <div style={{ marginTop: 6 }}>
                     {text.questions.map((q, i) => (
                       <div key={i} className="small">
@@ -186,7 +192,11 @@ export default function LibraryView() {
                 </details>
               ) : null}
 
-              {text.source ? <p className="tiny muted" style={{ margin: "8px 0 0" }}>Fonte: {text.source}</p> : null}
+              {text.source ? (
+                <p className="tiny muted" style={{ margin: "8px 0 0" }}>
+                  {t("library.source")}: {text.source}
+                </p>
+              ) : null}
               {text.rights ? <p className="tiny muted" style={{ margin: "2px 0 0" }}>{text.rights}</p> : null}
             </div>
           ))}

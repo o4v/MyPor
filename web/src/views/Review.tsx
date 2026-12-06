@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { vocabulary } from "../lib/content";
 import { dueOrNew, grade } from "../lib/progress";
-import { speak } from "../lib/tts";
+import { useT } from "../lib/i18n";
 import { Section, SpeakButtons } from "../components/ui";
 import type { VocabEntry } from "../lib/types";
 
 export default function Review() {
+  const t = useT();
   const [keys] = useState<string[]>(() => dueOrNew(vocabulary.map((v) => v.key), 20));
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
@@ -20,9 +21,9 @@ export default function Review() {
   function answer(quality: 0 | 1 | 2 | 3) {
     if (!current) return;
     grade(current.key, quality);
-    setTally((t) => ({
-      good: quality > 0 ? t.good + 1 : t.good,
-      again: quality === 0 ? t.again + 1 : t.again,
+    setTally((tally) => ({
+      good: quality > 0 ? tally.good + 1 : tally.good,
+      again: quality === 0 ? tally.again + 1 : tally.again,
     }));
     setRevealed(false);
     setIndex((i) => i + 1);
@@ -31,10 +32,10 @@ export default function Review() {
   if (!entries.length) {
     return (
       <>
-        <h1 className="h1">Revisão</h1>
-        <Section title="Nada para revisar agora">
+        <h1 className="h1">{t("review.title")}</h1>
+        <Section title={t("review.emptyTitle")}>
           <p className="small muted" style={{ margin: 0 }}>
-            O baralho se enche com as palavras das lições. Conclua uma lição para começar a revisar.
+            {t("review.emptyBody")}
           </p>
         </Section>
       </>
@@ -44,21 +45,20 @@ export default function Review() {
   if (!current) {
     return (
       <>
-        <h1 className="h1">Revisão</h1>
-        <Section title="Sessão concluída">
+        <h1 className="h1">{t("review.title")}</h1>
+        <Section title={t("review.doneTitle")}>
           <div className="grid2">
             <div>
               <div className="stat-value mono">{tally.good}</div>
-              <div className="tiny muted">acertos</div>
+              <div className="tiny muted">{t("review.correct")}</div>
             </div>
             <div>
               <div className="stat-value mono">{tally.again}</div>
-              <div className="tiny muted">para repetir</div>
+              <div className="tiny muted">{t("review.toRepeat")}</div>
             </div>
           </div>
           <p className="footer-note" style={{ marginBottom: 0 }}>
-            As palavras que você acertou voltam em intervalos cada vez maiores. As que errou voltam
-            amanhã.
+            {t("review.doneBody")}
           </p>
         </Section>
       </>
@@ -68,7 +68,7 @@ export default function Review() {
   return (
     <>
       <div className="row spread">
-        <h1 className="h1">Revisão</h1>
+        <h1 className="h1">{t("review.title")}</h1>
         <span className="tiny muted mono">
           {index + 1} / {entries.length}
         </span>
@@ -106,23 +106,23 @@ export default function Review() {
       {revealed ? (
         <div className="grid3">
           <button className="btn ghost" onClick={() => answer(0)}>
-            Errei
+            {t("review.again")}
           </button>
           <button className="btn ghost" onClick={() => answer(2)}>
-            Acertei
+            {t("review.good")}
           </button>
           <button className="btn" onClick={() => answer(3)}>
-            Fácil
+            {t("review.easy")}
           </button>
         </div>
       ) : (
         <button className="btn block" onClick={() => setRevealed(true)}>
-          Mostrar resposta
+          {t("common.showAnswer")}
         </button>
       )}
 
       <p className="footer-note">
-        {current.level} · etapa {current.stage}
+        {t("review.meta", { level: current.level, stage: current.stage })}
         {current.pos ? ` · ${current.pos}` : ""}
       </p>
     </>

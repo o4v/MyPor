@@ -6,7 +6,11 @@ import { Section, SpeakButtons } from "../components/ui";
 import { PracticeRow } from "../components/Practice";
 import { Fill, Translate } from "../components/Exercises";
 import { recognitionSupported } from "../lib/speech";
+import { useT } from "../lib/i18n";
 import type { Block, Item, Lesson, Question } from "../lib/types";
+
+/** Generic drill titles come from the curriculum in Portuguese; localise them. */
+const GENERIC_SPEAK = new Set(["Fale em voz alta", "Read aloud"]);
 
 function itemsOf(value: Item[] | string[] | undefined): Item[] {
   if (!value) return [];
@@ -30,8 +34,9 @@ function PhraseRow({ pt, en, note }: { pt?: string; en?: string; note?: string }
 }
 
 function Phrases({ block }: { block: Block }) {
+  const t = useT();
   return (
-    <Section title={block.title ?? "Frases"}>
+    <Section title={block.title ?? t("section.phrases")}>
       <div className="divide">
         {itemsOf(block.items).map((item, i) => (
           <PhraseRow key={i} pt={item.pt} en={item.en} note={item.note} />
@@ -42,8 +47,9 @@ function Phrases({ block }: { block: Block }) {
 }
 
 function Vocab({ block }: { block: Block }) {
+  const t = useT();
   return (
-    <Section title={block.title ?? "Vocabulário"}>
+    <Section title={block.title ?? t("section.vocab")}>
       <div className="divide">
         {itemsOf(block.items).map((item, i) => (
           <div key={i}>
@@ -111,8 +117,9 @@ function Grammar({ block }: { block: Block }) {
 }
 
 function Sounds({ block }: { block: Block }) {
+  const t = useT();
   return (
-    <Section title={block.title ?? "Sons"}>
+    <Section title={block.title ?? t("section.sounds")}>
       {block.note ? <p className="small muted" style={{ marginTop: 0 }}>{block.note}</p> : null}
       <div className="divide">
         {itemsOf(block.items).map((item, i) => {
@@ -137,8 +144,9 @@ function Sounds({ block }: { block: Block }) {
 }
 
 function Pairs({ block }: { block: Block }) {
+  const t = useT();
   return (
-    <Section title={block.title ?? "Pares mínimos"}>
+    <Section title={block.title ?? t("section.pairs")}>
       <div className="divide">
         {(block.pairs ?? []).map((pair, i) => (
           <div key={i}>
@@ -159,13 +167,14 @@ function Pairs({ block }: { block: Block }) {
 }
 
 function Listen({ block }: { block: Block }) {
+  const t = useT();
   const [revealed, setRevealed] = useState(false);
   return (
     <Section
-      title={block.title ?? "Escuta"}
+      title={block.title ?? t("type.listening")}
       actions={
         <button className="btn ghost small" onClick={() => setRevealed((v) => !v)}>
-          {revealed ? "Esconder" : "Mostrar texto"}
+          {revealed ? t("common.hide") : t("common.show")}
         </button>
       }
     >
@@ -179,7 +188,7 @@ function Listen({ block }: { block: Block }) {
                   <div className="small muted">{item.en}</div>
                 </>
               ) : (
-                <div className="small muted">Ouça primeiro — o texto está escondido.</div>
+                <div className="small muted">{t("lesson.transcriptHidden")}</div>
               )}
             </div>
             <SpeakButtons text={item.pt ?? ""} />
@@ -191,25 +200,26 @@ function Listen({ block }: { block: Block }) {
 }
 
 function Speak({ block }: { block: Block }) {
+  const t = useT();
+  const title = block.title && !GENERIC_SPEAK.has(block.title) ? block.title : t("lesson.speakTitle");
   return (
-    <Section title={block.title ?? "Fale em voz alta"}>
+    <Section title={title}>
       <div className="divide">
         {itemsOf(block.items).map((item, i) => (
           <PracticeRow key={i} pt={item.pt ?? ""} en={item.en} />
         ))}
       </div>
       <p className="footer-note" style={{ marginBottom: 0 }}>
-        {recognitionSupported()
-          ? "O microfone mostra quais palavras foram reconhecidas. Isso mede se o reconhecedor entendeu você — não é uma nota de sotaque."
-          : "Este navegador não oferece reconhecimento de fala. Use Chrome ou Edge no computador, ou o app Android, para praticar com o microfone."}
+        {recognitionSupported() ? t("lesson.recognitionNote") : t("lesson.noSpeechBrowser")}
       </p>
     </Section>
   );
 }
 
 function Read({ block }: { block: Block }) {
+  const t = useT();
   return (
-    <Section title={block.title ?? "Leitura"}>
+    <Section title={block.title ?? t("library.reading")}>
       <p style={{ margin: 0 }}>{block.pt}</p>
       <div style={{ marginTop: 8 }}>
         <SpeakButtons text={block.pt ?? ""} />
@@ -225,7 +235,7 @@ function Read({ block }: { block: Block }) {
       {(block.glossary ?? []).length > 0 ? (
         <div style={{ marginTop: 10 }}>
           <div className="tiny muted" style={{ fontWeight: 700, textTransform: "uppercase" }}>
-            Glossário
+            {t("lesson.glossary")}
           </div>
           {(block.glossary ?? []).map((g, i) => (
             <div key={i} className="small">
@@ -245,10 +255,11 @@ function Read({ block }: { block: Block }) {
 }
 
 function Write({ block, lessonId }: { block: Block; lessonId: string }) {
+  const t = useT();
   const [text, setText] = useState(() => getDraft(lessonId));
   const words = text.trim().split(/\s+/).filter(Boolean).length;
   return (
-    <Section title={block.title ?? "Escreva"}>
+    <Section title={block.title ?? t("lesson.writeTitle")}>
       <p className="small" style={{ marginTop: 0 }}>
         {block.prompt}
       </p>
@@ -259,11 +270,11 @@ function Write({ block, lessonId }: { block: Block; lessonId: string }) {
           setText(e.target.value);
           saveDraft(lessonId, e.target.value);
         }}
-        placeholder="Escreva em português…"
+        placeholder={t("lesson.writePlaceholder")}
       />
       <div className="row spread tiny muted" style={{ marginTop: 6 }}>
-        <span className="mono">{words} palavras</span>
-        {block.minWords ? <span>mínimo {block.minWords}</span> : null}
+        <span className="mono">{t("lesson.wordsCount", { n: words })}</span>
+        {block.minWords ? <span>{t("lesson.minWords", { n: block.minWords })}</span> : null}
       </div>
     </Section>
   );
@@ -308,9 +319,10 @@ function QuestionCard({
 }
 
 function Quiz({ block }: { block: Block }) {
+  const t = useT();
   const [answers, setAnswers] = useState<Record<number, number>>({});
   return (
-    <Section title={block.title ?? "Quiz"}>
+    <Section title={block.title ?? t("lesson.quiz")}>
       {(block.questions ?? []).map((question, i) => (
         <QuestionCard
           key={i}
@@ -325,9 +337,10 @@ function Quiz({ block }: { block: Block }) {
 }
 
 function Checkpoint({ block }: { block: Block }) {
+  const t = useT();
   const criteria = block.items ? itemsOf(block.items).map((i) => i.pt ?? "") : [];
   return (
-    <Section title={block.title ?? "Checkpoint"}>
+    <Section title={block.title ?? t("lesson.checkpoint")}>
       <ul className="small" style={{ margin: 0, paddingLeft: 18 }}>
         {criteria.filter(Boolean).map((c, i) => (
           <li key={i}>{c}</li>
@@ -402,14 +415,15 @@ export default function LessonView({
   lessonId: string;
   onDone: () => void;
 }) {
+  const t = useT();
   const { stage, lesson }: { stage?: { title: string }; lesson?: Lesson } = lessonById(stageId, lessonId);
   const complete = isComplete(lessonId);
 
   if (!lesson) {
     return (
-      <Section title="Lição indisponível">
+      <Section title={t("lesson.unavailable")}>
         <p className="small" style={{ margin: 0 }}>
-          Esta lição ainda não foi escrita.
+          {t("lesson.notWritten")}
         </p>
       </Section>
     );
@@ -419,7 +433,7 @@ export default function LessonView({
     <>
       <div>
         <div className="tiny muted">
-          {stage?.title} · {lesson.type} · {lesson.minutes} min
+          {stage?.title} · {t(`type.${lesson.type}`)} · {lesson.minutes} {t("common.minutesShort")}
         </div>
         <h1 className="h1" style={{ fontSize: 23, marginTop: 2 }}>
           {lesson.title}
@@ -427,7 +441,7 @@ export default function LessonView({
       </div>
 
       {(lesson.objectives ?? []).length > 0 ? (
-        <Section title="Objetivos">
+        <Section title={t("lesson.objectives")}>
           <ul className="small" style={{ margin: 0, paddingLeft: 18 }}>
             {(lesson.objectives ?? []).map((objective, i) => (
               <li key={i}>{objective}</li>
@@ -447,7 +461,7 @@ export default function LessonView({
           onDone();
         }}
       >
-        {complete ? "Concluída — voltar" : "Marcar como concluída"}
+        {complete ? t("lesson.completedBack") : t("lesson.markComplete")}
       </button>
     </>
   );

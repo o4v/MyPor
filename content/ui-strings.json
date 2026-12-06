@@ -1,0 +1,256 @@
+{
+  "nav.home": { "en": "Home", "pt": "Início" },
+  "nav.course": { "en": "Course", "pt": "Curso" },
+  "nav.review": { "en": "Review", "pt": "Revisar" },
+  "nav.sounds": { "en": "Sounds", "pt": "Sons" },
+  "nav.extra": { "en": "Extra", "pt": "Extra" },
+
+  "common.back": { "en": "Back", "pt": "Voltar" },
+  "common.listen": { "en": "Listen", "pt": "Ouvir" },
+  "common.slow": { "en": "Slow", "pt": "Lento" },
+  "common.check": { "en": "Check", "pt": "Conferir" },
+  "common.showAnswer": { "en": "Show answer", "pt": "Mostrar resposta" },
+  "common.show": { "en": "Show", "pt": "Mostrar" },
+  "common.hide": { "en": "Hide", "pt": "Esconder" },
+  "common.words": { "en": "words", "pt": "palavras" },
+  "common.lessons": { "en": "lessons", "pt": "lições" },
+  "common.minutesShort": { "en": "min", "pt": "min" },
+  "common.blocks": { "en": "blocks", "pt": "blocos" },
+  "common.stage": { "en": "Stage", "pt": "Etapa" },
+  "common.settings": { "en": "Settings", "pt": "Configurações" },
+
+  "home.streak": { "en": "Streak", "pt": "Sequência" },
+  "home.streakValue": { "en": "{n}d", "pt": "{n} d" },
+  "home.minutes": { "en": "Minutes", "pt": "Minutos" },
+  "home.words": { "en": "Words", "pt": "Palavras" },
+  "home.progress": { "en": "Your progress", "pt": "Seu progresso" },
+  "home.progressLine": { "en": "{done} of {total} lessons", "pt": "{done} de {total} lições" },
+  "home.deckLine": {
+    "en": "{count} words in the review deck · {goal} min a day",
+    "pt": "{count} palavras no baralho de revisão · meta de {goal} min por dia"
+  },
+  "home.continue": { "en": "Continue", "pt": "Continuar" },
+  "home.allDone": { "en": "All caught up", "pt": "Tudo em dia" },
+  "home.allDoneBody": {
+    "en": "You have finished every available lesson. The next stages are being written.",
+    "pt": "Você concluiu todas as lições disponíveis. As próximas etapas estão sendo escritas."
+  },
+  "home.reviewWords": { "en": "Review words", "pt": "Revisar palavras" },
+  "home.viewProgress": { "en": "See progress", "pt": "Ver progresso" },
+  "home.noVoiceTitle": { "en": "No pt-BR voice found", "pt": "Voz pt-BR não encontrada" },
+  "home.noVoiceBody": {
+    "en": "This browser exposed no Brazilian Portuguese voice. Install one in your system settings under Language and speech, or use Chrome, which ships Google voices.",
+    "pt": "Este navegador não expôs nenhuma voz de português do Brasil. Instale uma voz em Configurações do sistema → Idioma e voz, ou use o Chrome, que traz vozes do Google."
+  },
+  "home.howTo": { "en": "How to use", "pt": "Como usar" },
+  "home.howTo1": {
+    "en": "Tap Listen on every Portuguese phrase; use Slow when a sound feels fast.",
+    "pt": "Toque em Ouvir para cada frase em português; use Lento quando um som parecer rápido."
+  },
+  "home.howTo2": {
+    "en": "Review every day: that is what moves words into long-term memory.",
+    "pt": "Faça a revisão todos os dias: é ela que move as palavras para a memória longa."
+  },
+  "home.howTo3": {
+    "en": "Read aloud. The course is about producing sound, not only recognising text.",
+    "pt": "Leia em voz alta. O curso é sobre produzir som, não só reconhecer texto."
+  },
+
+  "course.title": { "en": "The course", "pt": "O curso" },
+  "course.subtitle": {
+    "en": "Twelve stages, A1 to C2. Every stage ends in a checkpoint.",
+    "pt": "12 etapas, de A1 a C2. Cada etapa termina em um checkpoint."
+  },
+  "course.lessonCount": { "en": "{done} / {total} lessons", "pt": "{done} / {total} lições" },
+  "course.outline": {
+    "en": "Outline ready — content in production",
+    "pt": "Roteiro pronto — conteúdo em produção"
+  },
+  "course.backToMap": { "en": "Back to the map", "pt": "Voltar ao mapa" },
+  "course.stageFallback": { "en": "Stage {id}", "pt": "Etapa {id}" },
+  "course.stageMissing": {
+    "en": "This stage is being written.",
+    "pt": "Esta etapa está sendo escrita."
+  },
+
+  "lab.title": { "en": "Sound lab", "pt": "Laboratório de sons" },
+  "lab.minimalPairs": { "en": "Minimal pairs", "pt": "Pares mínimos" },
+  "lab.pairsBody": {
+    "en": "Two words that differ in a single sound. Hear both in sequence and reproduce the difference: it is the exercise that fixes pronunciation fastest.",
+    "pt": "Duas palavras que diferem em um único som. Ouça as duas em sequência e reproduza a diferença: é o exercício que mais rápido corrige a pronúncia."
+  },
+
+  "library.title": { "en": "Libraries", "pt": "Bibliotecas" },
+  "library.subtitle": {
+    "en": "Music, films and reading for hearing real Portuguese.",
+    "pt": "Música, filmes e leitura para ouvir português de verdade."
+  },
+  "library.music": { "en": "Music", "pt": "Música" },
+  "library.films": { "en": "Films", "pt": "Filmes" },
+  "library.reading": { "en": "Reading", "pt": "Leitura" },
+  "library.howTo": { "en": "How to use", "pt": "Como usar" },
+  "library.method": { "en": "Study method", "pt": "Método de estudo" },
+  "library.themes": { "en": "Themes", "pt": "Temas" },
+  "library.subtitles": { "en": "Subtitles", "pt": "Legendas" },
+  "library.translation": { "en": "Translation", "pt": "Tradução" },
+  "library.glossary": { "en": "Glossary", "pt": "Glossário" },
+  "library.questions": { "en": "Questions", "pt": "Perguntas" },
+  "library.source": { "en": "Source", "pt": "Fonte" },
+  "library.copyrighted": {
+    "en": "Copyrighted text: read it in your own edition and use the notes below.",
+    "pt": "Texto protegido por direitos autorais: leia na sua edição e use as notas abaixo."
+  },
+
+  "review.title": { "en": "Review", "pt": "Revisão" },
+  "review.emptyTitle": { "en": "Nothing to review yet", "pt": "Nada para revisar agora" },
+  "review.emptyBody": {
+    "en": "The deck fills up with words from the lessons. Finish a lesson to start reviewing.",
+    "pt": "O baralho se enche com as palavras das lições. Conclua uma lição para começar a revisar."
+  },
+  "review.doneTitle": { "en": "Session complete", "pt": "Sessão concluída" },
+  "review.correct": { "en": "correct", "pt": "acertos" },
+  "review.toRepeat": { "en": "to repeat", "pt": "para repetir" },
+  "review.doneBody": {
+    "en": "Words you got right come back at longer and longer intervals. Words you missed come back tomorrow.",
+    "pt": "As palavras que você acertou voltam em intervalos cada vez maiores. As que errou voltam amanhã."
+  },
+  "review.again": { "en": "Missed", "pt": "Errei" },
+  "review.good": { "en": "Got it", "pt": "Acertei" },
+  "review.easy": { "en": "Easy", "pt": "Fácil" },
+  "review.meta": { "en": "{level} · stage {stage}", "pt": "{level} · etapa {stage}" },
+
+  "progress.title": { "en": "Progress", "pt": "Progresso" },
+  "progress.streak": { "en": "Streak", "pt": "Sequência" },
+  "progress.time": { "en": "Study time", "pt": "Tempo de estudo" },
+  "progress.lessonsDone": { "en": "Lessons finished", "pt": "Lições concluídas" },
+  "progress.deck": { "en": "Words in the deck", "pt": "Palavras no baralho" },
+  "progress.byStage": { "en": "By stage", "pt": "Por etapa" },
+  "progress.dailyGoal": { "en": "Daily goal", "pt": "Meta diária" },
+  "progress.minutesValue": { "en": "{n} minutes", "pt": "{n} minutos" },
+  "progress.wordsAvailable": { "en": "{n} words available", "pt": "{n} palavras disponíveis" },
+  "progress.voice": { "en": "Voice", "pt": "Voz" },
+  "progress.voiceInUse": { "en": "pt-BR voice in use: {name}", "pt": "Voz pt-BR em uso: {name}" },
+  "progress.noVoice": {
+    "en": "No pt-BR voice found in this browser.",
+    "pt": "Nenhuma voz pt-BR encontrada neste navegador."
+  },
+  "progress.speed": { "en": "Speed", "pt": "Velocidade" },
+  "progress.testVoice": { "en": "Test the voice", "pt": "Testar a voz" },
+  "progress.back": { "en": "Back", "pt": "Voltar" },
+
+  "lesson.fallback": { "en": "Lesson", "pt": "Lição" },
+  "lesson.objectives": { "en": "Objectives", "pt": "Objetivos" },
+  "lesson.unavailable": {
+    "en": "This lesson is not available yet.",
+    "pt": "Esta lição ainda não está disponível."
+  },
+  "lesson.notWritten": {
+    "en": "This lesson has not been written yet.",
+    "pt": "Esta lição ainda não foi escrita."
+  },
+  "lesson.markComplete": { "en": "Mark as complete", "pt": "Marcar como concluída" },
+  "lesson.completedBack": { "en": "Completed — back", "pt": "Concluída — voltar" },
+  "lesson.quiz": { "en": "Quiz", "pt": "Quiz" },
+  "lesson.checkpoint": { "en": "Checkpoint", "pt": "Checkpoint" },
+  "lesson.fillTitle": { "en": "Fill in the blanks", "pt": "Complete as frases" },
+  "lesson.translateTitle": { "en": "Translate", "pt": "Traduza" },
+  "lesson.translateToPt": { "en": "Translate into Portuguese", "pt": "Traduza para o português" },
+  "lesson.translateToEn": { "en": "Translate into English", "pt": "Traduza para o inglês" },
+  "lesson.correctShort": { "en": "Correct!", "pt": "Certo!" },
+  "lesson.answerIs": { "en": "Answer: {answer}", "pt": "Resposta: {answer}" },
+  "lesson.showAnswerBtn": { "en": "Show answer", "pt": "Ver resposta" },
+  "lesson.wordsExpected": {
+    "en": "{matched} of {total} expected words · answer: “{answer}”",
+    "pt": "{matched} de {total} palavras esperadas · resposta: “{answer}”"
+  },
+  "lesson.writeTitle": { "en": "Write", "pt": "Escreva" },
+  "lesson.writePlaceholder": { "en": "Write in Portuguese…", "pt": "Escreva em português…" },
+  "lesson.speakTitle": { "en": "Read aloud", "pt": "Fale em voz alta" },
+  "lesson.practice": { "en": "Practice", "pt": "Praticar" },
+  "lesson.listening": { "en": "Listening…", "pt": "Ouvindo…" },
+  "lesson.sayWholePhrase": { "en": "Say the whole phrase.", "pt": "Fale a frase inteira." },
+  "lesson.transcriptHidden": {
+    "en": "Hidden transcript — listen first.",
+    "pt": "Transcrição escondida — ouça primeiro."
+  },
+  "lesson.showTranscript": { "en": "Show transcript", "pt": "Mostrar transcrição" },
+  "lesson.hideTranscript": { "en": "Hide transcript", "pt": "Esconder transcrição" },
+  "lesson.wordsCount": { "en": "{n} words", "pt": "{n} palavras" },
+  "lesson.minWords": { "en": "minimum {n}", "pt": "mínimo {n}" },
+  "lesson.heard": { "en": "heard: “{text}”", "pt": "ouvi: “{text}”" },
+  "lesson.recognised": {
+    "en": "{matched} of {total} words recognised",
+    "pt": "{matched} de {total} palavras reconhecidas"
+  },
+  "lesson.noSpeechDevice": {
+    "en": "No speech recognition in Portuguese on this device. Use Listen and repeat aloud.",
+    "pt": "Sem reconhecimento de fala em pt-BR neste aparelho. Use Ouvir e repita em voz alta."
+  },
+  "lesson.noSpeechBrowser": {
+    "en": "This browser does not offer speech recognition. Chrome or Edge on a computer work; on a phone, use the Android app.",
+    "pt": "Este navegador não oferece reconhecimento de fala. Use Chrome ou Edge no computador, ou o app Android, para praticar com o microfone."
+  },
+  "lesson.recognitionNote": {
+    "en": "The microphone shows which words were recognised: it measures whether the recogniser understood you, not how good your accent is.",
+    "pt": "O microfone mostra quais palavras foram reconhecidas: isso mede se o reconhecedor entendeu você, não é uma nota de sotaque."
+  },
+  "lesson.micDenied": { "en": "Microphone permission denied.", "pt": "Permissão do microfone negada." },
+  "lesson.micNone": { "en": "No microphone found on this device.", "pt": "Nenhum microfone encontrado neste aparelho." },
+  "lesson.recognitionFailed": {
+    "en": "Could not recognise the speech.",
+    "pt": "Não foi possível reconhecer a fala."
+  },
+  "lesson.nothingHeard": {
+    "en": "I heard nothing. Try again closer to the microphone.",
+    "pt": "Não ouvi nada. Tente de novo mais perto do microfone."
+  },
+  "lesson.network": {
+    "en": "This recogniser needs an internet connection.",
+    "pt": "Este reconhecedor precisa de conexão com a internet."
+  },
+  "lesson.busy": { "en": "The recogniser is busy. Try again.", "pt": "O reconhecedor está ocupado. Tente de novo." },
+  "loading": { "en": "Loading the course…", "pt": "Carregando o curso…" },
+  "lab.noLibrary": {
+    "en": "The pronunciation library is loading.",
+    "pt": "A biblioteca de pronúncia está sendo carregada."
+  },
+  "section.phrases": { "en": "Phrases", "pt": "Frases" },
+  "section.vocab": { "en": "Vocabulary", "pt": "Vocabulário" },
+  "section.sounds": { "en": "Sounds", "pt": "Sons" },
+  "section.pairs": { "en": "Minimal pairs", "pt": "Pares mínimos" },
+  "lesson.glossary": { "en": "Glossary", "pt": "Glossário" },
+  "lesson.writePlaceholderEn": { "en": "Write in English…", "pt": "Escreva em inglês…" },
+  "lesson.micOpenFailed": {
+    "en": "Could not open the microphone.",
+    "pt": "Não foi possível abrir o microfone."
+  },
+  "progress.goalsAndVoice": { "en": "Goals and voice", "pt": "Metas e voz" },
+  "lesson.listenToText": { "en": "Listen to the text", "pt": "Ouvir o texto" },
+  "lesson.listenToSentence": { "en": "Listen to the sentence", "pt": "Ouvir a frase" },
+
+  "type.lesson": { "en": "Lesson", "pt": "Lição" },
+  "type.pronunciation": { "en": "Pronunciation", "pt": "Pronúncia" },
+  "type.grammar": { "en": "Grammar", "pt": "Gramática" },
+  "type.listening": { "en": "Listening", "pt": "Escuta" },
+  "type.speaking": { "en": "Speaking", "pt": "Fala" },
+  "type.reading": { "en": "Reading", "pt": "Leitura" },
+  "type.writing": { "en": "Writing", "pt": "Escrita" },
+  "type.review": { "en": "Review", "pt": "Revisão" },
+  "type.checkpoint": { "en": "Checkpoint", "pt": "Checkpoint" },
+
+  "settings.title": { "en": "Settings", "pt": "Configurações" },
+  "settings.voiceSpeed": { "en": "Voice speed: {rate}x", "pt": "Velocidade da voz: {rate}x" },
+  "settings.dailyGoal": { "en": "Daily goal: {n} min", "pt": "Meta diária: {n} min" },
+  "settings.testVoice": { "en": "Test the voice", "pt": "Testar a voz" },
+  "settings.audioNote": {
+    "en": "Audio uses the Android TextToSpeech pt-BR engine. For more voices, install voice data in Settings, Language and input.",
+    "pt": "Áudio usa o TextToSpeech do Android em pt-BR. Para mais vozes, instale pacotes de voz em Configurações → Idioma e entrada."
+  },
+  "settings.language": { "en": "Interface language", "pt": "Idioma da interface" },
+  "settings.english": { "en": "English", "pt": "Inglês" },
+  "settings.portuguese": { "en": "Portuguese", "pt": "Português" },
+  "settings.languageNote": {
+    "en": "The lessons stay in Portuguese either way.",
+    "pt": "As lições continuam em português de qualquer forma."
+  }
+}
