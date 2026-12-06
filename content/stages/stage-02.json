@@ -1,0 +1,1021 @@
+{
+  "id": 2,
+  "level": "A1",
+  "title": "Building your first sentences",
+  "goal": "Hold a simple two-minute conversation about yourself, your family and your day.",
+  "lessons": [
+    {
+      "id": "s2-l1",
+      "title": "Ser ou estar?",
+      "type": "grammar",
+      "minutes": 16,
+      "objectives": [
+        "Decide between ser and estar without translating from English",
+        "Conjugate both verbs in the present",
+        "Use estar for location and for how someone feels right now"
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Um verbo em inglês, dois em português",
+          "text": "English has one verb, to be. Portuguese splits it in two. Ser says what something is — its identity, origin, profession, permanent quality or the time. Estar says how it is right now — its state, its condition, or where it is. When you translate to be word for word you will get it wrong half the time, so learn the pairs instead of the rule."
+        },
+        {
+          "type": "grammar",
+          "id": "s2-ser-vs-estar",
+          "title": "Ser ou estar: quem decide",
+          "explain": "Ask yourself one question: is this the thing's nature, or its current situation? Nature takes ser; situation takes estar. A Brazilian is brasileiro by origin (ser) but is at home (estar) at eight in the evening. An apple is green by nature (ser) but is green because it is unripe today (estar). Location of a person or thing always takes estar — even a permanent one — while the location of an event takes ser.",
+          "table": {
+            "head": ["What you say", "Verb", "Example"],
+            "rows": [
+              ["identity and name", "ser", "Eu sou a Ana. Ela é a minha irmã."],
+              ["origin and nationality", "ser", "Eu sou dos Estados Unidos. Ele é brasileiro."],
+              ["profession", "ser", "Minha mãe é professora."],
+              ["permanent or defining quality", "ser", "O café brasileiro é forte."],
+              ["time, date, days", "ser", "São três horas. Hoje é segunda-feira."],
+              ["where a person or thing is", "estar", "Eu estou em casa. O livro está na mesa."],
+              ["temporary state and mood", "estar", "Ela está cansada. Eu estou feliz hoje."],
+              ["physical condition", "estar", "A porta está aberta. O café está quente."],
+              ["ongoing action (estar + gerund)", "estar", "Eu estou estudando português."],
+              ["marital status", "ser", "Ele é casado. Eu sou solteiro."]
+            ]
+          },
+          "examples": [
+            { "pt": "Eu sou brasileiro, mas hoje eu estou nos Estados Unidos.", "en": "I am Brazilian, but today I am in the United States." },
+            { "pt": "Ela é muito inteligente e hoje ela está animada.", "en": "She is very intelligent, and today she is excited." },
+            { "pt": "Onde você está? Eu estou no trabalho.", "en": "Where are you? I'm at work." },
+            { "pt": "A festa é na casa da Ana.", "en": "The party is at Ana's house. (an event takes ser)" }
+          ],
+          "mistakes": [
+            { "wrong": "Eu estou americano.", "right": "Eu sou americano.", "why": "Nationality is identity, so it takes ser." },
+            { "wrong": "Eu sou com fome.", "right": "Eu estou com fome.", "why": "Hunger is a state. The pattern is estar com + noun: com fome, com sede, com frio, com sono." },
+            { "wrong": "Eu sou em casa.", "right": "Eu estou em casa.", "why": "Where you are takes estar, even when it is your permanent home." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "O mesmo adjetivo, dois sentidos",
+          "items": [
+            { "pt": "Ele é bonito.", "en": "He is handsome. (it is his nature)" },
+            { "pt": "Ele está bonito hoje.", "en": "He looks handsome today. (right now, maybe because of the shirt)" },
+            { "pt": "A sopa é boa.", "en": "The soup is good. (the recipe is good)" },
+            { "pt": "A sopa está boa.", "en": "The soup tastes good. (this batch, today)" },
+            { "pt": "Ela é viva.", "en": "She is sharp, clever." },
+            { "pt": "Ela está viva.", "en": "She is alive." },
+            { "pt": "Eu sou feliz.", "en": "I am a happy person." },
+            { "pt": "Eu estou feliz hoje.", "en": "I am happy today." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Ser ou estar?",
+          "questions": [
+            { "q": "___ brasileiro, mas ___ morando no Canadá.", "choices": ["Estou / sou", "Sou / estou", "Sou / sou", "Estou / estou"], "answer": 1, "why": "Nationality is ser; where you currently live is estar + gerund." },
+            { "q": "She is tired today.", "choices": ["Ela é cansada hoje.", "Ela está cansada hoje.", "Ela é cansada.", "Ela tem cansada."], "answer": 1, "why": "Tiredness is a temporary state: estar." },
+            { "q": "Where is the bathroom?", "choices": ["Onde é o banheiro?", "Onde está o banheiro?", "Onde tem o banheiro?", "Onde vai o banheiro?"], "answer": 1, "why": "Location of a place takes estar. Onde fica o banheiro? is also common." },
+            { "q": "What time is it?", "choices": ["Que horas está?", "Que horas é?", "Que horas são?", "Que horas tem?"], "answer": 2, "why": "Clock time uses ser and is plural except at one o'clock: é uma hora, são duas horas." },
+            { "q": "I am hungry.", "choices": ["Eu sou com fome.", "Eu estou com fome.", "Eu tenho fome de.", "Eu estou fome."], "answer": 1, "why": "Estar com + noun: estou com fome, com sede, com frio, com pressa." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l2",
+      "title": "Ser: quem você é",
+      "type": "grammar",
+      "minutes": 14,
+      "objectives": [
+        "Conjugate ser for every person",
+        "Say your nationality, profession and where you are from",
+        "Describe people with ser + adjective"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s2-ser",
+          "title": "O verbo ser no presente",
+          "explain": "Ser is irregular but short, and you will use it in almost every sentence about yourself. Notice that você, ele and ela share a form, and that a gente borrows the ele form too. In speech Brazilians reduce é to a quick eh and somos to somo, but always write the full form.",
+          "table": {
+            "head": ["Person", "Ser", "Example"],
+            "rows": [
+              ["eu", "sou", "Eu sou estudante."],
+              ["você", "é", "Você é brasileiro?"],
+              ["ele / ela", "é", "Ela é médica."],
+              ["nós", "somos", "Nós somos amigos."],
+              ["a gente", "é", "A gente é de São Paulo."],
+              ["vocês", "são", "Vocês são irmãos?"],
+              ["eles / elas", "são", "Eles são professores."]
+            ]
+          },
+          "examples": [
+            { "pt": "Eu sou canadense, mas eu moro no Brasil.", "en": "I'm Canadian, but I live in Brazil." },
+            { "pt": "Nós somos da mesma cidade.", "en": "We are from the same city." },
+            { "pt": "A gente é muito amiga dela.", "en": "We are very close friends with her." },
+            { "pt": "Ele é engenheiro e ela é advogada.", "en": "He is an engineer and she is a lawyer." }
+          ],
+          "mistakes": [
+            { "wrong": "Eu é brasileiro.", "right": "Eu sou brasileiro.", "why": "Eu always takes sou." },
+            { "wrong": "A gente somos amigos.", "right": "A gente é amiga.", "why": "A gente is grammatically singular, so it takes the ele form. Note also that the adjective agrees with the singular subject." },
+            { "wrong": "Eu sou um professor.", "right": "Eu sou professor.", "why": "Professions usually take no article in Portuguese: sou professor, ela é médica." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Profissões",
+          "items": [
+            { "pt": "o professor / a professora", "en": "teacher", "pos": "noun", "example": "Minha irmã é professora de história.", "exampleEn": "My sister is a history teacher." },
+            { "pt": "o médico / a médica", "en": "doctor", "pos": "noun", "example": "Eu sou médica num hospital público.", "exampleEn": "I'm a doctor at a public hospital." },
+            { "pt": "o engenheiro / a engenheira", "en": "engineer", "pos": "noun" },
+            { "pt": "o advogado / a advogada", "en": "lawyer", "pos": "noun" },
+            { "pt": "o enfermeiro / a enfermeira", "en": "nurse", "pos": "noun" },
+            { "pt": "o estudante / a estudante", "en": "student", "pos": "noun", "note": "same form for both genders" },
+            { "pt": "o jornalista", "en": "journalist", "pos": "noun", "note": "the article changes, the noun does not: o jornalista, a jornalista" },
+            { "pt": "o motorista", "en": "driver", "pos": "noun", "note": "same form for both genders" },
+            { "pt": "o vendedor / a vendedora", "en": "salesperson", "pos": "noun" },
+            { "pt": "o cozinheiro / a cozinheira", "en": "cook, chef", "pos": "noun" },
+            { "pt": "o programador / a programadora", "en": "programmer", "pos": "noun" },
+            { "pt": "o funcionário / a funcionária", "en": "employee", "pos": "noun" },
+            { "pt": "o empresário / a empresária", "en": "business owner", "pos": "noun" },
+            { "pt": "desempregado / desempregada", "en": "unemployed", "pos": "adjective", "example": "Ele está desempregado no momento.", "exampleEn": "He is unemployed at the moment." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Adjetivos para descrever gente",
+          "items": [
+            { "pt": "simpático / simpática", "en": "friendly, nice", "pos": "adjective", "example": "Os vizinhos são muito simpáticos.", "exampleEn": "The neighbours are very friendly." },
+            { "pt": "trabalhador / trabalhadora", "en": "hard-working", "pos": "adjective" },
+            { "pt": "engraçado / engraçada", "en": "funny", "pos": "adjective", "note": "not the same as strange — that is estranho" },
+            { "pt": "tímido / tímida", "en": "shy", "pos": "adjective" },
+            { "pt": "inteligente", "en": "intelligent", "pos": "adjective", "note": "same form for both genders" },
+            { "pt": "casado / casada", "en": "married", "pos": "adjective" },
+            { "pt": "solteiro / solteira", "en": "single", "pos": "adjective" },
+            { "pt": "divorciado / divorciada", "en": "divorced", "pos": "adjective" },
+            { "pt": "jovem", "en": "young", "pos": "adjective", "note": "plural: jovens" },
+            { "pt": "velho / velha", "en": "old", "pos": "adjective", "note": "for people, idoso is more polite" }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Falando de você",
+          "items": [
+            { "pt": "Eu sou dos Estados Unidos, de Chicago.", "en": "I'm from the United States, from Chicago." },
+            { "pt": "Qual é a sua profissão?", "en": "What is your profession?" },
+            { "pt": "O que você faz?", "en": "What do you do? (the everyday way to ask)" },
+            { "pt": "Eu sou programador, eu trabalho com computadores.", "en": "I'm a programmer, I work with computers." },
+            { "pt": "Ele é brasileiro e ela é portuguesa.", "en": "He is Brazilian and she is Portuguese." },
+            { "pt": "Nós somos colegas de trabalho.", "en": "We are coworkers." },
+            { "pt": "Você é casado?", "en": "Are you married?" },
+            { "pt": "Eu sou solteiro, mas eu tenho namorada.", "en": "I'm single, but I have a girlfriend." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Ser",
+          "questions": [
+            { "q": "Nós ___ brasileiros.", "choices": ["é", "são", "somos", "sou"], "answer": 2, "why": "Nós takes somos." },
+            { "q": "A gente ___ da mesma cidade.", "choices": ["somos", "é", "são", "sou"], "answer": 1, "why": "A gente is singular in form, so it takes é." },
+            { "q": "How do you say I am a doctor, most naturally?", "choices": ["Eu sou um médico.", "Eu sou médico.", "Eu estou médico.", "Eu é médico."], "answer": 1, "why": "Professions take no article: sou médico, sou professora." },
+            { "q": "Vocês ___ estudantes?", "choices": ["é", "somos", "são", "estão"], "answer": 2, "why": "Vocês takes são. Estão would ask where they are, not what they are." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l3",
+      "title": "Estar: onde e como você está",
+      "type": "grammar",
+      "minutes": 14,
+      "objectives": [
+        "Conjugate estar and recognise the spoken forms tô, tá, tamos",
+        "Say where you are and how you feel",
+        "Use estar com for hunger, thirst, cold and fear"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s2-estar",
+          "title": "O verbo estar no presente",
+          "explain": "Estar is where and how. In relaxed speech Brazilians chop the word down: estou becomes tô, está becomes tá, estamos becomes tamos, and the words are often written that way in messages. Learn the full forms first, because that is what you read in books, and recognise the short ones so you can follow a conversation.",
+          "table": {
+            "head": ["Person", "Written", "Spoken", "Example"],
+            "rows": [
+              ["eu", "estou", "tô", "Eu estou em casa. / Tô em casa."],
+              ["você", "está", "tá", "Você está bem? / Tá bem?"],
+              ["ele / ela", "está", "tá", "Ela está cansada."],
+              ["nós", "estamos", "tamos", "Nós estamos prontos."],
+              ["a gente", "está", "tá", "A gente está aqui."],
+              ["vocês", "estão", "tão", "Vocês estão atrasados."],
+              ["eles / elas", "estão", "tão", "Eles estão em casa."]
+            ]
+          },
+          "examples": [
+            { "pt": "Onde você está agora?", "en": "Where are you now?" },
+            { "pt": "Eu estou na fila do banco e a fila está enorme.", "en": "I'm in the bank queue and the queue is enormous." },
+            { "pt": "Nós estamos muito animados com a viagem.", "en": "We are very excited about the trip." },
+            { "pt": "As janelas estão abertas.", "en": "The windows are open." }
+          ],
+          "mistakes": [
+            { "wrong": "Onde você é?", "right": "Onde você está?", "why": "Position takes estar. Onde você é? would sound like a question about nationality without a noun." },
+            { "wrong": "Eu estou professor.", "right": "Eu sou professor.", "why": "Profession is identity: ser." },
+            { "wrong": "Nós estar em casa.", "right": "Nós estamos em casa.", "why": "Estar is fully conjugated: estou, está, estamos, estão." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "s2-estar-com",
+          "title": "Estar com: fome, sede, frio",
+          "explain": "English says I am hungry and I am afraid, as if these were qualities. Portuguese treats them as things you are currently carrying, so it uses estar com + a noun: estou com fome, com sede, com frio, com calor, com sono, com medo, com pressa, com saudade. The nouns never change with your gender. To say you are not, put não before the verb: não estou com fome.",
+          "table": {
+            "head": ["Portuguese", "English", "Literal"],
+            "rows": [
+              ["estou com fome", "I'm hungry", "I am with hunger"],
+              ["estou com sede", "I'm thirsty", "I am with thirst"],
+              ["estou com frio", "I'm cold", "I am with cold"],
+              ["estou com calor", "I'm hot", "I am with heat"],
+              ["estou com sono", "I'm sleepy", "I am with sleep"],
+              ["estou com medo", "I'm afraid", "I am with fear"],
+              ["estou com pressa", "I'm in a hurry", "I am with haste"],
+              ["estou com saudade(s) de…", "I miss…", "I am with longing for…"]
+            ]
+          },
+          "examples": [
+            { "pt": "Você está com fome? — Estou com muita fome.", "en": "Are you hungry? — I'm very hungry." },
+            { "pt": "Eu estou com saudade da minha família.", "en": "I miss my family." },
+            { "pt": "A gente está com pressa, o ônibus sai agora.", "en": "We're in a hurry, the bus leaves now." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Onde você está?",
+          "items": [
+            { "pt": "Eu estou em casa.", "en": "I'm at home." },
+            { "pt": "Eu estou no trabalho.", "en": "I'm at work." },
+            { "pt": "Ela está na escola.", "en": "She's at school." },
+            { "pt": "Nós estamos na praia.", "en": "We're at the beach." },
+            { "pt": "O restaurante está fechado hoje.", "en": "The restaurant is closed today." },
+            { "pt": "Estou bem, obrigado. E você?", "en": "I'm fine, thank you. And you?" },
+            { "pt": "Ele está doente e está de cama.", "en": "He is ill and is in bed." },
+            { "pt": "A loja está aberta até as dez.", "en": "The shop is open until ten." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Estar",
+          "questions": [
+            { "q": "Eu ___ muito cansado hoje.", "choices": ["sou", "estou", "é", "está"], "answer": 1, "why": "A temporary condition takes estar: estou cansado." },
+            { "q": "How do you say we are at home in everyday speech?", "choices": ["A gente está em casa.", "A gente estamos em casa.", "Nós está em casa.", "A gente é em casa."], "answer": 0, "why": "A gente takes the third-person singular: a gente está." },
+            { "q": "I'm thirsty.", "choices": ["Eu sou sede.", "Eu estou sede.", "Eu estou com sede.", "Eu tenho sede com."], "answer": 2, "why": "Estar com + noun: estou com sede." },
+            { "q": "Which sentence asks where someone is?", "choices": ["Onde você é?", "Onde você está?", "Onde você tem?", "Onde você vai?"], "answer": 1, "why": "Location takes estar: Onde você está?" },
+            { "q": "In a message, Tô chegando means…", "choices": ["I've arrived", "I'm arriving", "I was arriving", "Are you arriving?"], "answer": 1, "why": "Tô = estou. Tô chegando is the everyday I'm arriving / I'm on my way." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l4",
+      "title": "Ter e haver: o que você tem",
+      "type": "grammar",
+      "minutes": 14,
+      "objectives": [
+        "Conjugate ter and use it for possession and age",
+        "Use tenho que to say what you have to do",
+        "Say there is / there are with tem and há"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s2-ter",
+          "title": "O verbo ter no presente",
+          "explain": "Ter covers possession, age and obligation. Two things catch English speakers. First, age uses ter, not ser: eu tenho trinta anos. Second, tenho que + infinitive means I have to, and it is the ordinary spoken way to express obligation — much more common than dever. In careful writing haver appears for possession, but in Brazil haver survives mostly as há, there is or there are.",
+          "table": {
+            "head": ["Person", "Ter", "Example"],
+            "rows": [
+              ["eu", "tenho", "Eu tenho dois irmãos."],
+              ["você", "tem", "Você tem tempo hoje?"],
+              ["ele / ela", "tem", "Ela tem vinte e cinco anos."],
+              ["nós", "temos", "Nós temos uma reunião."],
+              ["a gente", "tem", "A gente tem aula amanhã."],
+              ["vocês", "têm", "Vocês têm filhos?"],
+              ["eles / elas", "têm", "Eles têm um carro novo."]
+            ]
+          },
+          "examples": [
+            { "pt": "Eu tenho que trabalhar amanhã cedo.", "en": "I have to work early tomorrow." },
+            { "pt": "A gente tem que sair agora.", "en": "We have to leave now." },
+            { "pt": "Há um mercado perto daqui.", "en": "There is a market near here." },
+            { "pt": "Tem um banheiro aqui?", "en": "Is there a bathroom here? (spoken, very common)" }
+          ],
+          "mistakes": [
+            { "wrong": "Eu sou trinta anos.", "right": "Eu tenho trinta anos.", "why": "Age uses ter: eu tenho, você tem." },
+            { "wrong": "Eu tenho que eu vou trabalhar.", "right": "Eu tenho que trabalhar.", "why": "Tenho que is followed by the infinitive, not by a new clause." },
+            { "wrong": "Vocês tem tempo?", "right": "Vocês têm tempo?", "why": "The third-person plural keeps the circumflex: eles têm, vocês têm." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "O que as pessoas têm",
+          "items": [
+            { "pt": "tempo", "en": "time", "pos": "noun", "gender": "m", "example": "Eu não tenho tempo hoje.", "exampleEn": "I don't have time today." },
+            { "pt": "dinheiro", "en": "money", "pos": "noun", "gender": "m" },
+            { "pt": "trabalho", "en": "work, job", "pos": "noun", "gender": "m", "example": "Eu tenho muito trabalho esta semana.", "exampleEn": "I have a lot of work this week." },
+            { "pt": "aula", "en": "class, lesson", "pos": "noun", "gender": "f" },
+            { "pt": "filho / filha", "en": "son / daughter", "pos": "noun" },
+            { "pt": "carro", "en": "car", "pos": "noun", "gender": "m" },
+            { "pt": "cachorro / cadela", "en": "dog (male / female)", "pos": "noun", "note": "o cachorro is the everyday word for any dog" },
+            { "pt": "gato / gata", "en": "cat", "pos": "noun" },
+            { "pt": "casa", "en": "house, home", "pos": "noun", "gender": "f" },
+            { "pt": "razão", "en": "reason; to be right", "pos": "noun", "gender": "f", "example": "Você tem razão.", "exampleEn": "You're right." },
+            { "pt": "medo de", "en": "fear of", "pos": "noun", "example": "Eu tenho medo de altura.", "exampleEn": "I'm afraid of heights." },
+            { "pt": "vontade de", "en": "urge to, feeling like", "pos": "noun", "example": "Eu tenho vontade de viajar.", "exampleEn": "I feel like travelling." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Obrigações e existência",
+          "items": [
+            { "pt": "Eu tenho que acordar às seis.", "en": "I have to wake up at six." },
+            { "pt": "Você tem que estudar mais.", "en": "You have to study more." },
+            { "pt": "Nós temos que pagar a conta.", "en": "We have to pay the bill." },
+            { "pt": "Tem leite na geladeira.", "en": "There is milk in the fridge." },
+            { "pt": "Não tem problema.", "en": "No problem." },
+            { "pt": "Há muitas pessoas na rua.", "en": "There are many people in the street." },
+            { "pt": "Você tem irmãos? — Tenho uma irmã.", "en": "Do you have siblings? — I have one sister." },
+            { "pt": "Eu tenho vontade de morar no Brasil.", "en": "I'd like to live in Brazil." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Ter e haver",
+          "questions": [
+            { "q": "Eu ___ vinte anos.", "choices": ["sou", "tenho", "estou", "tenho que"], "answer": 1, "why": "Age uses ter: eu tenho vinte anos." },
+            { "q": "We have to leave.", "choices": ["Nós temos que sair.", "Nós temos sair.", "Nós somos que sair.", "Nós estamos que sair."], "answer": 0, "why": "Ter que + infinitive." },
+            { "q": "Which sentence means there is a bank near here?", "choices": ["Tem um banco perto daqui.", "Tenho um banco perto daqui.", "É um banco perto daqui.", "Está um banco perto daqui."], "answer": 0, "why": "Impersonal tem (or há) means there is / there are." },
+            { "q": "Vocês ___ filhos?", "choices": ["tem", "têm", "temos", "tens"], "answer": 1, "why": "Vocês and eles take têm, with the circumflex." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l5",
+      "title": "O presente: verbos regulares",
+      "type": "grammar",
+      "minutes": 16,
+      "objectives": [
+        "Conjugate regular -ar, -er and -ir verbs",
+        "Talk about habits and routines in the present",
+        "Avoid the common a gente agreement mistake"
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Uma terminação por pessoa",
+          "text": "Portuguese verbs fall into three families, named by the infinitive ending: -ar, -er and -ir. Once you know the endings, thousands of verbs work the same way. The hardest part is not the ending but the habit: you have to drop the infinitive ending first, then add the new one. falar → fal- → falo."
+        },
+        {
+          "type": "grammar",
+          "id": "s2-presente-regular",
+          "title": "O presente regular",
+          "explain": "Take the infinitive, remove -ar, -er or -ir, and add the ending for the person. Notice the pattern you already met with ser and estar: você, ele and ela always share a form, and a gente uses that same form. Only nós has a distinctive ending in the present.",
+          "table": {
+            "head": ["Person", "falar (to speak)", "comer (to eat)", "partir (to leave)"],
+            "rows": [
+              ["eu", "falo", "como", "parto"],
+              ["você", "fala", "come", "parte"],
+              ["ele / ela", "fala", "come", "parte"],
+              ["nós", "falamos", "comemos", "partimos"],
+              ["a gente", "fala", "come", "parte"],
+              ["vocês", "falam", "comem", "partem"],
+              ["eles / elas", "falam", "comem", "partem"]
+            ]
+          },
+          "examples": [
+            { "pt": "Eu falo português e inglês.", "en": "I speak Portuguese and English." },
+            { "pt": "A gente mora perto do centro.", "en": "We live near the centre." },
+            { "pt": "Você come carne?", "en": "Do you eat meat?" },
+            { "pt": "Eles partem amanhã de manhã.", "en": "They leave tomorrow morning." },
+            { "pt": "Nós estudamos à noite.", "en": "We study in the evening." }
+          ],
+          "mistakes": [
+            { "wrong": "A gente moramos aqui.", "right": "A gente mora aqui.", "why": "A gente takes the singular form, even though it means we." },
+            { "wrong": "Eu falo português? ", "right": "Eu falo português.", "why": "Word order alone does not make a question in Portuguese — intonation does, and in writing you must add the question mark." },
+            { "wrong": "Você come? Ele comem?", "right": "Você come? Ele come?", "why": "The -m ending belongs to eles and vocês only." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Verbos -ar do dia a dia",
+          "items": [
+            { "pt": "falar", "en": "to speak", "pos": "verb", "example": "Eu falo um pouco de português.", "exampleEn": "I speak a little Portuguese." },
+            { "pt": "morar", "en": "to live (reside)", "pos": "verb", "example": "Eu moro em São Paulo.", "exampleEn": "I live in São Paulo." },
+            { "pt": "trabalhar", "en": "to work", "pos": "verb" },
+            { "pt": "estudar", "en": "to study", "pos": "verb" },
+            { "pt": "gostar de", "en": "to like", "pos": "verb", "note": "always with de: eu gosto de café, eu gosto do Brasil" },
+            { "pt": "precisar de", "en": "to need", "pos": "verb", "note": "also with de: eu preciso de ajuda" },
+            { "pt": "comprar", "en": "to buy", "pos": "verb" },
+            { "pt": "pagar", "en": "to pay", "pos": "verb" },
+            { "pt": "chegar", "en": "to arrive", "pos": "verb" },
+            { "pt": "tomar", "en": "to take, to have (a drink)", "pos": "verb", "example": "Eu tomo café toda manhã.", "exampleEn": "I have coffee every morning." },
+            { "pt": "usar", "en": "to use", "pos": "verb" },
+            { "pt": "ajudar", "en": "to help", "pos": "verb" },
+            { "pt": "esperar", "en": "to wait (for), to hope", "pos": "verb" },
+            { "pt": "encontrar", "en": "to meet, to find", "pos": "verb" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Verbos -er e -ir",
+          "items": [
+            { "pt": "comer", "en": "to eat", "pos": "verb", "example": "Eu como arroz e feijão todo dia.", "exampleEn": "I eat rice and beans every day." },
+            { "pt": "beber", "en": "to drink", "pos": "verb" },
+            { "pt": "aprender", "en": "to learn", "pos": "verb" },
+            { "pt": "entender", "en": "to understand", "pos": "verb", "example": "Eu entendo um pouco.", "exampleEn": "I understand a little." },
+            { "pt": "vender", "en": "to sell", "pos": "verb" },
+            { "pt": "correr", "en": "to run", "pos": "verb" },
+            { "pt": "escrever", "en": "to write", "pos": "verb", "note": "regular in the present, but eu escrevo" },
+            { "pt": "assistir a", "en": "to watch", "pos": "verb", "note": "assistir a um filme; in Brazil the a is often dropped in speech" },
+            { "pt": "abrir", "en": "to open", "pos": "verb" },
+            { "pt": "decidir", "en": "to decide", "pos": "verb" },
+            { "pt": "viver", "en": "to live (exist)", "pos": "verb" },
+            { "pt": "receber", "en": "to receive", "pos": "verb" }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Presente regular",
+          "questions": [
+            { "q": "Eu ___ em Chicago.", "choices": ["morar", "moro", "mora", "moramos"], "answer": 1, "why": "Eu takes -o: eu moro." },
+            { "q": "Nós ___ arroz e feijão.", "choices": ["como", "come", "comemos", "comem"], "answer": 2, "why": "Nós takes -mos: comemos." },
+            { "q": "A gente ___ perto daqui.", "choices": ["mora", "moramos", "moram", "moro"], "answer": 0, "why": "A gente takes the third-person singular form." },
+            { "q": "Vocês ___ inglês?", "choices": ["fala", "falam", "falamos", "falo"], "answer": 1, "why": "Vocês takes the -m form: falam." },
+            { "q": "I like Brazilian music.", "choices": ["Eu gosto música brasileira.", "Eu gosto de música brasileira.", "Eu gosto a música brasileira.", "Eu gosto na música brasileira."], "answer": 1, "why": "Gostar needs de: gosto de música. With an article it contracts: gosto do samba, gosto da praia." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l6",
+      "title": "Os irregulares que você usa todo dia",
+      "type": "grammar",
+      "minutes": 16,
+      "objectives": [
+        "Conjugate the ten most useful irregular verbs",
+        "Recognise the eu-form irregularity in otherwise regular verbs",
+        "Talk about going, doing, wanting and being able to"
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Só o eu muda",
+          "text": "Most Portuguese irregularity lives in the eu form. Fazer is faço, dizer is digo, ouvir is ouço, pedir is peço — but você faz, você diz, você ouve, você pede. Learn the eu form first and you can already say most of what you need."
+        },
+        {
+          "type": "grammar",
+          "id": "s2-presente-irregular",
+          "title": "Dez verbos irregulares essenciais",
+          "explain": "These ten carry most everyday conversation. Notice that ir, ser, estar and ter are the backbone of Portuguese, and that several verbs change the stem vowel only in the eu form: dormir → durmo, pedir → peço, servir → sirvo, repetir → repito.",
+          "table": {
+            "head": ["Verb", "eu", "você / ele", "nós", "eles / vocês"],
+            "rows": [
+              ["ir (to go)", "vou", "vai", "vamos", "vão"],
+              ["fazer (to do, make)", "faço", "faz", "fazemos", "fazem"],
+              ["ter (to have)", "tenho", "tem", "temos", "têm"],
+              ["vir (to come)", "venho", "vem", "vimos", "vêm"],
+              ["poder (can)", "posso", "pode", "podemos", "podem"],
+              ["querer (to want)", "quero", "quer", "queremos", "querem"],
+              ["saber (to know)", "sei", "sabe", "sabemos", "sabem"],
+              ["dizer (to say)", "digo", "diz", "dizemos", "dizem"],
+              ["ver (to see)", "vejo", "vê", "vemos", "veem"],
+              ["dar (to give)", "dou", "dá", "damos", "dão"],
+              ["sair (to go out)", "saio", "sai", "saímos", "saem"],
+              ["dormir (to sleep)", "durmo", "dorme", "dormimos", "dormem"]
+            ]
+          },
+          "examples": [
+            { "pt": "Eu vou ao trabalho de ônibus.", "en": "I go to work by bus." },
+            { "pt": "O que você faz no fim de semana?", "en": "What do you do at the weekend?" },
+            { "pt": "A gente quer viajar em julho.", "en": "We want to travel in July." },
+            { "pt": "Você pode falar mais devagar?", "en": "Can you speak more slowly?" },
+            { "pt": "Eu não sei o nome dele.", "en": "I don't know his name." },
+            { "pt": "Eles saem às oito da noite.", "en": "They go out at eight in the evening." }
+          ],
+          "mistakes": [
+            { "wrong": "Eu vou em casa.", "right": "Eu vou para casa.", "why": "Ir para means heading to. Ir a exists in writing (vou ao mercado), but vou em casa is not used." },
+            { "wrong": "Eu sabo a resposta.", "right": "Eu sei a resposta.", "why": "Saber is irregular in the eu form: sei. Sabo does not exist." },
+            { "wrong": "Ele vêem o filme.", "right": "Eles veem o filme.", "why": "Vê is singular; the third-person plural is veem, written without the circumflex since the 2009 reform." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Frases com ir",
+          "items": [
+            { "pt": "Eu vou para casa agora.", "en": "I'm going home now." },
+            { "pt": "Você vai à festa?", "en": "Are you going to the party?" },
+            { "pt": "A gente vai ao cinema hoje.", "en": "We're going to the cinema today." },
+            { "pt": "Eles vão viajar no fim do mês.", "en": "They are going to travel at the end of the month." },
+            { "pt": "Vou te ligar mais tarde.", "en": "I'll call you later." },
+            { "pt": "Como você vai? — Eu vou de metrô.", "en": "How are you getting there? — I'm going by metro." }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Futuro com ir",
+          "text": "Ir + infinitive is how Brazilians say what is going to happen: eu vou estudar, a gente vai sair, vai chover. It is the everyday future, and it is far more common in speech than the future tense you will meet later. You have been using it since the first phrase of this stage."
+        },
+        {
+          "type": "quiz",
+          "title": "Irregulares",
+          "questions": [
+            { "q": "Eu ___ ao mercado agora.", "choices": ["vou", "vai", "vamos", "ir"], "answer": 0, "why": "Eu vou." },
+            { "q": "O que você ___ no trabalho?", "choices": ["faço", "faz", "fazemos", "fazem"], "answer": 1, "why": "Você takes the third-person form: faz." },
+            { "q": "___ falar com você um minuto?", "choices": ["Posso", "Podo", "Possa", "Posse"], "answer": 0, "why": "Poder is irregular: posso, pode, podemos, podem." },
+            { "q": "Eu não ___ onde ele mora.", "choices": ["sabo", "sei", "sabe", "seio"], "answer": 1, "why": "Saber in the eu form is sei." },
+            { "q": "Eles ___ à praia no domingo.", "choices": ["vão", "vam", "vai", "vamos"], "answer": 0, "why": "Eles vão, with the nasal diphthong." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l7",
+      "title": "A rotina do dia",
+      "type": "listening",
+      "minutes": 18,
+      "objectives": [
+        "Describe your day from morning to night",
+        "Use reflexive-ish routine expressions Brazilians actually say",
+        "Read a short text about someone's routine and answer questions"
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "O dia de um brasileiro",
+          "text": "Brazilians describe routine with a small set of fixed expressions: acordar, levantar, tomar banho, tomar café, almoçar, jantar, dormir. Note that tomar café means both to have coffee and to have breakfast, and that café da manhã is the noun for breakfast. Meals and times are usually introduced with de manhã, de tarde, de noite, à noite."
+        },
+        {
+          "type": "vocab",
+          "title": "A rotina",
+          "items": [
+            { "pt": "acordar", "en": "to wake up", "pos": "verb", "example": "Eu acordo às seis e meia.", "exampleEn": "I wake up at half past six." },
+            { "pt": "levantar", "en": "to get up", "pos": "verb", "example": "Eu levanto logo depois do despertador.", "exampleEn": "I get up right after the alarm." },
+            { "pt": "tomar banho", "en": "to take a shower", "pos": "expression", "example": "Eu tomo banho de manhã.", "exampleEn": "I shower in the morning." },
+            { "pt": "tomar café", "en": "to have breakfast (or coffee)", "pos": "expression", "note": "café da manhã is the noun" },
+            { "pt": "almoçar", "en": "to have lunch", "pos": "verb", "example": "Eu almoço ao meio-dia.", "exampleEn": "I have lunch at noon." },
+            { "pt": "jantar", "en": "to have dinner", "pos": "verb" },
+            { "pt": "trabalhar", "en": "to work", "pos": "verb" },
+            { "pt": "estudar", "en": "to study", "pos": "verb" },
+            { "pt": "voltar", "en": "to come back", "pos": "verb", "example": "Eu volto para casa às seis.", "exampleEn": "I come home at six." },
+            { "pt": "assistir TV", "en": "to watch TV", "pos": "expression" },
+            { "pt": "escovar os dentes", "en": "to brush your teeth", "pos": "expression" },
+            { "pt": "arrumar-se", "en": "to get ready", "pos": "verb", "note": "eu me arrumo; in speech often just arrumar" },
+            { "pt": "dormir", "en": "to sleep", "pos": "verb", "note": "eu durmo" },
+            { "pt": "cansado / cansada", "en": "tired", "pos": "adjective" }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Horas e partes do dia",
+          "items": [
+            { "pt": "Que horas são?", "en": "What time is it?", "pos": "expression" },
+            { "pt": "É uma hora.", "en": "It's one o'clock.", "pos": "expression", "note": "singular, because it is one" },
+            { "pt": "São duas horas.", "en": "It's two o'clock.", "pos": "expression", "note": "plural for every other hour" },
+            { "pt": "duas e meia", "en": "half past two", "pos": "expression" },
+            { "pt": "meio-dia", "en": "noon", "pos": "noun", "gender": "m" },
+            { "pt": "meia-noite", "en": "midnight", "pos": "noun", "gender": "f" },
+            { "pt": "de manhã", "en": "in the morning", "pos": "expression" },
+            { "pt": "de tarde", "en": "in the afternoon", "pos": "expression" },
+            { "pt": "de noite / à noite", "en": "at night", "pos": "expression", "note": "à noite is the standard written form" },
+            { "pt": "cedo", "en": "early", "pos": "adverb" },
+            { "pt": "tarde", "en": "late", "pos": "adverb" },
+            { "pt": "hoje", "en": "today", "pos": "adverb" },
+            { "pt": "amanhã", "en": "tomorrow", "pos": "adverb" },
+            { "pt": "ontem", "en": "yesterday", "pos": "adverb" }
+          ]
+        },
+        {
+          "type": "listen",
+          "title": "Ouça e entenda",
+          "items": [
+            { "pt": "Eu acordo às seis e meia e tomo banho.", "en": "I wake up at half past six and take a shower." },
+            { "pt": "A gente toma café junto antes de sair.", "en": "We have breakfast together before leaving." },
+            { "pt": "Eu vou para o trabalho de ônibus.", "en": "I go to work by bus." },
+            { "pt": "Eu almoço com os meus colegas ao meio-dia.", "en": "I have lunch with my colleagues at noon." },
+            { "pt": "À noite eu janto e assisto um pouco de TV.", "en": "At night I have dinner and watch a little TV." },
+            { "pt": "Eu durmo às onze porque tenho que acordar cedo.", "en": "I sleep at eleven because I have to wake up early." },
+            { "pt": "No sábado eu não trabalho, eu descanso.", "en": "On Saturday I don't work, I rest." },
+            { "pt": "Ele está cansado porque trabalhou muito hoje.", "en": "He is tired because he worked a lot today." }
+          ]
+        },
+        {
+          "type": "read",
+          "title": "Um dia na vida da Ana",
+          "pt": "Ana acorda às seis e meia. Ela toma banho, toma café e vai para o trabalho de ônibus. Ela é professora de matemática e trabalha numa escola no centro. Ao meio-dia, ela almoça com os colegas. À noite, ela volta para casa, janta e estuda inglês. Antes de dormir, ela lê um pouco. No fim de semana, ela não trabalha: ela sai com os amigos ou fica em casa vendo filmes.",
+          "en": "Ana wakes up at half past six. She takes a shower, has breakfast and goes to work by bus. She is a maths teacher and works at a school downtown. At noon she has lunch with her colleagues. In the evening she comes home, has dinner and studies English. Before sleeping, she reads a little. At the weekend she doesn't work: she goes out with friends or stays home watching films.",
+          "glossary": [
+            { "pt": "acorda", "en": "wakes up" },
+            { "pt": "toma banho", "en": "has a shower" },
+            { "pt": "toma café", "en": "has breakfast" },
+            { "pt": "vai para o trabalho", "en": "goes to work" },
+            { "pt": "de ônibus", "en": "by bus" },
+            { "pt": "ao meio-dia", "en": "at noon" },
+            { "pt": "antes de dormir", "en": "before sleeping" },
+            { "pt": "fica em casa", "en": "stays at home" },
+            { "pt": "vendo filmes", "en": "watching films" }
+          ],
+          "questions": [
+            { "q": "Que horas Ana acorda?", "a": "Às seis e meia." },
+            { "q": "Como ela vai para o trabalho?", "a": "De ônibus." },
+            { "q": "O que ela faz no fim de semana?", "a": "Não trabalha: sai com amigos ou fica em casa vendo filmes." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Rotina",
+          "questions": [
+            { "q": "I have lunch at noon.", "choices": ["Eu almoço ao meio-dia.", "Eu almoço na meia-noite.", "Eu janto ao meio-dia.", "Eu tomo café ao meio-dia."], "answer": 0, "why": "Almoçar is to have lunch; meio-dia is noon." },
+            { "q": "What time does São duas e meia mean?", "choices": ["2:15", "2:30", "12:30", "2:00"], "answer": 1, "why": "Meia = half, so two and a half." },
+            { "q": "Which is correct?", "choices": ["É duas horas.", "São duas horas.", "É duas hora.", "São uma horas."], "answer": 1, "why": "Hours are plural except one o'clock: são duas horas, é uma hora." },
+            { "q": "Eu ___ às onze da noite.", "choices": ["durmo", "dormo", "dorme", "dormimos"], "answer": 0, "why": "Dormir is irregular in the eu form: eu durmo." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l8",
+      "title": "Perguntas: o quê, quem, onde",
+      "type": "grammar",
+      "minutes": 15,
+      "objectives": [
+        "Ask questions with the main question words",
+        "Tell por que (why) from porque (because)",
+        "Use é que for emphasis the way Brazilians do"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s2-perguntas",
+          "title": "As palavras interrogativas",
+          "explain": "Portuguese question words do not trigger inversion the way English does: you keep the same word order and simply put the question word in front. Intonation does the rest in speech, and the question marks do it in writing. Quê is used at the end of a sentence (você quer o quê?), o que at the beginning (o que você quer?).",
+          "table": {
+            "head": ["Portuguese", "English", "Example"],
+            "rows": [
+              ["o que / quê", "what", "O que você faz? / Você quer o quê?"],
+              ["quem", "who", "Quem é ele?"],
+              ["onde", "where", "Onde você mora?"],
+              ["quando", "when", "Quando você chega?"],
+              ["por que", "why", "Por que você está triste?"],
+              ["porque", "because", "Porque eu perdi o ônibus."],
+              ["como", "how", "Como você vai?"],
+              ["quanto / quanta", "how much", "Quanto custa?"],
+              ["quantos / quantas", "how many", "Quantos irmãos você tem?"],
+              ["qual / quais", "which", "Qual é o seu nome?"],
+              ["de quem", "whose", "De quem é este livro?"],
+              ["para quê", "what for", "Para quê você precisa disso?"]
+            ]
+          },
+          "examples": [
+            { "pt": "Onde você mora e com quem?", "en": "Where do you live, and with whom?" },
+            { "pt": "Por que você está aprendendo português?", "en": "Why are you learning Portuguese?" },
+            { "pt": "Porque eu quero viajar para o Brasil.", "en": "Because I want to travel to Brazil." },
+            { "pt": "Quanto custa o café?", "en": "How much does the coffee cost?" },
+            { "pt": "Quem é essa pessoa?", "en": "Who is this person?" }
+          ],
+          "mistakes": [
+            { "wrong": "Porque você estuda português?", "right": "Por que você estuda português?", "why": "Por que, two words, asks why. Porque, one word, answers because." },
+            { "wrong": "O que é seu nome?", "right": "Qual é o seu nome?", "why": "For names and choices Portuguese uses qual, not o que. Como você se chama? also works." },
+            { "wrong": "Você mora onde?", "right": "Onde você mora?", "why": "The question word normally comes first. Where is a habit, Brazilians put it last with rising intonation, but the neutral written form puts it first." }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "O é que",
+          "text": "Brazilians very often insert é que after the question word: Onde é que você mora? O que é que você quer? How é que você está? It adds no meaning. It is a rhythm habit, and it is extremely common in speech and in informal writing. You do not have to produce it, but you will hear it constantly."
+        },
+        {
+          "type": "phrases",
+          "title": "Perguntas úteis",
+          "items": [
+            { "pt": "Onde você mora?", "en": "Where do you live?" },
+            { "pt": "Como você se chama?", "en": "What's your name?" },
+            { "pt": "Quantos anos você tem?", "en": "How old are you?" },
+            { "pt": "O que você gosta de fazer?", "en": "What do you like to do?" },
+            { "pt": "Você pode repetir, por favor?", "en": "Can you repeat, please?" },
+            { "pt": "Como se diz isso em português?", "en": "How do you say that in Portuguese?" },
+            { "pt": "Quanto custa?", "en": "How much is it?" },
+            { "pt": "Quando você chega no Brasil?", "en": "When do you arrive in Brazil?" },
+            { "pt": "Por que não?", "en": "Why not?" },
+            { "pt": "Quem sabe?", "en": "Who knows?" }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Perguntas",
+          "questions": [
+            { "q": "___ você mora?", "choices": ["Onde", "Quem", "Quando", "Quanto"], "answer": 0, "why": "Where = onde." },
+            { "q": "___ você está triste? — ___ perdi o celular.", "choices": ["Porque / Por que", "Por que / Porque", "Por que / Por que", "Porque / Porque"], "answer": 1, "why": "Two words asks why, one word answers because." },
+            { "q": "___ custa este livro?", "choices": ["Quem", "Quanto", "Qual", "Onde"], "answer": 1, "why": "How much = quanto; quanto custa is the fixed phrase." },
+            { "q": "Which asks for a name correctly?", "choices": ["O que é o seu nome?", "Qual é o seu nome?", "Quem é o seu nome?", "Como é o seu nome?"], "answer": 1, "why": "Qual é o seu nome? or Como você se chama?" },
+            { "q": "Quantos ___ você tem?", "choices": ["irmão", "irmãos", "irmã", "irmões"], "answer": 1, "why": "Quantos is plural, so the noun is plural: irmãos." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l9",
+      "title": "Meu, seu, nosso",
+      "type": "grammar",
+      "minutes": 14,
+      "objectives": [
+        "Use possessive adjectives that agree with the thing owned",
+        "Avoid the ambiguity of seu and sua",
+        "Say mine and hers with dele and dela"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s2-possessivos",
+          "title": "Os possessivos",
+          "explain": "A possessive agrees with the thing owned, not with the owner: o meu carro, a minha casa. Because seu can mean your, his, her, their or even its, Brazilians usually replace it with dele, dela, deles, delas when the owner is not the person they are speaking to. Você is the second person, so its possessive is still seu or sua — but in conversation de você is clearer.",
+          "table": {
+            "head": ["Owner", "Masculine", "Feminine", "English"],
+            "rows": [
+              ["eu", "meu / meus", "minha / minhas", "my"],
+              ["você", "seu / seus", "sua / suas", "your"],
+              ["ele", "dele", "dele", "his"],
+              ["ela", "dela", "dela", "her"],
+              ["nós", "nosso / nossos", "nossa / nossas", "our"],
+              ["vocês", "seu / seus", "sua / suas", "your (plural)"],
+              ["eles / elas", "deles", "delas", "their"]
+            ]
+          },
+          "examples": [
+            { "pt": "Meu pai é professor e minha mãe é médica.", "en": "My father is a teacher and my mother is a doctor." },
+            { "pt": "Nossos filhos estudam aqui.", "en": "Our children study here." },
+            { "pt": "Este é o carro dele.", "en": "This is his car." },
+            { "pt": "A casa dela é perto da praia.", "en": "Her house is near the beach." },
+            { "pt": "Onde estão as suas chaves?", "en": "Where are your keys?" }
+          ],
+          "mistakes": [
+            { "wrong": "Minha pai é professor.", "right": "Meu pai é professor.", "why": "The possessive agrees with pai, which is masculine." },
+            { "wrong": "O carro de ele é novo.", "right": "O carro dele é novo.", "why": "After de, pronouns contract: de + ele = dele, de + ela = dela." },
+            { "wrong": "Eu gosto do meu o carro.", "right": "Eu gosto do meu carro.", "why": "Only one article: either o meu carro or meu carro, never both o meu o carro." }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Com artigo ou sem",
+          "text": "Both o meu carro and meu carro are correct. The article is more common in Portugal and in careful Brazilian writing; in Brazilian speech you will hear meu carro most of the time, especially with family members: minha mãe, meu irmão. With body parts and close family the article often replaces the possessive altogether: eu escovei os dentes, ela pegou o filho na escola."
+        },
+        {
+          "type": "phrases",
+          "title": "A minha família",
+          "items": [
+            { "pt": "Minha família mora nos Estados Unidos.", "en": "My family lives in the United States." },
+            { "pt": "Meus pais são de Minas Gerais.", "en": "My parents are from Minas Gerais." },
+            { "pt": "A irmã dela é minha amiga.", "en": "Her sister is my friend." },
+            { "pt": "Nosso apartamento é pequeno, mas é bom.", "en": "Our flat is small, but it's good." },
+            { "pt": "Qual é o seu sobrenome?", "en": "What is your surname?" },
+            { "pt": "O cachorro dele é muito engraçado.", "en": "His dog is very funny." },
+            { "pt": "Esse livro é meu, não é seu.", "en": "That book is mine, not yours." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "s2-pronomes-possessivos",
+          "title": "Mine, yours, hers",
+          "explain": "The stand-alone forms add an article: o meu, a minha, o seu, a dela. They mean mine, yours, hers and replace the noun completely. Brazilian speakers also say é meu, é dela, without the article, which is perfectly normal in speech.",
+          "table": {
+            "head": ["Owner", "Masculine", "Feminine", "English"],
+            "rows": [
+              ["eu", "o meu", "a minha", "mine"],
+              ["você", "o seu", "a sua", "yours"],
+              ["ele / ela", "o dele", "a dela", "his / hers"],
+              ["nós", "o nosso", "a nossa", "ours"],
+              ["eles / elas", "o deles", "a delas", "theirs"]
+            ]
+          },
+          "examples": [
+            { "pt": "Este celular é o meu.", "en": "This phone is mine." },
+            { "pt": "Aquele carro é o dela.", "en": "That car is hers." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Possessivos",
+          "questions": [
+            { "q": "___ casa é grande.", "choices": ["Meu", "Minha", "Meus", "Minhas"], "answer": 1, "why": "Casa is feminine: minha casa." },
+            { "q": "Her brother is a doctor.", "choices": ["Seu irmão é médico.", "O irmão dela é médico.", "O irmão de ela é médico.", "A irmã dele é médica."], "answer": 1, "why": "Dela avoids the ambiguity of seu." },
+            { "q": "Which is wrong?", "choices": ["meu pai", "minha mãe", "meu irmã", "meus irmãos"], "answer": 2, "why": "Irmã is feminine, so it takes minha irmã." },
+            { "q": "These keys are ours.", "choices": ["Estas chaves são nossas.", "Estas chaves são nosso.", "Estas chaves é nossa.", "Estas chaves são meus."], "answer": 0, "why": "Chaves is feminine plural: nossas." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l10",
+      "title": "Este, esse, aquele",
+      "type": "grammar",
+      "minutes": 13,
+      "objectives": [
+        "Point at things near you, near the listener and far away",
+        "Use isto, isso, aquilo for ideas",
+        "Contract demonstratives with em and de"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s2-demonstrativos",
+          "title": "Os demonstrativos",
+          "explain": "Este is near me, esse is near you, aquele is over there away from both of us. In Brazil, esse has largely taken over the near-me slot in speech, so você viu esse livro? can mean the book in my own hand — but writing keeps the three-way distinction. The neuter forms isto, isso, aquilo refer to ideas or unknown things rather than to a named noun.",
+          "table": {
+            "head": ["Distance", "Masc.", "Fem.", "Neuter", "English"],
+            "rows": [
+              ["near me", "este / estes", "esta / estas", "isto", "this"],
+              ["near you", "esse / esses", "essa / essas", "isso", "that (near you)"],
+              ["far from both", "aquele / aqueles", "aquela / aquelas", "aquilo", "that over there"],
+              ["em + este", "neste", "nesta", "nisto", "in this"],
+              ["em + esse", "nesse", "nessa", "nisso", "in that"],
+              ["em + aquele", "naquele", "naquela", "naquilo", "in that (over there)"],
+              ["de + este", "deste", "desta", "disto", "of/from this"],
+              ["de + esse", "desse", "dessa", "disso", "of/from that"],
+              ["de + aquele", "daquele", "daquela", "daquilo", "of/from that (over there)"]
+            ]
+          },
+          "examples": [
+            { "pt": "Este café aqui está ótimo.", "en": "This coffee here is excellent." },
+            { "pt": "Essa foto na sua mão é antiga?", "en": "Is that photo in your hand old?" },
+            { "pt": "Aquele prédio lá é o meu escritório.", "en": "That building over there is my office." },
+            { "pt": "O que é isso?", "en": "What is that? (an unknown thing)" },
+            { "pt": "Nisso eu concordo com você.", "en": "On that point I agree with you." }
+          ],
+          "mistakes": [
+            { "wrong": "Eu moro neste cidade.", "right": "Eu moro nesta cidade.", "why": "Cidade is feminine, so neste becomes nesta." },
+            { "wrong": "O que é este?", "right": "O que é isto?", "why": "For an unidentified thing, use the neuter isto. Este needs a masculine noun to agree with." },
+            { "wrong": "Eu gosto de esse filme.", "right": "Eu gosto desse filme.", "why": "De contracts with esse: desse." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Apontando coisas",
+          "items": [
+            { "pt": "Quanto custa esta camisa?", "en": "How much is this shirt?" },
+            { "pt": "Eu quero esse, por favor.", "en": "I want that one, please." },
+            { "pt": "Aquele homem é o meu professor.", "en": "That man over there is my teacher." },
+            { "pt": "O que é isso na sua mão?", "en": "What is that in your hand?" },
+            { "pt": "Nesta rua não tem farmácia.", "en": "There's no pharmacy on this street." },
+            { "pt": "Naquele mercado é mais barato.", "en": "At that market it's cheaper." },
+            { "pt": "Isso é muito interessante.", "en": "That's very interesting." },
+            { "pt": "Deste lado ou daquele?", "en": "This side or that one?" }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Demonstrativos",
+          "questions": [
+            { "q": "___ livro aqui é meu.", "choices": ["Este", "Esta", "Isto", "Estes"], "answer": 0, "why": "Livro is masculine singular: este livro." },
+            { "q": "What is that? (an object you can't identify)", "choices": ["O que é este?", "O que é isto?", "O que é esta?", "O que é aqueles?"], "answer": 1, "why": "Neuter isto is used for something unnamed." },
+            { "q": "I live in that city over there.", "choices": ["Eu moro naquela cidade.", "Eu moro naquela cidade ali não.", "Eu moro em aquela cidade.", "Eu moro nesta cidade lá."], "answer": 0, "why": "Em + aquele contracts to naquele; cidade is feminine, so naquela." },
+            { "q": "Eu gosto ___ filme.", "choices": ["de esse", "desse", "deste", "no esse"], "answer": 1, "why": "De + esse = desse." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l11",
+      "title": "Preposições e contrações",
+      "type": "grammar",
+      "minutes": 15,
+      "objectives": [
+        "Contract em, de, a and por with articles",
+        "Say where you are going and where you are from",
+        "Use pra and pro like a Brazilian"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s2-preposicoes",
+          "title": "Preposições que se juntam",
+          "explain": "Portuguese almost never leaves a preposition next to an article: they merge. Em + o = no, de + a = da, a + a = à, por + o = pelo. This is not optional and not informal — it is the standard language, and getting it wrong is one of the most audible mistakes a learner makes. Com never contracts, and para only does so in speech.",
+          "table": {
+            "head": ["Preposition + article", "Contraction", "Example"],
+            "rows": [
+              ["em + o / a / os / as", "no / na / nos / nas", "Eu estou no trabalho. Ela está na escola."],
+              ["em + um / uma", "num / numa", "Eu moro num apartamento pequeno."],
+              ["de + o / a / os / as", "do / da / dos / das", "Eu sou dos Estados Unidos. Ele é do Rio."],
+              ["a + o / a / os / as", "ao / à / aos / às", "Eu vou ao mercado. Ela vai à praia."],
+              ["por + o / a / os / as", "pelo / pela / pelos / pelas", "Eu passo pela escola todo dia."],
+              ["para + o / a (speech)", "pro / pra", "Eu vou pro trabalho. Vou pra casa."],
+              ["com + o / a", "no contraction", "Eu falo com o professor."],
+              ["em + aquele / esse / este", "naquele / nesse / neste", "Eu moro naquela rua."]
+            ]
+          },
+          "examples": [
+            { "pt": "Eu vou ao trabalho às oito e volto à noite.", "en": "I go to work at eight and come back at night." },
+            { "pt": "Ela é do Brasil, mas mora nos Estados Unidos.", "en": "She is from Brazil, but she lives in the United States." },
+            { "pt": "A gente passa pelo parque todos os dias.", "en": "We pass by the park every day." },
+            { "pt": "Eu estou na fila do banco.", "en": "I'm in the bank queue." },
+            { "pt": "Vou pra casa agora, tchau!", "en": "I'm going home now, bye!" }
+          ],
+          "mistakes": [
+            { "wrong": "Eu vou a o mercado.", "right": "Eu vou ao mercado.", "why": "A + o contracts to ao." },
+            { "wrong": "Eu sou de os Estados Unidos.", "right": "Eu sou dos Estados Unidos.", "why": "De + os = dos. The country name keeps its plural article." },
+            { "wrong": "Eu moro em a cidade.", "right": "Eu moro na cidade.", "why": "Em + a = na." },
+            { "wrong": "Eu estou em o Brasil.", "right": "Eu estou no Brasil.", "why": "Em + o = no — Brazil takes an article, unlike Portugal." }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Brasil tem artigo, Portugal não",
+          "text": "Most country names take an article in Portuguese: o Brasil, a Argentina, os Estados Unidos, a França. A few do not: Portugal, Angola, Moçambique, Cabo Verde, Israel, Cuba. So you say eu moro no Brasil but eu moro em Portugal. This is one of the small details that makes speech sound native, and it is worth memorising with the country itself."
+        },
+        {
+          "type": "phrases",
+          "title": "Onde e para onde",
+          "items": [
+            { "pt": "Eu estou no Brasil desde janeiro.", "en": "I've been in Brazil since January." },
+            { "pt": "Eu vou ao supermercado toda semana.", "en": "I go to the supermarket every week." },
+            { "pt": "A gente vai à praia no domingo.", "en": "We go to the beach on Sunday." },
+            { "pt": "Ele trabalha numa escola pública.", "en": "He works at a public school." },
+            { "pt": "Eu volto do trabalho às seis.", "en": "I come back from work at six." },
+            { "pt": "Ela vem da casa da mãe.", "en": "She is coming from her mother's house." },
+            { "pt": "Eu passo pela padaria todas as manhãs.", "en": "I pass by the bakery every morning." },
+            { "pt": "Vou pro centro agora.", "en": "I'm going downtown now. (spoken)" }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Contrações",
+          "questions": [
+            { "q": "Eu moro ___ Brasil.", "choices": ["em o", "no", "na", "ao"], "answer": 1, "why": "Em + o = no; Brasil is masculine with an article." },
+            { "q": "Eu sou ___ Estados Unidos.", "choices": ["de os", "dos", "das", "no"], "answer": 1, "why": "De + os = dos." },
+            { "q": "Ela vai ___ praia.", "choices": ["a a", "à", "ao", "na"], "answer": 1, "why": "A + a = à, with the grave accent." },
+            { "q": "Eu passo ___ escola todo dia.", "choices": ["pela", "pelo", "na", "da"], "answer": 0, "why": "Por + a = pela; escola is feminine." },
+            { "q": "Which country takes no article?", "choices": ["o Brasil", "a Argentina", "Portugal", "os Estados Unidos"], "answer": 2, "why": "Portugal, Angola, Moçambique and Cuba appear without an article: eu moro em Portugal." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-l12",
+      "title": "Checkpoint: Minha vida",
+      "type": "checkpoint",
+      "minutes": 22,
+      "objectives": [
+        "Talk about yourself, your family and your routine for two minutes",
+        "Choose correctly between ser and estar, ter and haver",
+        "Ask and answer simple questions without stopping"
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Antes de começar",
+          "text": "This checkpoint covers all of Stage 2. Do it out loud, and do not stop to look words up mid-sentence — fluency at A1 is about finishing the sentence with the words you already have. If you get stuck on ser and estar, ask the question from lesson one: is this what it is, or how it is right now?"
+        },
+        {
+          "type": "quiz",
+          "title": "Revisão do Stage 2",
+          "questions": [
+            { "q": "Eu ___ professor e hoje eu ___ em casa.", "choices": ["estou / sou", "sou / estou", "sou / sou", "estou / estou"], "answer": 1, "why": "Profession is ser; location is estar." },
+            { "q": "A gente ___ morar perto daqui.", "choices": ["queremos", "quer", "querem", "quero"], "answer": 1, "why": "A gente takes the singular form: quer." },
+            { "q": "Eu ___ trinta anos.", "choices": ["sou", "tenho", "estou", "faço"], "answer": 1, "why": "Age uses ter." },
+            { "q": "Nós ___ em São Paulo.", "choices": ["moramos", "mora", "moram", "moro"], "answer": 0, "why": "Nós takes -mos." },
+            { "q": "___ você está aprendendo português? — ___ eu quero morar no Brasil.", "choices": ["Porque / Por que", "Por que / Porque", "Por que / Por que", "Porque / Porque"], "answer": 1, "why": "Why is two words; because is one." },
+            { "q": "Minha irmã e ___ marido moram aqui.", "choices": ["seu", "sua", "o seu deles", "teu"], "answer": 0, "why": "Marido is masculine: seu marido — or o marido dela, which is clearer." },
+            { "q": "Eu vou ___ escola de manhã.", "choices": ["a a", "à", "ao", "na"], "answer": 1, "why": "A + a = à when you are going somewhere feminine." },
+            { "q": "Which is correct?", "choices": ["Eu estou com fome.", "Eu sou com fome.", "Eu tenho fome de.", "Eu estou fome."], "answer": 0, "why": "Estar com + noun." },
+            { "q": "___ horas são?", "choices": ["Que", "Quem", "Qual", "Quanto"], "answer": 0, "why": "Que horas são? is the fixed question." },
+            { "q": "Eles ___ dois filhos.", "choices": ["tem", "têm", "temos", "tens"], "answer": 1, "why": "Third-person plural keeps the circumflex: têm." },
+            { "q": "Look at that building far away: ___ prédio.", "choices": ["este", "esse", "aquele", "isto"], "answer": 2, "why": "Far from both speakers: aquele." },
+            { "q": "Você ___ falar mais devagar?", "choices": ["pode", "podem", "posso", "podemos"], "answer": 0, "why": "Você takes the third-person singular: pode." }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fale sobre você",
+          "items": [
+            { "pt": "Olá! Eu me chamo Alex. Eu sou dos Estados Unidos, mas eu moro em Chicago. Eu sou programador e eu tenho uma irmã e dois sobrinhos. Eu estou aprendendo português porque eu quero viajar para o Brasil no ano que vem.", "en": "Hi! My name is Alex. I'm from the United States, but I live in Chicago. I'm a programmer and I have one sister and two nephews. I'm learning Portuguese because I want to travel to Brazil next year." },
+            { "pt": "Durante a semana eu acordo às sete, tomo café e vou para o trabalho de trem. Eu almoço ao meio-dia com os meus colegas. À noite eu janto em casa, assisto um pouco de TV e durmo às onze.", "en": "During the week I wake up at seven, have breakfast and go to work by train. I have lunch at noon with my colleagues. In the evening I have dinner at home, watch a little TV and sleep at eleven." },
+            { "pt": "Desculpe, eu não entendi. Você pode repetir mais devagar, por favor?", "en": "Sorry, I didn't understand. Can you repeat more slowly, please?" }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Write eight to ten sentences about yourself: your name, where you are from, your profession, your family, where you live, your routine on a weekday, and why you are learning Portuguese. Use ser and estar at least once each, ter for age, and one question.",
+          "hint": "Start with Eu me chamo… and Eu sou de… Then Eu tenho… anos. Describe the day with eu acordo, eu vou, eu almoço, eu volto, eu durmo.",
+          "minWords": 50
+        },
+        {
+          "type": "checkpoint",
+          "items": [
+            "Introduce yourself and your family for two minutes without switching to English.",
+            "Explain when you use ser and when you use estar, with one example of each.",
+            "Say your age, and describe one thing you have to do this week.",
+            "Describe a normal weekday from waking up to going to bed.",
+            "Ask five questions in Portuguese about another person's life.",
+            "Use meu, minha, seu and dele or dela correctly in one sentence each.",
+            "Say where you are, where you are going and where you come from, with the right contractions."
+          ]
+        }
+      ]
+    }
+  ]
+}

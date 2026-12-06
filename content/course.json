@@ -26,7 +26,8 @@
       "blurb": "Ser vs. estar, present tense, questions, possessives and everyday vocabulary.",
       "goal": "Hold a simple two-minute conversation about yourself, your family and your day.",
       "file": "stages/stage-02.json",
-      "status": "outline"
+      "lessons": 12,
+      "status": "ready"
     },
     {
       "id": 3,
