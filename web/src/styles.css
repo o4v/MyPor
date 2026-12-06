@@ -465,6 +465,42 @@ table.grammar th {
   line-height: 1.45;
 }
 
+/* microphone practice */
+.practice-words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 4px;
+}
+
+.word {
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: 12px;
+}
+
+.word.ok {
+  border-color: color-mix(in srgb, var(--primary) 55%, var(--line));
+  background: color-mix(in srgb, var(--primary) 12%, transparent);
+}
+
+.word.miss {
+  border-color: color-mix(in srgb, #c2503c 55%, var(--line));
+  color: #c2503c;
+  text-decoration: line-through;
+}
+
+.btn.live {
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+
 @media (min-width: 640px) {
   .main {
     padding: 20px;

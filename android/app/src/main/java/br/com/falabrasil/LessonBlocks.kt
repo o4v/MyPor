@@ -1,5 +1,9 @@
 package br.com.falabrasil
 
+import android.Manifest
+import android.content.pm.PackageManager
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -27,6 +31,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
@@ -34,9 +39,17 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
+import androidx.core.content.ContextCompat
+import br.com.falabrasil.audio.Recognizer
+import br.com.falabrasil.audio.SpeechMatch
 import br.com.falabrasil.audio.Speaker
 import br.com.falabrasil.data.Block
 import br.com.falabrasil.data.Content
@@ -196,22 +209,7 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
 
         "listen" -> ListenBlock(block, speaker)
 
-        "speak" -> SectionCard(block.title ?: "Fale em voz alta") {
-            block.items.forEach { item ->
-                Column(Modifier.padding(vertical = 6.dp)) {
-                    Text(item.pt, fontWeight = FontWeight.Bold)
-                    Text(item.en, style = MaterialTheme.typography.bodySmall)
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        TextButton(onClick = { speaker.speak(item.pt) }) { Text("Ouvir") }
-                        TextButton(onClick = { speaker.speak(item.pt, slow = true) }) { Text("Lento") }
-                    }
-                }
-            }
-            Text(
-                "Grave a sua voz no gravador do aparelho e compare com o áudio. A pronúncia melhora com repetição, não com pressa.",
-                style = MaterialTheme.typography.labelSmall,
-            )
-        }
+        "speak" -> SpeakBlock(block, speaker)
 
         "read" -> SectionCard(block.title) {
             Text(block.pt, style = MaterialTheme.typography.bodyMedium)
@@ -343,6 +341,81 @@ private fun QuizBlock(block: Block) {
             Spacer(Modifier.height(10.dp))
         }
     }
+}
+
+@Composable
+private fun SpeakBlock(block: Block, speaker: Speaker) {
+    SectionCard(block.title.ifBlank { "Fale em voz alta" }) {
+        block.items.forEach { item ->
+            Column(Modifier.padding(vertical = 8.dp)) {
+                Text(item.pt, fontWeight = FontWeight.Bold)
+                if (item.en.isNotBlank()) Text(item.en, style = MaterialTheme.typography.bodySmall)
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    TextButton(onClick = { speaker.speak(item.pt) }) { Text("Ouvir") }
+                    TextButton(onClick = { speaker.speak(item.pt, slow = true) }) { Text("Lento") }
+                }
+                PracticeButton(target = item.pt)
+            }
+        }
+        Text(
+            "O microfone mostra quais palavras foram reconhecidas: isso mede se o reconhecedor entendeu você, " +
+                "não é uma nota de sotaque.",
+            style = MaterialTheme.typography.labelSmall,
+        )
+    }
+}
+
+@Composable
+private fun PracticeButton(target: String) {
+    val context = LocalContext.current
+    val recognizer = remember { Recognizer(context) }
+    DisposableEffect(recognizer) { onDispose { recognizer.destroy() } }
+    var denied by remember { mutableStateOf<String?>(null) }
+
+    if (!recognizer.available()) {
+        Text(
+            "Sem reconhecimento de fala em pt-BR neste aparelho. Use Ouvir e repita em voz alta.",
+            style = MaterialTheme.typography.labelSmall,
+        )
+        return
+    }
+
+    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        if (granted) recognizer.start() else denied = "Permissão do microfone negada."
+    }
+
+    OutlinedButton(onClick = {
+        denied = null
+        val allowed = ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
+            PackageManager.PERMISSION_GRANTED
+        if (allowed) recognizer.start() else permission.launch(Manifest.permission.RECORD_AUDIO)
+    }) {
+        Text(if (recognizer.listening) "Ouvindo…" else "Praticar")
+    }
+
+    val heard = recognizer.transcript
+    if (heard.isNotBlank()) {
+        val matches = SpeechMatch.compare(target, heard)
+        val okColor = Color(0xFF3DD68C)
+        val missColor = MaterialTheme.colorScheme.error
+        Text(
+            buildAnnotatedString {
+                matches.forEachIndexed { index, match ->
+                    if (index > 0) append(" ")
+                    withStyle(SpanStyle(color = if (match.ok) okColor else missColor)) {
+                        append(match.word)
+                    }
+                }
+            },
+            style = MaterialTheme.typography.bodyMedium,
+        )
+        Text(
+            "${SpeechMatch.matched(matches)} de ${matches.size} palavras reconhecidas · ouvi: “$heard”",
+            style = MaterialTheme.typography.labelSmall,
+        )
+    }
+    recognizer.error?.let { Text(it, style = MaterialTheme.typography.labelSmall) }
+    denied?.let { Text(it, style = MaterialTheme.typography.labelSmall) }
 }
 
 private val WHITESPACE = Regex("\\s+")

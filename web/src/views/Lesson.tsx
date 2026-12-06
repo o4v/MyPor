@@ -3,6 +3,8 @@ import { lessonById } from "../lib/content";
 import { getDraft, isComplete, markComplete, saveDraft } from "../lib/progress";
 import { say } from "../lib/audio";
 import { Section, SpeakButtons } from "../components/ui";
+import { PracticeRow } from "../components/Practice";
+import { recognitionSupported } from "../lib/speech";
 import type { Block, Item, Lesson, Question } from "../lib/types";
 
 function itemsOf(value: Item[] | string[] | undefined): Item[] {
@@ -192,18 +194,13 @@ function Speak({ block }: { block: Block }) {
     <Section title={block.title ?? "Fale em voz alta"}>
       <div className="divide">
         {itemsOf(block.items).map((item, i) => (
-          <div key={i}>
-            <div className="pt-line">{item.pt}</div>
-            <div className="small muted">{item.en}</div>
-            <div style={{ marginTop: 6 }}>
-              <SpeakButtons text={item.pt ?? ""} />
-            </div>
-          </div>
+          <PracticeRow key={i} pt={item.pt ?? ""} en={item.en} />
         ))}
       </div>
       <p className="footer-note" style={{ marginBottom: 0 }}>
-        Grave a sua voz no gravador do aparelho e compare com o áudio. Repetição em voz alta é o que
-        transforma reconhecimento em fala.
+        {recognitionSupported()
+          ? "O microfone mostra quais palavras foram reconhecidas. Isso mede se o reconhecedor entendeu você — não é uma nota de sotaque."
+          : "Este navegador não oferece reconhecimento de fala. Use Chrome ou Edge no computador, ou o app Android, para praticar com o microfone."}
       </p>
     </Section>
   );
