@@ -32,6 +32,7 @@ import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -164,7 +165,7 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
             if (block.note.isNotBlank()) Text(block.note, style = MaterialTheme.typography.bodySmall)
             block.items.forEach { item ->
                 Column(Modifier.padding(vertical = 6.dp)) {
-                    Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
                             Text(
                                 listOf(item.word.ifBlank { item.pt }, item.label).filter { it.isNotBlank() }.joinToString(" — "),
@@ -222,10 +223,10 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
                 Text("Glossário", fontWeight = FontWeight.Bold, style = MaterialTheme.typography.labelSmall)
                 block.glossary.forEach { Text("${it.pt} — ${it.en}", style = MaterialTheme.typography.bodySmall) }
             }
-            block.questions.forEach { q ->
+            block.reading.forEach { q ->
                 Spacer(Modifier.height(6.dp))
                 Text(q.q, style = MaterialTheme.typography.bodySmall, fontWeight = FontWeight.Bold)
-                Text(q.why, style = MaterialTheme.typography.labelSmall)
+                Text(q.a, style = MaterialTheme.typography.labelSmall)
             }
         }
 
@@ -234,10 +235,7 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
         "quiz" -> QuizBlock(block)
 
         "checkpoint" -> SectionCard(block.title ?: "Checkpoint") {
-            block.criteria.forEach { Text("• $it", style = MaterialTheme.typography.bodyMedium) }
-            block.items.forEach { item ->
-                if (item.pt.isNotBlank()) Text("• ${item.pt}", style = MaterialTheme.typography.bodyMedium)
-            }
+            block.checklist.forEach { Text("• $it", style = MaterialTheme.typography.bodyMedium) }
         }
 
         else -> SectionCard(block.title) {
@@ -262,7 +260,7 @@ private fun SectionCard(title: String?, content: @Composable () -> Unit) {
 @Composable
 private fun PhraseRow(pt: String, en: String, note: String, speaker: Speaker) {
     Column(Modifier.padding(vertical = 6.dp)) {
-        Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
             Text(pt, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
             TextButton(onClick = { speaker.speak(pt) }) { Text("Ouvir") }
             TextButton(onClick = { speaker.speak(pt, slow = true) }) { Text("Lento") }
@@ -312,7 +310,7 @@ private fun WriteBlock(block: Block, progress: Progress, lessonId: String) {
             modifier = Modifier.fillMaxWidth(),
             minLines = 4,
         )
-        Text("${text.trim().split(" ").count { it.isNotBlank() }} palavras", style = MaterialTheme.typography.labelSmall)
+        Text("${wordCount(text)} palavras", style = MaterialTheme.typography.labelSmall)
     }
 }
 
@@ -346,3 +344,8 @@ private fun QuizBlock(block: Block) {
         }
     }
 }
+
+private val WHITESPACE = Regex("\\s+")
+
+private fun wordCount(text: String): Int =
+    if (text.isBlank()) 0 else text.trim().split(WHITESPACE).size

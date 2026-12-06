@@ -1,9 +1,10 @@
 package br.com.falabrasil.data
 
 import android.content.Context
-import com.google.gson.Gson
+import android.content.res.AssetManager
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
+import java.text.Normalizer
 
 /* ---------------------------------------------------------------------------
  * Models. Everything the UI shows comes from the JSON files in ../content,
@@ -67,6 +68,9 @@ data class Question(
     val why: String = "",
 )
 
+/** Reading comprehension: the answer is shown, not graded. */
+data class ReadingQuestion(val q: String = "", val a: String = "")
+
 data class MinimalPair(val a: String = "", val b: String = "", val hint: String = "")
 
 data class GrammarTable(val head: List<String> = emptyList(), val rows: List<List<String>> = emptyList())
@@ -82,7 +86,10 @@ data class Block(
     val explain: String = "",
     val note: String = "",
     val items: List<Item> = emptyList(),
+    /** quiz only */
     val questions: List<Question> = emptyList(),
+    /** read only */
+    val reading: List<ReadingQuestion> = emptyList(),
     val pairs: List<MinimalPair> = emptyList(),
     val table: GrammarTable? = null,
     val pt: String = "",
@@ -90,7 +97,8 @@ data class Block(
     val glossary: List<Item> = emptyList(),
     val prompt: String = "",
     val hint: String = "",
-    val criteria: List<String> = emptyList(),
+    /** checkpoint rows; these are plain strings, not Items. */
+    val checklist: List<String> = emptyList(),
 )
 
 /* ---------------------------------------------------------------------------
@@ -153,7 +161,7 @@ data class ReadingText(
     val en: String,
     val glossary: List<Item>,
     val notes: List<String>,
-    val questions: List<Question>,
+    val questions: List<ReadingQuestion>,
     val writingPrompt: String,
     val source: String,
     val rights: String,
@@ -161,13 +169,24 @@ data class ReadingText(
 
 data class ReadingLibrary(val intro: String, val texts: List<ReadingText>)
 
+data class VocabEntry(
+    val key: String,
+    val pt: String,
+    val en: String,
+    val pos: String,
+    val gender: String,
+    val example: String,
+    val exampleEn: String,
+    val stage: Int,
+    val level: String,
+)
+
 /* ---------------------------------------------------------------------------
  * Repository
  * ------------------------------------------------------------------------- */
 
 object Content {
 
-    private val gson = Gson()
     private val stageCache = HashMap<Int, Stage>()
 
     var index: CourseIndex = CourseIndex("Fala Brasil", "", emptyList())
@@ -182,7 +201,7 @@ object Content {
     var reading: ReadingLibrary? = null
         private set
 
-    /** Generated clips shipped in assets: text key -> "content/audio/<key>.wav". */
+    /** Generated clips shipped in assets: text key -> "audio/<key>.wav". */
     var audioClips: Map<String, String> = emptyMap()
         private set
 
@@ -198,7 +217,7 @@ object Content {
         music = readJson(assets, "content/music.json")?.let { parseMusic(it) }
         films = readJson(assets, "content/films.json")?.let { parseFilms(it) }
         reading = readJson(assets, "content/reading.json")?.let { parseReading(it) }
-        audioClips = parseClips(readJson(assets, "content/audio/manifest.json"))
+        audioClips = readJson(assets, "content/audio/manifest.json")?.let { parseClips(it) } ?: emptyMap()
         vocabulary = collectVocabulary()
     }
 
@@ -208,9 +227,7 @@ object Content {
      * keyFor() in web/src/lib/audio.ts.
      */
     fun keyFor(text: String): String {
-        val normalized = java.text.Normalizer.normalize(text, java.text.Normalizer.Form.NFC)
-            .replace(Regex("\\s+"), " ")
-            .trim()
+        val normalized = Normalizer.normalize(text, Normalizer.Form.NFC).replace(WHITESPACE, " ").trim()
         var hash = -3750763034362895579L            // 0xcbf29ce484222325
         for (byte in normalized.toByteArray(Charsets.UTF_8)) {
             hash = hash xor byte.toLong()
@@ -219,36 +236,38 @@ object Content {
         return java.lang.Long.toUnsignedString(hash, 16).padStart(16, '0')
     }
 
-    private fun parseClips(o: JsonObject?): Map<String, String> {
-        val clips = try { o?.getAsJsonObject("clips") } catch (e: Exception) { null } ?: return emptyMap()
-        val out = HashMap<String, String>()
-        clips.keySet().forEach { key ->
-            val entry = clips.get(key)
-            if (entry != null && entry.isJsonObject) {
-                val path = entry.asJsonObject.optString("file")
-                if (path.isNotBlank()) out[key] = "content/$path"
-            }
-        }
-        return out
-    }
-
     fun stage(context: Context, ref: StageRef): Stage? {
         stageCache[ref.id]?.let { return it }
         val json = readJson(context.assets, "content/${ref.file}") ?: return null
-        val stage = parseStage(json, ref)
-        stageCache[ref.id] = stage
-        return stage
+        return parseStage(json, ref).also { stageCache[ref.id] = it }
     }
 
-    private fun readJson(assets: android.content.res.AssetManager, path: String): JsonObject? = try {
+    /** Already-loaded stage, or null when the file is missing. */
+    fun stageById(id: Int): Stage? = stageCache[id]
+
+    fun stageCount(id: Int): Int = stageCache[id]?.lessons?.size ?: 0
+
+    fun completedInStage(id: Int, progress: Progress): Int =
+        stageCache[id]?.lessons?.count { progress.isComplete(it.id) } ?: 0
+
+    /** Loads every stage file so the decks and the map have their data. */
+    fun preloadStages(context: Context) {
+        index.stages.forEach { ref -> stage(context, ref) }
+        vocabulary = collectVocabulary()
+    }
+
+    /* --- parsing ------------------------------------------------------- */
+
+    private fun readJson(assets: AssetManager, path: String): JsonObject? = try {
         assets.open(path).bufferedReader().use { JsonParser.parseString(it.readText()).asJsonObject }
     } catch (e: Exception) {
         null
     }
 
-    private fun parseIndex(o: JsonObject): CourseIndex {
-        val stages = o.getAsJsonArray("stages")?.map { el ->
-            val s = el.asJsonObject
+    private fun parseIndex(o: JsonObject) = CourseIndex(
+        title = o.optString("title", "Fala Brasil"),
+        subtitle = o.optString("subtitle"),
+        stages = o.objects("stages") { s ->
             StageRef(
                 id = s.optInt("id"),
                 level = s.optString("level"),
@@ -258,30 +277,25 @@ object Content {
                 file = s.optString("file"),
                 status = s.optString("status", "outline"),
             )
-        } ?: emptyList()
-        return CourseIndex(o.optString("title", "Fala Brasil"), o.optString("subtitle"), stages)
-    }
+        },
+    )
 
-    private fun parseStage(o: JsonObject, ref: StageRef): Stage {
-        val lessons = o.getAsJsonArray("lessons")?.map { el ->
-            val l = el.asJsonObject
+    private fun parseStage(o: JsonObject, ref: StageRef) = Stage(
+        id = o.optInt("id", ref.id),
+        level = o.optString("level", ref.level),
+        title = o.optString("title", ref.title),
+        goal = o.optString("goal", ref.goal),
+        lessons = o.objects("lessons") { l ->
             Lesson(
                 id = l.optString("id"),
                 title = l.optString("title"),
                 type = l.optString("type", "lesson"),
                 minutes = l.optInt("minutes", 10),
                 objectives = l.strings("objectives"),
-                blocks = l.getAsJsonArray("blocks")?.map { b -> parseBlock(b.asJsonObject) } ?: emptyList(),
+                blocks = l.objects("blocks") { parseBlock(it) },
             )
-        } ?: emptyList()
-        return Stage(
-            id = o.optInt("id", ref.id),
-            level = o.optString("level", ref.level),
-            title = o.optString("title", ref.title),
-            goal = o.optString("goal", ref.goal),
-            lessons = lessons,
-        )
-    }
+        },
+    )
 
     private fun parseBlock(o: JsonObject): Block {
         val type = o.optString("type")
@@ -291,42 +305,26 @@ object Content {
             text = o.optString("text"),
             explain = o.optString("explain"),
             note = o.optString("note"),
-            items = o.getAsJsonArray("items")?.mapNotNull { el ->
-                when {
-                    el.isJsonPrimitive -> Item(pt = el.asString)
-                    el.isJsonObject -> parseItem(el.asJsonObject)
-                    else -> null
-                }
-            } ?: emptyList(),
-            questions = o.getAsJsonArray("questions")?.map { q ->
-                val qo = q.asJsonObject
+            items = o.objects("items") { parseItem(it) },
+            questions = if (type == "quiz") o.objects("questions") { q ->
                 Question(
-                    q = qo.optString("q"),
-                    choices = qo.strings("choices"),
-                    answer = qo.optInt("answer"),
-                    why = qo.optString("why"),
+                    q = q.optString("q"),
+                    choices = q.strings("choices"),
+                    answer = q.optInt("answer"),
+                    why = q.optString("why"),
                 )
-            } ?: emptyList(),
-            pairs = o.getAsJsonArray("pairs")?.map { p ->
-                val po = p.asJsonObject
-                MinimalPair(po.optString("a"), po.optString("b"), po.optString("hint"))
-            } ?: emptyList(),
-            table = o.getAsJsonObject("table")?.let { t ->
-                GrammarTable(
-                    head = t.strings("head"),
-                    rows = t.getAsJsonArray("rows")?.map { r ->
-                        r.asJsonArray.map { cell -> if (cell.isJsonNull) "" else cell.asString }
-                    } ?: emptyList(),
-                )
-            },
+            } else emptyList(),
+            reading = if (type == "read") o.objects("questions") { q ->
+                ReadingQuestion(q = q.optString("q"), a = q.optString("a"))
+            } else emptyList(),
+            pairs = o.objects("pairs") { MinimalPair(it.optString("a"), it.optString("b"), it.optString("hint")) },
+            table = o.getAsJsonObject("table")?.let { GrammarTable(it.strings("head"), it.rows("rows")) },
             pt = o.optString("pt"),
             en = o.optString("en"),
-            glossary = o.getAsJsonArray("glossary")?.mapNotNull { g ->
-                if (g.isJsonObject) parseItem(g.asJsonObject) else null
-            } ?: emptyList(),
+            glossary = o.objects("glossary") { parseItem(it) },
             prompt = o.optString("prompt"),
             hint = o.optString("hint"),
-            criteria = o.strings("items").ifEmpty { o.strings("criteria") },
+            checklist = if (type == "checkpoint") o.strings("items") else emptyList(),
         )
     }
 
@@ -344,179 +342,169 @@ object Content {
         tip = o.optString("tip"),
     )
 
-    private fun parsePron(o: JsonObject): PronLibrary {
-        val sections = o.getAsJsonArray("sections")?.map { s ->
-            val so = s.asJsonObject
+    /** The audio manifest maps text key -> { file }, so it parses as a map, not an array. */
+    private fun parseClips(o: JsonObject): Map<String, String> {
+        val clips = try { o.getAsJsonObject("clips") } catch (e: Exception) { null } ?: return emptyMap()
+        return buildMap {
+            clips.entrySet().forEach { (key, value) ->
+                if (!value.isJsonObject) return@forEach
+                val file = value.asJsonObject.optString("file")
+                if (file.isNotBlank()) put(key, "content/$file")
+            }
+        }
+    }
+
+    private fun parsePron(o: JsonObject) = PronLibrary(
+        intro = o.optString("intro"),
+        sections = o.objects("sections") { s ->
             PronunciationSection(
-                id = so.optString("id"),
-                title = so.optString("title"),
-                blurb = so.optString("blurb"),
-                groups = so.getAsJsonArray("groups")?.map { g ->
-                    val go = g.asJsonObject
-                    SoundGroup(
-                        title = go.optString("title"),
-                        rows = go.getAsJsonArray("rows")?.map { parseItem(it.asJsonObject) } ?: emptyList(),
-                    )
-                } ?: emptyList(),
+                id = s.optString("id"),
+                title = s.optString("title"),
+                blurb = s.optString("blurb"),
+                groups = s.objects("groups") { g ->
+                    SoundGroup(g.optString("title"), g.objects("rows") { parseItem(it) })
+                },
             )
-        } ?: emptyList()
-        return PronLibrary(
-            intro = o.optString("intro"),
-            sections = sections,
-            minimalPairs = o.getAsJsonArray("minimalPairs")?.map { p ->
-                val po = p.asJsonObject
-                MinimalPair(po.optString("a"), po.optString("b"), po.optString("hint"))
-            } ?: emptyList(),
-        )
-    }
+        },
+        minimalPairs = o.objects("minimalPairs") {
+            MinimalPair(it.optString("a"), it.optString("b"), it.optString("hint"))
+        },
+    )
 
-    private fun parseMusic(o: JsonObject): MusicLibrary {
-        val genres = o.getAsJsonArray("genres")?.mapNotNull { g ->
-            if (g.isJsonObject) g.asJsonObject.optString("name") else g.asString
-        } ?: emptyList()
-        val tracks = o.getAsJsonArray("tracks")?.map { t ->
-            val to = t.asJsonObject
+    private fun parseMusic(o: JsonObject) = MusicLibrary(
+        intro = o.optString("intro"),
+        genres = try {
+            o.getAsJsonArray("genres")?.mapNotNull { g ->
+                when {
+                    g.isJsonObject -> g.asJsonObject.optString("name")
+                    g.isJsonPrimitive -> g.asString
+                    else -> null
+                }
+            }.orEmpty()
+        } catch (e: Exception) {
+            emptyList()
+        },
+        tracks = o.objects("tracks") { t ->
             MusicTrack(
-                id = to.optString("id"),
-                artist = to.optString("artist"),
-                song = to.optString("song"),
-                year = to.optInt("year"),
-                genre = to.optString("genre"),
-                difficulty = to.optString("difficulty"),
-                tempo = to.optString("tempo"),
-                focus = to.optString("focus"),
-                note = to.optString("note"),
-                contentNote = to.optString("contentNote"),
+                id = t.optString("id"),
+                artist = t.optString("artist"),
+                song = t.optString("song"),
+                year = t.optInt("year"),
+                genre = t.optString("genre"),
+                difficulty = t.optString("difficulty"),
+                tempo = t.optString("tempo"),
+                focus = t.optString("focus"),
+                note = t.optString("note"),
+                contentNote = t.optString("contentNote"),
             )
-        } ?: emptyList()
-        return MusicLibrary(o.optString("intro"), genres, tracks)
-    }
+        },
+    )
 
-    private fun parseFilms(o: JsonObject): FilmLibrary {
-        val method = o.strings("method")
-        val films = o.getAsJsonArray("films")?.map { f ->
-            val fo = f.asJsonObject
+    private fun parseFilms(o: JsonObject) = FilmLibrary(
+        intro = o.optString("intro"),
+        method = o.strings("method"),
+        films = o.objects("films") { f ->
             Film(
-                id = fo.optString("id"),
-                title = fo.optString("title"),
-                titleEn = fo.optString("titleEn"),
-                year = fo.optInt("year"),
-                genre = fo.optString("genre"),
-                difficulty = fo.optString("difficulty"),
-                accent = fo.optString("accent"),
-                themes = fo.strings("themes"),
-                note = fo.optString("note"),
-                director = fo.optString("director"),
+                id = f.optString("id"),
+                title = f.optString("title"),
+                titleEn = f.optString("titleEn"),
+                year = f.optInt("year"),
+                genre = f.optString("genre"),
+                difficulty = f.optString("difficulty"),
+                accent = f.optString("accent"),
+                themes = f.strings("themes"),
+                note = f.optString("note"),
+                director = f.optString("director"),
             )
-        } ?: emptyList()
-        return FilmLibrary(o.optString("intro"), method, films)
-    }
+        },
+    )
 
-    private fun parseReading(o: JsonObject): ReadingLibrary {
-        val texts = o.getAsJsonArray("texts")?.map { t ->
-            val to = t.asJsonObject
+    private fun parseReading(o: JsonObject) = ReadingLibrary(
+        intro = o.optString("intro"),
+        texts = o.objects("texts") { t ->
             ReadingText(
-                id = to.optString("id"),
-                title = to.optString("title"),
-                level = to.optString("level"),
-                mode = to.optString("mode"),
-                kind = to.optString("kind"),
-                minutes = to.optInt("minutes", 5),
-                pt = to.optString("pt"),
-                en = to.optString("en"),
-                glossary = to.getAsJsonArray("glossary")?.mapNotNull { g ->
-                    if (g.isJsonObject) parseItem(g.asJsonObject) else null
-                } ?: emptyList(),
-                notes = to.strings("notes"),
-                questions = to.getAsJsonArray("questions")?.map { q ->
-                    val qo = q.asJsonObject
-                    Question(q = qo.optString("q"), why = qo.optString("a"))
-                } ?: emptyList(),
-                writingPrompt = to.optString("writingPrompt"),
-                source = to.optString("source"),
-                rights = to.optString("rights"),
+                id = t.optString("id"),
+                title = t.optString("title"),
+                level = t.optString("level"),
+                mode = t.optString("mode"),
+                kind = t.optString("kind"),
+                minutes = t.optInt("minutes", 5),
+                pt = t.optString("pt"),
+                en = t.optString("en"),
+                glossary = t.objects("glossary") { parseItem(it) },
+                notes = t.strings("notes"),
+                questions = t.objects("questions") { q ->
+                    ReadingQuestion(q = q.optString("q"), a = q.optString("a"))
+                },
+                writingPrompt = t.optString("writingPrompt"),
+                source = t.optString("source"),
+                rights = t.optString("rights"),
             )
-        } ?: emptyList()
-        return ReadingLibrary(o.optString("intro"), texts)
-    }
+        },
+    )
 
-    private fun collectVocabulary(): List<VocabEntry> {
-        val out = ArrayList<VocabEntry>()
+    private fun collectVocabulary(): List<VocabEntry> = buildList {
         index.stages.filter { it.isReady }.forEach { ref ->
             val stage = stageCache[ref.id] ?: return@forEach
             stage.lessons.forEach { lesson ->
                 lesson.blocks.filter { it.type == "vocab" }.forEach { block ->
-                    block.items.forEach { item ->
-                        if (item.pt.isNotBlank() && item.en.isNotBlank()) {
-                            out.add(
-                                VocabEntry(
-                                    key = "${stage.id}/${lesson.id}/${item.pt}",
-                                    pt = item.pt,
-                                    en = item.en,
-                                    pos = item.pos,
-                                    gender = item.gender,
-                                    example = item.example,
-                                    exampleEn = item.exampleEn,
-                                    stage = stage.id,
-                                    level = stage.level,
-                                )
+                    block.items.filter { it.pt.isNotBlank() && it.en.isNotBlank() }.forEach { item ->
+                        add(
+                            VocabEntry(
+                                key = "${stage.id}/${lesson.id}/${item.pt}",
+                                pt = item.pt,
+                                en = item.en,
+                                pos = item.pos,
+                                gender = item.gender,
+                                example = item.example,
+                                exampleEn = item.exampleEn,
+                                stage = stage.id,
+                                level = stage.level,
                             )
-                        }
+                        )
                     }
                 }
             }
         }
-        return out
-    }
-
-    /** Already-loaded stage, or null when the file is missing. */
-    fun stageById(id: Int): Stage? = stageCache[id]
-
-    fun stageCount(id: Int): Int = stageCache[id]?.lessons?.size ?: 0
-
-    fun completedInStage(id: Int, progress: Progress): Int =
-        stageCache[id]?.lessons?.count { progress.isComplete(it.id) } ?: 0
-
-    /** Must be called after stage files are loaded for the decks to fill. */
-    fun preloadStages(context: Context) {
-        index.stages.forEach { ref -> stage(context, ref) }
-        vocabulary = collectVocabulary()
     }
 }
 
-data class VocabEntry(
-    val key: String,
-    val pt: String,
-    val en: String,
-    val pos: String,
-    val gender: String,
-    val example: String,
-    val exampleEn: String,
-    val stage: Int,
-    val level: String,
-)
+/* --- defensive helpers ------------------------------------------------- */
 
-/* --- small defensive helpers ------------------------------------------- */
+private val WHITESPACE = Regex("\\s+")
 
-private fun JsonObject.optString(key: String, fallback: String = ""): String =
-    try {
-        val el = get(key)
-        if (el == null || el.isJsonNull) fallback else el.asString
-    } catch (e: Exception) {
-        fallback
-    }
+/** Iterates the object elements of an array field, ignoring anything else. */
+private fun <T> JsonObject.objects(key: String, parse: (JsonObject) -> T): List<T> = try {
+    getAsJsonArray(key)?.mapNotNull { el -> if (el.isJsonObject) el.asJsonObject else null }?.map(parse)
+        ?: emptyList()
+} catch (e: Exception) {
+    emptyList()
+}
 
-private fun JsonObject.optInt(key: String, fallback: Int = 0): Int =
-    try {
-        val el = get(key)
-        if (el == null || el.isJsonNull) fallback else el.asInt
-    } catch (e: Exception) {
-        fallback
-    }
+/** Table rows: every cell as text, nulls as empty strings. */
+private fun JsonObject.rows(key: String): List<List<String>> = try {
+    getAsJsonArray(key)?.map { row -> row.asJsonArray.map { if (it.isJsonNull) "" else it.asString } }
+        ?: emptyList()
+} catch (e: Exception) {
+    emptyList()
+}
 
-private fun JsonObject.strings(key: String): List<String> =
-    try {
-        getAsJsonArray(key)?.mapNotNull { if (it.isJsonNull) null else it.asString } ?: emptyList()
-    } catch (e: Exception) {
-        emptyList()
-    }
+private fun JsonObject.optString(key: String, fallback: String = ""): String = try {
+    val el = get(key)
+    if (el == null || el.isJsonNull) fallback else el.asString
+} catch (e: Exception) {
+    fallback
+}
+
+private fun JsonObject.optInt(key: String, fallback: Int = 0): Int = try {
+    val el = get(key)
+    if (el == null || el.isJsonNull) fallback else el.asInt
+} catch (e: Exception) {
+    fallback
+}
+
+private fun JsonObject.strings(key: String): List<String> = try {
+    getAsJsonArray(key)?.mapNotNull { if (it.isJsonNull) null else it.asString } ?: emptyList()
+} catch (e: Exception) {
+    emptyList()
+}

@@ -4,6 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -26,6 +27,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Slider
 import androidx.compose.material3.Tab
 import androidx.compose.material3.TabRow
 import androidx.compose.material3.Text
@@ -69,7 +71,7 @@ private fun LevelBadge(level: String) {
 fun HomeScreen(
     modifier: Modifier = Modifier,
     progress: Progress,
-    speechReady: Boolean,
+    speaker: Speaker,
     onOpen: (Screen) -> Unit,
 ) {
     val done = progress.completedLessons().size
@@ -78,7 +80,7 @@ fun HomeScreen(
 
     LazyColumn(
         modifier.fillMaxSize(),
-        contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
+        contentPadding = PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         item {
@@ -91,7 +93,7 @@ fun HomeScreen(
                 StatCard("Palavras", "${progress.learnedCount()}", Modifier.weight(1f))
             }
         }
-        if (!speechReady) {
+        if (speaker.ready && !speaker.hasBrazilian) {
             item {
                 Card {
                     Column(Modifier.padding(14.dp)) {
@@ -161,12 +163,16 @@ fun CourseMapScreen(
 ) {
     LazyColumn(
         modifier.fillMaxSize(),
-        contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
+        contentPadding = PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         item {
             Text("O curso", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
-            Text("12 etapas, de A1 a C2. As etapas 1 e 2 estão completas.", style = MaterialTheme.typography.bodySmall)
+            Text(
+                "${Content.index.stages.size} etapas, de A1 a C2 · " +
+                    "${Content.index.stages.count { it.isReady }} com conteúdo pronto.",
+                style = MaterialTheme.typography.bodySmall,
+            )
             Spacer(Modifier.height(6.dp))
         }
         items(Content.index.stages) { stage ->
@@ -234,7 +240,7 @@ fun StageScreen(
         } else {
             LazyColumn(
                 Modifier.fillMaxSize(),
-                contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
+                contentPadding = PaddingValues(16.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 item {
@@ -282,7 +288,17 @@ fun ReviewScreen(modifier: Modifier = Modifier, progress: Progress, speaker: Spe
             return@Column
         }
 
-        val entry = entries[minOf(index, entries.lastIndex)]
+        if (index >= entries.size) {
+            Text("Sessão concluída: $correct de ${entries.size} corretas.", style = MaterialTheme.typography.titleMedium)
+            Spacer(Modifier.height(8.dp))
+            Button(
+                onClick = { index = 0; correct = 0; revealed = false },
+                modifier = Modifier.fillMaxWidth(),
+            ) { Text("Recomeçar") }
+            return@Column
+        }
+
+        val entry = entries[index]
         Card(Modifier.fillMaxWidth()) {
             Column(Modifier.padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(entry.pt, style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
@@ -335,7 +351,7 @@ fun LabScreen(modifier: Modifier = Modifier, speaker: Speaker) {
     val library = Content.pronunciation
     LazyColumn(
         modifier.fillMaxSize(),
-        contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
+        contentPadding = PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         item {
@@ -416,7 +432,7 @@ fun LibraryScreen(modifier: Modifier = Modifier, speaker: Speaker) {
 @Composable
 private fun MusicTab(speaker: Speaker) {
     val music = Content.music ?: return
-    LazyColumn(contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp)) {
+    LazyColumn(contentPadding = PaddingValues(16.dp)) {
         item { Text(music.intro, style = MaterialTheme.typography.bodySmall) }
         items(music.tracks) { track ->
             Card(Modifier.padding(vertical = 4.dp)) {
@@ -437,7 +453,7 @@ private fun MusicTab(speaker: Speaker) {
 @Composable
 private fun FilmTab() {
     val films = Content.films ?: return
-    LazyColumn(contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp)) {
+    LazyColumn(contentPadding = PaddingValues(16.dp)) {
         item { Text(films.intro, style = MaterialTheme.typography.bodySmall) }
         items(films.films) { film ->
             Card(Modifier.padding(vertical = 4.dp)) {
@@ -454,7 +470,7 @@ private fun FilmTab() {
 @Composable
 private fun ReadingTab(speaker: Speaker) {
     val reading = Content.reading ?: return
-    LazyColumn(contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp)) {
+    LazyColumn(contentPadding = PaddingValues(16.dp)) {
         item { Text(reading.intro, style = MaterialTheme.typography.bodySmall) }
         items(reading.texts) { text ->
             Card(Modifier.padding(vertical = 4.dp)) {
@@ -476,7 +492,13 @@ private fun ReadingTab(speaker: Speaker) {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun ProgressScreen(modifier: Modifier = Modifier, progress: Progress, speaker: Speaker, onBack: () -> Unit) {
+fun ProgressScreen(
+    modifier: Modifier = Modifier,
+    progress: Progress,
+    speaker: Speaker,
+    onBack: () -> Unit,
+    onOpenSettings: () -> Unit,
+) {
     Column(modifier.fillMaxSize()) {
         TopAppBar(
             title = { Text("Progresso", fontWeight = FontWeight.Bold) },
@@ -503,6 +525,9 @@ fun ProgressScreen(modifier: Modifier = Modifier, progress: Progress, speaker: S
                 else "Nenhuma voz pt-BR instalada neste aparelho.",
                 style = MaterialTheme.typography.bodySmall,
             )
+            OutlinedButton(onClick = onOpenSettings, modifier = Modifier.fillMaxWidth()) {
+                Text("Configurações")
+            }
         }
     }
 }
@@ -522,13 +547,13 @@ fun SettingsScreen(modifier: Modifier = Modifier, progress: Progress, speaker: S
         )
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
             Text("Velocidade da voz: ${"%.2f".format(rate)}x")
-            androidx.compose.material3.Slider(
+            Slider(
                 value = rate,
                 onValueChange = { rate = it; speaker.setRate(it) },
                 valueRange = 0.4f..1.4f,
             )
             Text("Meta diária: $goal min")
-            androidx.compose.material3.Slider(
+            Slider(
                 value = goal.toFloat(),
                 onValueChange = { goal = it.toInt() },
                 onValueChangeFinished = { progress.setGoalMinutes(goal) },

@@ -32,9 +32,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import br.com.falabrasil.audio.Speaker
 import br.com.falabrasil.data.Content
-import br.com.falabrasil.data.Lesson
 import br.com.falabrasil.data.Progress
-import br.com.falabrasil.data.Stage
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -144,7 +142,7 @@ fun AppRoot() {
             LoadingScreen(modifier)
         } else {
             when (current) {
-                Screen.Home -> HomeScreen(modifier, progress, speechReady = speaker.hasBrazilian, onOpen = { push(it) })
+                Screen.Home -> HomeScreen(modifier, progress, speaker, onOpen = { push(it) })
                 Screen.CourseMap -> CourseMapScreen(modifier, progress, onOpenStage = { push(Screen.StageView(it)) })
                 is Screen.StageView -> StageScreen(
                     modifier = modifier,
@@ -164,11 +162,16 @@ fun AppRoot() {
                 Screen.Review -> ReviewScreen(modifier, progress, speaker)
                 Screen.Lab -> LabScreen(modifier, speaker)
                 Screen.Library -> LibraryScreen(modifier, speaker)
-                Screen.ProgressView -> ProgressScreen(modifier, progress, speaker, onBack = { pop() })
+                Screen.ProgressView -> ProgressScreen(
+                    modifier = modifier,
+                    progress = progress,
+                    speaker = speaker,
+                    onBack = { pop() },
+                    onOpenSettings = { push(Screen.Settings) },
+                )
                 Screen.Settings -> SettingsScreen(modifier, progress, speaker, onBack = { pop() })
             }
         }
     }
 }
 
-fun Stage.lessonsOrEmpty(): List<Lesson> = lessons
