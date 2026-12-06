@@ -97,6 +97,16 @@ export function recordResult(lessonId: string, blockIndex: number, itemIndex: nu
   save(state);
 }
 
+/** Starting a lesson over drops its answers so the score and the drills reset together. */
+export function clearLessonResults(lessonId: string) {
+  const state = loadState();
+  const prefix = `${lessonId}|`;
+  const keys = Object.keys(state.results).filter((key) => key.startsWith(prefix));
+  if (!keys.length) return;
+  for (const key of keys) delete state.results[key];
+  save(state);
+}
+
 export function lessonResults(lessonId: string): Record<string, ItemResult> {
   const prefix = `${lessonId}|`;
   const out: Record<string, ItemResult> = {};

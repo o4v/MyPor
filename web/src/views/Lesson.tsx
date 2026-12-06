@@ -4,6 +4,7 @@ import {
   getDraft,
   isComplete,
   lessonResults,
+  clearLessonResults,
   markComplete,
   recordResult,
   saveDraft,
@@ -592,7 +593,16 @@ export default function LessonView({
                   ? t("lesson.answerAll")
                   : t("lesson.notPassed", { n: need, t: expected })}
               </p>
-              <button className="btn ghost small" onClick={() => setAttempt((n) => n + 1)}>
+              <button
+                className="btn ghost small"
+                onClick={() => {
+                  // Same as Android: drop the stored answers, then remount the
+                  // drills, so the score and the visible answers reset together.
+                  clearLessonResults(lesson.id);
+                  setAttempt((n) => n + 1);
+                  setTick((n) => n + 1);
+                }}
+              >
                 {t("lesson.tryAgain")}
               </button>
             </>
