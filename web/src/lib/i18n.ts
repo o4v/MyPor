@@ -20,7 +20,15 @@ function load(): Lang {
   }
 }
 
+/** Keep the document language in step with the interface language. */
+function applyDocumentLang(lang: Lang) {
+  if (typeof document !== "undefined") {
+    document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+  }
+}
+
 let current: Lang = typeof window === "undefined" ? "en" : load();
+applyDocumentLang(current);
 const listeners = new Set<() => void>();
 
 export function getLang(): Lang {
@@ -30,6 +38,7 @@ export function getLang(): Lang {
 export function setLang(next: Lang) {
   if (next === current) return;
   current = next;
+  applyDocumentLang(next);
   try {
     window.localStorage.setItem(STORAGE_KEY, next);
   } catch {
