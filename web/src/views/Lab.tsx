@@ -1,5 +1,5 @@
 import { pronunciation } from "../lib/content";
-import { speak } from "../lib/tts";
+import { say } from "../lib/audio";
 import { Section, SpeakButtons } from "../components/ui";
 
 export default function Lab() {
@@ -55,10 +55,10 @@ export default function Lab() {
           {pronunciation.minimalPairs.map((pair, i) => (
             <div key={i}>
               <div className="row">
-                <button className="btn ghost small" onClick={() => speak(pair.a)}>
+                <button className="btn ghost small" onClick={() => say(pair.a)}>
                   {pair.a}
                 </button>
-                <button className="btn ghost small" onClick={() => speak(pair.b)}>
+                <button className="btn ghost small" onClick={() => say(pair.b)}>
                   {pair.b}
                 </button>
               </div>

@@ -64,6 +64,7 @@ val assetsContent = layout.projectDirectory.dir("src/main/assets/content")
 tasks.register<Copy>("copyContent") {
     from(contentSource) {
         include("**/*.json")
+        include("**/*.wav")
     }
     into(assetsContent)
 }

@@ -4,7 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "predev": "bun scripts/sync-audio.mjs",
     "dev": "vite",
+    "prebuild": "bun scripts/sync-audio.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"

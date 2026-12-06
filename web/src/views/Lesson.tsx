@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { lessonById } from "../lib/content";
 import { getDraft, isComplete, markComplete, saveDraft } from "../lib/progress";
-import { speak } from "../lib/tts";
+import { say } from "../lib/audio";
 import { Section, SpeakButtons } from "../components/ui";
 import type { Block, Item, Lesson, Question } from "../lib/types";
 
@@ -140,10 +140,10 @@ function Pairs({ block }: { block: Block }) {
         {(block.pairs ?? []).map((pair, i) => (
           <div key={i}>
             <div className="row">
-              <button className="btn ghost small" onClick={() => speak(pair.a)}>
+              <button className="btn ghost small" onClick={() => say(pair.a)}>
                 {pair.a}
               </button>
-              <button className="btn ghost small" onClick={() => speak(pair.b)}>
+              <button className="btn ghost small" onClick={() => say(pair.b)}>
                 {pair.b}
               </button>
             </div>

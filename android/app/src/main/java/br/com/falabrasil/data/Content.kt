@@ -182,6 +182,10 @@ object Content {
     var reading: ReadingLibrary? = null
         private set
 
+    /** Generated clips shipped in assets: text key -> "content/audio/<key>.wav". */
+    var audioClips: Map<String, String> = emptyMap()
+        private set
+
     /** Every vocabulary row found anywhere in the course, tagged with its origin. */
     var vocabulary: List<VocabEntry> = emptyList()
         private set
@@ -194,7 +198,38 @@ object Content {
         music = readJson(assets, "content/music.json")?.let { parseMusic(it) }
         films = readJson(assets, "content/films.json")?.let { parseFilms(it) }
         reading = readJson(assets, "content/reading.json")?.let { parseReading(it) }
+        audioClips = parseClips(readJson(assets, "content/audio/manifest.json"))
         vocabulary = collectVocabulary()
+    }
+
+    /**
+     * Stable clip key: FNV-1a 64-bit over NFC, whitespace-collapsed text.
+     * Must stay identical to key_for() in tools/voice/generate.py and
+     * keyFor() in web/src/lib/audio.ts.
+     */
+    fun keyFor(text: String): String {
+        val normalized = java.text.Normalizer.normalize(text, java.text.Normalizer.Form.NFC)
+            .replace(Regex("\\s+"), " ")
+            .trim()
+        var hash = -3750763034362895579L            // 0xcbf29ce484222325
+        for (byte in normalized.toByteArray(Charsets.UTF_8)) {
+            hash = hash xor byte.toLong()
+            hash *= 1099511628211L                 // 0x100000001b3
+        }
+        return java.lang.Long.toUnsignedString(hash, 16).padStart(16, '0')
+    }
+
+    private fun parseClips(o: JsonObject?): Map<String, String> {
+        val clips = try { o?.getAsJsonObject("clips") } catch (e: Exception) { null } ?: return emptyMap()
+        val out = HashMap<String, String>()
+        clips.keySet().forEach { key ->
+            val entry = clips.get(key)
+            if (entry != null && entry.isJsonObject) {
+                val path = entry.asJsonObject.optString("file")
+                if (path.isNotBlank()) out[key] = "content/$path"
+            }
+        }
+        return out
     }
 
     fun stage(context: Context, ref: StageRef): Stage? {
