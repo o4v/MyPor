@@ -225,6 +225,30 @@ data class Assignment(
     val questions: List<AssignmentQuestion>,
 )
 
+/* --- mistakes ------------------------------------------------------------ */
+
+/**
+ * A drill item whose latest answer was wrong, rebuilt from the curriculum so
+ * it can be asked again. Only quiz, fill and translate are scored, so only
+ * those can become mistakes.
+ */
+data class Mistake(
+    val key: String,
+    val kind: String,
+    val stageId: Int,
+    val lessonId: String,
+    val lessonTitle: String,
+    val blockIndex: Int,
+    val itemIndex: Int,
+    val prompt: String,
+    val hint: String = "",
+    val choices: List<String> = emptyList(),
+    val answer: String = "",
+    val accepted: List<String> = emptyList(),
+    val direction: String = "",
+    val why: String = "",
+)
+
 /* ---------------------------------------------------------------------------
  * Repository
  * ------------------------------------------------------------------------- */
@@ -308,6 +332,83 @@ object Content {
 
     fun completedInStage(id: Int, progress: Progress): Int =
         stageCache[id]?.lessons?.count { progress.isComplete(it.id) } ?: 0
+
+    /**
+     * Every wrong quiz, fill and translate item, in course order.
+     *
+     * The list is rebuilt from the stored results each time, so answering an
+     * item correctly (writing `true`) makes it disappear on the next read.
+     */
+    fun mistakes(results: Map<String, Boolean>): List<Mistake> {
+        val out = mutableListOf<Mistake>()
+        index.stages.forEach { ref ->
+            val stage = stageById(ref.id) ?: return@forEach
+            stage.lessons.forEach { lesson ->
+                lesson.blocks.forEachIndexed { blockIndex, block ->
+                    fun wasWrong(itemIndex: Int): Boolean =
+                        results["${lesson.id}|$blockIndex|$itemIndex"] == false
+
+                    when (block.type) {
+                        "quiz" -> block.questions.forEachIndexed { itemIndex, question ->
+                            if (wasWrong(itemIndex)) {
+                                out += Mistake(
+                                    key = "${lesson.id}|$blockIndex|$itemIndex",
+                                    kind = "quiz",
+                                    stageId = stage.id,
+                                    lessonId = lesson.id,
+                                    lessonTitle = lesson.title,
+                                    blockIndex = blockIndex,
+                                    itemIndex = itemIndex,
+                                    prompt = question.q,
+                                    choices = question.choices,
+                                    answer = question.choices.getOrNull(question.answer).orEmpty(),
+                                    why = question.why,
+                                )
+                            }
+                        }
+
+                        "fill" -> block.items.forEachIndexed { itemIndex, item ->
+                            if (wasWrong(itemIndex)) {
+                                out += Mistake(
+                                    key = "${lesson.id}|$blockIndex|$itemIndex",
+                                    kind = "fill",
+                                    stageId = stage.id,
+                                    lessonId = lesson.id,
+                                    lessonTitle = lesson.title,
+                                    blockIndex = blockIndex,
+                                    itemIndex = itemIndex,
+                                    prompt = item.pt,
+                                    hint = item.en,
+                                    choices = item.choices,
+                                    answer = item.answer,
+                                    accepted = item.answers,
+                                )
+                            }
+                        }
+
+                        "translate" -> block.items.forEachIndexed { itemIndex, item ->
+                            if (wasWrong(itemIndex)) {
+                                val toPortuguese = item.direction == "en-pt"
+                                out += Mistake(
+                                    key = "${lesson.id}|$blockIndex|$itemIndex",
+                                    kind = "translate",
+                                    stageId = stage.id,
+                                    lessonId = lesson.id,
+                                    lessonTitle = lesson.title,
+                                    blockIndex = blockIndex,
+                                    itemIndex = itemIndex,
+                                    prompt = if (toPortuguese) item.en else item.pt,
+                                    answer = if (toPortuguese) item.pt else item.en,
+                                    direction = item.direction,
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        return out
+    }
 
     /** Loads every stage file so the decks and the map have their data. */
     fun preloadStages(context: Context) {

@@ -170,6 +170,9 @@ class Progress(context: Context) {
         prefs.edit().putString(KEY_RESULTS, gson.toJson(all)).apply()
     }
 
+    /** Every stored drill answer, keyed "lessonId|blockIndex|itemIndex". */
+    fun allResults(): Map<String, Boolean> = results()
+
     /** That lesson's results with the "lessonId|" prefix stripped. */
     fun lessonResults(lessonId: String): Map<String, Boolean> {
         val prefix = "$lessonId|"

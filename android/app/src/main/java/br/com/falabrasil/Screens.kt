@@ -30,6 +30,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Slider
 import androidx.compose.material3.Tab
 import androidx.compose.material3.TabRow
@@ -48,7 +49,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import br.com.falabrasil.audio.Speaker
+import br.com.falabrasil.audio.SpeechMatch
 import br.com.falabrasil.data.Content
+import br.com.falabrasil.data.Mistake
 import br.com.falabrasil.data.Lang
 import br.com.falabrasil.data.Progress
 import br.com.falabrasil.data.Stage
@@ -313,7 +316,48 @@ fun StageScreen(
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ReviewScreen(modifier: Modifier = Modifier, progress: Progress, speaker: Speaker) {
+    var tab by remember { mutableStateOf(0) }
+    var resultsVersion by remember { mutableStateOf(0) }
+    val mistakes = remember(resultsVersion) { Content.mistakes(progress.allResults()) }
+    // Hoisted so flipping to Mistakes and back keeps the same deck of cards.
     val due = remember { progress.dueCards(20) }
+
+    Column(modifier.fillMaxSize().padding(16.dp)) {
+        Text(
+            Strings.s("review.title"),
+            style = MaterialTheme.typography.headlineSmall,
+            fontWeight = FontWeight.Bold,
+        )
+        Spacer(Modifier.height(8.dp))
+        TabRow(selectedTabIndex = tab) {
+            Tab(
+                selected = tab == 0,
+                onClick = { tab = 0 },
+                text = { Text(Strings.s("review.tabWords")) },
+            )
+            Tab(
+                selected = tab == 1,
+                onClick = { tab = 1 },
+                text = {
+                    Text(
+                        if (mistakes.isEmpty()) Strings.s("review.tabMistakes")
+                        else Strings.s("review.tabMistakes") + " · " + mistakes.size,
+                    )
+                },
+            )
+        }
+        Spacer(Modifier.height(12.dp))
+        if (tab == 0) {
+            WordsReview(due, progress, speaker)
+        } else {
+            MistakesReview(mistakes, progress, onChanged = { resultsVersion += 1 })
+        }
+    }
+}
+
+/** The vocabulary deck: SM-2 cards, Portuguese in, English revealed. */
+@Composable
+private fun WordsReview(due: List<String>, progress: Progress, speaker: Speaker) {
     var index by remember { mutableStateOf(0) }
     var revealed by remember { mutableStateOf(false) }
     var correct by remember { mutableStateOf(0) }
@@ -323,8 +367,8 @@ fun ReviewScreen(modifier: Modifier = Modifier, progress: Progress, speaker: Spe
     val byKey = remember(pool) { pool.associateBy { it.key } }
     val entries = remember(due) { due.mapNotNull { byKey[it] } }
 
-    Column(modifier.fillMaxSize().padding(16.dp)) {
-        Text(Strings.s("review.title"), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+    // fillMaxWidth, not fillMaxSize: the tab row above already owns part of the column.
+    Column(Modifier.fillMaxWidth()) {
         Text(
             "${Strings.s("progress.deck")}: ${progress.learnedCount()} · ${entries.size}",
             style = MaterialTheme.typography.bodySmall,
@@ -395,6 +439,169 @@ fun ReviewScreen(modifier: Modifier = Modifier, progress: Progress, speaker: Spe
         }
         Spacer(Modifier.height(8.dp))
         Text("$correct ${Strings.s("review.correct")}", style = MaterialTheme.typography.labelSmall)
+    }
+}
+
+/**
+ * The quiz, fill and translate items the learner got wrong, asked again.
+ * Getting one right writes `true` for it, so it leaves the list for good.
+ */
+@Composable
+private fun MistakesReview(
+    mistakes: List<Mistake>,
+    progress: Progress,
+    onChanged: () -> Unit,
+) {
+    // Freeze the queue for this sitting: fixing one must not reshuffle the rest.
+    val session = remember { mistakes }
+    var index by remember { mutableStateOf(0) }
+    var solved by remember { mutableStateOf(0) }
+    var verdict by remember { mutableStateOf<Boolean?>(null) }
+
+    if (session.isEmpty()) {
+        Text(Strings.s("review.mistakesEmpty"), style = MaterialTheme.typography.bodyMedium)
+        return
+    }
+
+    Text(
+        Strings.s("review.mistakesTitle"),
+        style = MaterialTheme.typography.titleMedium,
+        fontWeight = FontWeight.Bold,
+    )
+    Text(Strings.s("review.mistakesNote"), style = MaterialTheme.typography.labelSmall)
+    Spacer(Modifier.height(10.dp))
+
+    val mistake = session.getOrNull(index)
+    if (mistake == null) {
+        Text(Strings.s("review.mistakeDone"), style = MaterialTheme.typography.titleMedium)
+        Text(
+            "$solved / ${session.size} ${Strings.s("review.correct")}",
+            style = MaterialTheme.typography.labelSmall,
+        )
+        Spacer(Modifier.height(8.dp))
+        OutlinedButton(onClick = { index = 0; solved = 0; verdict = null }) {
+            Text(Strings.s("home.continue"))
+        }
+        return
+    }
+
+    Text(
+        "${Strings.s("course.stageFallback", "id" to mistake.stageId)} · ${mistake.lessonTitle}",
+        style = MaterialTheme.typography.labelSmall,
+    )
+    Spacer(Modifier.height(6.dp))
+
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(
+                mistake.prompt,
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold,
+            )
+            if (mistake.hint.isNotBlank()) {
+                Text(mistake.hint, style = MaterialTheme.typography.labelSmall)
+            }
+
+            if (verdict == null) {
+                MistakeAnswer(mistake) { ok ->
+                    if (ok) {
+                        progress.recordResult(mistake.lessonId, mistake.blockIndex, mistake.itemIndex, true)
+                    }
+                    verdict = ok
+                }
+            } else {
+                Text(
+                    if (verdict == true) Strings.s("review.fixed") else Strings.s("review.stillWrong"),
+                    color = if (verdict == true) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error,
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+                if (mistake.why.isNotBlank()) {
+                    Text(mistake.why, style = MaterialTheme.typography.labelSmall)
+                }
+                Button(
+                    onClick = {
+                        if (verdict == true) solved += 1
+                        verdict = null
+                        index += 1
+                        onChanged()
+                    },
+                    modifier = Modifier.fillMaxWidth(),
+                ) { Text(Strings.s("home.continue")) }
+            }
+        }
+    }
+    Spacer(Modifier.height(8.dp))
+    Text("${index + 1} / ${session.size}", style = MaterialTheme.typography.labelSmall)
+}
+
+/** The right control for the kind of item: choices, a blank, or a translation. */
+@Composable
+private fun MistakeAnswer(mistake: Mistake, onResolved: (Boolean) -> Unit) {
+    when (mistake.kind) {
+        "quiz" -> Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            mistake.choices.forEach { choice ->
+                OutlinedButton(
+                    onClick = { onResolved(choice == mistake.answer) },
+                    modifier = Modifier.fillMaxWidth(),
+                ) { Text(choice, style = MaterialTheme.typography.bodySmall) }
+            }
+        }
+
+        "fill" -> if (mistake.choices.isNotEmpty()) {
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                mistake.choices.forEach { choice ->
+                    OutlinedButton(
+                        onClick = {
+                            val accepted = (listOf(mistake.answer) + mistake.accepted)
+                                .filter { it.isNotBlank() }
+                            onResolved(accepted.any { SpeechMatch.sameText(it, choice) })
+                        },
+                        modifier = Modifier.fillMaxWidth(),
+                    ) { Text(choice, style = MaterialTheme.typography.bodySmall) }
+                }
+            }
+        } else {
+            var draft by remember(mistake.key) { mutableStateOf("") }
+            OutlinedTextField(
+                value = draft,
+                onValueChange = { draft = it },
+                singleLine = true,
+                placeholder = { Text("___") },
+                modifier = Modifier.fillMaxWidth(),
+            )
+            OutlinedButton(
+                onClick = {
+                    val accepted = (listOf(mistake.answer) + mistake.accepted).filter { it.isNotBlank() }
+                    onResolved(accepted.any { SpeechMatch.sameText(it, draft) })
+                },
+                enabled = draft.isNotBlank(),
+            ) { Text(Strings.s("common.check")) }
+        }
+
+        "translate" -> {
+            var draft by remember(mistake.key) { mutableStateOf("") }
+            Text(
+                if (mistake.direction == "en-pt") Strings.s("lesson.translateToPt")
+                else Strings.s("lesson.translateToEn"),
+                style = MaterialTheme.typography.labelSmall,
+            )
+            OutlinedTextField(
+                value = draft,
+                onValueChange = { draft = it },
+                minLines = 2,
+                modifier = Modifier.fillMaxWidth(),
+            )
+            OutlinedButton(
+                onClick = {
+                    val matches = SpeechMatch.compare(mistake.answer, draft)
+                    onResolved(
+                        matches.isNotEmpty() &&
+                            SpeechMatch.matched(matches).toFloat() / matches.size >= 0.6f,
+                    )
+                },
+                enabled = draft.isNotBlank(),
+            ) { Text(Strings.s("common.check")) }
+        }
     }
 }
 

@@ -297,5 +297,25 @@
     "en": "Speaking is not scored here — no microphone recognised.",
     "pt": "A fala não é pontuada aqui — nenhum microfone reconhecido."
   },
-  "lesson.passedBack": { "en": "Passed — back", "pt": "Aprovada — voltar" }
+  "lesson.passedBack": { "en": "Passed — back", "pt": "Aprovada — voltar" },
+  "review.tabWords": { "en": "Words", "pt": "Palavras" },
+  "review.tabMistakes": { "en": "Mistakes", "pt": "Erros" },
+  "review.mistakesTitle": { "en": "From your lessons", "pt": "Das suas lições" },
+  "review.mistakesEmpty": {
+    "en": "Nothing missed — answers you get wrong in a lesson show up here.",
+    "pt": "Nada errado — respostas que você errar numa lição aparecem aqui."
+  },
+  "review.mistakesNote": {
+    "en": "Answer correctly and the question leaves this list.",
+    "pt": "Acerte e a pergunta sai desta lista."
+  },
+  "review.fixed": { "en": "Fixed — removed from your mistakes.", "pt": "Corrigido — removido dos seus erros." },
+  "review.stillWrong": {
+    "en": "Still wrong — it stays here until you get it.",
+    "pt": "Ainda errado — fica aqui até você acertar."
+  },
+  "review.mistakeDone": {
+    "en": "That is every mistake for now.",
+    "pt": "Por enquanto, todos os erros foram corrigidos."
+  }
 }
