@@ -1,0 +1,122 @@
+{
+  "title": "Fala Brasil",
+  "subtitle": "Brazilian Portuguese, from your first sound to near-native fluency",
+  "levels": [
+    { "id": "A1", "name": "Beginner", "stages": [1, 2], "blurb": "Sounds, first words, simple sentences." },
+    { "id": "A2", "name": "Elementary", "stages": [3, 4], "blurb": "Everyday life, past and future." },
+    { "id": "B1", "name": "Intermediate", "stages": [5, 6], "blurb": "Opinions, stories, real spoken Brazilian." },
+    { "id": "B2", "name": "Upper intermediate", "stages": [7, 8], "blurb": "Complex grammar, native media." },
+    { "id": "C1", "name": "Advanced", "stages": [9, 10], "blurb": "Literature, style, cultural depth." },
+    { "id": "C2", "name": "Mastery", "stages": [11, 12], "blurb": "Nuance, humour, unscripted fluency." }
+  ],
+  "stages": [
+    {
+      "id": 1,
+      "level": "A1",
+      "title": "The sounds of Portuguese",
+      "blurb": "Letters, vowels, nasal sounds and the words you need to introduce yourself.",
+      "goal": "Read any Portuguese word aloud, greet someone, and introduce yourself for 30 seconds.",
+      "file": "stages/stage-01.json",
+      "status": "ready"
+    },
+    {
+      "id": 2,
+      "level": "A1",
+      "title": "Building your first sentences",
+      "blurb": "Ser vs. estar, present tense, questions, possessives and everyday vocabulary.",
+      "goal": "Hold a simple two-minute conversation about yourself, your family and your day.",
+      "file": "stages/stage-02.json",
+      "status": "outline"
+    },
+    {
+      "id": 3,
+      "level": "A2",
+      "title": "Everyday Brazilian life",
+      "blurb": "Transport, money, restaurants, health, plans and the routine verbs Brazilians actually use.",
+      "goal": "Complete a five-minute roleplay at a restaurant, a shop or a bus station.",
+      "file": "stages/stage-03.json",
+      "status": "outline"
+    },
+    {
+      "id": 4,
+      "level": "A2",
+      "title": "Talking about the past",
+      "blurb": "Pretérito perfeito and imperfeito, irregular pasts, memories and storytelling.",
+      "goal": "Tell a three-minute story in the past without falling back on English.",
+      "file": "stages/stage-04.json",
+      "status": "outline"
+    },
+    {
+      "id": 5,
+      "level": "B1",
+      "title": "Intermediate communication",
+      "blurb": "Future, conditional, the subjunctive doorway, opinions, agreement and advice.",
+      "goal": "Discuss a familiar topic for ten minutes and summarise a short news story.",
+      "file": "stages/stage-05.json",
+      "status": "outline"
+    },
+    {
+      "id": 6,
+      "level": "B1",
+      "title": "Natural spoken Brazilian Portuguese",
+      "blurb": "Você vs. tu, a gente, tá / tô / cê / pra, fillers, slang and regional differences.",
+      "goal": "Understand a five-minute casual conversation and explain the slang used in it.",
+      "file": "stages/stage-06.json",
+      "status": "outline"
+    },
+    {
+      "id": 7,
+      "level": "B2",
+      "title": "Upper-intermediate grammar",
+      "blurb": "The full subjunctive, compound tenses, concessives, register and impersonal constructions.",
+      "goal": "Deliver a five-minute presentation and defend your opinion in a debate.",
+      "file": "stages/stage-07.json",
+      "status": "outline"
+    },
+    {
+      "id": 8,
+      "level": "B2",
+      "title": "Understanding native media",
+      "blurb": "News, podcasts, interviews, comedy, film dialogue and regional accents at full speed.",
+      "goal": "Watch a 20-minute Brazilian programme and summarise its main ideas in Portuguese.",
+      "file": "stages/stage-08.json",
+      "status": "outline"
+    },
+    {
+      "id": 9,
+      "level": "C1",
+      "title": "Advanced reading and writing",
+      "blurb": "Nominalisation, formal connectors, argument, style, metaphor and essay writing.",
+      "goal": "Write a 1,000-word essay and analyse a literary passage.",
+      "file": "stages/stage-09.json",
+      "status": "outline"
+    },
+    {
+      "id": 10,
+      "level": "C1",
+      "title": "Brazilian literature and culture",
+      "blurb": "Literary movements, Machado, Clarice, Guimarães Rosa, Afro-Brazilian and Indigenous voices.",
+      "goal": "Read a short literary work and explain its themes, language and cultural context.",
+      "file": "stages/stage-10.json",
+      "status": "outline"
+    },
+    {
+      "id": 11,
+      "level": "C2",
+      "title": "Near-native listening and expression",
+      "blurb": "Irony, implication, wordplay, rhythm, cultural references and advanced conversation strategy.",
+      "goal": "Understand an unscripted 30-minute conversation and hold a 20-minute discussion.",
+      "file": "stages/stage-11.json",
+      "status": "outline"
+    },
+    {
+      "id": 12,
+      "level": "C2",
+      "title": "Portuguese mastery",
+      "blurb": "Open-ended: whole novels, films without subtitles, lyrics, interviews and your own original work.",
+      "goal": "Produce a ten-minute documentary, podcast, essay or presentation entirely in Portuguese.",
+      "file": "stages/stage-12.json",
+      "status": "outline"
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "id": 12,
+  "level": "C2",
+  "title": "Portuguese mastery",
+  "goal": "Produce a ten-minute documentary, podcast, essay or presentation entirely in Portuguese.",
+  "lessons": [
+    {
+      "id": "s12-l1",
+      "title": "Ler um romance inteiro em português",
+      "type": "reading",
+      "minutes": 25,
+      "objectives": [
+        "Sustain a 250–400 page novel without translating every word.",
+        "Build a personal system for unknown vocabulary.",
+        "Track characters, time and point of view across chapters."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "A diferença entre ler e traduzir",
+          "text": "Ler um romance em C2 não é entender 100% das palavras — é manter o fio narrativo com 85% e não parar. A regra de ouro: nunca consulte mais de três palavras por página, e nunca consulte uma palavra que não volte na página seguinte. Se voltar, ela é estrutural; se não voltar, era cor local."
+        },
+        {
+          "type": "note",
+          "title": "Plano de seis semanas",
+          "text": "Semana 1: 40 páginas, só para pegar o ritmo e anotar personagens. Semana 2–3: 70 páginas por semana, com um caderno de três colunas (personagem / o que quer / o que esconde). Semana 4: 80 páginas e uma pausa para escrever meio parágrafo de resumo. Semana 5: o resto do livro. Semana 6: releitura dos trechos marcados e uma resenha de 300 palavras. Se você atrasar, corte páginas — nunca corte a releitura."
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulário de leitura extensiva",
+          "items": [
+            { "pt": "o enredo", "en": "plot", "pos": "noun", "gender": "m", "example": "O enredo gira em torno de uma herança.", "exampleEn": "The plot revolves around an inheritance." },
+            { "pt": "a trama", "en": "plot, web of events", "pos": "noun", "gender": "f", "example": "A trama se complica no capítulo sete.", "exampleEn": "The plot thickens in chapter seven." },
+            { "pt": "o capítulo", "en": "chapter", "pos": "noun", "gender": "m", "example": "Li três capítulos ontem.", "exampleEn": "I read three chapters yesterday." },
+            { "pt": "a personagem", "en": "character", "pos": "noun", "gender": "f", "example": "A personagem principal não tem nome.", "exampleEn": "The main character has no name." },
+            { "pt": "o narrador", "en": "narrator", "pos": "noun", "gender": "m", "example": "O narrador muda de perspectiva.", "exampleEn": "The narrator shifts perspective." },
+            { "pt": "a analepse", "en": "flashback", "pos": "noun", "gender": "f", "example": "O capítulo é uma analepse de vinte anos.", "exampleEn": "The chapter is a twenty-year flashback." },
+            { "pt": "o clímax", "en": "climax", "pos": "noun", "gender": "m", "example": "O clímax acontece na festa.", "exampleEn": "The climax happens at the party." },
+            { "pt": "o desfecho", "en": "outcome, ending", "pos": "noun", "gender": "m", "example": "O desfecho é ambíguo.", "exampleEn": "The ending is ambiguous." },
+            { "pt": "a ambientação", "en": "setting", "pos": "noun", "gender": "f", "example": "A ambientação é o Rio dos anos 1950.", "exampleEn": "The setting is 1950s Rio." },
+            { "pt": "o fio narrativo", "en": "narrative thread", "pos": "phrase", "gender": "m", "example": "Perdi o fio narrativo no meio do livro.", "exampleEn": "I lost the narrative thread halfway through." },
+            { "pt": "a releitura", "en": "rereading", "pos": "noun", "gender": "f", "example": "A releitura revelou pistas que eu ignorara.", "exampleEn": "The rereading revealed clues I had ignored." },
+            { "pt": "o trecho", "en": "passage, excerpt", "pos": "noun", "gender": "m", "example": "Marquei os trechos mais difíceis.", "exampleEn": "I marked the hardest passages." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "tempos-narrativos-literarios",
+          "title": "Os tempos que sustentam a narrativa",
+          "explain": "Literary narration mixes pretérito perfeito (foreground events), pretérito imperfeito (background, habit, description) and, in modern prose, presente histórico for immediacy. The alternation is not decoration: imperfect sets the scene, perfect moves the action. When you lose track of a paragraph, ask which of the two is doing the work.",
+          "table": {
+            "head": ["Form", "Function", "Example"],
+            "rows": [
+              ["Pretérito perfeito", "completed action, plot movement", "Ele abriu a porta e saiu."],
+              ["Pretérito imperfeito", "scene, habit, ongoing state", "Chovia e a rua estava vazia."],
+              ["Pretérito mais-que-perfeito", "action before the past reference", "Quando chegou, ela já tinha saído."],
+              ["Presente histórico", "immediacy in narration", "Ela entra na sala e vê o irmão."],
+              ["Gerúndio narrativo", "simultaneous action", "Ele falava sorrindo."]
+            ]
+          },
+          "examples": [
+            { "pt": "Chovia quando ele chegou: o imperfeito descreve, o perfeito age.", "en": "It was raining when he arrived: the imperfect describes, the perfect acts." },
+            { "pt": "Ela já tinha lido o bilhete duas vezes antes de responder.", "en": "She had already read the note twice before answering." }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escolha um romance brasileiro de 250 a 400 páginas e registre aqui o seu plano: obra, autor, número de páginas, divisão semanal. Depois de cada bloco de leitura, escreva três frases: o que aconteceu, o que mudou numa personagem, que pergunta ficou aberta.",
+          "hint": "Sugestões por dificuldade: Capitães da Areia (Jorge Amado) → A Hora da Estrela (Clarice) → Grande Sertão: Veredas (Guimarães Rosa).",
+          "minWords": 120
+        }
+      ]
+    },
+    {
+      "id": "s12-l2",
+      "title": "Cinema sem legendas",
+      "type": "listening",
+      "minutes": 22,
+      "objectives": [
+        "Watch a Brazilian film with no subtitles and still follow the plot.",
+        "Use scene structure to predict dialogue.",
+        "Separate accent difficulty from vocabulary difficulty."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "O método das três passagens",
+          "text": "Primeira passagem: filme inteiro sem legenda e sem pausa — só para seguir a história. Segunda: uma cena de cinco minutos com legenda em português, anotando dez expressões. Terceira: a mesma cena sem legenda, tentando ouvir as expressões que você anotou. O ganho não vem de assistir muito, vem de revisitar a mesma cena."
+        },
+        {
+          "type": "listen",
+          "title": "Cena de rua — diálogo rápido (transcrição para estudo)",
+          "items": [
+            {
+              "pt": "— Ô, meu irmão, tá indo pra onde? — Pro centro. Sobe aí que eu te deixo.",
+              "en": "\"Hey, brother, where are you headed?\" \"Downtown. Hop in, I'll drop you.\""
+            },
+            {
+              "pt": "— Você tá ligado que o trabalho começa às seis, né? — Tô, tô ligado. Relaxa.",
+              "en": "\"You know the shift starts at six, right?\" \"Yeah, I know. Relax.\""
+            },
+            {
+              "pt": "— Não dá pra ficar até mais tarde hoje, não. Minha mãe tá sozinha.",
+              "en": "\"I can't stay late today, no. My mum's alone.\""
+            },
+            {
+              "pt": "— Tá bom, mas amanhã você compensa, hein?",
+              "en": "\"All right, but tomorrow you make up for it, yeah?\""
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Fala de cinema brasileiro",
+          "items": [
+            { "pt": "tá ligado?", "en": "you know? / are you following?", "pos": "expression", "example": "Tá ligado que mudou o horário?", "exampleEn": "You know the time changed?" },
+            { "pt": "relaxa", "en": "relax, don't worry", "pos": "verb", "example": "Relaxa, vai dar certo.", "exampleEn": "Relax, it'll work out." },
+            { "pt": "compensar", "en": "to make up for", "pos": "verb", "example": "Amanhã eu compenso.", "exampleEn": "I'll make up for it tomorrow." },
+            { "pt": "dar um jeito", "en": "to sort something out", "pos": "phrase", "example": "Deixa que eu dou um jeito.", "exampleEn": "Let me sort it out." },
+            { "pt": "cair fora", "en": "to leave, to get out", "pos": "phrase", "example": "Vou cair fora antes da confusão.", "exampleEn": "I'm getting out before the trouble." },
+            { "pt": "meter a mão", "en": "to get involved, to meddle (or to steal, context!)", "pos": "phrase", "example": "Ele meteu a mão na confusão.", "exampleEn": "He got himself into the mess." },
+            { "pt": "a boca de fumo", "en": "drug-dealing spot (film slang)", "pos": "phrase", "gender": "f", "example": "A cena se passa perto da boca de fumo.", "exampleEn": "The scene takes place near the dealing spot." },
+            { "pt": "o morro", "en": "the hillside favela", "pos": "noun", "gender": "m", "example": "O filme se passa no morro.", "exampleEn": "The film is set in the hillside community." },
+            { "pt": "a quebrada", "en": "the neighbourhood, the periphery (slang)", "pos": "noun", "gender": "f", "example": "Ele é da quebrada.", "exampleEn": "He's from the periphery." },
+            { "pt": "a legenda", "en": "subtitle", "pos": "noun", "gender": "f", "example": "Assisti sem legenda pela primeira vez.", "exampleEn": "I watched without subtitles for the first time." },
+            { "pt": "a cena", "en": "scene", "pos": "noun", "gender": "f", "example": "A cena dura cinco minutos.", "exampleEn": "The scene lasts five minutes." },
+            { "pt": "o sotaque", "en": "accent", "pos": "noun", "gender": "m", "example": "O sotaque do ator é pernambucano.", "exampleEn": "The actor's accent is from Pernambuco." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "fala-cinema-reducoes",
+          "title": "Por que o cinema parece mais difícil que o podcast",
+          "explain": "Film dialogue is layered: overlapping voices, background music, street noise, regional accent, and heavy reduction (tá, tô, pra, cê, vamo). Reduction is systematic, not random: está → tá, estou → tô, para → pra, você → cê, vamos → vamo, está bom → tá bom. Learn the reductions as vocabulary, not as corruptions of the standard form.",
+          "table": {
+            "head": ["Standard", "Reduced", "Example in film"],
+            "rows": [
+              ["está", "tá", "Tá bom, tá certo."],
+              ["estou", "tô", "Tô indo agora."],
+              ["para", "pra", "Vou pra casa."],
+              ["você", "cê", "Cê vai mesmo?"],
+              ["vamos", "vamo", "Vamo lá."],
+              ["está bom", "tá bom", "Tá bom, chega."],
+              ["não sei", "num sei", "Num sei não."]
+            ]
+          },
+          "examples": [
+            { "pt": "Tô indo pra casa, tá? Depois cê me liga.", "en": "I'm going home, OK? Call me later." },
+            { "pt": "Vamo lá que o filme já começou.", "en": "Let's go, the film has started." }
+          ],
+          "mistakes": [
+            { "wrong": "Tratar \"cê\" como erro de pronúncia do ator.", "right": "É redução sistemática de você na fala rápida.", "why": "It is the normal spoken form in most of Brazil." },
+            { "wrong": "Estudar cinema só com legenda em inglês.", "right": "Use legenda em português na segunda passagem.", "why": "English subtitles make you read, not listen." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Entendeu a cena?",
+          "questions": [
+            {
+              "q": "Para onde o personagem está indo?",
+              "choices": ["Para o trabalho", "Para o centro", "Para a praia", "Para a casa da mãe"],
+              "answer": 1,
+              "why": "\"Pro centro. Sobe aí que eu te deixo.\""
+            },
+            {
+              "q": "Por que ele não pode ficar até mais tarde?",
+              "choices": ["Tem outro emprego", "A mãe está sozinha", "Vai ao cinema", "Está doente"],
+              "answer": 1,
+              "why": "\"Minha mãe tá sozinha.\""
+            },
+            {
+              "q": "\"Compensar\" aqui significa...",
+              "choices": ["pagar mais", "recuperar o tempo depois", "reclamar", "desistir"],
+              "answer": 1,
+              "why": "Make up for the missed hours."
+            },
+            {
+              "q": "Que redução aparece em \"Tô indo pra casa\"?",
+              "choices": ["está → tá", "estou → tô e para → pra", "você → cê", "vamos → vamo"],
+              "answer": 1,
+              "why": "Two reductions in one sentence."
+            },
+            {
+              "q": "Qual é a melhor segunda passagem de estudo de uma cena?",
+              "choices": ["Com legenda em inglês", "Com legenda em português, anotando dez expressões", "Sem áudio", "Lendo o roteiro completo"],
+              "answer": 1,
+              "why": "Portuguese subtitles give you the mapping sound ↔ spelling."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escolha uma cena de cinco minutos de um filme brasileiro. Assista três vezes (sem legenda, com legenda em português, sem legenda). Depois escreva: (1) dez expressões que você anotou; (2) um resumo de três frases; (3) uma frase sobre o sotaque e o registro dos personagens.",
+          "hint": "Sugestões: O Auto da Compadecida (comédia, Nordeste), Que Horas Ela Volta? (São Paulo), Cidade de Deus (Rio, rápido).",
+          "minWords": 100
+        }
+      ]
+    },
+    {
+      "id": "s12-l3",
+      "title": "Letras de música e poesia",
+      "type": "lesson",
+      "minutes": 20,
+      "objectives": [
+        "Separate poetic licence from grammar you should imitate.",
+        "Analyse rhyme, rhythm and register in a lyric.",
+        "Use a song as a source of collocations, not as a grammar manual."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Canção não é aula de gramática",
+          "text": "Letras fazem o que a poesia sempre fez: invertem a ordem, cortam sílabas, mudam a concordância para caber no compasso. \"Eu vi\" vira \"eu vim\"? Não — mas \"o amor\" pode virar \"amor\" sem artigo, e o verbo pode ir para o fim do verso. Aprenda a letra como texto literário; não copie a sintaxe dela para o e-mail."
+        },
+        {
+          "type": "note",
+          "title": "Direitos",
+          "text": "Este curso não reproduz letras protegidas. Você analisa a letra na sua própria plataforma licenciada e registra aqui as suas observações — palavras, expressões e estrutura — não o texto inteiro."
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulário de análise de canção",
+          "items": [
+            { "pt": "a letra", "en": "lyrics", "pos": "noun", "gender": "f", "example": "A letra fala de saudade.", "exampleEn": "The lyrics are about longing." },
+            { "pt": "o refrão", "en": "chorus", "pos": "noun", "gender": "m", "example": "O refrão se repete quatro vezes.", "exampleEn": "The chorus repeats four times." },
+            { "pt": "o verso", "en": "verse, line", "pos": "noun", "gender": "m", "example": "Cada verso tem sete sílabas.", "exampleEn": "Each line has seven syllables." },
+            { "pt": "a estrofe", "en": "stanza", "pos": "noun", "gender": "f", "example": "A segunda estrofe muda o tom.", "exampleEn": "The second stanza changes the tone." },
+            { "pt": "a rima", "en": "rhyme", "pos": "noun", "gender": "f", "example": "A rima é toante, não consoante.", "exampleEn": "The rhyme is assonant, not consonant." },
+            { "pt": "a métrica", "en": "metre", "pos": "noun", "gender": "f", "example": "A métrica quebra no último verso.", "exampleEn": "The metre breaks in the last line." },
+            { "pt": "a licença poética", "en": "poetic licence", "pos": "phrase", "gender": "f", "example": "A concordância alterada é licença poética.", "exampleEn": "The altered agreement is poetic licence." },
+            { "pt": "a saudade", "en": "longing for something absent", "pos": "noun", "gender": "f", "example": "A saudade é tema central da MPB.", "exampleEn": "Saudade is a central theme of MPB." },
+            { "pt": "o eu lírico", "en": "the lyric speaker (not the author)", "pos": "phrase", "gender": "m", "example": "O eu lírico não é necessariamente o compositor.", "exampleEn": "The lyric speaker is not necessarily the songwriter." },
+            { "pt": "a melodia", "en": "melody", "pos": "noun", "gender": "f", "example": "A melodia sobe na última sílaba.", "exampleEn": "The melody rises on the last syllable." },
+            { "pt": "a prosódia", "en": "prosody, stress alignment with melody", "pos": "noun", "gender": "f", "example": "A prosódia está perfeita: a sílaba tônica cai no tempo forte.", "exampleEn": "The prosody is perfect: the stressed syllable lands on the beat." },
+            { "pt": "a coloquialidade", "en": "colloquial quality", "pos": "noun", "gender": "f", "example": "A coloquialidade aproxima a letra da fala.", "exampleEn": "The colloquial quality brings the lyric closer to speech." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "licenca-poetica",
+          "title": "O que a canção faz com a língua",
+          "explain": "Four common liberties: (1) ellipsis of the article (\"amor\" for \"o amor\"); (2) inversion for rhyme (\"tristeza não tem fim\" → \"não tem fim a tristeza\"); (3) agreement by proximity or attraction; (4) contraction and elision to fit the beat (\"pra\", \"tá\", \"cê\"). Recognise them as style. In your own writing, keep them only where the register is artistic.",
+          "table": {
+            "head": ["Liberty", "In a lyric", "In prose you should write"],
+            "rows": [
+              ["Article ellipsis", "Amor é fogo que arde sem se ver", "O amor é fogo que arde sem se ver"],
+              ["Inversion", "Tristeza não tem fim, felicidade sim", "A tristeza não tem fim; a felicidade, sim"],
+              ["Reduction", "Tô aqui, cê sabe", "Estou aqui, você sabe"],
+              ["Repetition for rhythm", "água, água, água", "a água (once, unless rhetorical)"],
+              ["Agreement by attraction", "a gente somos", "a gente é"]
+            ]
+          },
+          "examples": [
+            { "pt": "Na letra, \"a gente somos\" pode caber no ritmo; na redação, é erro de concordância.", "en": "In a lyric, \"a gente somos\" may fit the beat; in an essay it's an agreement error." },
+            { "pt": "A inversão serve à rima, não à clareza.", "en": "Inversion serves rhyme, not clarity." }
+          ],
+          "mistakes": [
+            { "wrong": "Usar \"a gente somos\" na fala por causa da música.", "right": "a gente é.", "why": "a gente takes the third-person singular." },
+            { "wrong": "Traduzir a letra palavra por palavra.", "right": "Traduzir a imagem e o efeito.", "why": "Literal lyric translation destroys both metre and meaning." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Canção e gramática",
+          "questions": [
+            {
+              "q": "Por que uma letra pode dizer \"a gente somos\"?",
+              "choices": ["Porque é a forma correta", "Por licença poética e ajuste rítmico", "Porque é português de Portugal", "Porque é gíria"],
+              "answer": 1,
+              "why": "Poetic licence; standard is a gente é."
+            },
+            {
+              "q": "O que é o \"eu lírico\"?",
+              "choices": ["O cantor", "A voz que fala no poema, distinta do autor", "O refrão", "O produtor musical"],
+              "answer": 1,
+              "why": "The speaker constructed by the text."
+            },
+            {
+              "q": "Qual elemento NÃO deve ser copiado para a escrita formal?",
+              "choices": ["Vocabulário novo", "Inversões feitas para rimar", "Estrutura de argumento", "Conectores"],
+              "answer": 1,
+              "why": "Inversion for rhyme is a lyric device."
+            },
+            {
+              "q": "O que é prosódia na canção?",
+              "choices": ["A tradução da letra", "O alinhamento entre sílaba tônica e tempo forte", "O número de estrofes", "O nome do disco"],
+              "answer": 1,
+              "why": "Stress must land with the music's strong beat."
+            },
+            {
+              "q": "\"Saudade\" designa...",
+              "choices": ["raiva contida", "falta de algo ou alguém com afeto", "alegria repentina", "medo do futuro"],
+              "answer": 1,
+              "why": "Longing for something absent, affectionate."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escolha uma canção brasileira que você já ouviu muitas vezes. Sem copiar a letra, escreva 150 palavras sobre: o que o eu lírico quer, que imagem organiza a canção, e uma expressão que você passaria a usar. Termine explicando se a letra é coloquial ou literária — e por quê.",
+          "hint": "Não reproduza mais de um verso curto; descreva com suas palavras.",
+          "minWords": 150
+        }
+      ]
+    },
+    {
+      "id": "s12-l4",
+      "title": "Escrita literária e profissional",
+      "type": "writing",
+      "minutes": 25,
+      "objectives": [
+        "Write a professional email, a report and a proposal in Brazilian norms.",
+        "Write a short literary text with a controlled voice.",
+        "Edit your own text for register consistency."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Duas escritas, um autor",
+          "text": "O profissional brasileiro escreve muito: e-mail, proposta, relatório, ata, mensagem de WhatsApp para o chefe. Cada gênero tem fórmulas próprias. O literário exige o contrário: evitar fórmulas e sustentar uma voz. Quem domina os dois consegue escolher — e a escolha é o que define C2."
+        },
+        {
+          "type": "grammar",
+          "id": "generos-profissionais",
+          "title": "Fórmulas que o leitor brasileiro espera",
+          "explain": "Professional Brazilian Portuguese has recognisable skeletons. A proposal states context, objective, scope, deadline, cost and next step. A report states period, method, findings, and recommendation. An email states subject in the subject line, one purpose in the first line, the request in the middle, and a closing that names the next action.",
+          "table": {
+            "head": ["Genre", "Skeleton", "Useful formula"],
+            "rows": [
+              ["E-mail", "assunto → objetivo → pedido → prazo → fecho", "Venho por meio deste solicitar..."],
+              ["Proposta", "contexto → objetivo → escopo → prazo → valor → próximo passo", "Propomos a execução de..."],
+              ["Relatório", "período → método → resultados → recomendação", "Os dados apontam para..."],
+              ["Ata", "data, presentes, pauta, deliberações", "Ficou registrado que..."],
+              ["Mensagem interna", "saudação curta → o que precisa → prazo", "Consegue até sexta?"]
+            ]
+          },
+          "examples": [
+            { "pt": "Assunto: Solicitação de orçamento — reforma do 3º andar", "en": "Subject: Quote request — 3rd floor renovation" },
+            { "pt": "Venho por meio deste solicitar o envio da proposta comercial até 12 de maio.", "en": "I write to request the commercial proposal by 12 May." },
+            { "pt": "Os dados apontam para uma redução de 18% no tempo de atendimento.", "en": "The data point to an 18% reduction in service time." },
+            { "pt": "Propomos a execução do projeto em três etapas, com entrega final em noventa dias.", "en": "We propose executing the project in three stages, with final delivery in ninety days." }
+          ],
+          "mistakes": [
+            { "wrong": "E-mail sem assunto ou com assunto vago (\"Oi\").", "right": "Assunto específico com tema e ação.", "why": "The subject line decides whether it gets read." },
+            { "wrong": "Fechar com \"Atenciosamente\" e pedir resposta no WhatsApp.", "right": "Indique o canal no corpo do texto.", "why": "Register and channel should match." }
+          ]
+        },
+        {
+          "type": "read",
+          "title": "Modelo — abertura de relatório",
+          "pt": "No período de janeiro a março de 2026, a equipe acompanhou 1.240 atendimentos nos três canais digitais. A metodologia combinou registro automático e amostragem manual de 10% dos casos. Os resultados apontam redução de 18% no tempo médio de resposta e aumento de 7% na taxa de resolução no primeiro contato. Recomenda-se manter o plantão noturno e revisar o roteiro de triagem até junho.",
+          "en": "Between January and March 2026, the team monitored 1,240 service interactions across the three digital channels. The methodology combined automatic logging with manual sampling of 10% of cases. The results show an 18% reduction in average response time and a 7% increase in first-contact resolution. It is recommended to keep the night shift and revise the triage script by June.",
+          "glossary": [
+            { "pt": "o atendimento", "en": "service interaction" },
+            { "pt": "a amostragem", "en": "sampling" },
+            { "pt": "a taxa de resolução", "en": "resolution rate" },
+            { "pt": "a triagem", "en": "triage" },
+            { "pt": "recomenda-se", "en": "it is recommended" }
+          ],
+          "questions": [
+            { "q": "Qual é o período do relatório?", "a": "Janeiro a março de 2026." },
+            { "q": "Que duas recomendações aparecem?", "a": "Manter o plantão noturno e revisar o roteiro de triagem até junho." },
+            { "q": "Por que o texto usa \"recomenda-se\"?", "a": "Para impessoalizar a recomendação e manter o registro formal." }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escreva três textos curtos sobre o mesmo assunto (a troca de um fornecedor de TI): (a) e-mail ao diretor, 80 palavras, com assunto e prazo; (b) trecho de relatório, 80 palavras, com dado e recomendação; (c) mensagem de WhatsApp ao colega, 40 palavras, informal mas clara.",
+          "hint": "No e-mail: assunto específico, um pedido, um prazo. No relatório: dado, método, recomendação.",
+          "minWords": 200
+        },
+        {
+          "type": "write",
+          "prompt": "Agora o outro registro: escreva um conto de 200 palavras com um narrador em primeira pessoa que esconde algo do leitor. Não explique o que ele esconde — deixe uma pista concreta (um objeto, uma hora, um nome repetido).",
+          "hint": "Uma pista basta. Se o leitor precisar de duas, o conto virou explicação.",
+          "minWords": 200
+        }
+      ]
+    },
+    {
+      "id": "s12-l5",
+      "title": "Entrevistas, comunidades e tradução",
+      "type": "speaking",
+      "minutes": 22,
+      "objectives": [
+        "Prepare and conduct a short interview in Portuguese.",
+        "Transcribe and edit speech without flattening it.",
+        "Translate idioms by effect rather than by word."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Sair do material didático",
+          "text": "O último passo é usar o português com pessoas, não com exercícios. Entreviste alguém: um vizinho, um colega, um parente brasileiro, um falante em comunidade online. Cinco perguntas bem feitas valem mais que cinquenta aleatórias. Grave (com autorização), transcreva cinco minutos e edite: cortar hesitação é edição, não traição."
+        },
+        {
+          "type": "phrases",
+          "title": "Perguntas que abrem histórias",
+          "items": [
+            { "pt": "Como era o lugar onde você cresceu?", "en": "What was the place where you grew up like?", "note": "Opens description, not yes/no." },
+            { "pt": "O que mudou desde então?", "en": "What has changed since then?", "note": "Invites comparison and time." },
+            { "pt": "Tem alguma história que você conta sempre?", "en": "Is there a story you always tell?", "note": "Gets a rehearsed, fluent narrative — ideal for listening." },
+            { "pt": "O que você aprendeu do jeito difícil?", "en": "What did you learn the hard way?", "note": "Elicits emotion and idiom." },
+            { "pt": "Se você pudesse mudar uma coisa, o que seria?", "en": "If you could change one thing, what would it be?", "note": "Triggers the conditional and subjunctive." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Entrevista, transcrição e tradução",
+          "items": [
+            { "pt": "a autorização", "en": "permission, consent", "pos": "noun", "gender": "f", "example": "Pedi autorização para gravar.", "exampleEn": "I asked permission to record." },
+            { "pt": "a gravação", "en": "recording", "pos": "noun", "gender": "f", "example": "A gravação tem quarenta minutos.", "exampleEn": "The recording is forty minutes long." },
+            { "pt": "a transcrição", "en": "transcript, transcription", "pos": "noun", "gender": "f", "example": "A transcrição literal mantém as hesitações.", "exampleEn": "A literal transcript keeps the hesitations." },
+            { "pt": "editar", "en": "to edit", "pos": "verb", "example": "Editei sem mudar o sentido.", "exampleEn": "I edited without changing the meaning." },
+            { "pt": "a hesitação", "en": "hesitation", "pos": "noun", "gender": "f", "example": "Mantive uma hesitação para preservar a voz.", "exampleEn": "I kept one hesitation to preserve the voice." },
+            { "pt": "o depoimento", "en": "first-hand account", "pos": "noun", "gender": "m", "example": "O depoimento dura cinco minutos.", "exampleEn": "The account lasts five minutes." },
+            { "pt": "a fala espontânea", "en": "spontaneous speech", "pos": "phrase", "gender": "f", "example": "A fala espontânea tem marcas que a escrita não tem.", "exampleEn": "Spontaneous speech has markers writing lacks." },
+            { "pt": "a comunidade", "en": "community", "pos": "noun", "gender": "f", "example": "Participei de uma comunidade de conversação.", "exampleEn": "I joined a conversation community." },
+            { "pt": "o falso amigo", "en": "false friend", "pos": "phrase", "gender": "m", "example": "\"Atualmente\" não é \"actually\".", "exampleEn": "\"Atualmente\" does not mean \"actually\"." },
+            { "pt": "a equivalência", "en": "equivalence (translation)", "pos": "noun", "gender": "f", "example": "Busquei equivalência de efeito, não de palavra.", "exampleEn": "I aimed for equivalence of effect, not of word." },
+            { "pt": "o registro", "en": "register", "pos": "noun", "gender": "m", "example": "Mantive o registro informal do original.", "exampleEn": "I kept the original's informal register." },
+            { "pt": "a nota do tradutor", "en": "translator's note", "pos": "phrase", "gender": "f", "example": "Usei uma nota do tradutor para o termo regional.", "exampleEn": "I used a translator's note for the regional term." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "traducao-idiomas",
+          "title": "Traduzir pelo efeito",
+          "explain": "Idioms almost never survive literal translation: \"engolir sapos\" is not \"swallow frogs\" in English; \"chutar o balde\" is not \"kick the bucket\" (that means to die). Translate the function: what the speaker is doing with the phrase. Keep register, keep the image if it survives, and add a translator's note if the culture-specific reference cannot.",
+          "table": {
+            "head": ["Portuguese", "Literal trap", "Effect in English"],
+            "rows": [
+              ["engolir sapos", "swallow frogs", "put up with humiliation"],
+              ["chutar o balde", "kick the bucket (WRONG)", "lose your temper / give up"],
+              ["dar com os burros n'água", "hit the water with donkeys", "fail completely"],
+              ["puxar o saco", "pull the sack", "to flatter, to suck up"],
+              ["quebrar o galho", "break the branch", "to help out temporarily"],
+              ["atualmente", "actually (WRONG)", "currently"],
+              ["eventualmente", "eventually (WRONG)", "possibly, occasionally"]
+            ]
+          },
+          "examples": [
+            { "pt": "Ele puxa o saco do chefe desde que chegou.", "en": "He's been sucking up to the boss since day one." },
+            { "pt": "Quebra esse galho pra mim hoje?", "en": "Can you bail me out today?" },
+            { "pt": "Atualmente, trabalho em casa. Eventualmente, vou ao escritório.", "en": "Currently I work from home. Occasionally I go to the office." }
+          ],
+          "mistakes": [
+            { "wrong": "Traduzir \"chutar o balde\" como \"kick the bucket\".", "right": "\"lose it\" / \"throw in the towel\".", "why": "kick the bucket means to die — a false friend at idiom level." },
+            { "wrong": "Traduzir \"atualmente\" como \"actually\".", "right": "\"currently\".", "why": "Actually = na verdade." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Entrevista e tradução",
+          "questions": [
+            {
+              "q": "Qual pergunta tende a produzir uma história, e não um sim/não?",
+              "choices": ["Você gosta daqui?", "Como era o lugar onde você cresceu?", "Você mora aqui há muito tempo?", "Está tudo bem?"],
+              "answer": 1,
+              "why": "Open questions with como/que invite narrative."
+            },
+            {
+              "q": "Antes de gravar uma entrevista, você precisa de...",
+              "choices": ["um roteiro fechado", "autorização da pessoa", "um tradutor", "silêncio absoluto"],
+              "answer": 1,
+              "why": "Consent first."
+            },
+            {
+              "q": "\"Puxar o saco\" significa...",
+              "choices": ["carregar peso", "bajular alguém", "reclamar", "fazer piada"],
+              "answer": 1,
+              "why": "To flatter, to suck up."
+            },
+            {
+              "q": "Qual é o par de falsos amigos correto?",
+              "choices": ["atualmente = actually", "eventualmente = eventually", "atualmente = currently", "realizar = to realize"],
+              "answer": 2,
+              "why": "atualmente = currently; actually = na verdade."
+            },
+            {
+              "q": "Ao editar uma transcrição, você deve...",
+              "choices": ["corrigir tudo para a norma culta", "preservar o registro e cortar hesitação sem mudar o sentido", "inventar frases mais claras", "traduzir para o inglês"],
+              "answer": 1,
+              "why": "Editing removes noise, not voice."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Sua entrevista de cinco minutos",
+          "items": [
+            { "pt": "Posso gravar nossa conversa? É para um projeto de estudo de português.", "en": "May I record our conversation? It's for a Portuguese study project." },
+            { "pt": "Tem alguma história que você conta sempre sobre aquele tempo?", "en": "Is there a story you always tell about that time?" },
+            { "pt": "Deixa eu confirmar: você disse que mudou de cidade em 2005, certo?", "en": "Let me confirm: you said you moved cities in 2005, right?" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12-l6",
+      "title": "Projeto final: dez minutos em português",
+      "type": "checkpoint",
+      "minutes": 30,
+      "objectives": [
+        "Plan, produce and deliver a ten-minute piece entirely in Portuguese.",
+        "Work from a script you wrote, not from translation.",
+        "Evaluate your own performance against explicit criteria."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Escolha o formato",
+          "text": "Quatro caminhos, todos válidos: (1) documentário curto sobre um lugar ou ofício; (2) podcast de entrevista; (3) ensaio argumentativo de 1.500 palavras; (4) apresentação oral com slides. Escolha o que você faria mesmo sem nota — o projeto final é longo, e motivação vale mais que talento."
+        },
+        {
+          "type": "note",
+          "title": "Cronograma de quatro semanas",
+          "text": "Semana 1: pesquisa e pauta. Semana 2: gravação ou primeiro rascunho completo — sem editar. Semana 3: edição, cortando 20% e checando registro. Semana 4: versão final, escuta ou leitura em voz alta, correção de pronúncia e entrega. A regra que salva projetos: nunca deixe a edição para a última semana."
+        },
+        {
+          "type": "grammar",
+          "id": "roteiro-apresentacao",
+          "title": "Fórmulas para abrir, sustentar e fechar",
+          "explain": "A ten-minute piece in Portuguese needs signposting, or the listener loses the thread. Open by naming the question; announce each section; mark transitions; close by answering the opening question. These formulas are not padding — they are the listener's map.",
+          "table": {
+            "head": ["Function", "Formula"],
+            "rows": [
+              ["Opening", "Neste trabalho, eu vou mostrar que..."],
+              ["Announcing sections", "Primeiro... Em seguida... Por último..."],
+              ["Transition", "Isso nos leva ao segundo ponto."],
+              ["Example", "Um caso ilustra bem isso: ..."],
+              ["Concession", "É verdade que...; ainda assim, ..."],
+              ["Closing", "Voltando à pergunta inicial: ..."],
+              ["Acknowledgement", "Agradeço a participação de..."],
+              ["Sources", "As fontes estão listadas no final."]
+            ]
+          },
+          "examples": [
+            { "pt": "Neste episódio, eu vou mostrar como um rio desapareceu do mapa da cidade — e por que isso ainda importa.", "en": "In this episode I'll show how a river vanished from the city map — and why that still matters." },
+            { "pt": "Voltando à pergunta inicial: é possível preservar a memória sem congelar a cidade?", "en": "Returning to the opening question: can memory be preserved without freezing the city?" }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escreva a pauta do seu projeto final: formato escolhido, pergunta central, três seções com uma frase cada, duas fontes ou entrevistados, e o que o ouvinte deve levar no final. Máximo 250 palavras.",
+          "hint": "Se você não consegue resumir a pergunta central em uma frase, o projeto ainda não está definido.",
+          "minWords": 150
+        },
+        {
+          "type": "quiz",
+          "title": "Antes de entregar",
+          "questions": [
+            {
+              "q": "Qual é a melhor abertura para uma peça de dez minutos?",
+              "choices": ["Um agradecimento longo", "A pergunta central do trabalho", "Uma lista de fontes", "Uma desculpa pelo sotaque"],
+              "answer": 1,
+              "why": "Name the question, then answer it."
+            },
+            {
+              "q": "Quando editar?",
+              "choices": ["Na última semana", "Na semana 3, cortando cerca de 20%", "Nunca — o rascunho é mais autêntico", "Só depois de entregar"],
+              "answer": 1,
+              "why": "Editing early leaves time for the final pass."
+            },
+            {
+              "q": "Para que servem as fórmulas de transição?",
+              "choices": ["Para encher tempo", "Para dar ao ouvinte um mapa do texto", "Para parecer formal", "Para evitar exemplos"],
+              "answer": 1,
+              "why": "Signposting keeps long pieces followable."
+            },
+            {
+              "q": "O que caracteriza um projeto final bem-sucedido em C2?",
+              "choices": ["Sotaque nativo perfeito", "Pergunta clara, estrutura sustentada e registro consistente", "Uso de palavras difíceis", "Duração exata"],
+              "answer": 1,
+              "why": "Clarity plus control beats accent imitation."
+            },
+            {
+              "q": "Se o projeto for um podcast com entrevistado, o que não pode faltar?",
+              "choices": ["Trilha sonora", "Autorização para gravar e editar", "Tradução simultânea", "Roteiro lido pelo convidado"],
+              "answer": 1,
+              "why": "Consent and editing permission."
+            }
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "items": [
+            "Produzir uma peça de dez minutos inteiramente em português: documentário, podcast, ensaio de 1.500 palavras ou apresentação.",
+            "Ler um romance brasileiro completo e escrever uma resenha de 300 palavras.",
+            "Assistir a um filme brasileiro sem legendas e resumir o enredo e duas cenas em português.",
+            "Conduzir e transcrever uma entrevista de cinco minutos, editando sem apagar a voz do entrevistado.",
+            "Traduzir cinco expressões idiomáticas pelo efeito, justificando cada escolha.",
+            "Autoavaliar a entrega com critérios explícitos: clareza, estrutura, registro, pronúncia e fluência."
+          ]
+        }
+      ]
+    }
+  ]
+}

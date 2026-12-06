@@ -1,0 +1,813 @@
+{
+  "id": 11,
+  "level": "C2",
+  "title": "Near-native listening and expression",
+  "goal": "Understand an unscripted 30-minute conversation and take part in a 20-minute discussion.",
+  "lessons": [
+    {
+      "id": "s11-l1",
+      "title": "Ironia e sarcasmo",
+      "type": "listening",
+      "minutes": 20,
+      "objectives": [
+        "Hear the intonational difference between a compliment and an attack.",
+        "Use five Brazilian irony markers naturally.",
+        "Avoid irony in writing where tone cannot carry it."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "A ironia mora na entonação",
+          "text": "Em português brasileiro, a ironia raramente depende das palavras: depende da curva melódica. Um \"que maravilha\" dito com voz descendente e alongada significa o contrário. Marcadores explícitos existem — \"imagina\", \"claro\", \"pois sim\", \"ata\", \"sei\" —, mas o falante nativo os percebe pelo tom antes de perceber a palavra. Quem aprende só pelo dicionário entende o elogio e perde a piada."
+        },
+        {
+          "type": "listen",
+          "title": "Cinco falas, cinco intenções",
+          "items": [
+            {
+              "pt": "— Conseguiu entregar no prazo? — Claro. Só três semanas depois.",
+              "en": "\"Did you deliver on time?\" \"Sure. Only three weeks late.\""
+            },
+            {
+              "pt": "Que organização impecável, hein? A pasta nem tem etiqueta.",
+              "en": "What impeccable organisation, huh? The folder doesn't even have a label."
+            },
+            {
+              "pt": "— Você leu o contrato? — Imagina. Eu confio em todo mundo.",
+              "en": "\"Did you read the contract?\" \"As if. I trust everyone.\""
+            },
+            {
+              "pt": "Adoro reunião que podia ter sido um e-mail. Adoro mesmo.",
+              "en": "I love a meeting that could have been an email. I really do."
+            },
+            {
+              "pt": "— Ele é pontual? — Pois sim. Chegou duas horas depois e disse que o trânsito estava impossível.",
+              "en": "\"Is he punctual?\" \"Yeah, right. He showed up two hours late and said traffic was impossible.\""
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Marcadores de ironia e sarcasmo",
+          "items": [
+            { "pt": "imagina", "en": "as if / don't worry (can be sincere or ironic)", "pos": "interjection", "example": "— Você me empresta o carro? — Imagina.", "exampleEn": "\"Will you lend me the car?\" \"As if.\"" },
+            { "pt": "claro", "en": "sure, of course (ironic when drawn out)", "pos": "adverb", "example": "Claro que eu sabia... só descobri agora.", "exampleEn": "Of course I knew... I only just found out." },
+            { "pt": "pois sim", "en": "yeah, right (pure sarcasm)", "pos": "expression", "example": "Pois sim, ele vai pagar mesmo.", "exampleEn": "Yeah right, he's really going to pay." },
+            { "pt": "ata", "en": "\"right\" / dismissive interjection", "pos": "interjection", "example": "Ata, conta outra.", "exampleEn": "Right, tell me another one." },
+            { "pt": "sei", "en": "\"sure\" said flatly = disbelief", "pos": "interjection", "example": "Sei... e eu sou a rainha da Inglaterra.", "exampleEn": "Sure... and I'm the Queen of England." },
+            { "pt": "hein?", "en": "huh? (also challenges a claim)", "pos": "interjection", "example": "Que organização impecável, hein?", "exampleEn": "What impeccable organisation, huh?" },
+            { "pt": "que maravilha", "en": "\"how wonderful\" (often ironic)", "pos": "expression", "example": "Que maravilha, choveu no dia do casamento.", "exampleEn": "Wonderful, it rained on the wedding day." },
+            { "pt": "só que não", "en": "except not / not at all", "pos": "expression", "example": "Vou começar a dieta amanhã. Só que não.", "exampleEn": "I'll start the diet tomorrow. Yeah, no." },
+            { "pt": "a ironia", "en": "irony", "pos": "noun", "gender": "f", "example": "A ironia dele é seca, sem sorriso.", "exampleEn": "His irony is dry, without a smile." },
+            { "pt": "o sarcasmo", "en": "sarcasm", "pos": "noun", "gender": "m", "example": "O sarcasmo pode machucar de verdade.", "exampleEn": "Sarcasm can genuinely hurt." },
+            { "pt": "a entonação", "en": "intonation", "pos": "noun", "gender": "f", "example": "A entonação muda todo o sentido.", "exampleEn": "Intonation changes the whole meaning." },
+            { "pt": "a segunda intenção", "en": "ulterior motive / hidden meaning", "pos": "phrase", "gender": "f", "example": "Aquele elogio tinha segunda intenção.", "exampleEn": "That compliment had a hidden meaning." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "ironia-estruturas",
+          "title": "As estruturas que carregam ironia",
+          "explain": "Irony in Portuguese is often built with a superlative plus a contradicting detail, with a rhetorical question, or with an understatement (litotes). The pattern is: strong positive word + concrete evidence against it. In writing, this only works if the evidence follows immediately; otherwise the reader takes the sentence literally.",
+          "table": {
+            "head": ["Structure", "Example", "Reading"],
+            "rows": [
+              ["Superlative + contradicting fact", "Serviço impecável: duas horas de espera.", "It was terrible"],
+              ["Rhetorical question", "Você acha que eu nasci ontem?", "Don't insult my intelligence"],
+              ["Understatement", "Não foi exatamente o meu melhor dia.", "It was a disaster"],
+              ["False concession", "Bonito, né? Pena que não funciona.", "It's broken"],
+              ["Exaggerated agreement", "Com certeza, e o Papa é ateu.", "I don't believe you"]
+            ]
+          },
+          "examples": [
+            { "pt": "Excelente ideia — só falta combinar com a realidade.", "en": "Excellent idea — it just needs to be reconciled with reality." },
+            { "pt": "Foi uma reunião produtiva: decidimos marcar outra reunião.", "en": "It was a productive meeting: we decided to schedule another meeting." },
+            { "pt": "Não é que ele seja mentiroso; é que a verdade tem horário flexível com ele.", "en": "It's not that he's a liar; it's that the truth keeps flexible hours with him." }
+          ],
+          "mistakes": [
+            { "wrong": "Usar ironia em e-mail formal.", "right": "Em texto formal, diga o problema diretamente.", "why": "Without tone, irony reads as either confusion or aggression." },
+            { "wrong": "\"Que maravilha\" dito com entusiasmo real para criticar.", "right": "A ironia precisa de curva descendente e contexto de queixa.", "why": "Bright, rising intonation signals sincerity." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Elogio ou ataque?",
+          "questions": [
+            {
+              "q": "\"Que organização impecável, hein? A pasta nem tem etiqueta.\" O falante quer dizer que...",
+              "choices": ["a organização está ótima", "a organização é péssima", "ele não viu a pasta", "ele elogia a etiqueta"],
+              "answer": 1,
+              "why": "Superlative + contradicting fact = irony."
+            },
+            {
+              "q": "\"Pois sim\" expressa...",
+              "choices": ["concordância sincera", "descrença sarcástica", "pedido de desculpas", "surpresa positiva"],
+              "answer": 1,
+              "why": "It is the classic Brazilian sarcastic agreement."
+            },
+            {
+              "q": "\"Não foi exatamente o meu melhor dia\" é exemplo de...",
+              "choices": ["hipérbole", "eufemismo/atenuação", "metáfora", "personificação"],
+              "answer": 1,
+              "why": "Understatement: litotes. The day was bad."
+            },
+            {
+              "q": "Qual frase é ironia de forma mais clara?",
+              "choices": ["Adorei o filme.", "Que ótimo: o carro quebrou de novo.", "O filme foi longo.", "Não gostei do final."],
+              "answer": 1,
+              "why": "Positive word + bad fact."
+            },
+            {
+              "q": "Por que evitar ironia em e-mail formal?",
+              "choices": ["Porque é gíria", "Porque sem entonação o leitor pode levar a sério", "Porque é gramaticalmente errado", "Porque não existe em português"],
+              "answer": 1,
+              "why": "Tone is unavailable; the sentence must be literal."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Diga com a intenção certa",
+          "items": [
+            { "pt": "Que maravilha. Choveu justo no dia da mudança.", "en": "Wonderful. It rained on moving day of all days." },
+            { "pt": "Pois sim, ele é super pontual.", "en": "Yeah right, he's super punctual." },
+            { "pt": "Foi uma reunião produtiva: decidimos marcar outra reunião.", "en": "It was a productive meeting: we decided to schedule another one." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11-l2",
+      "title": "O que ela quis dizer? Implícitos e subentendidos",
+      "type": "listening",
+      "minutes": 20,
+      "objectives": [
+        "Read indirect requests that never contain a verb of asking.",
+        "Recognise Brazilian politeness strategies and their limits.",
+        "Distinguish what is said, what is implied, and what is presupposed."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Brasileiro raramente pede direto",
+          "text": "Quando alguém diz \"tá frio aqui\", pode estar pedindo que você feche a janela. \"A gente se fala\" costuma encerrar uma conversa, não marcar um próximo contato. \"Vamos marcar qualquer dia\" é, na maioria das vezes, um não educado. Aprender português em nível avançado é aprender a ouvir o pedido dentro da observação."
+        },
+        {
+          "type": "listen",
+          "title": "Observações que são pedidos",
+          "items": [
+            {
+              "pt": "— Nossa, tá frio aqui, né? — É, tá. (levanta e fecha a janela)",
+              "en": "\"Wow, it's cold in here, isn't it?\" \"Yeah, it is.\" (gets up and closes the window)"
+            },
+            {
+              "pt": "— Você vai passar perto do mercado hoje? — Vou, quer alguma coisa?",
+              "en": "\"Are you going past the market today?\" \"I am, do you need anything?\""
+            },
+            {
+              "pt": "— Já é bem tarde... — É, vou indo então.",
+              "en": "\"It's quite late already...\" \"Yeah, I'll get going then.\""
+            },
+            {
+              "pt": "— A gente se fala! — Falou, bom descanso.",
+              "en": "\"Talk to you!\" \"Take care, rest well.\""
+            },
+            {
+              "pt": "— Vamos marcar qualquer dia desses. — Vamos! (os dois sabem que não vão)",
+              "en": "\"Let's get together one of these days.\" \"We should!\" (both know they won't)"
+            },
+            {
+              "pt": "— Você consegue dar uma olhada nisso até amanhã, se não for incômodo? — Consigo, sem problema.",
+              "en": "\"Could you take a look at this by tomorrow, if it's not a bother?\" \"I can, no problem.\""
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Cortesia indireta",
+          "items": [
+            { "pt": "se não for incômodo", "en": "if it's not a bother", "pos": "phrase", "example": "Me manda o arquivo, se não for incômodo.", "exampleEn": "Send me the file, if it's not a bother." },
+            { "pt": "você consegue...?", "en": "can you manage to...? (soft request)", "pos": "phrase", "example": "Você consegue terminar hoje?", "exampleEn": "Can you manage to finish today?" },
+            { "pt": "será que...", "en": "I wonder if... (hedged request)", "pos": "phrase", "example": "Será que dá tempo?", "exampleEn": "I wonder if there's time." },
+            { "pt": "dá para...", "en": "is it possible to...", "pos": "phrase", "example": "Dá para adiantar?", "exampleEn": "Is it possible to bring it forward?" },
+            { "pt": "a gente se fala", "en": "talk soon (conversation closer)", "pos": "phrase", "example": "Bom, a gente se fala.", "exampleEn": "Well, talk soon." },
+            { "pt": "qualquer dia desses", "en": "one of these days (often a non-plan)", "pos": "phrase", "example": "Vamos tomar um café qualquer dia desses.", "exampleEn": "Let's grab a coffee one of these days." },
+            { "pt": "imagina", "en": "not at all / no worries", "pos": "interjection", "example": "— Desculpa o atraso. — Imagina!", "exampleEn": "\"Sorry I'm late.\" \"Not at all!\"" },
+            { "pt": "que isso", "en": "no way / don't mention it (deflecting praise)", "pos": "expression", "example": "— Você foi ótimo. — Que isso, nada.", "exampleEn": "\"You were great.\" \"No way, not at all.\"" },
+            { "pt": "deixa comigo", "en": "leave it to me", "pos": "phrase", "example": "Deixa comigo, eu resolvo.", "exampleEn": "Leave it to me, I'll sort it." },
+            { "pt": "o subentendido", "en": "what is implied but unsaid", "pos": "noun", "gender": "m", "example": "O subentendido está no tom, não nas palavras.", "exampleEn": "The implication is in the tone, not the words." },
+            { "pt": "a pressuposição", "en": "presupposition", "pos": "noun", "gender": "f", "example": "\"Parou de fumar\" pressupõe que fumava.", "exampleEn": "\"Stopped smoking\" presupposes he used to smoke." },
+            { "pt": "o não dito", "en": "the unsaid", "pos": "phrase", "gender": "m", "example": "O não dito pesa mais que a frase.", "exampleEn": "The unsaid weighs more than the sentence." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "implicitos",
+          "title": "Dito, implícito, pressuposto",
+          "explain": "Three layers: what is said (literal content), what is implied (the intended request or judgement), and what is presupposed (the information taken for granted). \"Você já parou de fumar?\" presupposes you smoked. \"Ainda trabalha ali?\" presupposes you worked there. Mastering these layers is what lets you answer the real question instead of the literal one.",
+          "table": {
+            "head": ["Utterance", "Presupposes", "Implies"],
+            "rows": [
+              ["Você já parou de fumar?", "you used to smoke", "I think you should stop"],
+              ["Ainda trabalha naquela empresa?", "you worked there", "I heard you might have left"],
+              ["Tá frio aqui, né?", "nothing", "please close the window"],
+              ["Já é tarde...", "nothing", "time to end the visit"],
+              ["Ele finalmente terminou o curso.", "it took a long time", "mild criticism"],
+              ["Vamos marcar qualquer dia.", "nothing", "probably never"]
+            ]
+          },
+          "examples": [
+            { "pt": "— Você não vai querer ir, né? — Na verdade, eu queria.", "en": "\"You don't want to go, do you?\" \"Actually, I do.\"" },
+            { "pt": "— Achei que você não vinha mais. — Eu avisei que estava a caminho.", "en": "\"I thought you weren't coming anymore.\" \"I said I was on my way.\"" },
+            { "pt": "— Interessante esse seu projeto... — Obrigado? — É, bem... diferente.", "en": "\"Interesting, this project of yours...\" \"Thanks?\" \"Yeah, well... different.\"" }
+          ],
+          "mistakes": [
+            { "wrong": "Responder só ao literal: \"Não, não estou com frio.\"", "right": "Perceber o pedido e agir ou perguntar: \"Quer que eu feche a janela?\"", "why": "The literal answer ignores the request and sounds obtuse." },
+            { "wrong": "Tratar \"vamos marcar\" como compromisso.", "right": "Confirmar data e hora se realmente quiser.", "why": "Without a date it is a polite closing, not a plan." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Ouça o pedido por trás da frase",
+          "questions": [
+            {
+              "q": "\"Nossa, tá frio aqui, né?\" numa sala com a janela aberta significa...",
+              "choices": ["um comentário sobre o clima", "um pedido para fechar a janela", "um convite para sair", "uma reclamação do aquecimento"],
+              "answer": 1,
+              "why": "Observation + shared context = indirect request."
+            },
+            {
+              "q": "\"Você vai passar perto do mercado hoje?\" é...",
+              "choices": ["uma pergunta sobre o trajeto", "um pedido para comprar algo", "um convite para ir junto", "uma reclamação"],
+              "answer": 1,
+              "why": "The next turn confirms: \"quer alguma coisa?\""
+            },
+            {
+              "q": "\"Vamos marcar qualquer dia desses\" geralmente significa...",
+              "choices": ["um convite firme", "um encerramento educado, sem plano real", "uma promessa de casamento", "uma crítica"],
+              "answer": 1,
+              "why": "No date = no plan."
+            },
+            {
+              "q": "\"Você já parou de fumar?\" pressupõe que...",
+              "choices": ["a pessoa nunca fumou", "a pessoa fumava", "a pessoa vai começar", "a pessoa odeia cigarros"],
+              "answer": 1,
+              "why": "parar presupposes a previous habit."
+            },
+            {
+              "q": "Qual resposta mostra que você entendeu o implícito?",
+              "choices": ["\"Não estou com frio.\"", "\"Quer que eu feche a janela?\"", "\"O inverno está chegando.\"", "\"Eu também gosto de frio.\""],
+              "answer": 1,
+              "why": "It answers the request, not just the words."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Reformule o pedido",
+          "items": [
+            { "pt": "Você consegue revisar esse texto até amanhã, se não for incômodo?", "en": "Can you review this text by tomorrow, if it's not a bother?" },
+            { "pt": "Será que dá para adiantar a reunião?", "en": "I wonder if the meeting could be brought forward?" },
+            { "pt": "Já é tarde, vou indo. A gente se fala!", "en": "It's late, I'm off. Talk soon!" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11-l3",
+      "title": "Trocadilhos, jogos de palavra e provérbios",
+      "type": "lesson",
+      "minutes": 18,
+      "objectives": [
+        "Understand puns built on homophones and near-homophones.",
+        "Use ten high-frequency Brazilian proverbs correctly.",
+        "Explain a joke's mechanism in Portuguese."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "O português é um campo de trocadilhos",
+          "text": "A língua oferece muitos pares que soam quase iguais: caçar/cassar, concerto/conserto, sessão/seção/cessão, mau/mal, mais/mas. Daí nascem trocadilhos de rádio, de propaganda e de bar. Provérbios entram no mesmo jogo: são frases prontas que condensam uma moral e aparecem truncadas na conversa — \"água mole...\" e o outro completa."
+        },
+        {
+          "type": "listen",
+          "title": "Trocadilhos e provérbios em contexto",
+          "items": [
+            {
+              "pt": "— Você sabe a diferença entre caçar e cassar? — Sei: um é com C, o outro também.",
+              "en": "\"Do you know the difference between to hunt and to revoke?\" \"I do: one's with a C, and so's the other.\""
+            },
+            {
+              "pt": "— Vou fazer um concerto hoje. — De música? — Não, de conserto: a torneira está vazando.",
+              "en": "\"I'm doing a concerto today.\" \"A concert?\" \"No, a repair: the tap is leaking.\""
+            },
+            {
+              "pt": "Água mole em pedra dura tanto bate até que fura.",
+              "en": "Soft water on hard stone beats until it makes a hole — persistence wins."
+            },
+            {
+              "pt": "Quem não arrisca não petisca.",
+              "en": "Who doesn't take a risk doesn't get a snack — nothing ventured, nothing gained."
+            },
+            {
+              "pt": "— Ele vai desistir? — Filho de peixe, peixinho é.",
+              "en": "\"Will he give up?\" \"The child of a fish is a little fish — like father, like son.\""
+            },
+            {
+              "pt": "— E o projeto? — Em casa de ferreiro, espeto de pau.",
+              "en": "\"And the project?\" \"In the blacksmith's house, a wooden spit — the shoemaker's children go barefoot.\""
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Provérbios essenciais",
+          "items": [
+            { "pt": "Água mole em pedra dura tanto bate até que fura.", "en": "Persistence wears down resistance.", "pos": "proverb", "example": "Insistiu por anos: água mole em pedra dura.", "exampleEn": "He insisted for years: persistence wins." },
+            { "pt": "Quem não arrisca não petisca.", "en": "Nothing ventured, nothing gained.", "pos": "proverb", "example": "Aceitou o convite: quem não arrisca não petisca.", "exampleEn": "He accepted: nothing ventured, nothing gained." },
+            { "pt": "Filho de peixe, peixinho é.", "en": "Like father, like son.", "pos": "proverb", "example": "A filha também canta: filho de peixe.", "exampleEn": "The daughter sings too: like father, like son." },
+            { "pt": "Em casa de ferreiro, espeto de pau.", "en": "The shoemaker's children go barefoot.", "pos": "proverb", "example": "O webdesigner tem um site horrível: em casa de ferreiro...", "exampleEn": "The web designer's own site is awful: shoemaker's children." },
+            { "pt": "Quem conta um conto aumenta um ponto.", "en": "Every retelling adds a detail.", "pos": "proverb", "example": "Não confie no relato: quem conta um conto...", "exampleEn": "Don't trust the account: stories grow in the telling." },
+            { "pt": "Mais vale um pássaro na mão do que dois voando.", "en": "A bird in the hand is worth two in the bush.", "pos": "proverb", "example": "Aceitou a proposta menor: mais vale um pássaro na mão.", "exampleEn": "He took the smaller offer: a bird in the hand." },
+            { "pt": "Cada macaco no seu galho.", "en": "Everyone mind their own business / stay in your lane.", "pos": "proverb", "example": "Não opine sobre o time dele: cada macaco no seu galho.", "exampleEn": "Don't comment on his team: stay in your lane." },
+            { "pt": "De grão em grão, a galinha enche o papo.", "en": "Little by little, it adds up.", "pos": "proverb", "example": "Economiza todo dia: de grão em grão.", "exampleEn": "He saves daily: little by little it adds up." },
+            { "pt": "Não adianta chorar sobre o leite derramado.", "en": "Don't cry over spilt milk.", "pos": "proverb", "example": "Perdeu o prazo; não adianta chorar.", "exampleEn": "He missed the deadline; no use crying over it." },
+            { "pt": "Uma mão lava a outra.", "en": "You scratch my back, I'll scratch yours.", "pos": "proverb", "example": "Ajudaram-se mutuamente: uma mão lava a outra.", "exampleEn": "They helped each other: one hand washes the other." },
+            { "pt": "O trocadilho", "en": "pun", "pos": "noun", "gender": "m", "example": "O trocadilho só funciona em português.", "exampleEn": "The pun only works in Portuguese." },
+            { "pt": "o homófono", "en": "homophone", "pos": "noun", "gender": "m", "example": "Mau e mal são quase homófonos no Brasil.", "exampleEn": "mau and mal are near-homophones in Brazil." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "homofonos",
+          "title": "Pares que o ouvido confunde",
+          "explain": "Brazilian Portuguese neutralises some final vowels, so pairs that are distinct in writing sound identical in speech: mau/mal, mais/mas, concerto/conserto, caçar/cassar, sessão/seção/cessão, eminente/iminente. In writing you must choose by meaning; in listening you must choose by context. Advertising and jokes exploit exactly this gap.",
+          "table": {
+            "head": ["Pair", "Meaning A", "Meaning B"],
+            "rows": [
+              ["mau / mal", "bad (adjective)", "badly (adverb) / evil"],
+              ["mais / mas", "more", "but"],
+              ["concerto / conserto", "concert", "repair"],
+              ["caçar / cassar", "to hunt", "to revoke (a mandate)"],
+              ["sessão / seção / cessão", "session", "section / cession"],
+              ["eminente / iminente", "eminent", "imminent"],
+              ["acender / ascender", "to light", "to rise"],
+              ["tacha / taxa", "tack / fault", "fee, rate"]
+            ]
+          },
+          "examples": [
+            { "pt": "O concerto foi bom, mas o conserto do carro foi caro.", "en": "The concert was good, but the car repair was expensive." },
+            { "pt": "Ele é um advogado eminente, e a decisão é iminente.", "en": "He is an eminent lawyer, and the decision is imminent." },
+            { "pt": "Mais um dia, mas valeu a pena.", "en": "One more day, but it was worth it." }
+          ],
+          "mistakes": [
+            { "wrong": "Eu fiz mau.", "right": "Eu fiz mal.", "why": "mal is the adverb; mau is the adjective (um mau dia)." },
+            { "wrong": "Eu quero mas café.", "right": "Eu quero mais café.", "why": "mais = more; mas = but." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Provérbio certo, palavra certa",
+          "questions": [
+            {
+              "q": "\"Água mole em pedra dura...\" completa-se com...",
+              "choices": ["faz lama", "tanto bate até que fura", "nunca volta", "molha a pedra"],
+              "answer": 1,
+              "why": "Persistence wears down resistance."
+            },
+            {
+              "q": "\"Em casa de ferreiro, espeto de pau\" critica...",
+              "choices": ["quem não sabe usar ferramentas", "quem cuida dos outros e negligencia o próprio", "quem trabalha demais", "quem não tem casa"],
+              "answer": 1,
+              "why": "The shoemaker's children go barefoot."
+            },
+            {
+              "q": "Qual par é de homófonos no Brasil?",
+              "choices": ["casa / caça", "concerto / conserto", "livro / livre", "porta / porta"],
+              "answer": 1,
+              "why": "Same sound, different meanings."
+            },
+            {
+              "q": "Complete: \"Ele agiu ____, mas não é um homem ____.\"",
+              "choices": ["mal / mau", "mau / mal", "mal / mal", "mau / mau"],
+              "answer": 0,
+              "why": "adverb mal + adjective mau."
+            },
+            {
+              "q": "\"Cada macaco no seu galho\" significa...",
+              "choices": ["cada um cuide da sua vida", "todos juntos", "ninguém presta", "subir na vida"],
+              "answer": 0,
+              "why": "Stay in your own lane."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escolha um provérbio e escreva uma pequena crônica de 120 palavras em que ele se confirme — ou se revele falso. Não cite o provérbio no começo; deixe que o leitor o reconheça no fim.",
+          "hint": "Estrutura de crônica: cena concreta → complicação → desfecho com o provérbio embutido.",
+          "minWords": 120
+        }
+      ]
+    },
+    {
+      "id": "s11-l4",
+      "title": "Discurso político e social",
+      "type": "reading",
+      "minutes": 22,
+      "objectives": [
+        "Decode euphemism and abstraction in public discourse.",
+        "Identify hedging, generalisation and appeals to \"o povo\".",
+        "Take a position in a debate without inflaming it."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "O que o eufemismo esconde",
+          "text": "\"Ajuste fiscal\" costuma significar corte de gastos; \"flexibilização\" costuma significar menos regras; \"reforma\" pode significar mudança de regras previdenciárias ou trabalhistas; \"pacote de medidas\" esconde decisões heterogêneas sob um rótulo técnico. Nada disso é necessariamente mentira — é abstração que transfere o custo cognitivo para o ouvinte. C2 é desmontar o rótulo e perguntar: quem ganha, quem paga, a partir de quando."
+        },
+        {
+          "type": "read",
+          "title": "Trecho de comentário político (original, para análise)",
+          "pt": "O governo anunciou um pacote de medidas que, segundo o ministro, \"moderniza a máquina pública e devolve eficiência ao Estado\". Na prática, o texto prevê a extinção de duas secretarias, a redução de 12% do quadro efetivo e a transferência de programas sociais para estados e municípios. Não há, no anúncio, prazo para a transição nem estimativa de impacto sobre o atendimento. A oposição chamou a proposta de \"desmonte\"; a base governista prefere \"otimização\".",
+          "en": "The government announced a package of measures that, according to the minister, \"modernises the public machine and returns efficiency to the State\". In practice, the text provides for abolishing two secretariats, cutting 12% of permanent staff and transferring social programmes to states and municipalities. The announcement contains no transition deadline and no estimate of impact on service delivery. The opposition called the proposal \"dismantling\"; the government's allies prefer \"optimisation\".",
+          "glossary": [
+            { "pt": "o pacote de medidas", "en": "package of measures" },
+            { "pt": "a máquina pública", "en": "the public administration" },
+            { "pt": "o quadro efetivo", "en": "permanent staff" },
+            { "pt": "o desmonte", "en": "dismantling" },
+            { "pt": "a otimização", "en": "optimisation" },
+            { "pt": "a base governista", "en": "the government's allied bloc" }
+          ],
+          "questions": [
+            { "q": "Que expressões avaliativas aparecem no texto?", "a": "\"moderniza\", \"devolve eficiência\", \"desmonte\", \"otimização\" — cada uma carrega juízo." },
+            { "q": "Que dados factuais o texto oferece?", "a": "Duas secretarias extintas, 12% do quadro efetivo, transferência de programas; ausência de prazo e de estimativa." },
+            { "q": "Por que o texto cita as duas etiquetas?", "a": "Para mostrar que o mesmo fato recebe nomes opostos conforme o interesse do falante." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Léxico do debate público",
+          "items": [
+            { "pt": "o ajuste fiscal", "en": "fiscal adjustment (often spending cuts)", "pos": "phrase", "gender": "m", "example": "O ajuste fiscal cortou investimentos.", "exampleEn": "The fiscal adjustment cut investment." },
+            { "pt": "a flexibilização", "en": "deregulation, loosening of rules", "pos": "noun", "gender": "f", "example": "A flexibilização das regras trabalhistas é polêmica.", "exampleEn": "Loosening labour rules is controversial." },
+            { "pt": "o desmonte", "en": "dismantling", "pos": "noun", "gender": "m", "example": "A oposição fala em desmonte do SUS.", "exampleEn": "The opposition speaks of dismantling the public health system." },
+            { "pt": "a otimização", "en": "optimisation", "pos": "noun", "gender": "f", "example": "O governo prefere falar em otimização.", "exampleEn": "The government prefers to say optimisation." },
+            { "pt": "o gasto público", "en": "public spending", "pos": "phrase", "gender": "m", "example": "O gasto público cresceu acima da receita.", "exampleEn": "Public spending grew faster than revenue." },
+            { "pt": "a arrecadação", "en": "tax revenue collection", "pos": "noun", "gender": "f", "example": "A arrecadação caiu no trimestre.", "exampleEn": "Revenue fell in the quarter." },
+            { "pt": "a prestação de contas", "en": "accountability", "pos": "phrase", "gender": "f", "example": "Faltou prestação de contas ao Congresso.", "exampleEn": "There was no accountability to Congress." },
+            { "pt": "o controle social", "en": "citizen oversight", "pos": "phrase", "gender": "m", "example": "O controle social depende de informação pública.", "exampleEn": "Citizen oversight depends on public information." },
+            { "pt": "a desigualdade", "en": "inequality", "pos": "noun", "gender": "f", "example": "A desigualdade regional persiste.", "exampleEn": "Regional inequality persists." },
+            { "pt": "o eufemismo", "en": "euphemism", "pos": "noun", "gender": "m", "example": "\"Colateral\" é um eufemismo para vítima civil.", "exampleEn": "\"Collateral\" is a euphemism for civilian casualty." },
+            { "pt": "o discurso de palanque", "en": "soapbox rhetoric", "pos": "phrase", "gender": "m", "example": "O discurso de palanque evita números.", "exampleEn": "Soapbox rhetoric avoids numbers." },
+            { "pt": "a pauta", "en": "agenda (of demands or topics)", "pos": "noun", "gender": "f", "example": "A pauta sindical inclui reajuste real.", "exampleEn": "The union agenda includes a real wage increase." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "hedging-generalizacao",
+          "title": "Hedging, generalização e atribuição",
+          "explain": "Political language manages responsibility with three tools: hedging (de certa forma, digamos assim, em alguma medida), generalisation (todos sabem, é consenso, a população quer) and passive attribution (foi decidido, ficou definido). Naming the agent — quem decidiu, com que número, a partir de quando — is the analytical move that turns a slogan back into a claim.",
+          "table": {
+            "head": ["Device", "Example", "Effect"],
+            "rows": [
+              ["Hedge", "Em alguma medida, houve avanço.", "Avoids a measurable commitment"],
+              ["Generalisation", "Todos sabem que o sistema é lento.", "Presents opinion as common knowledge"],
+              ["Passive attribution", "Ficou definido que haverá corte.", "Hides who decided"],
+              ["Appeal to the people", "O povo brasileiro quer mudança.", "Borrows legitimacy"],
+              ["Nominalisation", "O processo de reestruturação em curso.", "Removes actors and dates"]
+            ]
+          },
+          "examples": [
+            { "pt": "Segundo o ministério, houve \"avanço em alguma medida\" — sem número, sem prazo.", "en": "According to the ministry, there was \"progress to some extent\" — no number, no deadline." },
+            { "pt": "Ficou definido que o corte começa em janeiro; não se disse quem assinou.", "en": "It was decided that cuts begin in January; nobody said who signed." },
+            { "pt": "Quem decide o quê, com que orçamento, a partir de quando? Três perguntas que desmontam qualquer slogan.", "en": "Who decides what, with what budget, from when? Three questions that dismantle any slogan." }
+          ],
+          "mistakes": [
+            { "wrong": "Repetir o rótulo do adversário sem aspas.", "right": "Marcar a autoria: \"o que a oposição chama de desmonte\".", "why": "Attribution separates your voice from the label." },
+            { "wrong": "Debater com \"todo mundo sabe\".", "right": "Trazer dado, fonte e data.", "why": "Generalisation loses any debate that requires evidence." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Ler nas entrelinhas do poder",
+          "questions": [
+            {
+              "q": "No texto, o que \"moderniza a máquina pública\" quer dizer concretamente?",
+              "choices": ["contrata mais servidores", "extingue secretarias e corta 12% do quadro", "aumenta salários", "cria novos ministérios"],
+              "answer": 1,
+              "why": "The literal measures follow the label."
+            },
+            {
+              "q": "Qual informação está ausente do anúncio?",
+              "choices": ["o número de secretarias extintas", "o prazo de transição e o impacto no atendimento", "o percentual de corte", "o nome do ministro"],
+              "answer": 1,
+              "why": "\"Não há prazo para a transição nem estimativa de impacto\"."
+            },
+            {
+              "q": "\"Ficou definido que haverá corte\" é exemplo de...",
+              "choices": ["hedging", "atribuição passiva que esconde o agente", "generalização", "citação direta"],
+              "answer": 1,
+              "why": "Nobody is named as the decision-maker."
+            },
+            {
+              "q": "Qual pergunta é mais eficaz para desmontar um rótulo?",
+              "choices": ["\"Você concorda?\"", "\"Quem ganha, quem paga e a partir de quando?\"", "\"Isso é bom ou ruim?\"", "\"Qual é o slogan?\""],
+              "answer": 1,
+              "why": "It forces agents, costs and dates."
+            },
+            {
+              "q": "Por que o texto coloca \"desmonte\" e \"otimização\" entre aspas?",
+              "choices": ["Para indicar erro de português", "Para marcar que são rótulos de lados diferentes", "Para citar a lei", "Para ironizar o leitor"],
+              "answer": 1,
+              "why": "Quotation marks signal attributed labels, not the author's voice."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Debate em 60 segundos",
+          "items": [
+            { "pt": "Reconheço que a medida reduz custos no curto prazo; no entanto, não há estimativa de impacto no atendimento.", "en": "I accept that the measure cuts costs in the short term; however, there is no estimate of impact on service." },
+            { "pt": "Antes de concordar, eu precisaria saber quem decide, com que orçamento e a partir de quando.", "en": "Before agreeing, I would need to know who decides, with what budget, and from when." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11-l5",
+      "title": "Ritmo, entonação e emoção",
+      "type": "listening",
+      "minutes": 18,
+      "objectives": [
+        "Identify emotion from prosody alone.",
+        "Use Brazilian interjections with the right intensity.",
+        "Shift register mid-conversation the way natives do."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "A melodia carrega o significado",
+          "text": "A mesma frase pode ser alegre, irritada ou desconfiada. Em português brasileiro, a entonação sobe no fim para perguntar, desce para afirmar e se alonga para ironizar. Interjeições — nossa, credo, vixe, caraca, ai — funcionam como marcadores de intensidade emocional e mudam de força conforme a vogal se alonga."
+        },
+        {
+          "type": "listen",
+          "title": "A mesma frase, quatro emoções",
+          "items": [
+            {
+              "pt": "Você terminou o relatório. (descendente, plano — constatação)",
+              "en": "You finished the report. (flat fall — statement)"
+            },
+            {
+              "pt": "Você terminou o relatório? (subida no fim — pergunta sincera)",
+              "en": "You finished the report? (rise — genuine question)"
+            },
+            {
+              "pt": "Você terminou o relatório... (alongado, descendente — dúvida ou desconfiança)",
+              "en": "You finished the report... (lengthened fall — doubt)"
+            },
+            {
+              "pt": "Você terminou o relatório! (subida abrupta e volume — irritação)",
+              "en": "You finished the report! (sharp rise and volume — irritation)"
+            },
+            {
+              "pt": "Nossa, que surpresa boa! Não esperava mesmo.",
+              "en": "Wow, what a nice surprise! I really didn't expect it."
+            },
+            {
+              "pt": "Credo, que susto! Apareceu do nada.",
+              "en": "Good grief, what a fright! You appeared out of nowhere."
+            },
+            {
+              "pt": "Vixe, esqueci a chave dentro de casa.",
+              "en": "Yikes, I left the key inside the house."
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Interjeições e intensidade",
+          "items": [
+            { "pt": "nossa", "en": "wow, gosh (surprise)", "pos": "interjection", "example": "Nossa, não acredito nisso!", "exampleEn": "Wow, I can't believe it!" },
+            { "pt": "credo", "en": "good grief, ugh (dismay)", "pos": "interjection", "example": "Credo, que cheiro é esse?", "exampleEn": "Ugh, what is that smell?" },
+            { "pt": "vixe", "en": "yikes (worry)", "pos": "interjection", "example": "Vixe, esqueci o prazo.", "exampleEn": "Yikes, I forgot the deadline." },
+            { "pt": "caraca", "en": "holy cow (strong surprise)", "pos": "interjection", "example": "Caraca, que jogo!", "exampleEn": "Holy cow, what a game!" },
+            { "pt": "ai", "en": "ow / oh (pain or sigh)", "pos": "interjection", "example": "Ai, meu pé!", "exampleEn": "Ow, my foot!" },
+            { "pt": "eita", "en": "whoa (surprise, often amused)", "pos": "interjection", "example": "Eita, agora complicou.", "exampleEn": "Whoa, now it's complicated." },
+            { "pt": "oxe", "en": "hey/wow (Northeast)", "pos": "interjection", "example": "Oxe, e eu com isso?", "exampleEn": "Hey, what's that got to do with me?" },
+            { "pt": "a entonação", "en": "intonation", "pos": "noun", "gender": "f", "example": "A entonação de irritação é inconfundível.", "exampleEn": "The intonation of irritation is unmistakable." },
+            { "pt": "o ritmo", "en": "rhythm, pacing", "pos": "noun", "gender": "m", "example": "O ritmo da fala muda com a emoção.", "exampleEn": "Speech rhythm changes with emotion." },
+            { "pt": "a pausa", "en": "pause", "pos": "noun", "gender": "f", "example": "A pausa antes da resposta diz muito.", "exampleEn": "The pause before the answer says a lot." },
+            { "pt": "o volume", "en": "volume", "pos": "noun", "gender": "m", "example": "Ele baixou o volume ao falar do assunto.", "exampleEn": "He lowered his volume when mentioning it." },
+            { "pt": "a hesitação", "en": "hesitation", "pos": "noun", "gender": "f", "example": "A hesitação revelou que ele não sabia.", "exampleEn": "The hesitation revealed he didn't know." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "prosodia-pergunta",
+          "title": "Perguntas sem palavra interrogativa",
+          "explain": "Brazilian Portuguese forms yes/no questions by intonation alone: \"Você vai.\" (statement) vs. \"Você vai?\" (question). Adding é que or será que softens or emphasises: \"Você é que vai?\", \"Será que você vai?\". In writing, only the question mark distinguishes them — which is why C2 reading depends on punctuation as much as on words.",
+          "table": {
+            "head": ["Form", "Example", "Nuance"],
+            "rows": [
+              ["Intonation only", "Você vai?", "neutral yes/no"],
+              ["Tag question", "Você vai, né?", "expects confirmation"],
+              ["É que", "Você é que vai?", "emphasis on who"],
+              ["Será que", "Será que você vai?", "doubt, hedging"],
+              ["Negative question", "Você não vai?", "surprise or invitation"],
+              ["Echo question", "Eu? Vou aonde?", "disbelief"]
+            ]
+          },
+          "examples": [
+            { "pt": "Você entregou o relatório. / Você entregou o relatório?", "en": "You handed in the report. / Did you hand in the report?" },
+            { "pt": "Será que ele vem mesmo?", "en": "I wonder whether he's really coming." },
+            { "pt": "Você não vai à festa? Achei que fosse.", "en": "You're not going to the party? I thought you were." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "O que a voz está dizendo?",
+          "questions": [
+            {
+              "q": "\"Você terminou o relatório...\" com voz alongada e descendente indica...",
+              "choices": ["elogio", "dúvida ou desconfiança", "alegria", "pressa"],
+              "answer": 1,
+              "why": "Lengthened fall + pause signals suspicion."
+            },
+            {
+              "q": "Qual interjeição expressa nojo ou desaprovação?",
+              "choices": ["nossa", "credo", "eita", "caraca"],
+              "answer": 1,
+              "why": "credo = dismay/disgust."
+            },
+            {
+              "q": "\"Será que você vai?\" acrescenta à pergunta...",
+              "choices": ["certeza", "dúvida/hesitação", "ordem", "ironia obrigatória"],
+              "answer": 1,
+              "why": "será que hedges the question."
+            },
+            {
+              "q": "Como se faz uma pergunta sim/não em português falado?",
+              "choices": ["Com \"est-ce que\"", "Só pela entonação, muitas vezes", "Invertendo o sujeito sempre", "Com \"será\" obrigatório"],
+              "answer": 1,
+              "why": "Intonation alone distinguishes statement from question."
+            },
+            {
+              "q": "\"Vixe\" costuma marcar...",
+              "choices": ["alegria intensa", "preocupação com um problema", "elogio", "tédio"],
+              "answer": 1,
+              "why": "It's the interjection of mild alarm."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Quatro entonações, uma frase",
+          "items": [
+            { "pt": "Você terminou o relatório.", "en": "You finished the report. (statement)" },
+            { "pt": "Você terminou o relatório?", "en": "Did you finish the report? (question)" },
+            { "pt": "Você terminou o relatório...", "en": "You finished the report...? (doubt)" },
+            { "pt": "Nossa, você terminou o relatório!", "en": "Wow, you finished the report! (surprise)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11-l6",
+      "title": "Estratégias de conversa avançada",
+      "type": "speaking",
+      "minutes": 22,
+      "objectives": [
+        "Take, hold and hand over the floor without awkward silences.",
+        "Disagree politely and press a point without aggression.",
+        "Repair a misunderstanding mid-conversation."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Conversar é administrar turnos",
+          "text": "Em nível avançado, o problema deixa de ser a palavra e passa a ser o turno: quando entrar, como interromper, como discordar sem romper, como retomar o fio. Brasileiros sinalizam entrada com \"deixa eu só falar uma coisa\", \"só um minutinho\", \"posso complementar?\". Quem espera uma pausa perfeita fica de fora da conversa."
+        },
+        {
+          "type": "phrases",
+          "title": "Entrar, manter e devolver o turno",
+          "items": [
+            { "pt": "Deixa eu só acrescentar uma coisa.", "en": "Let me just add one thing.", "note": "Standard entry move." },
+            { "pt": "Posso complementar?", "en": "May I add to that?", "note": "Formal-ish, meetings." },
+            { "pt": "Só um minutinho, eu não terminei.", "en": "Just a second, I haven't finished.", "note": "Holding the floor." },
+            { "pt": "Voltando ao que você falou antes...", "en": "Going back to what you said earlier...", "note": "Recovering the thread." },
+            { "pt": "Deixa eu ver se entendi: você está dizendo que...", "en": "Let me check I understood: you're saying that...", "note": "Repair / clarify." },
+            { "pt": "Entendi o seu ponto, mas eu vejo de outro jeito.", "en": "I take your point, but I see it differently.", "note": "Polite disagreement." },
+            { "pt": "Concordo em parte; o que me incomoda é...", "en": "I partly agree; what bothers me is...", "note": "Partial agreement." },
+            { "pt": "Isso é justo, mas não responde à pergunta.", "en": "That's fair, but it doesn't answer the question.", "note": "Pressing a point." },
+            { "pt": "Bom, o que eu queria dizer é...", "en": "Well, what I wanted to say is...", "note": "Reformulating after a stumble." },
+            { "pt": "Acho que a gente está falando de coisas diferentes.", "en": "I think we're talking about different things.", "note": "Resetting a confused exchange." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Verbos e expressões de negociação de sentido",
+          "items": [
+            { "pt": "retomar", "en": "to pick up again, to return to", "pos": "verb", "example": "Retomando o ponto anterior...", "exampleEn": "Returning to the earlier point..." },
+            { "pt": "complementar", "en": "to add to, to complement", "pos": "verb", "example": "Posso complementar sua fala?", "exampleEn": "May I add to what you said?" },
+            { "pt": "ressalvar", "en": "to qualify, to note as an exception", "pos": "verb", "example": "Só quero ressalvar um ponto.", "exampleEn": "I just want to qualify one point." },
+            { "pt": "ressaltar", "en": "to emphasise", "pos": "verb", "example": "Cabe ressaltar que os dados são antigos.", "exampleEn": "It should be emphasised that the data is old." },
+            { "pt": "contra-argumentar", "en": "to counter-argue", "pos": "verb", "example": "Ele contra-argumentou com números.", "exampleEn": "He counter-argued with numbers." },
+            { "pt": "reformular", "en": "to rephrase", "pos": "verb", "example": "Deixa eu reformular a pergunta.", "exampleEn": "Let me rephrase the question." },
+            { "pt": "interromper", "en": "to interrupt", "pos": "verb", "example": "Ele interrompeu no meio da frase.", "exampleEn": "He interrupted mid-sentence." },
+            { "pt": "ceder a palavra", "en": "to give the floor", "pos": "phrase", "example": "Cedo a palavra para a colega.", "exampleEn": "I give the floor to my colleague." },
+            { "pt": "o turno de fala", "en": "speaking turn", "pos": "phrase", "gender": "m", "example": "Respeitar o turno de fala evita ruído.", "exampleEn": "Respecting the speaking turn avoids noise." },
+            { "pt": "o mal-entendido", "en": "misunderstanding", "pos": "noun", "gender": "m", "example": "Houve um mal-entendido na reunião.", "exampleEn": "There was a misunderstanding in the meeting." },
+            { "pt": "o consenso", "en": "consensus", "pos": "noun", "gender": "m", "example": "Não há consenso sobre o prazo.", "exampleEn": "There is no consensus on the deadline." },
+            { "pt": "a réplica", "en": "reply, rejoinder (debate)", "pos": "noun", "gender": "f", "example": "A réplica veio em trinta segundos.", "exampleEn": "The rejoinder came in thirty seconds." }
+          ]
+        },
+        {
+          "type": "listen",
+          "title": "Discussão real: dois colegas discordam",
+          "items": [
+            {
+              "pt": "— Eu acho que a gente devia lançar agora, senão perde a janela.",
+              "en": "\"I think we should launch now, otherwise we miss the window.\""
+            },
+            {
+              "pt": "— Deixa eu só acrescentar: a janela é boa, mas o produto ainda tem dois bugs críticos.",
+              "en": "\"Let me just add: the window is good, but the product still has two critical bugs.\""
+            },
+            {
+              "pt": "— Entendi o seu ponto, mas eu vejo de outro jeito. Bug crítico a gente corrige em produção.",
+              "en": "\"I take your point, but I see it differently. Critical bugs we fix in production.\""
+            },
+            {
+              "pt": "— Isso é justo, mas não responde à pergunta: e se der ruim com o cliente grande?",
+              "en": "\"That's fair, but it doesn't answer the question: what if it goes wrong with the big client?\""
+            },
+            {
+              "pt": "— Acho que a gente está falando de coisas diferentes. Você está pensando em risco de imagem; eu, em prazo.",
+              "en": "\"I think we're talking about different things. You're thinking about reputation risk; I'm thinking about the deadline.\""
+            },
+            {
+              "pt": "— Verdade. Então vamos separar: o que é decisão de hoje e o que pode esperar uma semana?",
+              "en": "\"True. So let's separate: what's today's decision and what can wait a week?\""
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Quem administra bem o turno?",
+          "questions": [
+            {
+              "q": "Qual fala é uma entrada educada no turno?",
+              "choices": ["\"Calma, deixa eu falar!\"", "\"Deixa eu só acrescentar uma coisa.\"", "\"Você está errado.\"", "\"Não interessa.\""],
+              "answer": 1,
+              "why": "It asks for the floor without attacking."
+            },
+            {
+              "q": "Como discordar mantendo a relação?",
+              "choices": ["\"Isso é um absurdo.\"", "\"Entendi o seu ponto, mas eu vejo de outro jeito.\"", "\"Você não entende nada.\"", "\"Tanto faz.\""],
+              "answer": 1,
+              "why": "Acknowledge then differ."
+            },
+            {
+              "q": "\"Isso é justo, mas não responde à pergunta\" serve para...",
+              "choices": ["encerrar o debate", "insistir no ponto sem agredir", "concordar", "mudar de assunto"],
+              "answer": 1,
+              "why": "It presses the argument politely."
+            },
+            {
+              "q": "O que a última fala faz?",
+              "choices": ["muda de assunto", "separa os problemas para destravar a decisão", "desiste", "ironiza"],
+              "answer": 1,
+              "why": "It reframes: today's decision vs. what can wait."
+            },
+            {
+              "q": "Qual expressão retoma o fio da conversa?",
+              "choices": ["Voltando ao que você falou antes...", "Tanto faz.", "Sei lá.", "Que nada."],
+              "answer": 0,
+              "why": "It explicitly returns to an earlier point."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Simulação: 20 minutos de discussão",
+          "items": [
+            { "pt": "Concordo em parte com você; o que me incomoda é o prazo.", "en": "I partly agree with you; what bothers me is the deadline." },
+            { "pt": "Deixa eu ver se entendi: você está dizendo que o risco vale a pena?", "en": "Let me check I understood: you're saying the risk is worth it?" },
+            { "pt": "Acho que a gente está falando de coisas diferentes. Vamos separar os dois problemas.", "en": "I think we're talking about different things. Let's separate the two problems." }
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "items": [
+            "Entender uma conversa não roteirizada de 30 minutos e resumir os pontos principais em português.",
+            "Participar de uma discussão de 20 minutos, discordando com cortesia e retomando o turno.",
+            "Identificar ironia e sarcasmo pela entonação em pelo menos quatro exemplos.",
+            "Explicar o mecanismo de um trocadilho e usar cinco provérbios adequadamente.",
+            "Desmontar um eufemismo político perguntando agente, custo e prazo.",
+            "Reconhecer o implícito de um pedido indireto e responder ao pedido, não à frase."
+          ]
+        }
+      ]
+    }
+  ]
+}

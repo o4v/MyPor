@@ -1,0 +1,823 @@
+{
+  "intro": "The library has three modes. Original texts are written for this course, with an A1 version and a richer B1 version of the same story so you can read the same idea twice. Authentic literature needs your own copy — the app gives you the level, the difficulty and what to look for, and you bring the text. The quotation notebook is where every passage you save lives, ready to be replayed and read aloud.",
+  "texts": [
+    {
+      "id": "rotina-da-ana",
+      "title": "A rotina da Ana",
+      "level": "A1",
+      "mode": "original",
+      "kind": "story",
+      "minutes": 4,
+      "pt": "Meu nome é Ana. Eu moro em Belo Horizonte. De segunda a sexta, eu acordo às seis e meia. Tomo café da manhã e vou para o trabalho de ônibus. Eu trabalho em uma loja no centro. À tarde, eu almoço com as minhas colegas. Depois do trabalho, eu vou para casa e faço o jantar. À noite, eu estudo português e escuto música. Eu durmo às onze horas. Nos fins de semana, eu descanso e visito a minha mãe. Ela mora perto, então a gente almoça juntas no domingo.",
+      "en": "My name is Ana. I live in Belo Horizonte. Monday to Friday I wake up at half past six. I have breakfast and go to work by bus. I work in a shop downtown. In the afternoon I have lunch with my colleagues. After work I go home and make dinner. In the evening I study Portuguese and listen to music. I go to bed at eleven. At weekends I rest and visit my mother. She lives nearby, so we have lunch together on Sunday.",
+      "glossary": [
+        { "pt": "acordar", "en": "to wake up" },
+        { "pt": "café da manhã", "en": "breakfast" },
+        { "pt": "ônibus", "en": "bus" },
+        { "pt": "loja", "en": "shop" },
+        { "pt": "almoçar", "en": "to have lunch" },
+        { "pt": "colega", "en": "colleague" },
+        { "pt": "jantar", "en": "dinner; to have dinner" },
+        { "pt": "descansar", "en": "to rest" },
+        { "pt": "fim de semana", "en": "weekend" },
+        { "pt": "perto", "en": "near, nearby" },
+        { "pt": "juntas", "en": "together (feminine plural)" },
+        { "pt": "então", "en": "so, then" }
+      ],
+      "notes": [
+        "Clock times take à / às: “às seis e meia” = at half past six; “meia” is short for “meia hora”.",
+        "In Brazil, “café da manhã” is breakfast. “Café” on its own usually means the small strong coffee you drink after a meal."
+      ],
+      "questions": [
+        { "q": "A que horas Ana acorda?", "a": "Às seis e meia." },
+        { "q": "Como ela vai para o trabalho?", "a": "De ônibus." },
+        { "q": "O que ela faz no domingo?", "a": "Almoça com a mãe." }
+      ],
+      "writingPrompt": "Write five sentences about your own weekday, using “eu acordo”, “eu trabalho”, “eu almoço”, “eu estudo” and “eu durmo”.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "rotina-da-ana-b1",
+      "title": "A rotina da Ana (versão B1)",
+      "level": "B1",
+      "mode": "original",
+      "kind": "story",
+      "minutes": 6,
+      "pt": "Ana mora em Belo Horizonte há oito anos, mas cresceu no interior de Minas Gerais. Quando era criança, acordava às cinco da manhã para ajudar o pai na padaria da família, e por isso nunca teve o hábito de dormir até tarde. Hoje ela trabalha em uma loja de roupas no centro e pega dois ônibus para chegar lá.\n\nNa semana passada, Ana percebeu uma coisa curiosa: ela estudava português todas as noites, mas quase nunca conversava com ninguém. Resolveu, então, procurar um grupo de conversação na biblioteca do bairro. Na primeira reunião ficou nervosa e falou pouco, mas voltou na semana seguinte. Hoje ela tem três amigos novos, e os três falam devagar para ela entender.\n\n“Antes eu estudava sozinha e achava que sabia tudo”, conta ela, rindo. “Agora eu sei que ainda tenho muito o que aprender — e isso é bom.”",
+      "en": "Ana has lived in Belo Horizonte for eight years, but she grew up in the countryside of Minas Gerais. When she was a child she used to wake up at five in the morning to help her father at the family bakery, and that is why she never got into the habit of sleeping late. Today she works in a clothing shop downtown and takes two buses to get there.\n\nLast week Ana noticed something curious: she studied Portuguese every evening, but she almost never talked to anyone. So she decided to look for a conversation group at the neighbourhood library. At the first meeting she was nervous and said little, but she came back the following week. Today she has three new friends, and all three speak slowly so that she can understand.\n\n“Before, I studied on my own and thought I knew everything,” she says, laughing. “Now I know I still have a lot to learn — and that is good.”",
+      "glossary": [
+        { "pt": "interior", "en": "countryside, inland region" },
+        { "pt": "padaria", "en": "bakery" },
+        { "pt": "hábito", "en": "habit" },
+        { "pt": "até tarde", "en": "until late" },
+        { "pt": "loja de roupas", "en": "clothing shop" },
+        { "pt": "pegar (o ônibus)", "en": "to take (the bus)" },
+        { "pt": "perceber", "en": "to notice, to realise" },
+        { "pt": "grupo de conversação", "en": "conversation group" },
+        { "pt": "biblioteca", "en": "library" },
+        { "pt": "bairro", "en": "neighbourhood" },
+        { "pt": "nervosa", "en": "nervous (feminine)" },
+        { "pt": "devagar", "en": "slowly" }
+      ],
+      "notes": [
+        "“Mora aqui há oito anos” — há + a length of time means “for”, and the verb stays in the present: “Eu estudo português há um ano.”",
+        "The imperfeito paints habits (“acordava às cinco”, “estudava todas as noites”); the perfeito moves the story (“percebeu”, “resolveu”, “voltou”)."
+      ],
+      "questions": [
+        { "q": "Onde Ana cresceu?", "a": "No interior de Minas Gerais." },
+        { "q": "Por que ela procurou um grupo de conversação?", "a": "Porque estudava sozinha e quase nunca conversava com ninguém." },
+        { "q": "Como foi a primeira reunião?", "a": "Ela ficou nervosa e falou pouco." }
+      ],
+      "writingPrompt": "Describe a habit you had as a child and how it changed. Start with “Quando eu era criança…” and finish with “Hoje…”. 120–160 words.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "cafe-com-a-bia",
+      "title": "Um café com a Bia",
+      "level": "A1",
+      "mode": "original",
+      "kind": "dialogue",
+      "minutes": 4,
+      "pt": "— Oi, Bia! Tudo bem?\n— Tudo ótimo, e você?\n— Tudo bem. Você quer tomar um café?\n— Quero, sim. Vamos na padaria da esquina?\n— Vamos. Hoje eu pago.\n— Obrigada! Você é muito gentil.\n— De nada. E o trabalho, está bom?\n— Está. Eu trabalho de manhã e estudo à noite.\n— Nossa, que cansativo!\n— É, mas eu gosto muito do meu curso.\n— Que bom! Olha, o café está pronto.\n— Hum, está quente e gostoso. Vamos marcar outro café?\n— Combinado. Até a próxima semana!",
+      "en": "— Hi, Bia! How are you?\n— Great, and you?\n— I'm fine. Do you want to get a coffee?\n— Yes, I do. Shall we go to the bakery on the corner?\n— Let's. I'm paying today.\n— Thank you! You're very kind.\n— You're welcome. And work, is it going well?\n— It is. I work in the morning and study at night.\n— Wow, how tiring!\n— Yeah, but I really like my course.\n— That's good! Look, the coffee's ready.\n— Mm, it's hot and tasty. Shall we arrange another coffee?\n— Deal. See you next week!",
+      "glossary": [
+        { "pt": "tudo bem?", "en": "how are you? / all good?" },
+        { "pt": "ótimo", "en": "great" },
+        { "pt": "tomar um café", "en": "to have a coffee" },
+        { "pt": "padaria", "en": "bakery" },
+        { "pt": "esquina", "en": "corner (of a street)" },
+        { "pt": "gentil", "en": "kind" },
+        { "pt": "cansativo", "en": "tiring" },
+        { "pt": "curso", "en": "course" },
+        { "pt": "gostoso", "en": "tasty, pleasant" },
+        { "pt": "marcar", "en": "to arrange, to set a time" },
+        { "pt": "combinado", "en": "agreed, deal" }
+      ],
+      "notes": [
+        "Brazilians answer a question with the verb, not a bare “yes”: “Você quer um café?” — “Quero, sim.”",
+        "“Vamos na padaria” — in speech, “ir em” replaces “ir a”: “Vamos no mercado”, “Fui na praia”."
+      ],
+      "questions": [
+        { "q": "Onde eles vão tomar café?", "a": "Na padaria da esquina." },
+        { "q": "Quem paga hoje?", "a": "O narrador (a pessoa que convidou)." },
+        { "q": "Quando a Bia estuda?", "a": "À noite." }
+      ],
+      "writingPrompt": "Write a six-line dialogue inviting a friend for a coffee, using “Você quer…?”, “Vamos…?” and “Combinado”.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "cafe-com-a-bia-b1",
+      "title": "Um café com a Bia (versão B1)",
+      "level": "B1",
+      "mode": "original",
+      "kind": "story",
+      "minutes": 6,
+      "pt": "A Bia me ligou na terça-feira, dizendo que estava com saudade e que precisava sair de casa. Marcamos um café na padaria da esquina, aquela que fica aberta até a meia-noite.\n\nQuando cheguei, ela já estava sentada, com um pão de queijo em uma mão e o celular na outra. Contou que tinha começado um curso novo, que trabalhava de manhã e estudava à noite, e que estava exausta. Eu escutei tudo, pedi dois cafés e falei que ela precisava dormir mais.\n\n“Você tem razão”, ela respondeu, “mas eu não consigo ficar parada.”\n\nSaímos de lá quase às dez. Ela pagou a conta, porque disse que da última vez eu tinha pagado. Combinamos de nos encontrar de novo na semana seguinte — e, desta vez, sem falar de trabalho.",
+      "en": "Bia called me on Tuesday, saying she was missing me and that she needed to get out of the house. We arranged a coffee at the bakery on the corner, the one that stays open until midnight.\n\nWhen I arrived she was already sitting there, with a cheese bread in one hand and her phone in the other. She told me she had started a new course, that she worked in the morning and studied at night, and that she was exhausted. I listened to everything, ordered two coffees and said she needed to sleep more.\n\n“You're right,” she answered, “but I can't sit still.”\n\nWe left at almost ten. She paid the bill, because she said I had paid last time. We agreed to meet again the following week — and this time, without talking about work.",
+      "glossary": [
+        { "pt": "ligar", "en": "to call (on the phone)" },
+        { "pt": "saudade", "en": "longing; missing someone" },
+        { "pt": "marcar", "en": "to arrange" },
+        { "pt": "sentada", "en": "seated (feminine)" },
+        { "pt": "pão de queijo", "en": "cheese bread (Minas Gerais)" },
+        { "pt": "celular", "en": "mobile phone" },
+        { "pt": "exausta", "en": "exhausted (feminine)" },
+        { "pt": "escutar", "en": "to listen to" },
+        { "pt": "ter razão", "en": "to be right" },
+        { "pt": "a conta", "en": "the bill" },
+        { "pt": "da última vez", "en": "last time" },
+        { "pt": "combinar de", "en": "to agree to" }
+      ],
+      "notes": [
+        "Reported speech keeps a tense shift: “Contou que tinha começado um curso” = she said she had started a course.",
+        "“Ficar parada” means to sit still / do nothing. “Ficar” + adjective describes a state or a change: “Ela ficou cansada.”"
+      ],
+      "questions": [
+        { "q": "Quem ligou para quem?", "a": "A Bia ligou para o narrador." },
+        { "q": "Por que a Bia estava exausta?", "a": "Porque trabalhava de manhã e estudava à noite." },
+        { "q": "Quem pagou a conta e por quê?", "a": "A Bia, porque da última vez o narrador tinha pagado." }
+      ],
+      "writingPrompt": "Turn the dialogue into a short past-tense narrative using “ela contou que…”, “eu falei que…” and “combinamos de…”. 120–150 words.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "domingo-na-praia",
+      "title": "Domingo na praia",
+      "level": "A1",
+      "mode": "original",
+      "kind": "story",
+      "minutes": 4,
+      "pt": "No domingo, eu vou à praia com a minha família. A gente acorda cedo e pega o ônibus. A praia fica a uma hora da nossa casa. Meu pai leva uma bola, minha mãe leva água e frutas. Eu levo o protetor solar e o guarda-sol.\n\nNa praia, eu nado no mar, ando na areia e jogo bola com o meu irmão. À uma hora, a gente come um pastel e toma água de coco. Depois, tiramos fotos. Quando o sol fica forte, a gente volta para casa.\n\nEu gosto muito do domingo.",
+      "en": "On Sunday I go to the beach with my family. We wake up early and take the bus. The beach is an hour from our house. My father brings a ball, my mother brings water and fruit. I bring the sunscreen and the parasol.\n\nAt the beach I swim in the sea, walk on the sand and play ball with my brother. At one o'clock we eat a pastel and drink coconut water. Then we take photos. When the sun gets strong, we go home.\n\nI really like Sunday.",
+      "glossary": [
+        { "pt": "praia", "en": "beach" },
+        { "pt": "a gente", "en": "we (spoken Brazilian)" },
+        { "pt": "pegar o ônibus", "en": "to take the bus" },
+        { "pt": "levar", "en": "to bring, to carry" },
+        { "pt": "protetor solar", "en": "sunscreen" },
+        { "pt": "guarda-sol", "en": "parasol, beach umbrella" },
+        { "pt": "areia", "en": "sand" },
+        { "pt": "pastel", "en": "fried pastry, a beach and market snack" },
+        { "pt": "água de coco", "en": "coconut water" },
+        { "pt": "tirar fotos", "en": "to take photos" }
+      ],
+      "notes": [
+        "“A gente” means “we” and takes a third-person singular verb: “a gente acorda”, “a gente come”. It is far more common in speech than “nós”.",
+        "“Eu vou à praia” — à is the contraction of a + a. Watch for it with feminine places: à praia, à escola, à farmácia."
+      ],
+      "questions": [
+        { "q": "Quanto tempo leva para chegar à praia?", "a": "Uma hora." },
+        { "q": "O que eles comem na praia?", "a": "Um pastel." },
+        { "q": "Quando eles voltam para casa?", "a": "Quando o sol fica forte." }
+      ],
+      "writingPrompt": "Write six sentences about a place you go with your family on Sundays. Use “a gente” every time instead of “nós”.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "domingo-na-praia-b1",
+      "title": "Domingo na praia (versão B1)",
+      "level": "B1",
+      "mode": "original",
+      "kind": "story",
+      "minutes": 6,
+      "pt": "No domingo passado, minha família acordou às seis da manhã e pegou o ônibus das sete para a praia. A viagem demorou quase duas horas, porque a estrada estava cheia — todo mundo teve a mesma ideia que a gente.\n\nQuando chegamos, o sol já estava forte. Meu pai armou o guarda-sol, minha mãe estendeu a toalha e meu irmão correu direto para a água. Eu passei a manhã nadando e depois fiquei deitada na areia, lendo um livro que eu tinha começado em casa.\n\nAo meio-dia, comemos pastel e tomamos água de coco. À tarde, o céu escureceu de repente e começou a chover. Guardamos tudo correndo e voltamos para casa molhados, mas rindo. Minha mãe disse que, no fim, tinha sido o melhor domingo do mês.",
+      "en": "Last Sunday my family woke up at six in the morning and caught the seven o'clock bus to the beach. The trip took almost two hours, because the road was busy — everybody had the same idea we did.\n\nWhen we arrived the sun was already strong. My father put up the parasol, my mother spread the towel and my brother ran straight into the water. I spent the morning swimming and then lay on the sand reading a book I had started at home.\n\nAt noon we ate pastel and drank coconut water. In the afternoon the sky suddenly went dark and it began to rain. We packed everything in a hurry and went home wet, but laughing. My mother said that, in the end, it had been the best Sunday of the month.",
+      "glossary": [
+        { "pt": "viagem", "en": "trip, journey" },
+        { "pt": "demorar", "en": "to take (time)" },
+        { "pt": "estrada", "en": "road" },
+        { "pt": "cheio", "en": "full, busy" },
+        { "pt": "armar o guarda-sol", "en": "to put up the parasol" },
+        { "pt": "estender a toalha", "en": "to spread the towel" },
+        { "pt": "deitada", "en": "lying down (feminine)" },
+        { "pt": "ao meio-dia", "en": "at noon" },
+        { "pt": "escurecer", "en": "to grow dark" },
+        { "pt": "de repente", "en": "suddenly" },
+        { "pt": "molhados", "en": "wet (masculine plural)" },
+        { "pt": "no fim", "en": "in the end" }
+      ],
+      "notes": [
+        "The imperfeito sets the scene (“a estrada estava cheia”, “o sol já estava forte”); the perfeito carries the events (“chegamos”, “armou”, “correu”).",
+        "“Todo mundo” is grammatically singular but means “everybody”: “todo mundo teve a mesma ideia”."
+      ],
+      "questions": [
+        { "q": "Por que a viagem demorou quase duas horas?", "a": "Porque a estrada estava cheia." },
+        { "q": "O que o narrador fez de manhã?", "a": "Nadou e depois leu um livro na areia." },
+        { "q": "O que aconteceu à tarde?", "a": "O céu escureceu e começou a chover." }
+      ],
+      "writingPrompt": "Tell the story of a day out that went wrong. Use the imperfeito for the scene and the perfeito for the events. 120–150 words.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "jantar-da-familia",
+      "title": "O jantar da família",
+      "level": "A1",
+      "mode": "original",
+      "kind": "story",
+      "minutes": 4,
+      "pt": "Hoje é aniversário da minha avó, a dona Lúcia. Ela faz oitenta anos. A família toda vai à casa dela para um jantar.\n\nMinha mãe faz arroz, feijão, frango e salada. Minha tia leva um bolo de chocolate. Eu chego às sete horas com o meu irmão. A mesa fica grande e cheia de comida. Todos falam alto e riem muito. A minha avó conta histórias antigas.\n\nDepois do jantar, a gente canta parabéns e come o bolo. Eu chego em casa à meia-noite, muito feliz.",
+      "en": "Today is my grandmother's birthday — dona Lúcia. She is turning eighty. The whole family is going to her house for dinner.\n\nMy mother is making rice, beans, chicken and salad. My aunt is bringing a chocolate cake. I arrive at seven with my brother. The table is big and full of food. Everyone talks loudly and laughs a lot. My grandmother tells old stories.\n\nAfter dinner we sing happy birthday and eat the cake. I get home at midnight, very happy.",
+      "glossary": [
+        { "pt": "aniversário", "en": "birthday" },
+        { "pt": "avó", "en": "grandmother" },
+        { "pt": "fazer oitenta anos", "en": "to turn eighty" },
+        { "pt": "jantar", "en": "dinner" },
+        { "pt": "feijão", "en": "beans" },
+        { "pt": "frango", "en": "chicken" },
+        { "pt": "bolo", "en": "cake" },
+        { "pt": "cheio de", "en": "full of" },
+        { "pt": "rir", "en": "to laugh" },
+        { "pt": "cantar parabéns", "en": "to sing happy birthday" },
+        { "pt": "meia-noite", "en": "midnight" }
+      ],
+      "notes": [
+        "“Ela faz oitenta anos” is how Brazilians say someone is turning eighty — literally “she makes eighty years”.",
+        "“Dona” before a first name is a respectful title for an older woman: dona Lúcia, seu Antônio."
+      ],
+      "questions": [
+        { "q": "Quantos anos a avó faz?", "a": "Oitenta anos." },
+        { "q": "Quem leva o bolo?", "a": "A tia." },
+        { "q": "O que a família faz depois do jantar?", "a": "Canta parabéns e come o bolo." }
+      ],
+      "writingPrompt": "Describe a family meal in eight sentences: who cooks, what is on the table, and what people talk about.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "jantar-da-familia-b1",
+      "title": "O jantar da família (versão B1)",
+      "level": "B1",
+      "mode": "original",
+      "kind": "story",
+      "minutes": 6,
+      "pt": "A família inteira se reúne na casa da dona Lúcia duas vezes por ano: no Natal e no aniversário dela. No sábado passado ela fez oitenta anos, e a casa ficou pequena para tanta gente.\n\nMinha mãe chegou cedo para ajudar na cozinha. Fez arroz, feijão, frango assado e uma salada enorme. Minha tia trouxe um bolo de chocolate que ela mesma tinha feito, e o meu primo, que mora em outra cidade, apareceu de surpresa às sete da noite.\n\nDurante o jantar, todos falavam ao mesmo tempo. Dona Lúcia contou histórias antigas, algumas que a gente já tinha escutado dez vezes, e ninguém reclamou. Depois, cantamos parabéns e ela chorou um pouco, como sempre.\n\nSaí de lá quase à meia-noite, com uma vasilha de comida na mão e a sensação de que essas noites acontecem cada vez mais raramente.",
+      "en": "The whole family gathers at dona Lúcia's house twice a year: at Christmas and on her birthday. Last Saturday she turned eighty, and the house became too small for so many people.\n\nMy mother arrived early to help in the kitchen. She made rice, beans, roast chicken and an enormous salad. My aunt brought a chocolate cake she had made herself, and my cousin, who lives in another city, turned up as a surprise at seven in the evening.\n\nDuring dinner everyone talked at the same time. Dona Lúcia told old stories, some of which we had already heard ten times, and nobody complained. Afterwards we sang happy birthday and she cried a little, as always.\n\nI left at almost midnight with a container of food in my hand and the feeling that these evenings happen more and more rarely.",
+      "glossary": [
+        { "pt": "reunir-se", "en": "to gather" },
+        { "pt": "ficar pequena", "en": "to become too small" },
+        { "pt": "cozinha", "en": "kitchen" },
+        { "pt": "assado", "en": "roast" },
+        { "pt": "enorme", "en": "huge" },
+        { "pt": "de surpresa", "en": "as a surprise, unexpectedly" },
+        { "pt": "ao mesmo tempo", "en": "at the same time" },
+        { "pt": "reclamar", "en": "to complain" },
+        { "pt": "chorar", "en": "to cry" },
+        { "pt": "vasilha", "en": "container, tub" },
+        { "pt": "sensação", "en": "feeling, sensation" },
+        { "pt": "cada vez mais", "en": "more and more" }
+      ],
+      "notes": [
+        "“A casa ficou pequena” — ficar + adjective describes a change of state, very common in speech: “Eu fiquei cansado”, “Ele ficou feliz”.",
+        "“A gente já tinha escutado” — a gente takes a third-person singular verb, and the pluperfect (tinha + participle) places the action before another past action."
+      ],
+      "questions": [
+        { "q": "Quando a família se reúne na casa da dona Lúcia?", "a": "No Natal e no aniversário dela." },
+        { "q": "Quem apareceu de surpresa?", "a": "O primo, que mora em outra cidade." },
+        { "q": "O que o narrador levou para casa?", "a": "Uma vasilha de comida." }
+      ],
+      "writingPrompt": "Write about a family gathering you remember: who was there, what you ate and one thing someone said. Mix the perfeito and the imperfeito.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "bolo-desaparecido",
+      "title": "O bolo desaparecido",
+      "level": "A1",
+      "mode": "original",
+      "kind": "story",
+      "minutes": 4,
+      "pt": "É sexta-feira. A mãe do Pedro faz um bolo de cenoura e deixa na geladeira. À noite, o bolo desaparece. Quem comeu o bolo?\n\nPedro pergunta para todos. O pai diz: “Não fui eu.” A irmã diz: “Não fui eu.” O cachorro olha para Pedro e lambe a boca.\n\nPedro olha para a janela: está aberta e tem pegadas no chão. Ele vai ao quintal. O gato dorme no sofá com a barriga cheia.\n\nMistério resolvido! Ninguém fica com raiva, e a mãe faz outro bolo no sábado.",
+      "en": "It's Friday. Pedro's mother makes a carrot cake and leaves it in the fridge. At night the cake disappears. Who ate the cake?\n\nPedro asks everyone. His father says: “It wasn't me.” His sister says: “It wasn't me.” The dog looks at Pedro and licks its lips.\n\nPedro looks at the window: it's open and there are footprints on the floor. He goes out to the backyard. The cat is asleep on the sofa with a full belly.\n\nMystery solved! Nobody gets angry, and his mother makes another cake on Saturday.",
+      "glossary": [
+        { "pt": "bolo de cenoura", "en": "carrot cake" },
+        { "pt": "geladeira", "en": "fridge" },
+        { "pt": "desaparecer", "en": "to disappear" },
+        { "pt": "lamber a boca", "en": "to lick one's lips" },
+        { "pt": "janela", "en": "window" },
+        { "pt": "pegada", "en": "footprint" },
+        { "pt": "chão", "en": "floor, ground" },
+        { "pt": "quintal", "en": "backyard" },
+        { "pt": "barriga", "en": "belly" },
+        { "pt": "resolvido", "en": "solved" },
+        { "pt": "ficar com raiva", "en": "to get angry" }
+      ],
+      "notes": [
+        "“Não fui eu” — the past of ir and of ser is identical: fui, foi, fomos, foram. Only the context tells you which verb it is.",
+        "The story uses the present tense to narrate, which is very natural in spoken Brazilian Portuguese, even for past events."
+      ],
+      "questions": [
+        { "q": "Onde a mãe deixa o bolo?", "a": "Na geladeira." },
+        { "q": "O que Pedro vê na janela?", "a": "Que ela está aberta e que há pegadas no chão." },
+        { "q": "Quem comeu o bolo?", "a": "O gato." }
+      ],
+      "writingPrompt": "Write your own six-sentence mystery. Use “Quem…?”, “Não fui eu” and a final clue that solves it.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "bolo-desaparecido-b1",
+      "title": "O bolo desaparecido (versão B1)",
+      "level": "B1",
+      "mode": "original",
+      "kind": "story",
+      "minutes": 6,
+      "pt": "Naquela sexta-feira, a dona Sônia chegou do trabalho, fez um bolo de cenoura e deixou esfriando na bancada da cozinha. Depois do jantar, o bolo não estava mais lá.\n\nA família se reuniu na sala. O marido jurou que não tinha chegado perto da cozinha. A filha mais nova disse que estava no quarto, com o fone de ouvido. O filho mais velho riu e perguntou se alguém tinha visto o cachorro.\n\nPedro, o caçula, ficou quieto. Ele sabia de uma coisa que ninguém sabia: a janela da cozinha tinha ficado aberta a tarde inteira, e o gato da vizinha costumava entrar por ali.\n\nEle foi ao quintal com uma lanterna. No telhado da garagem, o gato dormia com a barriga para cima, e ao lado dele havia uma forma de bolo lambida até o último farelo.\n\nPedro voltou para dentro e contou tudo. A dona Sônia não ficou com raiva: riu, abriu a geladeira e tirou um segundo bolo que tinha feito, como disse, “por precaução”.",
+      "en": "That Friday, dona Sônia came home from work, made a carrot cake and left it cooling on the kitchen counter. After dinner the cake was no longer there.\n\nThe family gathered in the living room. Her husband swore he had not gone near the kitchen. The younger daughter said she had been in her room with her headphones on. The older son laughed and asked whether anyone had seen the dog.\n\nPedro, the youngest, stayed quiet. He knew something nobody else knew: the kitchen window had been open all afternoon, and the neighbour's cat used to come in that way.\n\nHe went out to the backyard with a torch. On the garage roof the cat was asleep with its belly up, and beside it was a cake tin licked down to the last crumb.\n\nPedro went back inside and told them everything. Dona Sônia did not get angry: she laughed, opened the fridge and took out a second cake she had made, as she put it, “just in case”.",
+      "glossary": [
+        { "pt": "esfriando", "en": "cooling" },
+        { "pt": "bancada", "en": "counter (kitchen)" },
+        { "pt": "jurar", "en": "to swear" },
+        { "pt": "chegar perto de", "en": "to go near" },
+        { "pt": "fone de ouvido", "en": "headphones, earphones" },
+        { "pt": "caçula", "en": "the youngest child" },
+        { "pt": "vizinha", "en": "neighbour (feminine)" },
+        { "pt": "costumava", "en": "used to (habitually)" },
+        { "pt": "lanterna", "en": "torch, flashlight" },
+        { "pt": "telhado", "en": "roof" },
+        { "pt": "farelo", "en": "crumb" },
+        { "pt": "por precaução", "en": "just in case, as a precaution" }
+      ],
+      "notes": [
+        "“Costumava entrar” — costumar in the imperfeito + infinitive is the natural way to say “used to”: “Eu costumava correr de manhã.”",
+        "Notice the pluperfect doing the detective work: “tinha ficado aberta”, “tinha feito”. It tells you what happened before the moment being narrated."
+      ],
+      "questions": [
+        { "q": "Onde a dona Sônia deixou o bolo?", "a": "Na bancada da cozinha, esfriando." },
+        { "q": "Que pista Pedro conhecia e os outros não?", "a": "Que a janela da cozinha ficou aberta e que o gato da vizinha entrava por ali." },
+        { "q": "Como a história termina?", "a": "Ela tira um segundo bolo da geladeira, feito por precaução." }
+      ],
+      "writingPrompt": "Retell a small domestic mystery in 150 words. Give two false suspects, one real clue and a calm ending. Use the pluperfect at least twice.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "lenda-do-guarana",
+      "title": "A lenda do guaraná",
+      "level": "A1",
+      "mode": "original",
+      "kind": "folktale",
+      "minutes": 4,
+      "pt": "Os povos indígenas do Amazonas, como o povo Sateré-Mawé, contam esta história.\n\nUm casal tinha um filho muito querido. O menino era bom e brincava com todos os animais da floresta. Um dia, ele ficou doente e morreu. O casal chorou muito.\n\nEntão a mãe enterrou os olhos do menino na terra. Algum tempo depois, nasceu ali uma planta nova, com frutos pretos e redondos como olhos.\n\nA planta se chama guaraná. Até hoje as pessoas dizem que o guaraná dá energia e alegria, porque ele nasceu de um menino feliz.",
+      "en": "The Indigenous peoples of the Amazon, such as the Sateré-Mawé, tell this story.\n\nA couple had a much-loved son. The boy was kind and played with all the animals of the forest. One day he fell ill and died. The couple wept bitterly.\n\nThen the mother buried the boy's eyes in the earth. Some time later a new plant grew there, with dark fruit, round like eyes.\n\nThe plant is called guaraná. To this day people say that guaraná gives energy and joy, because it grew from a happy boy.",
+      "glossary": [
+        { "pt": "povos indígenas", "en": "Indigenous peoples" },
+        { "pt": "casal", "en": "couple" },
+        { "pt": "querido", "en": "beloved, dear" },
+        { "pt": "brincar", "en": "to play" },
+        { "pt": "floresta", "en": "forest" },
+        { "pt": "doente", "en": "ill, sick" },
+        { "pt": "morrer", "en": "to die" },
+        { "pt": "enterrou", "en": "buried" },
+        { "pt": "olhos", "en": "eyes" },
+        { "pt": "fruto", "en": "fruit" },
+        { "pt": "alegria", "en": "joy" }
+      ],
+      "notes": [
+        "“Enterrou” is the past of “enterrar” (to bury). The story mixes present narration (“contam”, “dizem”) with past events, which is normal in Brazilian storytelling.",
+        "Guaraná is a real Amazonian fruit, used in the Brazilian soft drink of the same name. The legend belongs to the Sateré-Mawé people."
+      ],
+      "questions": [
+        { "q": "Como era o menino da história?", "a": "Bom, e brincava com todos os animais da floresta." },
+        { "q": "O que a mãe fez com os olhos do menino?", "a": "Enterrou os olhos na terra." },
+        { "q": "Por que o guaraná dá energia e alegria?", "a": "Porque nasceu de um menino feliz." }
+      ],
+      "writingPrompt": "Retell a legend or a family story you know in the present tense, in 8–10 short sentences.",
+      "rights": "original retelling written for this app"
+    },
+    {
+      "id": "diario-segunda-feira",
+      "title": "Diário — segunda-feira",
+      "level": "A1",
+      "mode": "original",
+      "kind": "diary",
+      "minutes": 3,
+      "pt": "Segunda-feira, 12 de março.\n\nHoje eu acordei tarde e perdi o ônibus. Cheguei ao trabalho com vinte minutos de atraso. Meu chefe não gostou, mas eu expliquei.\n\nNo almoço, comi um prato de comida mineira: arroz, feijão, couve e frango. Estava delicioso. À tarde, a internet ficou lenta e eu quase não terminei o relatório.\n\nDepois do trabalho, fui à academia com o Rafael. Voltei para casa cansada, tomei banho e pedi uma pizza. Agora estou na cama, escrevendo. Amanhã eu vou dormir mais cedo. Prometo.",
+      "en": "Monday, 12 March.\n\nToday I woke up late and missed the bus. I got to work twenty minutes late. My boss didn't like it, but I explained.\n\nAt lunch I ate a plate of Minas Gerais food: rice, beans, collard greens and chicken. It was delicious. In the afternoon the internet got slow and I barely finished the report.\n\nAfter work I went to the gym with Rafael. I came home tired, took a shower and ordered a pizza. Now I'm in bed, writing. Tomorrow I'm going to bed earlier. I promise.",
+      "glossary": [
+        { "pt": "perder o ônibus", "en": "to miss the bus" },
+        { "pt": "atraso", "en": "delay" },
+        { "pt": "chefe", "en": "boss" },
+        { "pt": "explicar", "en": "to explain" },
+        { "pt": "couve", "en": "collard greens" },
+        { "pt": "delicioso", "en": "delicious" },
+        { "pt": "lenta", "en": "slow (feminine)" },
+        { "pt": "quase não", "en": "hardly, barely" },
+        { "pt": "academia", "en": "gym" },
+        { "pt": "cansada", "en": "tired (feminine)" },
+        { "pt": "tomar banho", "en": "to have a shower" }
+      ],
+      "notes": [
+        "“Perdi”, “comi”, “voltei” — the perfeito is the diary tense: finished events, one after another.",
+        "Masculine and feminine adjectives follow the speaker's gender: a woman writes “cansada”, “sozinha”; a man writes “cansado”, “sozinho”."
+      ],
+      "questions": [
+        { "q": "Por que a pessoa chegou atrasada ao trabalho?", "a": "Porque acordou tarde e perdeu o ônibus." },
+        { "q": "O que ela comeu no almoço?", "a": "Arroz, feijão, couve e frango." },
+        { "q": "O que ela promete para amanhã?", "a": "Dormir mais cedo." }
+      ],
+      "writingPrompt": "Write a diary entry for today in the past tense: five things you did and one thing you promise for tomorrow.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "dona-cida",
+      "title": "Dona Cida",
+      "level": "A1",
+      "mode": "original",
+      "kind": "biography",
+      "minutes": 4,
+      "pt": "Cida nasceu em 1958, no interior do Ceará. Ela era a mais velha de seis filhos. Na infância, ela trabalhava na roça com a família e estudava à noite.\n\nEm 1979, ela se mudou para São Paulo para trabalhar em uma fábrica. Lá conheceu o marido, o seu Antônio, e teve três filhos.\n\nEm 1998, ela abriu uma pequena lanchonete no bairro. Hoje ela tem sessenta e seis anos, é avó de cinco netos e ainda trabalha todos os dias.\n\nEla diz: “Eu não sei ficar parada.”",
+      "en": "Cida was born in 1958, in the countryside of Ceará. She was the eldest of six children. As a child she worked in the fields with her family and studied at night.\n\nIn 1979 she moved to São Paulo to work in a factory. There she met her husband, seu Antônio, and had three children.\n\nIn 1998 she opened a small snack bar in the neighbourhood. Today she is sixty-six, the grandmother of five, and still works every day.\n\nShe says: “I don't know how to sit still.”",
+      "glossary": [
+        { "pt": "nasceu", "en": "was born" },
+        { "pt": "interior", "en": "countryside, inland region" },
+        { "pt": "roça", "en": "the fields, farmland" },
+        { "pt": "se mudou", "en": "moved (house/city)" },
+        { "pt": "fábrica", "en": "factory" },
+        { "pt": "marido", "en": "husband" },
+        { "pt": "abriu", "en": "opened (past of abrir)" },
+        { "pt": "lanchonete", "en": "snack bar, small eatery" },
+        { "pt": "avó", "en": "grandmother" },
+        { "pt": "netos", "en": "grandchildren" },
+        { "pt": "ainda", "en": "still" }
+      ],
+      "notes": [
+        "“Ela se mudou para São Paulo” — mudar-se is the verb for changing house or city; without se, “mudar” means to change something.",
+        "“Seu Antônio”, like “dona Lúcia”, is how Brazilians respectfully address older people by their first name."
+      ],
+      "questions": [
+        { "q": "Onde Cida nasceu?", "a": "No interior do Ceará." },
+        { "q": "Por que ela se mudou para São Paulo?", "a": "Para trabalhar em uma fábrica." },
+        { "q": "O que ela faz hoje?", "a": "Trabalha todos os dias na lanchonete que abriu." }
+      ],
+      "writingPrompt": "Write a short biography of someone in your family, 8–10 sentences, using nasceu, cresceu, mudou-se, trabalhou, hoje.",
+      "rights": "original text written for this app"
+    },
+    {
+      "id": "dom-casmurro-abertura",
+      "title": "Dom Casmurro — o começo",
+      "level": "B2",
+      "mode": "public-domain",
+      "kind": "excerpt",
+      "minutes": 8,
+      "pt": "Uma noite destas, vindo da cidade para o Engenho Novo, encontrei no trem da Central um rapaz aqui do bairro, que eu conheço de vista e de chapéu. Cumprimentou-me, sentou-se ao pé de mim, falou da lua e dos ministros, e acabou recitando-me versos. A viagem era curta, e os versos pode ser que não fossem inteiramente maus.\n\nSucedeu que, entre outros versos, havia um que me pareceu obscuro; pedi-lhe que o repetisse. No dia seguinte entrou a dizer de mim nomes feios, e acabou alcunhando-me Dom Casmurro. Os vizinhos, que não gostam dos meus hábitos reclusos e calados, deram curso à alcunha, que afinal pegou.",
+      "en": "One of these nights, coming from the city to Engenho Novo, I met on the Central train a young man from this neighbourhood, whom I know by sight and by hat. He greeted me, sat down beside me, talked about the moon and about the ministers, and ended up reciting verses to me. The journey was short, and the verses may not have been entirely bad.\n\nIt happened that, among other verses, there was one that seemed obscure to me; I asked him to repeat it. The next day he began calling me ugly names, and ended up nicknaming me Dom Casmurro. The neighbours, who do not like my reclusive and silent habits, passed the nickname along, and in the end it stuck.",
+      "glossary": [
+        { "pt": "de vista e de chapéu", "en": "by sight and by hat — i.e. only vaguely" },
+        { "pt": "ao pé de", "en": "beside, next to" },
+        { "pt": "recitar", "en": "to recite" },
+        { "pt": "verso", "en": "verse, line of poetry" },
+        { "pt": "obscuro", "en": "obscure, unclear" },
+        { "pt": "alcunhar", "en": "to nickname" },
+        { "pt": "hábitos reclusos", "en": "reclusive habits" },
+        { "pt": "dar curso a", "en": "to pass along, to circulate" },
+        { "pt": "alcunha", "en": "nickname" },
+        { "pt": "afinal", "en": "in the end, after all" },
+        { "pt": "pegar", "en": "to stick, to catch on" }
+      ],
+      "notes": [
+        "The narrator is not to be trusted: everything he tells us about Capitu is filtered through jealousy. Reading him against himself is the whole pleasure of the book.",
+        "“Casmurro” means stubbornly silent, withdrawn. The nickname is the key to the narrator's character — and to the novel.",
+        "Spelling has been lightly modernised for learners; wording is unchanged. The original 1899 edition uses older orthography."
+      ],
+      "questions": [
+        { "q": "Como o narrador conhece o rapaz do trem?", "a": "Só de vista e de chapéu — não são amigos." },
+        { "q": "Por que os vizinhos passaram a chamá-lo de Dom Casmurro?", "a": "Porque ele tem hábitos reclusos e calados." }
+      ],
+      "writingPrompt": "Summarise the episode in three sentences of your own Portuguese, then explain in English why the nickname might be unfair.",
+      "source": "Machado de Assis, Dom Casmurro, 1899 — chapter I",
+      "rights": "public domain in Brazil (Machado de Assis died in 1908); spelling lightly modernised"
+    },
+    {
+      "id": "memorias-postumas-dedicatoria",
+      "title": "Memórias Póstumas de Brás Cubas — dedicatória",
+      "level": "C1",
+      "mode": "public-domain",
+      "kind": "excerpt",
+      "minutes": 5,
+      "pt": "Ao verme que primeiro roeu as frias carnes do meu cadáver dedico com saudosa lembrança estas memórias póstumas.\n\n[… ]\n\nEu não sou propriamente um autor defunto, mas um defunto autor, para quem a campa foi outro berço.\n\n[… ]\n\nNão transmiti a nenhuma criatura o legado da nossa miséria.",
+      "en": "To the worm that first gnawed at the cold flesh of my corpse, I dedicate with fond remembrance these posthumous memoirs.\n\n[… ]\n\nI am not exactly a deceased author, but an author deceased, for whom the grave was another cradle.\n\n[… ]\n\nI passed on to no living creature the legacy of our misery.",
+      "glossary": [
+        { "pt": "verme", "en": "worm" },
+        { "pt": "roeu", "en": "gnawed (past of roer)" },
+        { "pt": "cadáver", "en": "corpse" },
+        { "pt": "saudosa lembrança", "en": "fond remembrance" },
+        { "pt": "póstumas", "en": "posthumous" },
+        { "pt": "defunto", "en": "deceased, dead" },
+        { "pt": "campa", "en": "grave, tomb" },
+        { "pt": "berço", "en": "cradle" }
+      ],
+      "notes": [
+        "These are fragments, not a continuous passage: the dedication, a line from the opening chapter, and the novel's last line, set apart by ellipses.",
+        "The wordplay “autor defunto / defunto autor” is untranslatable without losing something — a good first lesson in reading Portuguese for style rather than meaning."
+      ],
+      "questions": [
+        { "q": "A quem o narrador dedica o livro?", "a": "Ao verme que primeiro roeu o seu cadáver." },
+        { "q": "Que jogo de palavras o narrador faz com “autor” e “defunto”?", "a": "Ele troca a ordem: não é um autor defunto, mas um defunto autor." }
+      ],
+      "writingPrompt": "Write a five-line dedication for a book about your own life, addressed to something unexpected, in the style of Brás Cubas.",
+      "source": "Machado de Assis, Memórias Póstumas de Brás Cubas, 1881 — dedication and opening chapter",
+      "rights": "public domain in Brazil (Machado de Assis died in 1908)"
+    },
+    {
+      "id": "cancao-do-exilio",
+      "title": "Canção do Exílio",
+      "level": "B1",
+      "mode": "public-domain",
+      "kind": "poem",
+      "minutes": 6,
+      "pt": "Minha terra tem palmeiras,\nOnde canta o Sabiá;\nAs aves, que aqui gorjeiam,\nNão gorjeiam como lá.\n\nNosso céu tem mais estrelas,\nNossas várzeas têm mais flores,\nNossos bosques têm mais vida,\nNossa vida mais amores.\n\nEm cismar, sozinho, à noite,\nMais prazer encontro eu lá;\nMinha terra tem palmeiras,\nOnde canta o Sabiá.\n\nNão permita Deus que eu morra,\nSem que eu volte para lá;\nSem que desfrute os primores\nQue não encontro por cá;\nSem qu'inda aviste as palmeiras,\nOnde canta o Sabiá.",
+      "en": "My land has palm trees,\nWhere the thrush sings;\nThe birds that warble here\nDo not warble as they do there.\n\nOur sky has more stars,\nOur meadows have more flowers,\nOur forests have more life,\nOur life more loves.\n\nIn brooding, alone, at night,\nMore pleasure I find there;\nMy land has palm trees,\nWhere the thrush sings.\n\nGod grant that I may not die\nWithout going back there;\nWithout enjoying the finest things\nThat I do not find over here;\nWithout even glimpsing the palm trees,\nWhere the thrush sings.",
+      "glossary": [
+        { "pt": "terra", "en": "land, homeland" },
+        { "pt": "palmeiras", "en": "palm trees" },
+        { "pt": "sabiá", "en": "thrush (a songbird)" },
+        { "pt": "gorjear", "en": "to warble, to chirp" },
+        { "pt": "várzeas", "en": "low meadows, floodplains" },
+        { "pt": "bosques", "en": "woods, groves" },
+        { "pt": "cismar", "en": "to brood, to muse" },
+        { "pt": "prazer", "en": "pleasure" }
+      ],
+      "notes": [
+        "Written in Portugal in 1843 while the poet was a student in Coimbra; it became the most quoted poem in Brazil and the basis of the national anthem's imagery.",
+        "The poem's power comes from comparison: “aqui” (here, Portugal) against “lá” (there, Brazil). Read it aloud for the rhythm of the four-syllable lines."
+      ],
+      "questions": [
+        { "q": "O que a terra do poeta tem?", "a": "Palmeiras, onde canta o Sabiá." },
+        { "q": "O que o poeta sente quando pensa sozinho à noite?", "a": "Mais prazer, porque pensa na sua terra." }
+      ],
+      "writingPrompt": "Write four lines in the same rhythm about the place you come from, using “Minha terra tem…” and one comparison with where you are now.",
+      "source": "Gonçalves Dias, “Canção do Exílio”, 1843 (first published 1846)",
+      "rights": "public domain in Brazil (Gonçalves Dias died in 1864)"
+    },
+    {
+      "id": "meus-oito-anos",
+      "title": "Meus oito anos",
+      "level": "B1",
+      "mode": "public-domain",
+      "kind": "poem",
+      "minutes": 5,
+      "pt": "Oh! que saudades que eu tenho\nDa aurora da minha vida,\nDa minha infância querida\nQue os anos não trazem mais!\nQue amor, que sonhos, que flores,\nNaquelas tardes fagueiras\nÀ sombra das bananeiras,\nDebaixo dos laranjais!",
+      "en": "Oh, how I miss\nThe dawn of my life,\nMy beloved childhood\nThat the years no longer bring back!\nWhat love, what dreams, what flowers,\nIn those gentle afternoons\nIn the shade of the banana trees,\nBeneath the orange groves!",
+      "glossary": [
+        { "pt": "saudades", "en": "longing, missing" },
+        { "pt": "aurora", "en": "dawn" },
+        { "pt": "infância", "en": "childhood" },
+        { "pt": "querida", "en": "beloved, dear (feminine)" },
+        { "pt": "sonhos", "en": "dreams" },
+        { "pt": "tardes", "en": "afternoons" },
+        { "pt": "fagueiras", "en": "gentle, caressing" },
+        { "pt": "à sombra de", "en": "in the shade of" },
+        { "pt": "laranjais", "en": "orange groves" }
+      ],
+      "notes": [
+        "“Saudade” has no single English equivalent: it is missing something you love, with pleasure and pain at once. It is the central emotion of Brazilian song and poetry.",
+        "This is the poem's opening stanza. Notice how the rhyme scheme (vida / querida, flores / fagueiras) lands on everyday nouns — the domestic Brazilian landscape, not the grand European one."
+      ],
+      "questions": [
+        { "q": "De que época da vida o poeta fala?", "a": "Da sua infância, quando tinha oito anos." },
+        { "q": "Que imagens da natureza ele usa?", "a": "Bananeiras e laranjais, à sombra das árvores." }
+      ],
+      "writingPrompt": "Write a short paragraph about a place from your childhood, using “Eu tenho saudades de…” and three concrete details of smell, sound or light.",
+      "source": "Casimiro de Abreu, “Meus oito anos”, from As Primaveras, 1859",
+      "rights": "public domain in Brazil (Casimiro de Abreu died in 1860)"
+    },
+    {
+      "id": "navio-negreiro-abertura",
+      "title": "O navio negreiro — abertura",
+      "level": "C1",
+      "mode": "public-domain",
+      "kind": "poem",
+      "minutes": 8,
+      "pt": "'Stamos em pleno mar... Doudo no espaço\nBrinca o luar — dourada borboleta;\nE as vagas após ele correm... cansam\nComo turba de infantes inquieta.\n\n'Stamos em pleno mar... Do firmamento\nOs astros saltam como espumas de ouro...\nO mar em troca acende as ardentias,\n— Constelações do líquido tesouro...",
+      "en": "We are on the open sea... Mad in space\nThe moonlight plays — a golden butterfly;\nAnd the waves run after it... and tire\nLike a restless crowd of children.\n\nWe are on the open sea... From the firmament\nThe stars leap like golden foam...\nThe sea in exchange lights up its phosphorescence,\n— Constellations of the liquid treasure...",
+      "glossary": [
+        { "pt": "pleno mar", "en": "the open sea" },
+        { "pt": "doudo", "en": "mad, wild (archaic spelling of doido)" },
+        { "pt": "luar", "en": "moonlight" },
+        { "pt": "vagas", "en": "waves" },
+        { "pt": "turba", "en": "crowd, throng" },
+        { "pt": "infantes", "en": "children (literary)" },
+        { "pt": "firmamento", "en": "firmament, sky" },
+        { "pt": "astros", "en": "stars, heavenly bodies" },
+        { "pt": "ardentias", "en": "sea phosphorescence" }
+      ],
+      "notes": [
+        "These are the poem's opening stanzas. The beauty of the sea is deliberate: Castro Alves sets up a Romantic landscape and then shows the slave ship inside it. The contrast is the argument.",
+        "“'Stamos” is the elided spoken form of “estamos” — poets drop syllables for rhythm, exactly as Brazilians do in speech."
+      ],
+      "questions": [
+        { "q": "Onde estão as pessoas que falam no poema?", "a": "Em pleno mar, no mar aberto." },
+        { "q": "Que imagens da natureza o poeta usa?", "a": "O luar, as ondas, as estrelas e as ardentias do mar." }
+      ],
+      "writingPrompt": "Describe a beautiful scene in six lines, then add two lines that reveal something terrible inside it. This is the structure Castro Alves uses.",
+      "source": "Castro Alves, “O Navio Negreiro”, 1868 — opening stanzas",
+      "rights": "public domain in Brazil (Castro Alves died in 1871)"
+    },
+    {
+      "id": "clarice-hora-da-estrela",
+      "title": "A Hora da Estrela — Clarice Lispector",
+      "level": "B2",
+      "mode": "authentic",
+      "kind": "excerpt",
+      "minutes": 45,
+      "pt": "",
+      "en": "",
+      "glossary": [],
+      "notes": [
+        "Still in copyright: read it in your own copy or through a library. The app does not reproduce the text.",
+        "A novel about Macabéa, a poor young woman from the Northeast living in Rio, narrated by a writer who cannot stop commenting on his own act of writing. Short (about 90 pages), deceptively simple, and the best first Clarice.",
+        "What it trains: interior monologue, free indirect style, and the difference between the narrator's voice and the character's.",
+        "Reading method: read one chapter aloud per day, then write one sentence in Portuguese summarising what the narrator refuses to say directly."
+      ],
+      "questions": [],
+      "writingPrompt": "After each chapter, write two sentences: one in Macabéa's voice, one in the narrator's. Compare how the same event sounds in each.",
+      "source": "Clarice Lispector, A Hora da Estrela, 1977 — novel, c. 90 pages",
+      "rights": "in copyright — reader supplies the text; no text is reproduced in this app"
+    },
+    {
+      "id": "clarice-paixao-segundo-gh",
+      "title": "A Paixão Segundo G.H. — Clarice Lispector",
+      "level": "C1",
+      "mode": "authentic",
+      "kind": "excerpt",
+      "minutes": 90,
+      "pt": "",
+      "en": "",
+      "glossary": [],
+      "notes": [
+        "Still in copyright: bring your own text. Nothing is reproduced here.",
+        "A woman enters her maid's room, sees a cockroach, and the novel becomes a philosophical crisis about being, language and the limits of the self. Long sentences, abstract nouns, very little dialogue.",
+        "What it trains: nominalisation, abstract vocabulary, and following a sentence across several lines without losing the subject.",
+        "Read with a pencil. Mark every sentence where the narrator questions her own language — that is the book's real subject."
+      ],
+      "questions": [],
+      "writingPrompt": "Describe an ordinary object in your room for one page without naming it directly. Then explain in Portuguese why that was hard.",
+      "source": "Clarice Lispector, A Paixão Segundo G.H., 1964 — novel",
+      "rights": "in copyright — reader supplies the text; no text is reproduced in this app"
+    },
+    {
+      "id": "jorge-amado-capitaes-da-areia",
+      "title": "Capitães da Areia — Jorge Amado",
+      "level": "B2",
+      "mode": "authentic",
+      "kind": "excerpt",
+      "minutes": 60,
+      "pt": "",
+      "en": "",
+      "glossary": [],
+      "notes": [
+        "Still in copyright: use your own copy or a library loan.",
+        "A band of street children in 1930s Salvador — their code, their hunger, their freedom. Accessible narration, lots of dialogue, strong Bahian vocabulary.",
+        "What it trains: third-person narration of groups, social vocabulary, and regional colour without heavy dialect.",
+        "Read the first three chapters, then write the same scene from the point of view of one of the boys."
+      ],
+      "questions": [],
+      "writingPrompt": "Write a page about a group of children you knew, in the third person and in the past tense, following Jorge Amado's rhythm of short sentences and dialogue.",
+      "source": "Jorge Amado, Capitães da Areia, 1937 — novel",
+      "rights": "in copyright — reader supplies the text; no text is reproduced in this app"
+    },
+    {
+      "id": "jorge-amado-quincas",
+      "title": "A Morte e a Morte de Quincas Berro d'Água — Jorge Amado",
+      "level": "B2",
+      "mode": "authentic",
+      "kind": "excerpt",
+      "minutes": 40,
+      "pt": "",
+      "en": "",
+      "glossary": [],
+      "notes": [
+        "Still in copyright: read it in your own copy. The app gives you the map, not the text.",
+        "A short comic novella: a respectable family tries to bury a man who spent his last years drinking with his friends on the docks of Salvador. One of the funniest books in Brazilian literature.",
+        "What it trains: humour, irony, dialogue in a Bahian register, and the vocabulary of family, death and drinking.",
+        "Notice how Amado shifts register between the family's formal speech and the friends' informal speech."
+      ],
+      "questions": [],
+      "writingPrompt": "Write a scene in two registers: the same news delivered by a formal narrator and by a group of friends in a bar.",
+      "source": "Jorge Amado, A Morte e a Morte de Quincas Berro d'Água, 1959 — novella",
+      "rights": "in copyright — reader supplies the text; no text is reproduced in this app"
+    },
+    {
+      "id": "rosa-grande-sertao",
+      "title": "Grande Sertão: Veredas — Guimarães Rosa",
+      "level": "C2",
+      "mode": "authentic",
+      "kind": "excerpt",
+      "minutes": 120,
+      "pt": "",
+      "en": "",
+      "glossary": [],
+      "notes": [
+        "Still in copyright: you need your own copy. No text is reproduced in this app.",
+        "A single unbroken monologue by Riobaldo, a bandit in the backlands of Minas Gerais, remembering his life and his pact with the devil. Rosa invents vocabulary, bends syntax, and uses regional forms on purpose.",
+        "What it trains: everything. This is the hardest book in Brazilian Portuguese and the reason to keep going.",
+        "Method: read one or two pages a day with a pencil, then listen to the same pages read aloud. Do not look up every word — follow the voice."
+      ],
+      "questions": [],
+      "writingPrompt": "Write ten sentences of monologue as if you were remembering your life to a stranger, using “Eu” and no paragraph breaks.",
+      "source": "João Guimarães Rosa, Grande Sertão: Veredas, 1956 — novel",
+      "rights": "in copyright — reader supplies the text; no text is reproduced in this app"
+    },
+    {
+      "id": "rosa-sagarana",
+      "title": "Sagarana — Guimarães Rosa",
+      "level": "C1",
+      "mode": "authentic",
+      "kind": "excerpt",
+      "minutes": 60,
+      "pt": "",
+      "en": "",
+      "glossary": [],
+      "notes": [
+        "Still in copyright: bring your own edition.",
+        "Nine stories from the interior of Minas Gerais, published in 1946. Rural speech, invented compounds, and a narrator who loves the sound of words.",
+        "What it trains: regional vocabulary, invented word formation, and reading for sound.",
+        "Start with “A Hora e Vez de Augusto Matraga” — the most famous story and the clearest entry point."
+      ],
+      "questions": [],
+      "writingPrompt": "Take five sentences from a story and rewrite them in plain urban Portuguese. Then list what was lost.",
+      "source": "João Guimarães Rosa, Sagarana, 1946 — short stories",
+      "rights": "in copyright — reader supplies the text; no text is reproduced in this app"
+    },
+    {
+      "id": "graciliano-vidas-secas",
+      "title": "Vidas Secas — Graciliano Ramos",
+      "level": "B2",
+      "mode": "authentic",
+      "kind": "excerpt",
+      "minutes": 50,
+      "pt": "",
+      "en": "",
+      "glossary": [],
+      "notes": [
+        "Still in copyright: read it in your own copy.",
+        "A family fleeing drought in the Northeast, told in short, bare chapters — one of them narrated from the point of view of the dog. Almost no adjectives; every sentence carries weight.",
+        "What it trains: plain style, the pretérito imperfeito for repeated hardship, and how to say a lot with very little.",
+        "Read a chapter, then retell it in your own words in half the length. That is the exercise the book itself is teaching."
+      ],
+      "questions": [],
+      "writingPrompt": "Describe a journey in ten short sentences, each under eight words. No adjectives allowed.",
+      "source": "Graciliano Ramos, Vidas Secas, 1938 — novel",
+      "rights": "in copyright — reader supplies the text; no text is reproduced in this app"
+    },
+    {
+      "id": "carolina-quarto-de-despejo",
+      "title": "Quarto de Despejo — Carolina Maria de Jesus",
+      "level": "B2",
+      "mode": "authentic",
+      "kind": "excerpt",
+      "minutes": 40,
+      "pt": "",
+      "en": "",
+      "glossary": [],
+      "notes": [
+        "Still in copyright: use your own copy. Nothing is reproduced here.",
+        "The diary of a woman raising three children in a São Paulo favela in the late 1950s, written on scraps of paper she collected from the street. Direct, unsentimental, and one of the most important Brazilian books of the century.",
+        "What it trains: everyday vocabulary of food, money and housing; the diary register; simple sentences used to devastating effect.",
+        "Notice the spelling choices in the original edition — editors kept Carolina's own writing. Read for voice, not for standard grammar."
+      ],
+      "questions": [],
+      "writingPrompt": "Keep a diary in Portuguese for one week: what you ate, what you spent, and one thing that made you angry.",
+      "source": "Carolina Maria de Jesus, Quarto de Despejo: Diário de uma Favelada, 1960 — diary",
+      "rights": "in copyright — reader supplies the text; no text is reproduced in this app"
+    },
+    {
+      "id": "conceicao-olhos-dagua",
+      "title": "Olhos d'Água — Conceição Evaristo",
+      "level": "C1",
+      "mode": "authentic",
+      "kind": "excerpt",
+      "minutes": 45,
+      "pt": "",
+      "en": "",
+      "glossary": [],
+      "notes": [
+        "Still in copyright: read it in your own copy.",
+        "Fifteen short stories about Black Brazilian women — childhood, motherhood, poverty, tenderness. Evaristo calls her method “escrevivência”: writing that comes out of lived experience.",
+        "What it trains: contemporary literary Portuguese, the short-story form, and vocabulary for family and affect.",
+        "Read one story twice: once for the plot, once marking every sentence where the narrator addresses the reader directly."
+      ],
+      "questions": [],
+      "writingPrompt": "Write a one-page story based on a memory of a woman in your family, in the first person, using one repeated image.",
+      "source": "Conceição Evaristo, Olhos d'Água, 2014 — short stories",
+      "rights": "in copyright — reader supplies the text; no text is reproduced in this app"
+    },
+    {
+      "id": "drummond-alguma-poesia",
+      "title": "Alguma Poesia — Carlos Drummond de Andrade",
+      "level": "C1",
+      "mode": "authentic",
+      "kind": "poem",
+      "minutes": 30,
+      "pt": "",
+      "en": "",
+      "glossary": [],
+      "notes": [
+        "Still in copyright: bring your own copy. The app does not reproduce the poems.",
+        "Drummond's first book (1930) contains “Poema de Sete Faces” and “No Meio do Caminho” — the poems every Brazilian can quote. Plain language, irony, and a self that keeps apologising for existing.",
+        "What it trains: modern poetic Portuguese, irony, and the rhythm of short free verses.",
+        "Read the poems aloud until the rhythm is comfortable, then write your own imitation of one, using the same line length."
+      ],
+      "questions": [],
+      "writingPrompt": "Write a ten-line poem in the first person about an ordinary day, in the plain register Drummond uses.",
+      "source": "Carlos Drummond de Andrade, Alguma Poesia, 1930 — poetry collection",
+      "rights": "in copyright — reader supplies the text; no text is reproduced in this app"
+    }
+  ]
+}

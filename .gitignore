@@ -1,0 +1,21 @@
+# deps / build output
+node_modules/
+dist/
+build/
+.gradle/
+*.apk
+*.aab
+*.iml
+local.properties
+.idea/
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# secrets — never commit
+.env
+.env.*
+*.jks
+*.keystore

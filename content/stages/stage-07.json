@@ -1,0 +1,858 @@
+{
+  "id": 7,
+  "level": "B2",
+  "title": "Upper-intermediate grammar",
+  "goal": "Command the full subjunctive system, compound tenses, complex clauses and register, and use them in debate and formal writing.",
+  "lessons": [
+    {
+      "id": "s7-l1",
+      "title": "O subjuntivo completo",
+      "type": "grammar",
+      "minutes": 16,
+      "objectives": [
+        "Form the present subjunctive of all regular and irregular verbs",
+        "Use it after volition, emotion, doubt and impersonal expressions",
+        "Recognise when the indicative is correct instead"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s7-subjunctive-present-full",
+          "title": "Presente do subjuntivo — sistema completo",
+          "explain": "The present subjunctive is built from the first-person singular of the present indicative: falo → fal- + e; como → com- + a; parto → part- + a. Verbs irregular in the present indicative carry that irregularity through: faço → faça, digo → diga, tenho → tenha, venho → venha, sei → saiba, quero → queira, posso → possa, vou → vá, sou → seja, estou → esteja, dou → dê, vejo → veja, leio → leia, ouço → ouça, perco → perca.",
+          "table": {
+            "head": ["verb", "que eu", "que você", "que nós", "que eles"],
+            "rows": [
+              ["falar", "fale", "fale", "falemos", "falem"],
+              ["comer", "coma", "coma", "comamos", "comam"],
+              ["partir", "parta", "parta", "partamos", "partam"],
+              ["fazer", "faça", "faça", "façamos", "façam"],
+              ["ser", "seja", "seja", "sejamos", "sejam"],
+              ["estar", "esteja", "esteja", "estejamos", "estejam"],
+              ["ir", "vá", "vá", "vamos", "vão"],
+              ["dar", "dê", "dê", "demos", "deem"],
+              ["saber", "saiba", "saiba", "saibamos", "saibam"],
+              ["querer", "queira", "queira", "queiramos", "queiram"]
+            ]
+          },
+          "examples": [
+            { "pt": "Faço questão de que você esteja presente.", "en": "I insist that you be present." },
+            { "pt": "É fundamental que a gente saiba os riscos.", "en": "It's essential that we know the risks." },
+            { "pt": "Duvido que ele consiga terminar hoje.", "en": "I doubt he can finish today." },
+            { "pt": "Peço que todos leiam o texto antes.", "en": "I ask that everyone read the text beforehand." }
+          ],
+          "mistakes": [
+            { "wrong": "Espero que ele vem.", "right": "Espero que ele venha.", "why": "Volition triggers the subjunctive." },
+            { "wrong": "Acho que ele seja inteligente.", "right": "Acho que ele é inteligente.", "why": "'Achar que' states an opinion — indicative, unless negated: 'Não acho que ele seja'." }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Indicativo ou subjuntivo?",
+          "text": "The test is certainty versus non-certainty. 'Sei que ele vem' (fact), 'Acho que ele vem' (opinion stated as belief), 'Duvido que ele venha' (doubt), 'Espero que ele venha' (wish), 'É possível que ele venha' (possibility). When the main clause reports a fact or a belief, the indicative is correct — using the subjunctive everywhere is as wrong as never using it." },
+        {
+          "type": "vocab",
+          "title": "Filosofia e ética",
+          "items": [
+            { "pt": "a ética", "en": "ethics", "pos": "noun", "gender": "f", "example": "A ética deve guiar a pesquisa.", "exampleEn": "Ethics should guide research." },
+            { "pt": "a moral", "en": "morality", "pos": "noun", "gender": "f", "example": "É uma questão moral.", "exampleEn": "It's a moral question." },
+            { "pt": "a liberdade", "en": "freedom", "pos": "noun", "gender": "f", "example": "Liberdade vem com responsabilidade.", "exampleEn": "Freedom comes with responsibility." },
+            { "pt": "a justiça", "en": "justice", "pos": "noun", "gender": "f", "example": "A justiça tarda, mas não falha.", "exampleEn": "Justice is slow but never fails." },
+            { "pt": "o preconceito", "en": "prejudice", "pos": "noun", "gender": "m", "example": "O preconceito ainda é um problema.", "exampleEn": "Prejudice is still a problem." },
+            { "pt": "a igualdade", "en": "equality", "pos": "noun", "gender": "f", "example": "Lutamos por igualdade.", "exampleEn": "We fight for equality." },
+            { "pt": "o dever", "en": "duty", "pos": "noun", "gender": "m", "example": "É nosso dever ajudar.", "exampleEn": "It's our duty to help." },
+            { "pt": "a consciência", "en": "conscience / awareness", "pos": "noun", "gender": "f", "example": "Minha consciência está limpa.", "exampleEn": "My conscience is clear." },
+            { "pt": "questionar", "en": "to question", "pos": "verb", "example": "É saudável questionar normas.", "exampleEn": "It's healthy to question norms." },
+            { "pt": "defender", "en": "to defend", "pos": "verb", "example": "Ele defende uma posição impopular.", "exampleEn": "He defends an unpopular position." },
+            { "pt": "justificar", "en": "to justify", "pos": "verb", "example": "Como você justifica essa decisão?", "exampleEn": "How do you justify that decision?" }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Subjuntivo presente",
+          "questions": [
+            {
+              "q": "Complete: 'É importante que vocês ___ o texto.' (ler)",
+              "choices": ["leem", "leiam", "leram", "lerão"],
+              "answer": 1,
+              "why": "Impersonal + que → subjunctive: leiam."
+            },
+            {
+              "q": "Subjuntivo de 'fazer' (que eu):",
+              "choices": ["faço", "faça", "fiz", "faria"],
+              "answer": 1,
+              "why": "faço → faça."
+            },
+            {
+              "q": "Qual frase está correta?",
+              "choices": ["Acho que ele seja gentil.", "Acho que ele é gentil.", "Espero que ele é gentil.", "Duvido que ele é gentil."],
+              "answer": 1,
+              "why": "Affirmative 'acho que' takes the indicative."
+            },
+            {
+              "q": "Complete: 'Não acho que isso ___ verdade.' (ser)",
+              "choices": ["é", "seja", "era", "será"],
+              "answer": 1,
+              "why": "Negated opinion → subjunctive."
+            },
+            {
+              "q": "Subjuntivo de 'dar' (que eles):",
+              "choices": ["dão", "deem", "dessem", "darem"],
+              "answer": 1,
+              "why": "dê → deem."
+            },
+            {
+              "q": "Qual verbo NÃO pede subjuntivo na frase?",
+              "choices": ["espero que", "duvido que", "sei que", "é possível que"],
+              "answer": 2,
+              "why": "'Sei que' states a fact."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7-l2",
+      "title": "Se eu soubesse antes",
+      "type": "grammar",
+      "minutes": 15,
+      "objectives": [
+        "Form the imperfect subjunctive of any verb",
+        "Use it in hypothetical if-clauses and after past-tense triggers",
+        "Distinguish it from the conditional"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s7-subjunctive-imperfect",
+          "title": "Imperfeito do subjuntivo",
+          "explain": "Take the third-person plural of the pretérito perfeito, drop -ram and add -sse: falaram → falasse, fizeram → fizesse, foram → fosse, tiveram → tivesse, puderam → pudesse. It appears in unreal conditions ('Se eu tivesse tempo'), after past-tense wishes ('Queria que você viesse'), and in polite hedging ('Se eu pudesse sugerir…').",
+          "table": {
+            "head": ["infinitive", "perfeito (eles)", "imperfeito do subj. (eu)"],
+            "rows": [
+              ["falar", "falaram", "falasse"],
+              ["comer", "comeram", "comesse"],
+              ["partir", "partiram", "partisse"],
+              ["ser / ir", "foram", "fosse"],
+              ["ter", "tiveram", "tivesse"],
+              ["fazer", "fizeram", "fizesse"],
+              ["poder", "puderam", "pudesse"],
+              ["querer", "quiseram", "quisesse"],
+              ["saber", "souberam", "soubesse"],
+              ["vir", "vieram", "viesse"]
+            ]
+          },
+          "examples": [
+            { "pt": "Se eu soubesse antes, teria mudado tudo.", "en": "If I had known earlier, I would have changed everything." },
+            { "pt": "Queria que você viesse com a gente.", "en": "I wanted you to come with us." },
+            { "pt": "Seria melhor se a gente saísse mais cedo.", "en": "It would be better if we left earlier." },
+            { "pt": "Ele falou como se fosse o dono da empresa.", "en": "He spoke as if he owned the company." }
+          ],
+          "mistakes": [
+            { "wrong": "Se eu sabia disso, eu não vinha.", "right": "Se eu soubesse disso, eu não viria.", "why": "Unreal condition needs imperfect subjunctive + conditional." },
+            { "wrong": "Queria que você vem.", "right": "Queria que você viesse.", "why": "Past wish → imperfect subjunctive." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "História",
+          "items": [
+            { "pt": "a história", "en": "history / story", "pos": "noun", "gender": "f", "example": "A história do Brasil é complexa.", "exampleEn": "Brazil's history is complex." },
+            { "pt": "o século", "en": "century", "pos": "noun", "gender": "m", "example": "No século XIX, o país mudou.", "exampleEn": "In the 19th century, the country changed." },
+            { "pt": "a colônia", "en": "colony", "pos": "noun", "gender": "f", "example": "O Brasil foi colônia de Portugal.", "exampleEn": "Brazil was a colony of Portugal." },
+            { "pt": "a independência", "en": "independence", "pos": "noun", "gender": "f", "example": "A independência foi em 1822.", "exampleEn": "Independence came in 1822." },
+            { "pt": "a ditadura", "en": "dictatorship", "pos": "noun", "gender": "f", "example": "A ditadura durou vinte e um anos.", "exampleEn": "The dictatorship lasted twenty-one years." },
+            { "pt": "a escravidão", "en": "slavery", "pos": "noun", "gender": "f", "example": "A escravidão foi abolida em 1888.", "exampleEn": "Slavery was abolished in 1888." },
+            { "pt": "o movimento", "en": "movement", "pos": "noun", "gender": "m", "example": "O movimento modernista mudou a arte.", "exampleEn": "The modernist movement changed art." },
+            { "pt": "o golpe", "en": "coup", "pos": "noun", "gender": "m", "example": "O golpe de 1964 marcou o país.", "exampleEn": "The 1964 coup marked the country." },
+            { "pt": "a migração", "en": "migration", "pos": "noun", "gender": "f", "example": "A migração interna foi intensa.", "exampleEn": "Internal migration was intense." },
+            { "pt": "marcar", "en": "to mark / leave a mark", "pos": "verb", "example": "Esse período marcou a literatura.", "exampleEn": "That period marked literature." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Hipóteses no passado",
+          "items": [
+            { "pt": "Se ele tivesse vindo, tudo seria diferente.", "en": "If he had come, everything would be different." },
+            { "pt": "Eu teria ajudado se você tivesse pedido.", "en": "I would have helped if you had asked." },
+            { "pt": "Se a gente pudesse voltar atrás, faríamos igual.", "en": "If we could go back, we'd do the same." },
+            { "pt": "Ele agiu como se nada tivesse acontecido.", "en": "He acted as if nothing had happened." },
+            { "pt": "Caso eu soubesse, teria avisado.", "en": "Had I known, I would have warned you." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Imperfeito do subjuntivo",
+          "questions": [
+            {
+              "q": "Imperfeito do subjuntivo de 'ter' (eu):",
+              "choices": ["teria", "tivesse", "tinha", "tiver"],
+              "answer": 1,
+              "why": "tiveram → tivesse."
+            },
+            {
+              "q": "Complete: 'Se eu ___ tempo, eu iria.'",
+              "choices": ["tenho", "tivesse", "teria", "tiver"],
+              "answer": 1,
+              "why": "Unreal condition."
+            },
+            {
+              "q": "Complete: 'Queria que você ___ aqui.' (estar)",
+              "choices": ["está", "estivesse", "estiver", "estaria"],
+              "answer": 1,
+              "why": "Past wish → imperfect subjunctive."
+            },
+            {
+              "q": "'Como se fosse' significa:",
+              "choices": ["as if it were", "because it was", "although it is", "before it was"],
+              "answer": 0,
+              "why": "Hypothetical comparison."
+            },
+            {
+              "q": "Qual frase está errada?",
+              "choices": ["Se eu pudesse, eu ia.", "Se eu podia, eu ia.", "Se eu tivesse podido, eu teria ido.", "Caso eu pudesse, iria."],
+              "answer": 1,
+              "why": "Imperfect indicative after 'se' describes a past habit, not a hypothetical."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7-l3",
+      "title": "Quando eu terminar, te aviso",
+      "type": "grammar",
+      "minutes": 14,
+      "objectives": [
+        "Form and use the future subjunctive",
+        "Use it after quando, se, assim que, enquanto and whoever/whatever",
+        "Avoid the very common 'quando eu termino' error for future events"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s7-subjunctive-future",
+          "title": "Futuro do subjuntivo",
+          "explain": "The future subjunctive refers to something not yet realised. It is formed from the third-person plural perfect minus -ram: falaram → falar, fizeram → fizer, foram → for, tiveram → tiver, puseram → puser, quiseram → quiser. It appears after quando, se, assim que, enquanto, sempre que, logo que and in 'quem quer que', 'seja o que for'. In speech it is often replaced by the present indicative, but standard Portuguese requires it.",
+          "table": {
+            "head": ["context", "form", "example"],
+            "rows": [
+              ["quando + future", "futuro do subj.", "Quando eu chegar, te ligo."],
+              ["se + future", "futuro do subj.", "Se você puder, venha."],
+              ["assim que", "futuro do subj.", "Assim que eu souber, aviso."],
+              ["enquanto", "futuro do subj.", "Enquanto houver vida, há esperança."],
+              ["quem quer que", "futuro do subj.", "Quem quer que seja, pode entrar."],
+              ["seja o que for", "fixed", "Seja o que for, eu vou."]
+            ]
+          },
+          "examples": [
+            { "pt": "Quando eu terminar o relatório, te mando.", "en": "When I finish the report, I'll send it to you." },
+            { "pt": "Se você for à feira, traga frutas.", "en": "If you go to the market, bring fruit." },
+            { "pt": "Assim que eles chegarem, começamos.", "en": "As soon as they arrive, we'll start." },
+            { "pt": "Enquanto houver dúvidas, vamos discutir.", "en": "As long as there are doubts, we'll discuss." }
+          ],
+          "mistakes": [
+            { "wrong": "Quando eu termino, te aviso.", "right": "Quando eu terminar, te aviso.", "why": "Future event after 'quando' requires the future subjunctive in standard Portuguese." },
+            { "wrong": "Se você for, eu vou também. (correct!)", "right": "—", "why": "'Se você for' is already the future subjunctive of ir — a common source of confusion." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Economia",
+          "items": [
+            { "pt": "a economia", "en": "the economy", "pos": "noun", "gender": "f", "example": "A economia cresceu pouco.", "exampleEn": "The economy grew little." },
+            { "pt": "a inflação", "en": "inflation", "pos": "noun", "gender": "f", "example": "A inflação afeta o salário.", "exampleEn": "Inflation affects wages." },
+            { "pt": "o desemprego", "en": "unemployment", "pos": "noun", "gender": "m", "example": "O desemprego caiu.", "exampleEn": "Unemployment fell." },
+            { "pt": "a renda", "en": "income", "pos": "noun", "gender": "f", "example": "A renda média subiu.", "exampleEn": "Average income rose." },
+            { "pt": "o imposto", "en": "tax", "pos": "noun", "gender": "m", "example": "Os impostos são altos.", "exampleEn": "Taxes are high." },
+            { "pt": "o investimento", "en": "investment", "pos": "noun", "gender": "m", "example": "O investimento em educação vale a pena.", "exampleEn": "Investment in education is worth it." },
+            { "pt": "a dívida", "en": "debt", "pos": "noun", "gender": "f", "example": "A dívida pública preocupa.", "exampleEn": "Public debt is a concern." },
+            { "pt": "o mercado", "en": "market", "pos": "noun", "gender": "m", "example": "O mercado reagiu bem.", "exampleEn": "The market reacted well." },
+            { "pt": "crescer", "en": "to grow", "pos": "verb", "example": "A empresa cresceu 20%.", "exampleEn": "The company grew 20%." },
+            { "pt": "reduzir", "en": "to reduce", "pos": "verb", "example": "O governo quer reduzir gastos.", "exampleEn": "The government wants to cut spending." },
+            { "pt": "investir", "en": "to invest", "pos": "verb", "example": "É melhor investir cedo.", "exampleEn": "It's better to invest early." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Futuro do subjuntivo",
+          "questions": [
+            {
+              "q": "Complete: 'Quando eu ___ o trabalho, te aviso.' (terminar)",
+              "choices": ["termino", "terminar", "terminarei", "terminava"],
+              "answer": 1,
+              "why": "Future subjunctive after 'quando'."
+            },
+            {
+              "q": "Futuro do subjuntivo de 'fazer' (eu):",
+              "choices": ["farei", "fizer", "fizesse", "faça"],
+              "answer": 1,
+              "why": "fizeram → fizer."
+            },
+            {
+              "q": "Complete: 'Assim que eles ___, a gente começa.' (chegar)",
+              "choices": ["chegam", "chegarem", "chegarão", "chegavam"],
+              "answer": 1,
+              "why": "Future subjunctive with plural -em."
+            },
+            {
+              "q": "Qual conectivo pede futuro do subjuntivo?",
+              "choices": ["porque", "embora", "enquanto", "portanto"],
+              "answer": 2,
+              "why": "'Enquanto' refers to a future span."
+            },
+            {
+              "q": "'Seja o que for' significa:",
+              "choices": ["whatever it is", "if it were", "because it is", "unless it is"],
+              "answer": 0,
+              "why": "Fixed expression with future subjunctive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7-l4",
+      "title": "Eu tenho estudado muito",
+      "type": "grammar",
+      "minutes": 15,
+      "objectives": [
+        "Build compound tenses with ter + participle",
+        "Distinguish tenho feito, tinha feito and terei feito",
+        "Use the pluperfect to describe what happened before something else"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s7-compound-tenses",
+          "title": "Tempos compostos",
+          "explain": "Ter + participle builds the perfect series. 'Tenho feito' covers repeated or ongoing recent activity; 'tinha feito' is the pluperfect, an action completed before another past action; 'terei feito' is the future perfect. The participle is invariable with ter: 'elas tinham chegado', never 'chegadas'. Note that Brazilian speech uses 'tinha feito' where European Portuguese often prefers 'havia feito'.",
+          "table": {
+            "head": ["tense", "form", "meaning", "example"],
+            "rows": [
+              ["present perfect", "tenho + p.p.", "have been doing", "Tenho estudado todos os dias."],
+              ["pluperfect", "tinha + p.p.", "had done", "Quando cheguei, ele já tinha saído."],
+              ["future perfect", "terei + p.p.", "will have done", "Até sexta terei terminado."],
+              ["conditional perfect", "teria + p.p.", "would have done", "Eu teria ido, mas choveu."],
+              ["subjunctive perfect", "tenha + p.p.", "have done (subj.)", "Espero que você tenha entendido."],
+              ["imperfect subj. perfect", "tivesse + p.p.", "had done (subj.)", "Se eu tivesse sabido…"]
+            ]
+          },
+          "examples": [
+            { "pt": "Tenho trabalhado muito esta semana.", "en": "I've been working a lot this week." },
+            { "pt": "Quando o filme começou, eu já tinha lido o livro.", "en": "When the film started, I had already read the book." },
+            { "pt": "Até o fim do ano, teremos concluído a obra.", "en": "By the end of the year, we will have completed the work." },
+            { "pt": "Espero que você tenha gostado.", "en": "I hope you enjoyed it." }
+          ],
+          "mistakes": [
+            { "wrong": "As cartas tinham chegadas.", "right": "As cartas tinham chegado.", "why": "With ter the participle never agrees." },
+            { "wrong": "Eu tenho ido ao médico ontem.", "right": "Eu fui ao médico ontem.", "why": "A finished time ('ontem') blocks the present perfect." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Ciência e educação",
+          "items": [
+            { "pt": "a pesquisa", "en": "research", "pos": "noun", "gender": "f", "example": "A pesquisa durou três anos.", "exampleEn": "The research lasted three years." },
+            { "pt": "a hipótese", "en": "hypothesis", "pos": "noun", "gender": "f", "example": "A hipótese foi testada.", "exampleEn": "The hypothesis was tested." },
+            { "pt": "o experimento", "en": "experiment", "pos": "noun", "gender": "m", "example": "O experimento falhou duas vezes.", "exampleEn": "The experiment failed twice." },
+            { "pt": "a amostra", "en": "sample", "pos": "noun", "gender": "f", "example": "A amostra era pequena.", "exampleEn": "The sample was small." },
+            { "pt": "a evidência", "en": "evidence", "pos": "noun", "gender": "f", "example": "Não há evidência suficiente.", "exampleEn": "There isn't enough evidence." },
+            { "pt": "a conclusão", "en": "conclusion", "pos": "noun", "gender": "f", "example": "A conclusão surpreendeu.", "exampleEn": "The conclusion surprised everyone." },
+            { "pt": "o ensino", "en": "teaching / education", "pos": "noun", "gender": "m", "example": "O ensino público precisa melhorar.", "exampleEn": "Public education needs to improve." },
+            { "pt": "a faculdade", "en": "university / college", "pos": "noun", "gender": "f", "example": "Ela entrou na faculdade aos dezoito.", "exampleEn": "She started university at eighteen." },
+            { "pt": "a bolsa", "en": "scholarship", "pos": "noun", "gender": "f", "example": "Ganhei uma bolsa de estudos.", "exampleEn": "I won a scholarship." },
+            { "pt": "a tese", "en": "thesis", "pos": "noun", "gender": "f", "example": "Ele defende a tese em março.", "exampleEn": "He defends his thesis in March." },
+            { "pt": "comprovar", "en": "to prove", "pos": "verb", "example": "Os dados comprovam a teoria.", "exampleEn": "The data prove the theory." },
+            { "pt": "analisar", "en": "to analyse", "pos": "verb", "example": "Vamos analisar os resultados.", "exampleEn": "Let's analyse the results." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Antes e depois",
+          "items": [
+            { "pt": "Ele já tinha morado em três países antes dos trinta.", "en": "He had already lived in three countries before thirty." },
+            { "pt": "Tenho tentado falar com ela, mas não consigo.", "en": "I've been trying to talk to her, but I can't." },
+            { "pt": "Quando você ligou, eu já tinha saído.", "en": "When you called, I had already left." },
+            { "pt": "Espero que a gente tenha feito a escolha certa.", "en": "I hope we made the right choice." },
+            { "pt": "Até domingo, eles terão voltado.", "en": "By Sunday, they will have come back." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Tempos compostos",
+          "questions": [
+            {
+              "q": "Complete: 'Quando cheguei, ele já ___ saído.'",
+              "choices": ["tinha", "tem", "teria", "tivesse"],
+              "answer": 0,
+              "why": "Pluperfect: tinha + participle."
+            },
+            {
+              "q": "'I've been studying a lot' = ?",
+              "choices": ["Tenho estudado muito.", "Tinha estudado muito.", "Estudei muito.", "Terei estudado muito."],
+              "answer": 0,
+              "why": "Present perfect with ter."
+            },
+            {
+              "q": "Qual frase tem erro?",
+              "choices": ["Elas tinham chegado.", "Elas tinham chegado cedo.", "Elas tinham chegadas.", "Elas já tinham chegado."],
+              "answer": 2,
+              "why": "No agreement with ter."
+            },
+            {
+              "q": "'Terei terminado' é:",
+              "choices": ["future perfect", "pluperfect", "conditional perfect", "present perfect"],
+              "answer": 0,
+              "why": "terei + participle."
+            },
+            {
+              "q": "Complete: 'Espero que você ___ entendido.'",
+              "choices": ["tem", "tenha", "tinha", "terá"],
+              "answer": 1,
+              "why": "Subjunctive perfect after 'espero que'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7-l5",
+      "title": "Embora seja difícil",
+      "type": "grammar",
+      "minutes": 15,
+      "objectives": [
+        "Use concessive connectors with the subjunctive",
+        "Build advanced conditional sentences",
+        "Concede a point and still argue your position"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s7-concessive",
+          "title": "Concessivas e condicionais avançadas",
+          "explain": "Concessive clauses admit a difficulty without cancelling the main clause: 'Embora seja caro, vale a pena'. Embora, ainda que, mesmo que, por mais que and a menos que all take the subjunctive. 'Apesar de' takes an infinitive: 'Apesar de ser caro, vale a pena'. 'Apesar de que' is common in speech and takes the indicative or subjunctive. Conditional alternatives include 'caso' (+ subjunctive) and 'desde que' (+ subjunctive).",
+          "table": {
+            "head": ["connector", "meaning", "mood", "example"],
+            "rows": [
+              ["embora", "although", "subjunctive", "Embora chova, eu vou."],
+              ["ainda que", "even if", "subjunctive", "Ainda que seja difícil, tentarei."],
+              ["mesmo que", "even if", "subjunctive", "Mesmo que você não queira."],
+              ["por mais que", "however much", "subjunctive", "Por mais que eu tente, não consigo."],
+              ["apesar de", "despite", "infinitive", "Apesar de estar cansado, fui."],
+              ["apesar de que", "although (spoken)", "indicative/subj.", "Apesar de que ele avisou, ninguém ouviu."],
+              ["caso", "in case / if", "subjunctive", "Caso chova, cancelamos."],
+              ["desde que", "as long as", "subjunctive", "Desde que você chegue cedo."]
+            ]
+          },
+          "examples": [
+            { "pt": "Embora o preço seja alto, a qualidade compensa.", "en": "Although the price is high, the quality makes up for it." },
+            { "pt": "Mesmo que a gente discorde, precisamos decidir.", "en": "Even if we disagree, we need to decide." },
+            { "pt": "Apesar de não ter experiência, ele foi contratado.", "en": "Despite having no experience, he was hired." },
+            { "pt": "Caso você mude de ideia, me avise.", "en": "If you change your mind, let me know." }
+          ],
+          "mistakes": [
+            { "wrong": "Embora ele é jovem, é competente.", "right": "Embora ele seja jovem, é competente.", "why": "Embora always takes the subjunctive." },
+            { "wrong": "Apesar de que seja caro…", "right": "Apesar de ser caro… / Embora seja caro…", "why": "'Apesar de' + infinitive, or 'embora' + subjunctive." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Cultura",
+          "items": [
+            { "pt": "a obra", "en": "work (of art)", "pos": "noun", "gender": "f", "example": "A obra de Machado é imensa.", "exampleEn": "Machado's body of work is vast." },
+            { "pt": "o movimento", "en": "movement", "pos": "noun", "gender": "m", "example": "O movimento modernista começou em 1922.", "exampleEn": "The modernist movement began in 1922." },
+            { "pt": "a vanguarda", "en": "avant-garde", "pos": "noun", "gender": "f", "example": "Ele fazia parte da vanguarda.", "exampleEn": "He was part of the avant-garde." },
+            { "pt": "o patrimônio", "en": "heritage", "pos": "noun", "gender": "m", "example": "O centro histórico é patrimônio nacional.", "exampleEn": "The historic centre is national heritage." },
+            { "pt": "a identidade", "en": "identity", "pos": "noun", "gender": "f", "example": "A música faz parte da identidade brasileira.", "exampleEn": "Music is part of Brazilian identity." },
+            { "pt": "o enredo", "en": "plot", "pos": "noun", "gender": "m", "example": "O enredo é simples e forte.", "exampleEn": "The plot is simple and strong." },
+            { "pt": "o narrador", "en": "narrator", "pos": "noun", "gender": "m", "example": "O narrador é pouco confiável.", "exampleEn": "The narrator is unreliable." },
+            { "pt": "a metáfora", "en": "metaphor", "pos": "noun", "gender": "f", "example": "A metáfora do mar aparece várias vezes.", "exampleEn": "The sea metaphor appears several times." },
+            { "pt": "o verso", "en": "line of poetry", "pos": "noun", "gender": "m", "example": "Esse verso é famoso.", "exampleEn": "That line is famous." },
+            { "pt": "a crítica", "en": "review / criticism", "pos": "noun", "gender": "f", "example": "A crítica elogiou o filme.", "exampleEn": "The critics praised the film." },
+            { "pt": "retratar", "en": "to portray", "pos": "verb", "example": "O livro retrata a seca.", "exampleEn": "The book portrays the drought." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Concessivas",
+          "questions": [
+            {
+              "q": "Complete: 'Embora ___ caro, vou comprar.' (ser)",
+              "choices": ["é", "seja", "era", "será"],
+              "answer": 1,
+              "why": "Embora + subjunctive."
+            },
+            {
+              "q": "'Apesar de' é seguido de:",
+              "choices": ["subjuntivo", "infinitivo", "indicativo passado", "futuro"],
+              "answer": 1,
+              "why": "Apesar de + infinitive."
+            },
+            {
+              "q": "'Por mais que eu tente' significa:",
+              "choices": ["because I try", "however much I try", "if I try", "since I try"],
+              "answer": 1,
+              "why": "Concessive degree."
+            },
+            {
+              "q": "Qual conectivo NÃO pede subjuntivo?",
+              "choices": ["caso", "desde que", "mesmo que", "porque"],
+              "answer": 3,
+              "why": "'Porque' states a cause with the indicative."
+            },
+            {
+              "q": "Complete: 'Caso você ___ de ideia, me avise.' (mudar)",
+              "choices": ["muda", "mude", "mudar", "mudará"],
+              "answer": 1,
+              "why": "Caso + present subjunctive."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Concorde em parte",
+          "items": [
+            { "pt": "Embora eu entenda o seu ponto, eu discordo da conclusão.", "en": "Although I understand your point, I disagree with the conclusion." },
+            { "pt": "Mesmo que a medida funcione no curto prazo, ela cria problemas depois.", "en": "Even if the measure works in the short term, it creates problems later." },
+            { "pt": "Apesar de ser uma boa ideia, o custo é alto.", "en": "Despite being a good idea, the cost is high." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7-l6",
+      "title": "O autor cujo livro eu li",
+      "type": "grammar",
+      "minutes": 14,
+      "objectives": [
+        "Use cujo, o qual and onde in complex relative clauses",
+        "Build impersonal and passive constructions for formal writing",
+        "Keep long sentences readable"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s7-complex-relatives",
+          "title": "Relativas complexas e impessoalidade",
+          "explain": "Cujo agrees with the thing possessed, not with the possessor: 'o autor cujo livro eu li', 'a autora cuja obra estudamos'. 'O qual / a qual' replaces 'que' after long prepositions and avoids ambiguity. Impersonal constructions raise the register: 'verifica-se que', 'constata-se', 'é sabido que', 'há quem diga'. These appear in academic and journalistic writing and are rarely used in speech.",
+          "table": {
+            "head": ["structure", "example", "register"],
+            "rows": [
+              ["cujo / cuja", "O escritor cujo romance venceu é baiano.", "formal"],
+              ["o qual / a qual", "A lei pela qual lutamos foi aprovada.", "formal"],
+              ["onde (places only)", "A cidade onde nasci cresceu.", "neutral"],
+              ["verifica-se que", "Verifica-se que os preços subiram.", "academic"],
+              ["constata-se", "Constata-se uma melhora gradual.", "academic"],
+              ["há quem diga", "Há quem diga que é exagero.", "journalistic"],
+              ["é sabido que", "É sabido que o ensino precisa mudar.", "formal"]
+            ]
+          },
+          "examples": [
+            { "pt": "É um autor cujas ideias influenciaram gerações.", "en": "He's an author whose ideas influenced generations." },
+            { "pt": "A proposta, cujo texto ainda não foi divulgado, gera polêmica.", "en": "The proposal, whose text has not yet been released, is controversial." },
+            { "pt": "Constata-se que a violência caiu no estado.", "en": "It is observed that violence has fallen in the state." },
+            { "pt": "Há quem diga que a reforma é inevitável.", "en": "Some say the reform is inevitable." }
+          ],
+          "mistakes": [
+            { "wrong": "O autor cujo ele escreveu o livro…", "right": "O autor que escreveu o livro…", "why": "'Cujo' replaces a possessive, not a subject." },
+            { "wrong": "A lei que lutamos por ela…", "right": "A lei pela qual lutamos…", "why": "Keep the preposition with the relative pronoun in formal writing." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Direito e instituições",
+          "items": [
+            { "pt": "a constituição", "en": "constitution", "pos": "noun", "gender": "f", "example": "A constituição de 1988 é chamada de cidadã.", "exampleEn": "The 1988 constitution is called the citizens' charter." },
+            { "pt": "o tribunal", "en": "court", "pos": "noun", "gender": "m", "example": "O caso foi para o tribunal.", "exampleEn": "The case went to court." },
+            { "pt": "o juiz / a juíza", "en": "judge", "pos": "noun", "gender": "m", "example": "A juíza pediu mais provas.", "exampleEn": "The judge asked for more evidence." },
+            { "pt": "o advogado / a advogada", "en": "lawyer", "pos": "noun", "gender": "m", "example": "Meu advogado vai recorrer.", "exampleEn": "My lawyer will appeal." },
+            { "pt": "a sentença", "en": "sentence / ruling", "pos": "noun", "gender": "f", "example": "A sentença saiu ontem.", "exampleEn": "The ruling came out yesterday." },
+            { "pt": "o projeto de lei", "en": "bill", "pos": "noun", "gender": "m", "example": "O projeto de lei foi aprovado.", "exampleEn": "The bill was passed." },
+            { "pt": "o direito", "en": "right / law (field)", "pos": "noun", "gender": "m", "example": "Ela estuda direito.", "exampleEn": "She studies law." },
+            { "pt": "a denúncia", "en": "complaint / accusation", "pos": "noun", "gender": "f", "example": "A denúncia foi protocolada.", "exampleEn": "The accusation was filed." },
+            { "pt": "recorrer", "en": "to appeal", "pos": "verb", "example": "A defesa vai recorrer.", "exampleEn": "The defence will appeal." },
+            { "pt": "julgar", "en": "to judge / rule on", "pos": "verb", "example": "O tribunal julgou o caso.", "exampleEn": "The court ruled on the case." },
+            { "pt": "regulamentar", "en": "to regulate", "pos": "verb", "example": "A agência vai regulamentar o setor.", "exampleEn": "The agency will regulate the sector." }
+          ]
+        },
+        {
+          "type": "read",
+          "title": "Trecho de editorial",
+          "pt": "A proposta de reforma, cujo texto circula desde março, divide opiniões. Constata-se que os defensores apostam na redução de custos, enquanto os críticos apontam riscos para os mais pobres. Há quem diga que o debate chegou tarde. O que se verifica, porém, é que a sociedade ainda não tem informação suficiente para julgar. É sabido que mudanças estruturais exigem tempo; o que se espera é que o parlamento não decida às pressas.",
+          "en": "The reform proposal, whose text has been circulating since March, divides opinion. It is observed that supporters bet on cost reduction, while critics point to risks for the poorest. Some say the debate arrived late. What can be seen, however, is that society still lacks enough information to judge. It is well known that structural changes take time; what is hoped is that parliament does not decide in a hurry.",
+          "glossary": [
+            { "pt": "circular", "en": "to circulate" },
+            { "pt": "apostar em", "en": "to bet on" },
+            { "pt": "às pressas", "en": "in a hurry" },
+            { "pt": "porém", "en": "however" }
+          ],
+          "questions": [
+            { "q": "Desde quando circula o texto?", "a": "Desde março." },
+            { "q": "Qual é a crítica principal?", "a": "Os riscos para os mais pobres." },
+            { "q": "O que o editorial espera?", "a": "Que o parlamento não decida às pressas." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Relativas e formalidade",
+          "questions": [
+            {
+              "q": "Complete: 'É um autor ___ livros eu admiro.'",
+              "choices": ["que os", "cujos", "quais", "onde"],
+              "answer": 1,
+              "why": "Possessive → cujos, agreeing with 'livros'."
+            },
+            {
+              "q": "'Cuja' concorda com:",
+              "choices": ["o possuidor", "a coisa possuída", "o verbo", "o sujeito da principal"],
+              "answer": 1,
+              "why": "Agreement follows the possessed noun."
+            },
+            {
+              "q": "Qual construção é mais formal?",
+              "choices": ["A gente vê que…", "Verifica-se que…", "Dá pra ver que…", "Tipo, é claro que…"],
+              "answer": 1,
+              "why": "Impersonal passive raises register."
+            },
+            {
+              "q": "'Há quem diga' significa:",
+              "choices": ["nobody says", "some people say", "I say", "everyone agrees"],
+              "answer": 1,
+              "why": "Impersonal 'there are those who say'."
+            },
+            {
+              "q": "Complete formalmente: 'A lei ___ lutamos foi aprovada.'",
+              "choices": ["que", "pela qual", "quem", "cuja"],
+              "answer": 1,
+              "why": "Preposition + o qual/a qual."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7-l7",
+      "title": "Já que você insiste",
+      "type": "grammar",
+      "minutes": 15,
+      "objectives": [
+        "Link clauses with causal, consecutive and final connectors",
+        "Choose the right register for formal and informal writing",
+        "Control verbs that require a specific preposition"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s7-connectors",
+          "title": "Causais, consecutivas e finais",
+          "explain": "Precise connectors are what make advanced writing readable. Causals: porque (neutral), já que / visto que / uma vez que (given that, more formal), pois (explanatory, often after the verb). Consecutives: tão … que, de modo que, de forma que, por isso. Finals: para que (+ subjunctive), a fim de (+ infinitive). Concessive and conditional connectors you already have; this lesson completes the set.",
+          "table": {
+            "head": ["type", "connector", "example"],
+            "rows": [
+              ["causal", "porque", "Saí porque estava tarde."],
+              ["causal formal", "já que / visto que / uma vez que", "Já que você insiste, eu explico."],
+              ["causal posposto", "pois", "Não fui, pois estava doente."],
+              ["consecutiva", "tão … que", "Era tão caro que desisti."],
+              ["consecutiva", "de modo que / de forma que", "Falou baixo, de modo que ninguém ouviu."],
+              ["conclusiva", "portanto / assim / logo", "Choveu; portanto, cancelamos."],
+              ["final", "para que + subj.", "Falei devagar para que todos entendessem."],
+              ["final", "a fim de + inf.", "Estudamos a fim de passar."]
+            ]
+          },
+          "examples": [
+            { "pt": "Já que ninguém se opõe, vamos aprovar.", "en": "Since no one objects, let's approve it." },
+            { "pt": "Ele falou tão rápido que eu não entendi nada.", "en": "He spoke so fast that I didn't understand anything." },
+            { "pt": "Deixei o recado para que ela soubesse.", "en": "I left the message so that she would know." },
+            { "pt": "Não houve acordo; portanto, a reunião terminou.", "en": "There was no agreement; therefore, the meeting ended." }
+          ],
+          "mistakes": [
+            { "wrong": "Falei devagar para que todos entendem.", "right": "Falei devagar para que todos entendessem.", "why": "'Para que' takes the subjunctive." },
+            { "wrong": "Já que você insiste, então eu explico, por isso.", "right": "Já que você insiste, eu explico.", "why": "One connector per relation — stacking them is a common learner habit." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "s7-register",
+          "title": "Registro formal e informal",
+          "explain": "Register is a set of consistent choices, not a single word. Formal writing avoids 'a gente', prefers 'nós', keeps enclitic pronouns, uses 'o qual', and favours nominalisation. Informal speech does the opposite. Mixing them carelessly is the most noticeable advanced-level flaw: 'Solicitamos que o senhor nos envie o documento, tá?' fails because the last word breaks the frame.",
+          "table": {
+            "head": ["informal", "formal"],
+            "rows": [
+              ["A gente precisa disso.", "Necessitamos disso."],
+              ["Me manda o arquivo.", "Envie-me o arquivo."],
+              ["Eu vi ela ontem.", "Vi-a ontem."],
+              ["Tipo, não deu.", "Não foi possível."],
+              ["Ficou tudo certo, né?", "Tudo foi devidamente acordado."],
+              ["Deu ruim.", "Houve um problema."],
+              ["Vou dar um jeito.", "Tomaremos as providências necessárias."]
+            ]
+          },
+          "examples": [
+            { "pt": "Solicitamos o envio do documento até sexta-feira.", "en": "We request that the document be sent by Friday." },
+            { "pt": "Informamos que o atendimento será suspenso.", "en": "We inform you that service will be suspended." },
+            { "pt": "Agradecemos a compreensão de todos.", "en": "We thank everyone for their understanding." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Verbos com preposição",
+          "items": [
+            { "pt": "depender de", "en": "to depend on", "pos": "expression", "example": "Tudo depende do tempo.", "exampleEn": "Everything depends on the weather." },
+            { "pt": "precisar de", "en": "to need", "pos": "expression", "example": "Preciso de ajuda.", "exampleEn": "I need help." },
+            { "pt": "gostar de", "en": "to like", "pos": "expression", "example": "Gosto de música brasileira.", "exampleEn": "I like Brazilian music." },
+            { "pt": "assistir a", "en": "to watch (formal)", "pos": "expression", "example": "Assistimos ao filme ontem.", "exampleEn": "We watched the film yesterday." },
+            { "pt": "obedecer a", "en": "to obey", "pos": "expression", "example": "É preciso obedecer às regras.", "exampleEn": "One must obey the rules." },
+            { "pt": "acreditar em", "en": "to believe in", "pos": "expression", "example": "Acredito em você.", "exampleEn": "I believe in you." },
+            { "pt": "insistir em", "en": "to insist on", "pos": "expression", "example": "Ele insistiu em pagar.", "exampleEn": "He insisted on paying." },
+            { "pt": "consistir em", "en": "to consist of", "pos": "expression", "example": "O projeto consiste em três etapas.", "exampleEn": "The project consists of three stages." },
+            { "pt": "referir-se a", "en": "to refer to", "pos": "expression", "example": "A que você se refere?", "exampleEn": "What are you referring to?" },
+            { "pt": "tratar de", "en": "to deal with / be about", "pos": "expression", "example": "O livro trata de memória.", "exampleEn": "The book is about memory." },
+            { "pt": "contribuir para", "en": "to contribute to", "pos": "expression", "example": "Isso contribui para o debate.", "exampleEn": "That contributes to the debate." },
+            { "pt": "depender", "en": "to depend", "pos": "verb", "example": "Depende de você.", "exampleEn": "It depends on you." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Conectivos e regência",
+          "questions": [
+            {
+              "q": "'Já que' expressa:",
+              "choices": ["concessão", "causa", "consequência", "finalidade"],
+              "answer": 1,
+              "why": "It introduces a cause, like 'since'."
+            },
+            {
+              "q": "Complete: 'Falei devagar para que todos ___.' (entender)",
+              "choices": ["entendem", "entendessem", "entenderam", "entenderão"],
+              "answer": 1,
+              "why": "'Para que' + subjunctive."
+            },
+            {
+              "q": "Qual verbo exige 'de'?",
+              "choices": ["assistir", "precisar", "obedecer", "acreditar"],
+              "answer": 1,
+              "why": "precisar de."
+            },
+            {
+              "q": "Versão formal de 'Me manda o arquivo':",
+              "choices": ["Envie-me o arquivo.", "Mande-me o arquivo já.", "Me envia o arquivo.", "Envia o arquivo pra mim."],
+              "answer": 0,
+              "why": "Enclisis + formal imperative."
+            },
+            {
+              "q": "'Tão caro que desisti' é uma estrutura:",
+              "choices": ["causal", "consecutiva", "final", "concessiva"],
+              "answer": 1,
+              "why": "The consequence follows the degree."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escreva um parágrafo argumentativo (120 palavras) sobre um tema polêmico da sua escolha. Use pelo menos um conectivo causal formal, um consecutivo, um concessivo com subjuntivo e uma construção impessoal.",
+          "minWords": 120
+        }
+      ]
+    },
+    {
+      "id": "s7-l8",
+      "title": "Checkpoint: apresentação e debate",
+      "type": "checkpoint",
+      "minutes": 30,
+      "objectives": [
+        "Deliver a five-minute presentation in Portuguese",
+        "Defend a position and concede points in a debate",
+        "Control the full subjunctive system under pressure"
+      ],
+      "blocks": [
+        {
+          "type": "read",
+          "title": "Texto para debate",
+          "pt": "A gratuidade no transporte público voltou ao centro do debate. Embora os defensores argumentem que o acesso à cidade é um direito, os críticos sustentam que o custo recairia sobre os contribuintes. Uma vez que as tarifas já são subsidiadas em parte, talvez a discussão real seja sobre quem paga e como. Caso a proposta avance, será necessário definir fontes de financiamento antes que o sistema entre em colapso. O que se espera é que o debate não se limite ao slogan.",
+          "en": "Free public transport is back at the centre of the debate. Although supporters argue that access to the city is a right, critics maintain that the cost would fall on taxpayers. Since fares are already partly subsidised, perhaps the real discussion is about who pays and how. If the proposal moves forward, funding sources will need to be defined before the system collapses. What is hoped is that the debate does not stop at the slogan.",
+          "glossary": [
+            { "pt": "a gratuidade", "en": "free provision" },
+            { "pt": "a tarifa", "en": "fare" },
+            { "pt": "subsidiada", "en": "subsidised" },
+            { "pt": "recair sobre", "en": "to fall on" },
+            { "pt": "o slogan", "en": "slogan" }
+          ],
+          "questions": [
+            { "q": "Qual é o argumento dos defensores?", "a": "Que o acesso à cidade é um direito." },
+            { "q": "Qual é a crítica principal?", "a": "Que o custo recairia sobre os contribuintes." },
+            { "q": "O que precisa ser definido antes de avançar?", "a": "As fontes de financiamento." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Checkpoint do estágio 7",
+          "questions": [
+            {
+              "q": "Complete: 'Embora ___ difícil, vamos tentar.' (ser)",
+              "choices": ["é", "seja", "era", "será"],
+              "answer": 1,
+              "why": "Concessive + subjunctive."
+            },
+            {
+              "q": "Complete: 'Quando eu ___, eu te aviso.' (chegar)",
+              "choices": ["chego", "chegar", "chegarei", "chegasse"],
+              "answer": 1,
+              "why": "Future subjunctive."
+            },
+            {
+              "q": "Complete: 'Ele já ___ saído quando liguei.'",
+              "choices": ["tem", "tinha", "teria", "tivesse"],
+              "answer": 1,
+              "why": "Pluperfect."
+            },
+            {
+              "q": "Complete: 'Espero que você ___ o convite.' (receber)",
+              "choices": ["recebeu", "tenha recebido", "recebia", "receberá"],
+              "answer": 1,
+              "why": "Subjunctive perfect for a completed action in the wish."
+            },
+            {
+              "q": "Qual frase é formal?",
+              "choices": ["A gente precisa ver isso.", "Necessitamos analisar a questão.", "Dá pra resolver depois.", "Vou dar um jeito nisso."],
+              "answer": 1,
+              "why": "Formal register: nós, nominalisation, no slang."
+            },
+            {
+              "q": "Complete: 'É um autor ___ obra estudei.' (cujo)",
+              "choices": ["cujo", "cuja", "que a", "o qual"],
+              "answer": 1,
+              "why": "'Obra' is feminine → cuja."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Apresentação de 5 minutos",
+          "items": [
+            { "pt": "Boa tarde. Hoje eu vou apresentar três argumentos sobre o transporte público.", "en": "Good afternoon. Today I'm going to present three arguments about public transport." },
+            { "pt": "Embora o custo seja alto, o retorno social é maior.", "en": "Although the cost is high, the social return is greater." },
+            { "pt": "Por outro lado, é preciso definir de onde vem o dinheiro.", "en": "On the other hand, we need to define where the money comes from." },
+            { "pt": "Para concluir, defendo um modelo gradual.", "en": "To conclude, I argue for a gradual model." }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escreva a sua posição sobre a gratuidade no transporte público em 150 palavras: tese, dois argumentos, uma concessão com 'embora' ou 'apesar de', e uma conclusão com 'portanto'.",
+          "minWords": 150
+        },
+        {
+          "type": "checkpoint",
+          "items": [
+            "Deliver a five-minute presentation with a clear structure",
+            "Defend an opinion in a debate and concede a point without abandoning your position",
+            "Use present, imperfect and future subjunctive correctly in one conversation",
+            "Use tenho feito, tinha feito and teria feito without confusing them",
+            "Write a formal paragraph with impersonal constructions and precise connectors",
+            "Use cujo and o qual correctly in a complex relative clause"
+          ]
+        }
+      ]
+    }
+  ]
+}

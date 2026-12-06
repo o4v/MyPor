@@ -1,0 +1,707 @@
+{
+  "id": 10,
+  "level": "C1",
+  "title": "Brazilian literature and culture",
+  "goal": "Read a short literary work and explain its themes, language and cultural context.",
+  "lessons": [
+    {
+      "id": "s10-l1",
+      "title": "Romantismo e Realismo: Machado de Assis",
+      "type": "reading",
+      "minutes": 22,
+      "objectives": [
+        "Place Brazilian Romanticism and Realism on a timeline.",
+        "Read an ironic narrator and notice the distance between voice and author.",
+        "Identify the social critique inside Machado's humour."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Do índio heroico ao narrador cínico",
+          "text": "O Romantismo brasileiro (a partir de 1836) construiu uma identidade nacional com heróis indígenas e natureza grandiosa — José de Alencar, Gonçalves Dias. Em 1881, com Memórias Póstumas de Brás Cubas, Machado de Assis virou a mesa: o narrador é um defunto que escreve com ironia, e o país aparece como uma sociedade de favores, aparências e escravidão. É o início do Realismo brasileiro."
+        },
+        {
+          "type": "read",
+          "title": "Machado de Assis — a dedicatória de Brás Cubas (1881)",
+          "pt": "Ao verme que primeiro roeu as frias carnes do meu cadáver dedico com saudosa lembrança estas memórias póstumas.",
+          "en": "To the worm that first gnawed at the cold flesh of my corpse, I dedicate with fond remembrance these posthumous memoirs.",
+          "glossary": [
+            { "pt": "o verme", "en": "worm" },
+            { "pt": "roer", "en": "to gnaw" },
+            { "pt": "o cadáver", "en": "corpse" },
+            { "pt": "saudosa lembrança", "en": "fond remembrance" },
+            { "pt": "póstumo", "en": "posthumous" }
+          ],
+          "questions": [
+            { "q": "A quem o narrador dedica o livro?", "a": "Ao verme que roeu seu cadáver — não a uma pessoa." },
+            { "q": "Que efeito a escolha produz?", "a": "Ironia e autoescárnio: o narrador morto zomba da solenidade das dedicatórias." },
+            { "q": "O que a dedicatória anuncia sobre o resto do livro?", "a": "Que a voz narrativa será irreverente e que a morte organiza o olhar sobre a vida." }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Direitos",
+          "text": "Machado de Assis morreu em 1908; sua obra está em domínio público. O trecho acima é uma dedicatória curta, citada com fins didáticos. Para Dom Casmurro e os contos, use uma edição brasileira de domínio público ou uma biblioteca digital."
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulário de análise literária",
+          "items": [
+            { "pt": "o narrador / a narradora", "en": "narrator", "pos": "noun", "example": "O narrador de Brás Cubas já está morto.", "exampleEn": "The narrator of Brás Cubas is already dead." },
+            { "pt": "o foco narrativo", "en": "narrative point of view", "pos": "noun", "gender": "m", "example": "O foco narrativo é a primeira pessoa.", "exampleEn": "The narrative point of view is first person." },
+            { "pt": "a ironia", "en": "irony", "pos": "noun", "gender": "f", "example": "A ironia machadiana é discreta e constante.", "exampleEn": "Machadian irony is discreet and constant." },
+            { "pt": "o narrador não confiável", "en": "unreliable narrator", "pos": "phrase", "gender": "m", "example": "Bento Santiago é um narrador não confiável.", "exampleEn": "Bento Santiago is an unreliable narrator." },
+            { "pt": "a crítica social", "en": "social critique", "pos": "noun", "gender": "f", "example": "O romance faz crítica social pelo riso.", "exampleEn": "The novel delivers social critique through laughter." },
+            { "pt": "o favor", "en": "the favour (a key social mechanism)", "pos": "noun", "gender": "m", "example": "A sociedade de favores sustenta o personagem.", "exampleEn": "The favour economy sustains the character." },
+            { "pt": "a aparência", "en": "appearance, outward show", "pos": "noun", "gender": "f", "example": "O romance separa aparência e interesse.", "exampleEn": "The novel separates appearance from self-interest." },
+            { "pt": "a hipocrisia", "en": "hypocrisy", "pos": "noun", "gender": "f", "example": "A hipocrisia social é tema central.", "exampleEn": "Social hypocrisy is a central theme." },
+            { "pt": "o narrador onisciente", "en": "omniscient narrator", "pos": "phrase", "gender": "m", "example": "Já no Realismo, o narrador onisciente julga os personagens.", "exampleEn": "In Realism the omniscient narrator judges the characters." },
+            { "pt": "a sátira", "en": "satire", "pos": "noun", "gender": "f", "example": "O conto é uma sátira da ciência da época.", "exampleEn": "The story satirises the science of its time." },
+            { "pt": "o defunto autor", "en": "the dead author (Brás Cubas's self-description)", "pos": "phrase", "gender": "m", "example": "\"Defunto autor\" é como ele se apresenta.", "exampleEn": "\"Dead author\" is how he introduces himself." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Machado e o Realismo",
+          "questions": [
+            {
+              "q": "Em que ano começa o Realismo brasileiro, segundo o marco habitual?",
+              "choices": ["1836", "1881", "1922", "1930"],
+              "answer": 1,
+              "why": "Memórias Póstumas de Brás Cubas, 1881."
+            },
+            {
+              "q": "Quem narra Memórias Póstumas?",
+              "choices": ["Um menino", "Um defunto que escreve", "Um jornalista", "Uma professora"],
+              "answer": 1,
+              "why": "Brás Cubas narrates after death."
+            },
+            {
+              "q": "Qual é o traço romântico que o Realismo abandona?",
+              "choices": ["O herói idealizado e a natureza grandiosa", "A ironia", "A vida urbana", "O narrador em primeira pessoa"],
+              "answer": 0,
+              "why": "Realism replaces idealised heroes with self-interested, ordinary people."
+            },
+            {
+              "q": "Em Dom Casmurro, por que Bento é chamado de narrador não confiável?",
+              "choices": ["Porque mente sobre a idade", "Porque narra a suspeita de traição a partir do próprio ciúme", "Porque não sabe escrever", "Porque conta a história em terceira pessoa"],
+              "answer": 1,
+              "why": "Everything we know about Capitu comes through his jealousy."
+            },
+            {
+              "q": "O que a dedicatória ao verme revela sobre o tom do livro?",
+              "choices": ["Solenidade religiosa", "Ironia e desprezo pela própria importância", "Tristeza romântica", "Preocupação científica"],
+              "answer": 1,
+              "why": "It mocks the grand dedication convention."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Em 150 palavras, explique por que o narrador de Brás Cubas é irônico e como essa ironia funciona como crítica social. Cite a dedicatória ao verme como evidência.",
+          "hint": "Estrutura: afirmação → exemplo do texto → interpretação → ligação com a sociedade brasileira do século XIX.",
+          "minWords": 150
+        }
+      ]
+    },
+    {
+      "id": "s10-l2",
+      "title": "Modernismo: 1922 e a língua brasileira",
+      "type": "reading",
+      "minutes": 20,
+      "objectives": [
+        "Know what the Semana de Arte Moderna proposed.",
+        "Recognise modernist features: free verse, colloquial speech, national themes.",
+        "Understand the Anthropophagic idea in its own terms."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Fevereiro de 1922",
+          "text": "Entre 13 e 17 de fevereiro de 1922, no Theatro Municipal de São Paulo, artistas e escritores apresentaram poesia, música e conferências que rompiam com o academicismo. Participaram, entre outros, Mário de Andrade, Oswald de Andrade, Anita Malfatti, Tarsila do Amaral e Heitor Villa-Lobos. A Semana não criou sozinha o Modernismo, mas virou seu marco simbólico: a partir dali, escrever \"brasileiro\" passou a ser um programa estético."
+        },
+        {
+          "type": "note",
+          "title": "Antropofagia, em termos claros",
+          "text": "No Manifesto Antropófago (1928), Oswald de Andrade propõe que o Brasil devore a cultura europeia em vez de imitá-la: absorver, transformar e devolver como algo próprio. Não é elogio literal ao canibalismo — é uma metáfora de independência cultural. Mário de Andrade faz algo parecido em Macunaíma (1928), misturando mitos indígenas, fala popular e paródia."
+        },
+        {
+          "type": "read",
+          "title": "Leitura guiada — a língua como programa",
+          "pt": "O projeto modernista tinha uma dimensão linguística explícita: aproximar a escrita da fala brasileira. Isso significou ritmo livre, versos curtos, gíria, sintaxe oral e o fim da obrigação da rima. A consequência foi política: se a língua escrita podia ser brasileira, a literatura também podia deixar de pedir licença a Lisboa.",
+          "en": "The modernist project had an explicitly linguistic dimension: bringing writing closer to Brazilian speech. That meant free rhythm, short lines, slang, oral syntax and no obligation to rhyme. The consequence was political: if written language could be Brazilian, literature could also stop asking Lisbon for permission.",
+          "glossary": [
+            { "pt": "o verso livre", "en": "free verse" },
+            { "pt": "a rima", "en": "rhyme" },
+            { "pt": "a sintaxe oral", "en": "oral syntax" },
+            { "pt": "pedir licença", "en": "to ask permission" },
+            { "pt": "o marco", "en": "landmark, milestone" }
+          ],
+          "questions": [
+            { "q": "Qual foi a dimensão linguística do Modernismo?", "a": "Aproximar a escrita da fala brasileira: verso livre, gíria, sintaxe oral." },
+            { "q": "Por que isso tem consequência política?", "a": "Porque reivindica autonomia cultural em relação a Portugal." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Movimentos e conceitos",
+          "items": [
+            { "pt": "o Modernismo", "en": "Modernism", "pos": "noun", "gender": "m", "example": "O Modernismo brasileiro começa em 1922.", "exampleEn": "Brazilian Modernism begins in 1922." },
+            { "pt": "a Semana de Arte Moderna", "en": "the Modern Art Week (1922)", "pos": "proper noun", "gender": "f", "example": "A Semana aconteceu no Theatro Municipal.", "exampleEn": "The Week took place at the Municipal Theatre." },
+            { "pt": "a antropofagia", "en": "anthropophagy (cultural devouring)", "pos": "noun", "gender": "f", "example": "A antropofagia é uma metáfora cultural.", "exampleEn": "Anthropophagy is a cultural metaphor." },
+            { "pt": "o verso livre", "en": "free verse", "pos": "noun", "gender": "m", "example": "O verso livre dispensa a métrica fixa.", "exampleEn": "Free verse does without fixed metre." },
+            { "pt": "a vanguarda", "en": "avant-garde", "pos": "noun", "gender": "f", "example": "As vanguardas europeias influenciaram o grupo.", "exampleEn": "European avant-gardes influenced the group." },
+            { "pt": "a paródia", "en": "parody", "pos": "noun", "gender": "f", "example": "Macunaíma é também uma paródia.", "exampleEn": "Macunaíma is also a parody." },
+            { "pt": "o academicismo", "en": "academicism (rule-bound art)", "pos": "noun", "gender": "m", "example": "Os modernistas atacaram o academicismo.", "exampleEn": "The modernists attacked academicism." },
+            { "pt": "a identidade nacional", "en": "national identity", "pos": "noun", "gender": "f", "example": "A identidade nacional é tema central.", "exampleEn": "National identity is a central theme." },
+            { "pt": "o mito", "en": "myth", "pos": "noun", "gender": "m", "example": "Macunaíma retoma mitos indígenas.", "exampleEn": "Macunaíma draws on Indigenous myths." },
+            { "pt": "a ruptura", "en": "break, rupture", "pos": "noun", "gender": "f", "example": "A ruptura modernista foi estética e política.", "exampleEn": "The modernist rupture was aesthetic and political." },
+            { "pt": "o prefácio", "en": "preface", "pos": "noun", "gender": "m", "example": "O prefácio explica o projeto do livro.", "exampleEn": "The preface explains the book's project." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "poesia-ritmo",
+          "title": "Como ler verso livre em voz alta",
+          "explain": "Free verse does not mean no rhythm; it means rhythm carried by syntax and breath rather than fixed metre. Read by sense groups, pause at the end of an idea, and let enjambment pull you into the next line. In modernist Brazilian poetry, colloquial phrasing is deliberate: \"No meio do caminho tinha uma pedra\" is flat on purpose, and the repetition is the poem's engine.",
+          "table": {
+            "head": ["Device", "Effect", "Example"],
+            "rows": [
+              ["Repetition", "insistence, chant-like force", "tinha uma pedra / tinha uma pedra"],
+              ["Enjambment", "suspense across the line break", "… e nunca me esquecerei desse acontecimento / na vida de minhas retinas"],
+              ["Colloquial syntax", "speech-like intimacy", "tinha uma pedra no meio do caminho"],
+              ["Short line", "isolation of a word or image", "no meio do caminho"],
+              ["Ellipsis of punctuation", "speed, breathlessness", "verso corrido sem pausa"]
+            ]
+          },
+          "examples": [
+            { "pt": "Leia devagar e em voz alta; a pausa é parte do sentido.", "en": "Read slowly and aloud; the pause is part of the meaning." },
+            { "pt": "Não procure rima; procure o ritmo da frase.", "en": "Don't look for rhyme; look for the rhythm of the sentence." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "1922 e depois",
+          "questions": [
+            {
+              "q": "Onde e quando aconteceu a Semana de Arte Moderna?",
+              "choices": ["Rio de Janeiro, 1922", "São Paulo, 1922", "Salvador, 1930", "Belo Horizonte, 1945"],
+              "answer": 1,
+              "why": "Theatro Municipal de São Paulo, fevereiro de 1922."
+            },
+            {
+              "q": "Quem escreveu Macunaíma (1928)?",
+              "choices": ["Oswald de Andrade", "Mário de Andrade", "Carlos Drummond de Andrade", "Graciliano Ramos"],
+              "answer": 1,
+              "why": "Mário de Andrade — Oswald wrote the Manifesto Antropófago."
+            },
+            {
+              "q": "O que a antropofagia propõe?",
+              "choices": ["Copiar a Europa fielmente", "Rejeitar toda influência estrangeira", "Absorver e transformar a cultura estrangeira em algo próprio", "Voltar ao Romantismo"],
+              "answer": 2,
+              "why": "Devour, transform, return as one's own."
+            },
+            {
+              "q": "Qual traço é tipicamente modernista?",
+              "choices": ["Soneto com rima rica", "Verso livre e fala coloquial", "Linguagem jurídica", "Métrica grega"],
+              "answer": 1,
+              "why": "Free verse plus colloquial speech is the modernist signature."
+            },
+            {
+              "q": "Por que a escolha linguística modernista é política?",
+              "choices": ["Porque cria novas regras gramaticais", "Porque reivindica autonomia cultural brasileira", "Porque proíbe o português de Portugal", "Porque introduz o inglês"],
+              "answer": 1,
+              "why": "Writing Brazilian Portuguese was a claim of cultural independence."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escreva um poema curto (6 a 10 versos) em verso livre sobre uma cena urbana brasileira, usando repetição e fala coloquial. Depois escreva duas frases explicando qual efeito você buscou com a repetição.",
+          "hint": "Comece com uma frase banal do dia a dia e repita uma palavra até ela mudar de sentido.",
+          "minWords": 40
+        }
+      ]
+    },
+    {
+      "id": "s10-l3",
+      "title": "Clarice Lispector e a introspecção",
+      "type": "reading",
+      "minutes": 20,
+      "objectives": [
+        "Recognise Clarice's epiphany structure: ordinary scene, rupture, revelation.",
+        "Read long sentences where syntax mirrors thought.",
+        "Discuss interiority with precise vocabulary."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "A narrativa que acontece por dentro",
+          "text": "Clarice Lispector (1920–1977), nascida na Ucrânia e criada no Recife e no Rio, escreveu Perto do Coração Selvagem (1943), A Paixão Segundo G.H. (1964) e A Hora da Estrela (1977). Suas narrativas quase não têm ação externa: uma mulher entra num quarto, vê uma barata, e o mundo desaba. O enredo é o pensamento. A frase se estica, se interrompe, se corrige — porque o pensamento também faz isso."
+        },
+        {
+          "type": "note",
+          "title": "Direitos",
+          "text": "A obra de Clarice Lispector ainda está protegida por direitos autorais (a autora morreu em 1977). Este curso não reproduz trechos; as atividades trabalham estrutura, temas e vocabulário, e você lê o texto na sua própria edição."
+        },
+        {
+          "type": "read",
+          "title": "Análise modelo — como Clarice constrói uma epifania",
+          "pt": "O esquema recorrente é este: uma personagem comum faz uma tarefa banal; um detalhe insignificante — uma barata, um cego mascando chiclete, uma galinha — interrompe a rotina; a personagem perde o chão; e o texto termina sem resolver nada, mas com uma consciência nova. A revelação não vem de um acontecimento grande, e sim de uma atenção incomum ao pequeno. A frase acompanha esse movimento: começa doméstica e termina metafísica, no mesmo período.",
+          "en": "The recurring scheme is this: an ordinary character does a banal task; an insignificant detail — a cockroach, a blind man chewing gum, a chicken — interrupts the routine; the character loses her footing; and the text ends without resolving anything, but with a new awareness. The revelation does not come from a big event but from unusual attention to something small. The sentence follows that movement: it starts domestic and ends metaphysical, within the same period.",
+          "glossary": [
+            { "pt": "a epifania", "en": "epiphany" },
+            { "pt": "o cotidiano", "en": "everyday life" },
+            { "pt": "a personagem", "en": "character" },
+            { "pt": "perder o chão", "en": "to lose one's footing" },
+            { "pt": "a consciência", "en": "awareness, consciousness" },
+            { "pt": "o período", "en": "sentence (grammatical)" }
+          ],
+          "questions": [
+            { "q": "Qual é a estrutura típica de uma narrativa clariciana?", "a": "Cena banal → detalhe que interrompe → crise → consciência nova, sem resolução." },
+            { "q": "Por que a frase longa é funcional, e não um vício de estilo?", "a": "Porque imita o movimento do pensamento que se corrige e se estende." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulário de interioridade",
+          "items": [
+            { "pt": "a epifania", "en": "epiphany", "pos": "noun", "gender": "f", "example": "A epifania acontece no meio do dia comum.", "exampleEn": "The epiphany happens in the middle of an ordinary day." },
+            { "pt": "o monólogo interior", "en": "interior monologue", "pos": "phrase", "gender": "m", "example": "O monólogo interior substitui a ação.", "exampleEn": "Interior monologue replaces action." },
+            { "pt": "a introspecção", "en": "introspection", "pos": "noun", "gender": "f", "example": "O romance é um exercício de introspecção.", "exampleEn": "The novel is an exercise in introspection." },
+            { "pt": "o fluxo de consciência", "en": "stream of consciousness", "pos": "phrase", "gender": "m", "example": "O fluxo de consciência embaralha tempo e memória.", "exampleEn": "Stream of consciousness scrambles time and memory." },
+            { "pt": "o cotidiano", "en": "daily life", "pos": "noun", "gender": "m", "example": "O cotidiano é o cenário do drama.", "exampleEn": "Daily life is the stage of the drama." },
+            { "pt": "a angústia", "en": "anguish", "pos": "noun", "gender": "f", "example": "A angústia não tem causa aparente.", "exampleEn": "The anguish has no apparent cause." },
+            { "pt": "o silêncio", "en": "silence", "pos": "noun", "gender": "m", "example": "O silêncio é personagem do conto.", "exampleEn": "Silence is a character in the story." },
+            { "pt": "o insólito", "en": "the uncanny, the strange", "pos": "noun", "gender": "m", "example": "O insólito nasce do detalhe mínimo.", "exampleEn": "The uncanny is born from the smallest detail." },
+            { "pt": "a revelação", "en": "revelation", "pos": "noun", "gender": "f", "example": "A revelação não resolve o enredo.", "exampleEn": "The revelation does not resolve the plot." },
+            { "pt": "a linguagem", "en": "language", "pos": "noun", "gender": "f", "example": "A linguagem é o tema e o método.", "exampleEn": "Language is both theme and method." },
+            { "pt": "o instante", "en": "the instant, the moment", "pos": "noun", "gender": "m", "example": "O instante banal ganha peso.", "exampleEn": "The banal instant gains weight." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "frase-clariciana",
+          "title": "A sintaxe do pensamento",
+          "explain": "Clarice's sentences use coordination chained with e, appositions that redefine the same noun, and self-correction (ou melhor, quero dizer). These devices slow the reading and make the sentence feel like thinking aloud. You can imitate the technique in your own creative writing — but in an essay, one such sentence per page is the maximum.",
+          "table": {
+            "head": ["Device", "Example", "Effect"],
+            "rows": [
+              ["Chained e", "Ela abriu a porta e viu e não entendeu e continuou.", "Breathless continuity"],
+              ["Apposition that redefines", "A barata, o animal mais antigo do mundo, estava ali.", "Widens from object to cosmos"],
+              ["Self-correction", "Não era medo, era outra coisa, era uma espécie de vergonha.", "Thought revising itself"],
+              ["Abstract noun as subject", "O silêncio ocupou o quarto.", "Interior state becomes agent"],
+              ["Unfinished comparison", "Como se algo estivesse para acontecer.", "Suspense without resolution"]
+            ]
+          },
+          "examples": [
+            { "pt": "Ela olhou o relógio, o relógio que nunca atrasava, e pensou que talvez estivesse atrasada por dentro.", "en": "She looked at the clock, the clock that was never late, and thought that perhaps she was late inside." },
+            { "pt": "Não era tristeza, era uma espécie de cansaço lúcido.", "en": "It wasn't sadness, it was a kind of lucid tiredness." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Ler Clarice",
+          "questions": [
+            {
+              "q": "Qual romance é de Clarice Lispector?",
+              "choices": ["Dom Casmurro", "A Hora da Estrela", "Vidas Secas", "Grande Sertão: Veredas"],
+              "answer": 1,
+              "why": "A Hora da Estrela, 1977, her last novel."
+            },
+            {
+              "q": "Em que a narrativa clariciana se baseia?",
+              "choices": ["Em grandes acontecimentos históricos", "Em um detalhe banal que provoca crise interior", "Em diálogos de aventura", "Em descrições de viagens"],
+              "answer": 1,
+              "why": "The epiphany comes from the ordinary detail."
+            },
+            {
+              "q": "A frase longa de Clarice serve para...",
+              "choices": ["encher página", "imitar o movimento do pensamento", "esconder o narrador", "criar rima"],
+              "answer": 1,
+              "why": "Syntax mirrors thought: self-correction, extension, doubt."
+            },
+            {
+              "q": "Por que este curso não reproduz trechos dela?",
+              "choices": ["Porque o texto é difícil", "Porque a obra ainda está protegida por direitos autorais", "Porque o texto se perdeu", "Porque é domínio público"],
+              "answer": 1,
+              "why": "Lispector died in 1977; her work is still in copyright."
+            },
+            {
+              "q": "\"Não era medo, era outra coisa\" é exemplo de...",
+              "choices": ["autocorreção do pensamento", "rima interna", "citação direta", "ironia dramática"],
+              "answer": 0,
+              "why": "The sentence redefines itself as it goes."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escreva 120 palavras em que uma personagem faz uma tarefa doméstica e algo mínimo interrompe tudo. Não explique o que ela sente; mostre pelo detalhe. Termine com uma frase curta e desconcertante.",
+          "hint": "Escolha um objeto banal (uma colher, um parafuso, uma formiga) e dê a ele mais atenção do que ele merece.",
+          "minWords": 120
+        }
+      ]
+    },
+    {
+      "id": "s10-l4",
+      "title": "Regionalismo: Graciliano, Guimarães Rosa e Jorge Amado",
+      "type": "reading",
+      "minutes": 22,
+      "objectives": [
+        "Distinguish three regionalist projects: social document, linguistic invention, popular epic.",
+        "Read the sertão as a social and symbolic space.",
+        "Handle dialect and invented vocabulary without panic."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Três sertões",
+          "text": "Graciliano Ramos (1892–1953), em Vidas Secas (1938), escreve uma prosa seca como a paisagem: frases curtas, quase sem adjetivos, sobre uma família de retirantes. Guimarães Rosa (1908–1967), em Grande Sertão: Veredas (1956), inventa uma língua sertaneja, com arcaísmos, neologismos e sintaxe própria, para contar uma travessia. Jorge Amado (1912–2001), na Bahia de Capitães da Areia (1937) e Gabriela, Cravo e Canela (1958), transforma o povo em matéria épica e sensual. Três respostas diferentes à mesma pergunta: como escrever o Brasil que não passa pelo Rio ou por São Paulo?"
+        },
+        {
+          "type": "note",
+          "title": "Direitos",
+          "text": "Graciliano Ramos morreu em 1953; no Brasil, a proteção dura 70 anos após a morte, então sua obra entrou em domínio público em 1º de janeiro de 2024. Guimarães Rosa (1967) e Jorge Amado (2001) continuam protegidos. Por segurança, esta lição descreve as obras e não reproduz trechos; leia nas edições originais."
+        },
+        {
+          "type": "read",
+          "title": "Leitura guiada — a prosa seca de Vidas Secas",
+          "pt": "A prosa de Vidas Secas imita a seca: períodos curtos, coordenação, vocabulário concreto, quase nenhum adjetivo. Fabiano e a família não são heróis; são trabalhadores que perdem o emprego quando a chuva chega, porque a fazenda não precisa mais deles. O romance denuncia sem discurso: a violência está na estrutura da frase e na repetição do abandono.",
+          "en": "The prose of Vidas Secas imitates the drought: short periods, coordination, concrete vocabulary, almost no adjectives. Fabiano and his family are not heroes; they are labourers who lose work when the rains come, because the farm no longer needs them. The novel denounces without a speech: the violence lies in the sentence structure and in the repetition of abandonment.",
+          "glossary": [
+            { "pt": "o retirante", "en": "migrant fleeing the drought" },
+            { "pt": "a seca", "en": "drought" },
+            { "pt": "a fazenda", "en": "farm, ranch" },
+            { "pt": "a denúncia", "en": "denunciation" },
+            { "pt": "a coordenação", "en": "coordination (grammar)" },
+            { "pt": "o abandono", "en": "abandonment" }
+          ],
+          "questions": [
+            { "q": "Como a sintaxe de Graciliano produz sentido?", "a": "Períodos curtos e coordenados imitam a aridez e a falta de alternativas." },
+            { "q": "Por que a família perde o trabalho quando chove?", "a": "Porque a fazenda já não precisa de mão de obra: a seca era a condição do emprego." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulário do sertão e do regionalismo",
+          "items": [
+            { "pt": "o sertão", "en": "the arid interior backlands", "pos": "noun", "gender": "m", "example": "O sertão é o cenário de Grande Sertão: Veredas.", "exampleEn": "The sertão is the setting of Grande Sertão: Veredas." },
+            { "pt": "a vereda", "en": "a palm-lined watercourse in the cerrado", "pos": "noun", "gender": "f", "example": "As veredas marcam o caminho no sertão.", "exampleEn": "The veredas mark the route through the backlands." },
+            { "pt": "o retirante", "en": "drought migrant", "pos": "noun", "gender": "m", "example": "Os retirantes caminham até a cidade.", "exampleEn": "The migrants walk to the city." },
+            { "pt": "a travessia", "en": "crossing, journey across", "pos": "noun", "gender": "f", "example": "A travessia é o eixo do romance.", "exampleEn": "The crossing is the novel's axis." },
+            { "pt": "o jagunço", "en": "hired gunman of the backlands", "pos": "noun", "gender": "m", "example": "Riobaldo foi jagunço antes de contar a história.", "exampleEn": "Riobaldo was a gunman before telling the story." },
+            { "pt": "o coronel", "en": "local landowner-boss (backlands power)", "pos": "noun", "gender": "m", "example": "O coronel controlava a cidade.", "exampleEn": "The colonel controlled the town." },
+            { "pt": "o cangaço", "en": "banditry of the backlands", "pos": "noun", "gender": "m", "example": "O cangaço marcou o Nordeste dos anos 1920.", "exampleEn": "Banditry marked the 1920s Northeast." },
+            { "pt": "a seca", "en": "drought", "pos": "noun", "gender": "f", "example": "A seca empurra as famílias para o litoral.", "exampleEn": "The drought pushes families to the coast." },
+            { "pt": "o neologismo", "en": "neologism, invented word", "pos": "noun", "gender": "m", "example": "Rosa cria neologismos o tempo todo.", "exampleEn": "Rosa invents words constantly." },
+            { "pt": "o arcaísmo", "en": "archaism, old form kept alive", "pos": "noun", "gender": "m", "example": "O arcaísmo dá idade à fala sertaneja.", "exampleEn": "The archaism gives the backlands speech its age." },
+            { "pt": "o regionalismo", "en": "regionalism", "pos": "noun", "gender": "m", "example": "O regionalismo de 1930 é social e crítico.", "exampleEn": "The regionalism of the 1930s is social and critical." },
+            { "pt": "a oralidade", "en": "orality, speech-like quality", "pos": "noun", "gender": "f", "example": "A oralidade é construída, não espontânea.", "exampleEn": "Orality here is constructed, not spontaneous." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "prosa-seca-rosa",
+          "title": "Duas sintaxes, dois sertões",
+          "explain": "Graciliano's style is paratactic: clauses chained with e, few subordinates, concrete nouns. Guimarães Rosa's is hypotactic and inventive: long periods, unusual word order, invented compounds, and words recycled from archaic Portuguese and Tupi. Both are \"regionalist\"; their grammar is where the ideology lives.",
+          "table": {
+            "head": ["Feature", "Graciliano (Vidas Secas)", "Rosa (Grande Sertão)"],
+            "rows": [
+              ["Sentence length", "short, chained", "very long, subordinated"],
+              ["Vocabulary", "concrete, scarce", "invented, archaic, metaphorical"],
+              ["Narrator", "third person, distant", "first person, oral storytelling"],
+              ["Reader's work", "follow the silence", "decipher the language"],
+              ["Political effect", "exposure of abandonment", "mythologising of the backlands"]
+            ]
+          },
+          "examples": [
+            { "pt": "Graciliano: sujeito, verbo, objeto. Nada mais. A frase parece pedra.", "en": "Graciliano: subject, verb, object. Nothing more. The sentence looks like stone." },
+            { "pt": "Rosa: a frase se dobra, retoma, inventa uma palavra e segue adiante.", "en": "Rosa: the sentence folds, doubles back, invents a word and moves on." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Três sertões",
+          "questions": [
+            {
+              "q": "Quem escreveu Grande Sertão: Veredas?",
+              "choices": ["Graciliano Ramos", "João Guimarães Rosa", "Jorge Amado", "Rachel de Queiroz"],
+              "answer": 1,
+              "why": "Guimarães Rosa, 1956."
+            },
+            {
+              "q": "Qual romance mostra uma família de retirantes?",
+              "choices": ["Gabriela, Cravo e Canela", "Vidas Secas", "Capitães da Areia", "Sagarana"],
+              "answer": 1,
+              "why": "Vidas Secas, 1938."
+            },
+            {
+              "q": "O que caracteriza a prosa de Graciliano?",
+              "choices": ["Períodos longos e neologismos", "Períodos curtos e vocabulário concreto", "Humor e ironia constante", "Poesia em verso livre"],
+              "answer": 1,
+              "why": "Dry, paratactic prose that mirrors the drought."
+            },
+            {
+              "q": "Capitães da Areia trata de...",
+              "choices": ["meninos de rua em Salvador", "sertanejos em Minas", "imigrantes em São Paulo", "índios no Amazonas"],
+              "answer": 0,
+              "why": "Street children in Salvador, Jorge Amado, 1937."
+            },
+            {
+              "q": "Por que a lição não reproduz trechos de Rosa e Amado?",
+              "choices": ["Porque os textos são curtos", "Porque as obras ainda estão protegidas por direitos autorais", "Porque são domínio público", "Porque estão em português antigo"],
+              "answer": 1,
+              "why": "Guimarães Rosa (d. 1967) and Jorge Amado (d. 2001) are still in copyright."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escreva dois parágrafos de 60 palavras sobre a mesma cena (uma família deixando a casa por causa da seca): o primeiro no estilo de Graciliano (frases curtas, concreto), o segundo no estilo de Rosa (frases longas, invenção lexical). Depois diga qual dos dois produz mais emoção — e por quê.",
+          "hint": "No primeiro, use só sujeito-verbo-objeto. No segundo, invente um composto (ex.: \"olhar-seco\", \"casa-areia\").",
+          "minWords": 130
+        }
+      ]
+    },
+    {
+      "id": "s10-l5",
+      "title": "Vozes negras e indígenas",
+      "type": "reading",
+      "minutes": 20,
+      "objectives": [
+        "Name major Afro-Brazilian and Indigenous authors and their themes.",
+        "Trace African and Tupi contributions to Brazilian Portuguese.",
+        "Read Carolina Maria de Jesus as social testimony, not folklore."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Uma literatura que sempre existiu",
+          "text": "A literatura afro-brasileira não é um apêndice recente: Machado de Assis era negro, Lima Barreto escreveu sobre o racismo da Primeira República, e Carolina Maria de Jesus publicou Quarto de Despejo (1960), diário de uma catadora de papel na favela do Canindé, em São Paulo. Conceição Evaristo, nascida em 1946, chama sua escrita de \"escrevivência\": a escrita que nasce da experiência vivida de uma comunidade. Entre os autores indígenas contemporâneos estão Ailton Krenak, Davi Kopenawa e Daniel Munduruku."
+        },
+        {
+          "type": "note",
+          "title": "Direitos",
+          "text": "Carolina Maria de Jesus (1914–1977) e Conceição Evaristo continuam protegidas por direitos autorais; Ailton Krenak, Davi Kopenawa e Daniel Munduruku são autores vivos. Esta lição descreve obras e trabalha o vocabulário, sem reproduzir trechos."
+        },
+        {
+          "type": "read",
+          "title": "A língua que o Brasil fala sem saber",
+          "pt": "O português brasileiro é atravessado por línguas africanas e indígenas. Do tupi vêm palavras do cotidiano e da geografia: abacaxi, mandioca, tatu, jacaré, pipoca, mingau, e tantos topônimos — Ipanema, Tietê, Itabira, Curitiba. Das línguas bantas e do iorubá vieram samba, capoeira, caçula, moleque, quitanda, fubá, dendê, axé. Reconhecer essa camada é reconhecer que a língua nacional foi feita por muitas mãos, inclusive as que a historiografia oficial ignorou.",
+          "en": "Brazilian Portuguese is crossed by African and Indigenous languages. From Tupi come everyday and geographic words: abacaxi (pineapple), mandioca (cassava), tatu (armadillo), jacaré (alligator), pipoca (popcorn), mingau (porridge), and many place names — Ipanema, Tietê, Itabira, Curitiba. From Bantu languages and Yoruba came samba, capoeira, caçula (youngest child), moleque (kid), quitanda (greengrocer's), fubá (cornmeal), dendê (palm oil), axé. Recognising this layer means recognising that the national language was made by many hands, including those official historiography ignored.",
+          "glossary": [
+            { "pt": "atravessado por", "en": "crossed, threaded by" },
+            { "pt": "o topônimo", "en": "place name" },
+            { "pt": "a camada", "en": "layer" },
+            { "pt": "a historiografia", "en": "historiography" },
+            { "pt": "a escrevivência", "en": "Evaristo's term: writing from lived community experience" }
+          ],
+          "questions": [
+            { "q": "Cite três palavras de origem tupi.", "a": "abacaxi, mandioca, tatu (também jacaré, pipoca, mingau)." },
+            { "q": "Cite três palavras de origem africana.", "a": "samba, caçula, moleque (também quitanda, fubá, dendê, axé)." },
+            { "q": "O que Conceição Evaristo chama de escrevivência?", "a": "Escrita que nasce da experiência vivida de uma comunidade." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Cultura afro-brasileira e indígena",
+          "items": [
+            { "pt": "a escrevivência", "en": "writing from lived community experience (Evaristo)", "pos": "noun", "gender": "f", "example": "A escrevivência une literatura e experiência coletiva.", "exampleEn": "Escrevivência joins literature and collective experience." },
+            { "pt": "o quilombo", "en": "maroon settlement of escaped enslaved people", "pos": "noun", "gender": "m", "example": "Palmares foi o maior quilombo do país.", "exampleEn": "Palmares was the country's largest quilombo." },
+            { "pt": "a capoeira", "en": "capoeira (Afro-Brazilian martial art)", "pos": "noun", "gender": "f", "example": "A capoeira mistura luta, dança e música.", "exampleEn": "Capoeira mixes fight, dance and music." },
+            { "pt": "o candomblé", "en": "Candomblé (Afro-Brazilian religion)", "pos": "noun", "gender": "m", "example": "O candomblé preserva línguas rituais iorubás.", "exampleEn": "Candomblé preserves Yoruba ritual languages." },
+            { "pt": "o terreiro", "en": "Candomblé/Umbanda house of worship", "pos": "noun", "gender": "m", "example": "O terreiro é também espaço comunitário.", "exampleEn": "The terreiro is also a community space." },
+            { "pt": "o acarajé", "en": "acarajé (Bahian bean fritter)", "pos": "noun", "gender": "m", "example": "O acarajé é vendido pelas baianas de tabuleiro.", "exampleEn": "Acarajé is sold by Bahian street vendors." },
+            { "pt": "o maracatu", "en": "maracatu (Pernambuco carnival rhythm)", "pos": "noun", "gender": "m", "example": "O maracatu desfila no carnaval do Recife.", "exampleEn": "Maracatu parades in Recife's carnival." },
+            { "pt": "a oralidade", "en": "oral tradition", "pos": "noun", "gender": "f", "example": "A oralidade indígena guarda histórias sem escrita.", "exampleEn": "Indigenous orality keeps stories without writing." },
+            { "pt": "o xamã", "en": "shaman", "pos": "noun", "gender": "m", "example": "O xamã narra a origem do mundo.", "exampleEn": "The shaman narrates the origin of the world." },
+            { "pt": "a aldeia", "en": "village (Indigenous)", "pos": "noun", "gender": "f", "example": "A aldeia fica às margens do rio.", "exampleEn": "The village lies on the riverbank." },
+            { "pt": "o racismo estrutural", "en": "structural racism", "pos": "phrase", "gender": "m", "example": "O conceito de racismo estrutural ganhou força no debate público.", "exampleEn": "The concept of structural racism gained force in public debate." },
+            { "pt": "a resistência", "en": "resistance", "pos": "noun", "gender": "f", "example": "A resistência cultural mantém a memória viva.", "exampleEn": "Cultural resistance keeps memory alive." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "pretos-velhos-citacao",
+          "title": "Como citar e como não citar",
+          "explain": "Academic Brazilian Portuguese marks citation explicitly: segundo + author, conforme + work, como argumenta + author. When paraphrasing, keep the author's claim but change the syntax; when quoting, keep the exact words and mark them. Never present a living author's words as your own, and never paraphrase a still-copyrighted text so closely that it becomes a copy.",
+          "table": {
+            "head": ["Function", "Frame"],
+            "rows": [
+              ["Direct citation", "Como escreve Evaristo (2014): \"...\"."],
+              ["Paraphrase", "Segundo Evaristo, a escrita nasce da experiência coletiva."],
+              ["Emphasis", "Vale sublinhar que, para Krenak, ..."],
+              ["Distance", "O autor sustenta que... (sem concordar)"],
+              ["Source note", "Fonte: Obra citada, editora, ano."]
+            ]
+          },
+          "examples": [
+            { "pt": "Segundo Conceição Evaristo, a escrevivência parte da experiência da comunidade.", "en": "According to Conceição Evaristo, escrevivência starts from the community's experience." },
+            { "pt": "Como argumenta Krenak, é preciso adiar o fim do mundo — e adiar, aqui, significa agir.", "en": "As Krenak argues, we must postpone the end of the world — and postponing, here, means acting." }
+          ],
+          "mistakes": [
+            { "wrong": "Citar sem indicar autor e obra.", "right": "Indicar autor, obra e ano em toda citação.", "why": "Unattributed citation is plagiarism, even in a language exercise." },
+            { "wrong": "Parafrasear trocando só duas palavras.", "right": "Reformular a estrutura e manter o sentido, citando a fonte.", "why": "A close paraphrase of a protected text is still a copy." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Autoria e contexto",
+          "questions": [
+            {
+              "q": "Quem escreveu Quarto de Despejo?",
+              "choices": ["Conceição Evaristo", "Carolina Maria de Jesus", "Clarice Lispector", "Lélia Gonzalez"],
+              "answer": 1,
+              "why": "Published in 1960, from her diaries as a paper collector in São Paulo."
+            },
+            {
+              "q": "O que é \"escrevivência\"?",
+              "choices": ["Um gênero de cordel", "A escrita nascida da experiência vivida de uma comunidade (Conceição Evaristo)", "Uma técnica de tradução", "Um movimento modernista"],
+              "answer": 1,
+              "why": "Evaristo's concept, central to contemporary Afro-Brazilian criticism."
+            },
+            {
+              "q": "Qual palavra NÃO vem do tupi?",
+              "choices": ["abacaxi", "mandioca", "jacaré", "samba"],
+              "answer": 3,
+              "why": "samba comes from African languages (Bantu), not Tupi."
+            },
+            {
+              "q": "Quem são autores indígenas contemporâneos citados na lição?",
+              "choices": ["Ailton Krenak, Davi Kopenawa e Daniel Munduruku", "Mário e Oswald de Andrade", "Graciliano e Rachel de Queiroz", "Machado e Lima Barreto"],
+              "answer": 0,
+              "why": "All three are contemporary Indigenous writers."
+            },
+            {
+              "q": "Qual é a forma correta de citar uma autora viva?",
+              "choices": ["Copiar o trecho sem indicar a fonte", "Segundo Evaristo (2014), ...", "Dizer que é de domínio público", "Trocar duas palavras e não citar"],
+              "answer": 1,
+              "why": "Author + year, with the work in the references."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escreva 150 palavras sobre uma palavra de origem africana ou indígena que você usa sem pensar na origem (ex.: pipoca, samba, caçula, tatu). Explique o que ela revela sobre a formação do português brasileiro. Cite uma fonte com o formato autor + ano.",
+          "hint": "Consulte um dicionário etimológico brasileiro e registre a fonte no fim do texto.",
+          "minWords": 150
+        }
+      ]
+    },
+    {
+      "id": "s10-l6",
+      "title": "História do português brasileiro",
+      "type": "lesson",
+      "minutes": 20,
+      "objectives": [
+        "Trace the main stages of Brazilian Portuguese from 1500 to today.",
+        "Explain why Brazilian and European Portuguese diverged.",
+        "Summarise a short literary work's themes, language and context."
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Quinhentos anos em cinco parágrafos",
+          "text": "1) 1500: chega o português, mas a língua de contato no interior é o tupi — a \"língua geral\", usada por bandeirantes e missionários. 2) 1758: o Marquês de Pombal torna o português obrigatório e proíbe a língua geral, acelerando a substituição. 3) Séculos XVIII–XIX: o tráfico de pessoas escravizadas traz línguas africanas que transformam fonética, léxico e sintaxe. 4) 1808–1900: a corte portuguesa no Rio, a imprensa, depois as grandes imigrações italiana, japonesa e alemã. 5) Séculos XX–XXI: rádio, televisão e internet criam um padrão urbano nacional; acordos ortográficos (1943, 1971, 1990) tentam unificar a escrita."
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulário histórico-linguístico",
+          "items": [
+            { "pt": "a língua geral", "en": "the general language (Tupi-based lingua franca)", "pos": "noun", "gender": "f", "example": "A língua geral dominava o interior paulista.", "exampleEn": "The língua geral dominated the São Paulo interior." },
+            { "pt": "o contato linguístico", "en": "language contact", "pos": "phrase", "gender": "m", "example": "O contato linguístico moldou o português brasileiro.", "exampleEn": "Language contact shaped Brazilian Portuguese." },
+            { "pt": "o empréstimo", "en": "loanword", "pos": "noun", "gender": "m", "example": "\"Samba\" é um empréstimo africano.", "exampleEn": "\"Samba\" is an African loanword." },
+            { "pt": "a ortografia", "en": "spelling, orthography", "pos": "noun", "gender": "f", "example": "O acordo ortográfico mudou a grafia de algumas palavras.", "exampleEn": "The spelling agreement changed some words' spelling." },
+            { "pt": "a norma culta", "en": "the standard (educated) norm", "pos": "phrase", "gender": "f", "example": "A norma culta não é a única variedade legítima.", "exampleEn": "The standard norm is not the only legitimate variety." },
+            { "pt": "a variedade", "en": "variety (of a language)", "pos": "noun", "gender": "f", "example": "Há muitas variedades do português.", "exampleEn": "There are many varieties of Portuguese." },
+            { "pt": "o acordo ortográfico", "en": "the orthographic agreement", "pos": "phrase", "gender": "m", "example": "O acordo de 1990 entrou em vigor no Brasil em 2009.", "exampleEn": "The 1990 agreement took effect in Brazil in 2009." },
+            { "pt": "a fonética", "en": "phonetics", "pos": "noun", "gender": "f", "example": "A fonética brasileira reduziu vogais átonas.", "exampleEn": "Brazilian phonetics reduced unstressed vowels." },
+            { "pt": "o léxico", "en": "lexicon, vocabulary", "pos": "noun", "gender": "m", "example": "O léxico brasileiro tem base tupi e africana.", "exampleEn": "The Brazilian lexicon has Tupi and African roots." },
+            { "pt": "a colonização", "en": "colonisation", "pos": "noun", "gender": "f", "example": "A colonização impôs uma língua e apagou outras.", "exampleEn": "Colonisation imposed one language and erased others." },
+            { "pt": "a imigração", "en": "immigration", "pos": "noun", "gender": "f", "example": "A imigração italiana marcou São Paulo.", "exampleEn": "Italian immigration marked São Paulo." },
+            { "pt": "o preconceito linguístico", "en": "linguistic prejudice", "pos": "phrase", "gender": "m", "example": "O preconceito linguístico confunde variedade com erro.", "exampleEn": "Linguistic prejudice confuses variety with error." }
+          ]
+        },
+        {
+          "type": "grammar",
+          "id": "pb-pe-diferencas",
+          "title": "Português brasileiro e europeu: o que muda",
+          "explain": "The two norms share a written standard but differ systematically in speech: pronoun use (você/a gente vs. tu + 2nd person in Portugal), gerund vs. infinitive constructions (estou fazendo vs. estou a fazer), clitic placement (me diz vs. diz-me), and phonology (post-vocalic /l/ becomes [w] in Brazil: Brasil [bɾaˈziw]). None is a corruption of the other; they are two national norms.",
+          "table": {
+            "head": ["Feature", "Brazil", "Portugal"],
+            "rows": [
+              ["2nd person", "você / a gente", "tu (with 2nd-person verb)"],
+              ["Progressive", "estou fazendo", "estou a fazer"],
+              ["Object pronoun", "me diz / ele me disse", "diz-me / ele disse-me"],
+              ["Final -l", "[w]: Brasil, animal", "[l]: Brasil, animal"],
+              ["Final -r", "[h]/[ɾ]/silent", "[ɾ] tapped"],
+              ["Gerund", "very common", "rare in speech"]
+            ]
+          },
+          "examples": [
+            { "pt": "BR: A gente está falando disso agora. / PT: Estamos a falar disso agora.", "en": "We're talking about that now." },
+            { "pt": "BR: Ele me ligou ontem. / PT: Ele ligou-me ontem.", "en": "He called me yesterday." }
+          ],
+          "mistakes": [
+            { "wrong": "Dizer que o português de Portugal é \"mais correto\".", "right": "São duas normas nacionais, cada uma com sua gramática.", "why": "Standard written Portuguese is shared; spoken norms differ legitimately." },
+            { "wrong": "Misturar \"tu\" com verbo de 3ª pessoa em texto formal brasileiro.", "right": "Em registro formal, use você ou o senhor.", "why": "Tu + 3rd person is regional speech, not formal writing." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "História e norma",
+          "questions": [
+            {
+              "q": "O que era a \"língua geral\"?",
+              "choices": ["O latim trazido pelos jesuítas", "Uma língua de base tupi usada no interior", "O português dos tribunais", "Um dialeto africano"],
+              "answer": 1,
+              "why": "A Tupi-based lingua franca used by settlers, missionaries and bandeirantes."
+            },
+            {
+              "q": "Em que ano o Marquês de Pombal tornou o português obrigatório?",
+              "choices": ["1500", "1758", "1808", "1922"],
+              "answer": 1,
+              "why": "1758 — the directive that banned the língua geral in the colony."
+            },
+            {
+              "q": "Qual é a diferença de gerúndio entre Brasil e Portugal?",
+              "choices": ["O Brasil usa estou fazendo; Portugal, estou a fazer", "Portugal usa estou fazendo; o Brasil, estou a fazer", "Nenhum dos dois usa gerúndio", "Só o Brasil usa gerúndio na escrita"],
+              "answer": 0,
+              "why": "Brazilian speech prefers the gerund."
+            },
+            {
+              "q": "Como se pronuncia o -l final de \"Brasil\" no Brasil?",
+              "choices": ["Como [l]", "Como [w]", "Não se pronuncia", "Como [r]"],
+              "answer": 1,
+              "why": "Vocalised to [w]: [bɾaˈziw]."
+            },
+            {
+              "q": "O preconceito linguístico consiste em...",
+              "choices": ["estudar gramática", "tratar uma variedade legítima como erro", "falar várias línguas", "usar gíria"],
+              "answer": 1,
+              "why": "It confuses social variety with incorrectness."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Projeto do estágio: leia uma obra curta brasileira (um conto ou uma novela) e escreva 250 palavras respondendo a três perguntas: (1) quais são os temas centrais; (2) que escolhas de linguagem sustentam esses temas; (3) que contexto histórico ou social o texto pressupõe. Inclua os dados da edição que você leu.",
+          "hint": "Sugestões de domínio público: contos de Machado de Assis. Para autores vivos ou protegidos, leia na sua edição e não reproduza trechos longos.",
+          "minWords": 250
+        },
+        {
+          "type": "checkpoint",
+          "items": [
+            "Ler uma obra literária curta brasileira e explicar temas, linguagem e contexto cultural em 250 palavras.",
+            "Situar Machado de Assis, o Modernismo de 1922, Clarice Lispector e o romance de 1930 em seus períodos.",
+            "Explicar a antropofagia de Oswald de Andrade sem confundi-la com canibalismo literal.",
+            "Reconhecer palavras de origem tupi e africana no vocabulário cotidiano.",
+            "Citar corretamente uma fonte, distinguindo paráfrase de citação direta.",
+            "Comparar duas normas do português (Brasil e Portugal) sem hierarquizá-las."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,865 @@
+{
+  "id": 4,
+  "level": "A2",
+  "title": "Talking about the past",
+  "goal": "Tell stories about yesterday, your childhood and your travels, choosing correctly between the perfect and imperfect past.",
+  "lessons": [
+    {
+      "id": "s4-l1",
+      "title": "Ontem eu trabalhei muito",
+      "type": "grammar",
+      "minutes": 13,
+      "objectives": [
+        "Form the pretérito perfeito of regular -ar, -er and -ir verbs",
+        "Talk about completed actions in the past",
+        "Use the past with time markers like ontem and na semana passada"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s4-perfeito-regular",
+          "title": "Pretérito perfeito — regular verbs",
+          "explain": "The pretérito perfeito is the main past tense for completed actions: 'Eu trabalhei ontem'. It is not the same as the English present perfect — 'Eu trabalhei' covers both 'I worked' and 'I have worked'. Regular endings are stressed on the final syllable for eu and ele, and on the stem for nós.",
+          "table": {
+            "head": ["", "trabalhar (-ar)", "comer (-er)", "dormir (-ir)"],
+            "rows": [
+              ["eu", "trabalhei", "comi", "dormi"],
+              ["você / ele / ela", "trabalhou", "comeu", "dormiu"],
+              ["nós", "trabalhamos", "comemos", "dormimos"],
+              ["vocês / eles / elas", "trabalharam", "comeram", "dormiram"]
+            ]
+          },
+          "examples": [
+            { "pt": "Ontem eu trabalhei até tarde.", "en": "Yesterday I worked until late." },
+            { "pt": "Ela comeu feijoada no almoço.", "en": "She ate feijoada for lunch." },
+            { "pt": "Nós dormimos pouco essa noite.", "en": "We slept little last night." },
+            { "pt": "Vocês chegaram cedo?", "en": "Did you arrive early?" }
+          ],
+          "mistakes": [
+            { "wrong": "Ontem eu trabalhei ontem à noite.", "right": "Ontem à noite eu trabalhei.", "why": "Redundant 'ontem' — place one time marker." },
+            { "wrong": "Eu tenho trabalhado ontem.", "right": "Eu trabalhei ontem.", "why": "A finished past action takes the perfeito, not a compound tense." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Marcadores de tempo",
+          "items": [
+            { "pt": "ontem", "en": "yesterday", "pos": "adverb", "example": "Ontem eu fui ao médico.", "exampleEn": "Yesterday I went to the doctor." },
+            { "pt": "anteontem", "en": "the day before yesterday", "pos": "adverb", "example": "Anteontem choveu muito.", "exampleEn": "The day before yesterday it rained a lot." },
+            { "pt": "na semana passada", "en": "last week", "pos": "expression", "example": "Na semana passada eu viajei.", "exampleEn": "Last week I travelled." },
+            { "pt": "no mês passado", "en": "last month", "pos": "expression", "example": "No mês passado mudei de casa.", "exampleEn": "Last month I moved house." },
+            { "pt": "no ano passado", "en": "last year", "pos": "expression", "example": "No ano passado eu comecei a estudar.", "exampleEn": "Last year I started studying." },
+            { "pt": "há dois anos", "en": "two years ago", "pos": "expression", "example": "Cheguei aqui há dois anos.", "exampleEn": "I arrived here two years ago." },
+            { "pt": "naquele dia", "en": "that day", "pos": "expression", "example": "Naquele dia eu estava doente.", "exampleEn": "That day I was sick." },
+            { "pt": "outro dia", "en": "the other day", "pos": "expression", "example": "Outro dia eu te vi no shopping.", "exampleEn": "The other day I saw you at the mall." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "O que aconteceu",
+          "items": [
+            { "pt": "O que você fez no fim de semana?", "en": "What did you do at the weekend?" },
+            { "pt": "Eu fui ao cinema e jantei com a minha irmã.", "en": "I went to the cinema and had dinner with my sister." },
+            { "pt": "Você dormiu bem?", "en": "Did you sleep well?" },
+            { "pt": "A gente conversou por duas horas.", "en": "We talked for two hours." },
+            { "pt": "Eles chegaram atrasados de novo.", "en": "They arrived late again." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Pretérito perfeito",
+          "questions": [
+            {
+              "q": "Complete: 'Ontem eu ___ muito.' (trabalhar)",
+              "choices": ["trabalho", "trabalhei", "trabalhava", "trabalharei"],
+              "answer": 1,
+              "why": "Completed action yesterday = perfeito."
+            },
+            {
+              "q": "Forma correta de 'comer' em 'nós':",
+              "choices": ["comemos", "comiamos", "comeram", "comi"],
+              "answer": 0,
+              "why": "Regular -er: nós comemos."
+            },
+            {
+              "q": "'They slept' = ?",
+              "choices": ["Eles dormem", "Eles dormiram", "Eles dormiam", "Eles dormirão"],
+              "answer": 1,
+              "why": "Third person plural perfeito of -ir: dormiram."
+            },
+            {
+              "q": "Qual frase indica ação terminada?",
+              "choices": ["Eu estudava todos os dias.", "Eu estudei ontem à noite.", "Eu estou estudando.", "Eu vou estudar."],
+              "answer": 1,
+              "why": "A single completed event."
+            },
+            {
+              "q": "'Há dois anos' significa:",
+              "choices": ["in two years", "two years ago", "for two years", "two hours ago"],
+              "answer": 1,
+              "why": "há + period = ago."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Seu dia de ontem",
+          "items": [
+            { "pt": "Ontem eu acordei às sete, tomei café e fui trabalhar.", "en": "Yesterday I woke up at seven, had breakfast and went to work." },
+            { "pt": "À tarde eu almocei com os meus colegas e depois voltei para o escritório.", "en": "In the afternoon I had lunch with my colleagues and then went back to the office." },
+            { "pt": "À noite eu cheguei em casa, jantei e dormi cedo.", "en": "At night I got home, had dinner and went to sleep early." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4-l2",
+      "title": "O dia em que eu fui ao Rio",
+      "type": "grammar",
+      "minutes": 14,
+      "objectives": [
+        "Use the most common irregular verbs in the past",
+        "Tell a short travel story using fui, vi, tive and fiz",
+        "Recognise the stem changes in irregular perfeito verbs"
+      ],
+      "blocks": [
+        {
+          "type": "note",
+          "title": "Verbos irregulares",
+          "text": "The ten verbs in the table below carry most of the irregular past in everyday speech. Learn them as fixed forms first; the patterns will make sense later. Notice that ir and ser share exactly the same past forms — 'eu fui' means both 'I went' and 'I was'."
+        },
+        {
+          "type": "grammar",
+          "id": "s4-perfeito-irregular",
+          "title": "Pretérito perfeito — irregular verbs",
+          "explain": "Irregular pasts drop the accent and change the stem, but the endings stay recognisable. There is no single rule that generates them, so memorise them in sentences. Pay special attention to fazer (fiz), dizer (disse), trazer (trouxe) and pôr (pus) — Brazilians also use them with 'há' to mark how long ago something happened.",
+          "table": {
+            "head": ["verb", "eu", "você / ele", "nós", "eles", "meaning"],
+            "rows": [
+              ["ir / ser", "fui", "foi", "fomos", "foram", "went / was"],
+              ["fazer", "fiz", "fez", "fizemos", "fizeram", "did / made"],
+              ["ter", "tive", "teve", "tivemos", "tiveram", "had"],
+              ["estar", "estive", "esteve", "estivemos", "estiveram", "was (state)"],
+              ["vir", "vim", "veio", "viemos", "vieram", "came"],
+              ["ver", "vi", "viu", "vimos", "viram", "saw"],
+              ["dizer", "disse", "disse", "dissemos", "disseram", "said"],
+              ["pôr", "pus", "pôs", "pusemos", "puseram", "put"],
+              ["saber", "soube", "soube", "soubemos", "souberam", "found out"],
+              ["querer", "quis", "quis", "quisemos", "quiseram", "wanted"],
+              ["poder", "pude", "pôde", "pudemos", "puderam", "could / managed"]
+            ]
+          },
+          "examples": [
+            { "pt": "No ano passado eu fui para Salvador.", "en": "Last year I went to Salvador." },
+            { "pt": "Eu vi o pôr do sol na praia.", "en": "I saw the sunset at the beach." },
+            { "pt": "A gente teve um problema com o voo.", "en": "We had a problem with the flight." },
+            { "pt": "Ela não pôde vir, estava doente.", "en": "She couldn't come, she was sick." }
+          ],
+          "mistakes": [
+            { "wrong": "Eu fazi o jantar.", "right": "Eu fiz o jantar.", "why": "'Fazer' is irregular: fiz, not fazi." },
+            { "wrong": "Eu vou fui ao mercado.", "right": "Eu fui ao mercado.", "why": "One past tense per clause; 'vou' is present." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Viagem",
+          "items": [
+            { "pt": "a viagem", "en": "the trip", "pos": "noun", "gender": "f", "example": "A viagem foi longa.", "exampleEn": "The trip was long." },
+            { "pt": "o voo", "en": "the flight", "pos": "noun", "gender": "m", "example": "O voo atrasou duas horas.", "exampleEn": "The flight was delayed two hours." },
+            { "pt": "a hospedagem", "en": "accommodation", "pos": "noun", "gender": "f", "example": "A hospedagem era simples.", "exampleEn": "The accommodation was simple." },
+            { "pt": "a mala", "en": "suitcase", "pos": "noun", "gender": "f", "example": "Perdi a minha mala.", "exampleEn": "I lost my suitcase." },
+            { "pt": "o passeio", "en": "outing / tour", "pos": "noun", "gender": "m", "example": "Fizemos um passeio de barco.", "exampleEn": "We took a boat trip." },
+            { "pt": "a praia", "en": "beach", "pos": "noun", "gender": "f", "example": "Passamos o dia na praia.", "exampleEn": "We spent the day at the beach." },
+            { "pt": "o museu", "en": "museum", "pos": "noun", "gender": "m", "example": "Visitamos o museu de manhã.", "exampleEn": "We visited the museum in the morning." },
+            { "pt": "a paisagem", "en": "landscape / scenery", "pos": "noun", "gender": "f", "example": "A paisagem era incrível.", "exampleEn": "The scenery was incredible." },
+            { "pt": "voltar", "en": "to return", "pos": "verb", "example": "Voltei no domingo.", "exampleEn": "I came back on Sunday." },
+            { "pt": "ficar", "en": "to stay", "pos": "verb", "example": "Ficamos três dias.", "exampleEn": "We stayed three days." },
+            { "pt": "conhecer", "en": "to get to know (a place)", "pos": "verb", "example": "Conheci o centro histórico.", "exampleEn": "I got to know the historic centre." },
+            { "pt": "perder", "en": "to miss / lose", "pos": "verb", "example": "Perdi o ônibus.", "exampleEn": "I missed the bus." }
+          ]
+        },
+        {
+          "type": "read",
+          "title": "Minha primeira viagem ao Nordeste",
+          "pt": "Foi em 2019. Eu tinha vinte e dois anos e nunca tinha andado de avião. Fui para Recife com dois amigos. Chegamos de madrugada, pegamos um táxi e fomos direto para a pousada. No primeiro dia a gente conheceu o centro histórico, comeu tapioca e viu o mar pela primeira vez. No segundo dia choveu, então ficamos no bar jogando conversa fora. Foi simples, mas eu nunca esqueci.",
+          "en": "It was in 2019. I was twenty-two and had never been on a plane. I went to Recife with two friends. We arrived at dawn, took a taxi and went straight to the guesthouse. On the first day we got to know the historic centre, ate tapioca and saw the sea for the first time. On the second day it rained, so we stayed in the bar chatting. It was simple, but I never forgot it.",
+          "glossary": [
+            { "pt": "de madrugada", "en": "at dawn / in the small hours" },
+            { "pt": "a pousada", "en": "guesthouse" },
+            { "pt": "jogar conversa fora", "en": "to chat idly" }
+          ],
+          "questions": [
+            { "q": "Com quem ele viajou?", "a": "Com dois amigos." },
+            { "q": "O que eles fizeram no primeiro dia?", "a": "Conheceram o centro histórico, comeram tapioca e viram o mar." },
+            { "q": "Por que ficaram no bar no segundo dia?", "a": "Porque choveu." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Irregulares",
+          "questions": [
+            {
+              "q": "Passado de 'fazer' (eu):",
+              "choices": ["fazi", "fiz", "fez", "fazia"],
+              "answer": 1,
+              "why": "eu fiz; você fez."
+            },
+            {
+              "q": "'I went to Bahia' = ?",
+              "choices": ["Eu ia para a Bahia.", "Eu fui para a Bahia.", "Eu vou para a Bahia.", "Eu era na Bahia."],
+              "answer": 1,
+              "why": "ir → fui."
+            },
+            {
+              "q": "Qual verbo tem o mesmo passado de 'ir'?",
+              "choices": ["ser", "estar", "ter", "ver"],
+              "answer": 0,
+              "why": "ir and ser both use fui, foi, fomos, foram."
+            },
+            {
+              "q": "Complete: 'Ela não ___ vir.' (poder)",
+              "choices": ["pode", "pôde", "podia", "puder"],
+              "answer": 1,
+              "why": "Perfeito of poder: pôde (with circumflex)."
+            },
+            {
+              "q": "'We saw the sunset' = ?",
+              "choices": ["Nós vimos o pôr do sol.", "Nós viemos o pôr do sol.", "Nós vemos o pôr do sol.", "Nós vimos de o pôr do sol."],
+              "answer": 0,
+              "why": "ver → vimos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4-l3",
+      "title": "Quando eu era criança",
+      "type": "grammar",
+      "minutes": 13,
+      "objectives": [
+        "Form and use the pretérito imperfeito",
+        "Describe childhood habits, routines and background scenery",
+        "Use era, tinha, morava, brincava and ia naturally"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s4-imperfeito",
+          "title": "Pretérito imperfeito",
+          "explain": "The imperfect describes what used to happen, what was going on in the background, and how things were: 'Quando eu era criança, morava em Minas'. It never marks a finished event. '-ar' verbs take -ava; '-er' and '-ir' verbs take -ia. Only four verbs are irregular: ser (era), ir (ia), ter (tinha), pôr (punha), plus vir (vinha).",
+          "table": {
+            "head": ["", "morar (-ar)", "comer (-er)", "sair (-ir)", "ser", "ter"],
+            "rows": [
+              ["eu", "morava", "comia", "saía", "era", "tinha"],
+              ["você / ele / ela", "morava", "comia", "saía", "era", "tinha"],
+              ["nós", "morávamos", "comíamos", "saíamos", "éramos", "tínhamos"],
+              ["vocês / eles / elas", "moravam", "comiam", "saíam", "eram", "tinham"]
+            ]
+          },
+          "examples": [
+            { "pt": "Quando eu era criança, morava no interior.", "en": "When I was a child, I lived in the countryside." },
+            { "pt": "A gente brincava na rua até escurecer.", "en": "We used to play in the street until dark." },
+            { "pt": "Eu tinha um cachorro chamado Bidu.", "en": "I had a dog called Bidu." },
+            { "pt": "Ela sempre chegava atrasada.", "en": "She always used to arrive late." }
+          ],
+          "mistakes": [
+            { "wrong": "Quando eu era criança, eu morei em Minas.", "right": "Quando eu era criança, eu morava em Minas.", "why": "A habitual state in childhood takes the imperfect, not the perfect." },
+            { "wrong": "Eu era ao cinema ontem.", "right": "Eu fui ao cinema ontem.", "why": "'Ir' in the past for one completed trip is fui; 'ia' means used to go." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Infância e memórias",
+          "items": [
+            { "pt": "a infância", "en": "childhood", "pos": "noun", "gender": "f", "example": "Tenho boas memórias da infância.", "exampleEn": "I have good childhood memories." },
+            { "pt": "a criança", "en": "child", "pos": "noun", "gender": "f", "example": "Eu era uma criança quieta.", "exampleEn": "I was a quiet child." },
+            { "pt": "brincar", "en": "to play (children)", "pos": "verb", "example": "Brincávamos de esconde-esconde.", "exampleEn": "We used to play hide and seek." },
+            { "pt": "a rua", "en": "the street", "pos": "noun", "gender": "f", "example": "A rua era de terra.", "exampleEn": "The street was unpaved." },
+            { "pt": "o bairro", "en": "neighbourhood", "pos": "noun", "gender": "m", "example": "Meu bairro era tranquilo.", "exampleEn": "My neighbourhood was quiet." },
+            { "pt": "a lembrança", "en": "memory", "pos": "noun", "gender": "f", "example": "Tenho uma lembrança clara disso.", "exampleEn": "I have a clear memory of that." },
+            { "pt": "a saudade", "en": "longing / missing someone", "pos": "noun", "gender": "f", "example": "Sinto saudade da minha avó.", "exampleEn": "I miss my grandmother." },
+            { "pt": "o quintal", "en": "backyard", "pos": "noun", "gender": "m", "example": "A gente corria no quintal.", "exampleEn": "We used to run in the backyard." },
+            { "pt": "a escola", "en": "school", "pos": "noun", "gender": "f", "example": "Minha escola ficava perto.", "exampleEn": "My school was nearby." },
+            { "pt": "o apelido", "en": "nickname", "pos": "noun", "gender": "m", "example": "Meu apelido era Bolinha.", "exampleEn": "My nickname was Bolinha." },
+            { "pt": "lembrar-se de", "en": "to remember", "pos": "verb", "example": "Lembro-me de tudo.", "exampleEn": "I remember everything." },
+            { "pt": "crescer", "en": "to grow up", "pos": "verb", "example": "Cresci numa cidade pequena.", "exampleEn": "I grew up in a small town." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Contando da infância",
+          "items": [
+            { "pt": "Como era a sua infância?", "en": "What was your childhood like?" },
+            { "pt": "Eu morava com os meus avós.", "en": "I lived with my grandparents." },
+            { "pt": "A gente passava as férias na casa da praia.", "en": "We used to spend the holidays at the beach house." },
+            { "pt": "Eu não gostava de estudar, mas adorava ler.", "en": "I didn't like studying, but I loved reading." },
+            { "pt": "Naquela época não tinha celular.", "en": "Back then there were no mobile phones." },
+            { "pt": "Sinto saudade daquele tempo.", "en": "I miss that time." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Imperfeito",
+          "questions": [
+            {
+              "q": "Complete: 'Quando eu ___ criança, jogava bola na rua.'",
+              "choices": ["fui", "era", "estive", "sou"],
+              "answer": 1,
+              "why": "Childhood state = imperfect 'era'."
+            },
+            {
+              "q": "Imperfeito de 'ter' (nós):",
+              "choices": ["tivemos", "tínhamos", "temos", "tiveram"],
+              "answer": 1,
+              "why": "nós tínhamos."
+            },
+            {
+              "q": "'We used to eat together' = ?",
+              "choices": ["Nós comemos juntos.", "Nós comíamos juntos.", "Nós vamos comer juntos.", "Nós comeremos juntos."],
+              "answer": 1,
+              "why": "Habit in the past = imperfect."
+            },
+            {
+              "q": "Qual verbo NÃO é irregular no imperfeito?",
+              "choices": ["ser", "ter", "morar", "ir"],
+              "answer": 2,
+              "why": "morar is regular: morava."
+            },
+            {
+              "q": "'Sinto saudade' expressa:",
+              "choices": ["anger", "longing for something you miss", "surprise", "hunger"],
+              "answer": 1,
+              "why": "Saudade has no exact English equivalent — missing someone or something."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Descreva a sua infância em um parágrafo: onde você morava, com quem, o que fazia nos fins de semana e o que sente falta hoje.",
+          "hint": "Use o imperfeito: morava, brincava, tinha, ia. Comece com 'Quando eu era criança…'.",
+          "minWords": 70
+        }
+      ]
+    },
+    {
+      "id": "s4-l4",
+      "title": "Perfeito ou imperfeito?",
+      "type": "grammar",
+      "minutes": 15,
+      "objectives": [
+        "Choose between the two past tenses in a story",
+        "Use the imperfect for background and the perfect for events",
+        "Fix the most common mixed-tense mistakes"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s4-perfeito-vs-imperfeito",
+          "title": "Perfeito vs. imperfeito",
+          "explain": "Think of a film: the imperfect paints the scene (weather, age, feelings, habits) and the perfect cuts to the events that move the plot. 'Estava chovendo quando eu cheguei' — the rain is background, the arrival is the event. If you can add 'used to' or 'was …-ing', it is imperfect; if you can add 'and then' or a count of times, it is perfect.",
+          "table": {
+            "head": ["use", "tense", "example", "English"],
+            "rows": [
+              ["finished single event", "perfeito", "Ontem eu fui à praia.", "Yesterday I went to the beach."],
+              ["series of events", "perfeito", "Acordei, tomei café e saí.", "I woke up, had breakfast and left."],
+              ["habit in the past", "imperfeito", "Eu ia à praia todo domingo.", "I used to go to the beach every Sunday."],
+              ["background / description", "imperfeito", "Estava calor e a praia estava cheia.", "It was hot and the beach was full."],
+              ["action interrupted", "imperfeito + perfeito", "Eu dormia quando o telefone tocou.", "I was sleeping when the phone rang."],
+              ["age / time / weather", "imperfeito", "Eu tinha dez anos. Era verão.", "I was ten. It was summer."]
+            ]
+          },
+          "examples": [
+            { "pt": "Eu estava em casa quando ela ligou.", "en": "I was at home when she called." },
+            { "pt": "Naquela época a gente não tinha carro.", "en": "At that time we didn't have a car." },
+            { "pt": "Ele estudou por três horas e depois saiu.", "en": "He studied for three hours and then went out." },
+            { "pt": "Sempre que eu visitava minha avó, ela fazia bolo.", "en": "Whenever I visited my grandmother, she would make cake." }
+          ],
+          "mistakes": [
+            { "wrong": "Eu estava doente ontem, então eu fui ao médico e ele me examinou.", "right": "Eu estava doente, então fui ao médico e ele me examinou.", "why": "The state is imperfect; the two events are perfect. Mixing is correct — but don't put a state in the perfect: 'eu estive doente ontem' sounds like a completed episode." },
+            { "wrong": "Todo domingo eu fui à praia.", "right": "Todo domingo eu ia à praia.", "why": "'Todo domingo' signals a repeated habit — imperfect." }
+          ]
+        },
+        {
+          "type": "read",
+          "title": "O acidente de bicicleta",
+          "pt": "Eu tinha doze anos e passava as férias na casa da minha tia. Naquela tarde fazia sol e a rua estava vazia. Peguei a bicicleta do meu primo sem pedir. Desci a ladeira muito rápido, tentei frear e não consegui. Bati no portão, caí no chão e machuquei o joelho. Minha tia ouviu o barulho, saiu correndo e me levou para o pronto-socorro. Fiquei com uma cicatriz enorme, mas hoje eu rio disso.",
+          "en": "I was twelve and was spending the holidays at my aunt's house. That afternoon the sun was shining and the street was empty. I took my cousin's bike without asking. I went down the hill very fast, tried to brake and couldn't. I hit the gate, fell on the ground and hurt my knee. My aunt heard the noise, came running out and took me to the emergency room. I was left with a huge scar, but today I laugh about it.",
+          "glossary": [
+            { "pt": "a ladeira", "en": "slope / hill" },
+            { "pt": "frear", "en": "to brake" },
+            { "pt": "o joelho", "en": "knee" },
+            { "pt": "o pronto-socorro", "en": "emergency room" },
+            { "pt": "a cicatriz", "en": "scar" }
+          ],
+          "questions": [
+            { "q": "Quantos anos ele tinha?", "a": "Doze anos." },
+            { "q": "Por que ele caiu?", "a": "Porque desceu a ladeira rápido e não conseguiu frear." },
+            { "q": "O que a tia fez?", "a": "Ouviu o barulho, saiu correndo e levou ele para o pronto-socorro." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Escolha o tempo verbal",
+          "questions": [
+            {
+              "q": "'When I arrived, she was cooking.'",
+              "choices": ["Quando eu cheguei, ela cozinhava.", "Quando eu chegava, ela cozinhou.", "Quando eu cheguei, ela cozinhou.", "Quando eu chegava, ela cozinhava."],
+              "answer": 0,
+              "why": "Arrival = event (perfeito); cooking in progress = imperfeito."
+            },
+            {
+              "q": "'I used to live in Recife' = ?",
+              "choices": ["Eu morei em Recife.", "Eu morava em Recife.", "Eu moro em Recife.", "Eu vou morar em Recife."],
+              "answer": 1,
+              "why": "Habit/state in the past = imperfect."
+            },
+            {
+              "q": "Qual frase descreve o cenário?",
+              "choices": ["Chovia e fazia frio.", "Choveu às três.", "De repente choveu.", "Choveu muito ontem."],
+              "answer": 0,
+              "why": "Background description uses the imperfect."
+            },
+            {
+              "q": "'He studied for three hours' = ?",
+              "choices": ["Ele estudava por três horas.", "Ele estudou por três horas.", "Ele estuda por três horas.", "Ele estudaria por três horas."],
+              "answer": 1,
+              "why": "A measured, finished period = perfect."
+            },
+            {
+              "q": "Qual marcador pede imperfeito?",
+              "choices": ["ontem", "na semana passada", "todo domingo", "há dois dias"],
+              "answer": 2,
+              "why": "'Todo domingo' = repeated past action."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Conte uma história",
+          "items": [
+            { "pt": "Eu estava voltando do trabalho quando começou a chover.", "en": "I was coming back from work when it started to rain." },
+            { "pt": "Não tinha guarda-chuva, então corri até o ponto de ônibus.", "en": "I didn't have an umbrella, so I ran to the bus stop." },
+            { "pt": "Quando cheguei em casa, estava tudo molhado.", "en": "When I got home, everything was soaked." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4-l5",
+      "title": "Já, ainda, nunca, sempre",
+      "type": "lesson",
+      "minutes": 13,
+      "objectives": [
+        "Use já, ainda, nunca and sempre correctly with the past",
+        "Describe an action in progress in the past with estar + gerund",
+        "Talk about experiences you have and haven't had"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s4-past-continuous",
+          "title": "Past continuous and the four time adverbs",
+          "explain": "Estava + gerund is the past continuous: 'Eu estava dormindo'. It sets a scene or an interrupted action. The four adverbs below do a lot of work in conversation: já (already/ever), ainda não (not yet), nunca (never), sempre (always). With the perfect tense they express experience — 'Você já foi ao Brasil?' is the standard way to ask 'Have you ever been to Brazil?'.",
+          "table": {
+            "head": ["adverb", "meaning", "example"],
+            "rows": [
+              ["já", "already / ever", "Eu já comi feijoada."],
+              ["ainda não", "not yet", "Ainda não terminei."],
+              ["nunca", "never", "Eu nunca fui ao Nordeste."],
+              ["sempre", "always", "Ela sempre morou aqui."],
+              ["já não / não … mais", "no longer", "Ele já não mora aqui."]
+            ]
+          },
+          "examples": [
+            { "pt": "Eu estava tomando banho quando você ligou.", "en": "I was taking a shower when you called." },
+            { "pt": "Você já viu esse filme?", "en": "Have you seen this film?" },
+            { "pt": "Ainda não almocei.", "en": "I haven't had lunch yet." },
+            { "pt": "Nunca estive em Salvador, mas sempre quis ir.", "en": "I've never been to Salvador, but I've always wanted to go." }
+          ],
+          "mistakes": [
+            { "wrong": "Eu nunca fui já ao Rio.", "right": "Eu nunca fui ao Rio.", "why": "nunca and já are opposites — don't use both." },
+            { "wrong": "Ainda não termino.", "right": "Ainda não terminei.", "why": "'Not yet' refers to a task still open, so it takes the perfect." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Experiências",
+          "items": [
+            { "pt": "já", "en": "already / ever", "pos": "adverb", "example": "Já visitei o Cristo Redentor.", "exampleEn": "I've already visited Christ the Redeemer." },
+            { "pt": "ainda", "en": "still / yet", "pos": "adverb", "example": "Ela ainda mora com os pais.", "exampleEn": "She still lives with her parents." },
+            { "pt": "nunca", "en": "never", "pos": "adverb", "example": "Nunca andei de cavalo.", "exampleEn": "I've never ridden a horse." },
+            { "pt": "sempre", "en": "always", "pos": "adverb", "example": "Sempre quis aprender português.", "exampleEn": "I've always wanted to learn Portuguese." },
+            { "pt": "a experiência", "en": "experience", "pos": "noun", "gender": "f", "example": "Foi uma experiência incrível.", "exampleEn": "It was an incredible experience." },
+            { "pt": "a sorte", "en": "luck", "pos": "noun", "gender": "f", "example": "Tive sorte com o tempo.", "exampleEn": "I was lucky with the weather." },
+            { "pt": "o azar", "en": "bad luck", "pos": "noun", "gender": "m", "example": "Que azar!", "exampleEn": "What bad luck!" },
+            { "pt": "acontecer", "en": "to happen", "pos": "verb", "example": "O que aconteceu?", "exampleEn": "What happened?" },
+            { "pt": "esquecer", "en": "to forget", "pos": "verb", "example": "Esqueci a senha de novo.", "exampleEn": "I forgot the password again." },
+            { "pt": "lembrar", "en": "to remember", "pos": "verb", "example": "Lembro daquele dia.", "exampleEn": "I remember that day." },
+            { "pt": "quase", "en": "almost", "pos": "adverb", "example": "Quase perdi o voo.", "exampleEn": "I almost missed the flight." },
+            { "pt": "de repente", "en": "suddenly", "pos": "expression", "example": "De repente, começou a chover.", "exampleEn": "Suddenly it started to rain." }
+          ]
+        },
+        {
+          "type": "listen",
+          "title": "Escute e responda",
+          "items": [
+            { "pt": "Você já foi para o exterior?", "en": "Have you ever been abroad?" },
+            { "pt": "Já, fui para a Argentina uma vez.", "en": "Yes, I went to Argentina once." },
+            { "pt": "E você já andou de avião?", "en": "And have you ever flown?" },
+            { "pt": "Nunca. Tenho um pouco de medo.", "en": "Never. I'm a bit afraid." },
+            { "pt": "Eu também tinha, mas passa.", "en": "I was too, but it passes." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Advérbios",
+          "questions": [
+            {
+              "q": "'I haven't finished yet' = ?",
+              "choices": ["Ainda não terminei.", "Já não terminei.", "Nunca terminei.", "Sempre não terminei."],
+              "answer": 0,
+              "why": "ainda não = not yet."
+            },
+            {
+              "q": "'Have you ever been to Brazil?' = ?",
+              "choices": ["Você já foi ao Brasil?", "Você nunca foi ao Brasil?", "Você ainda foi ao Brasil?", "Você sempre foi ao Brasil?"],
+              "answer": 0,
+              "why": "já asks about experience."
+            },
+            {
+              "q": "'I was sleeping when he arrived.'",
+              "choices": ["Eu dormi quando ele chegou.", "Eu estava dormindo quando ele chegou.", "Eu dormia quando ele chegou.", "Eu dormindo quando ele chegou."],
+              "answer": 1,
+              "why": "Interrupted action = estava + gerund."
+            },
+            {
+              "q": "Qual frase está errada?",
+              "choices": ["Nunca fui ao Rio.", "Já fui ao Rio.", "Já nunca fui ao Rio.", "Ainda não fui ao Rio."],
+              "answer": 2,
+              "why": "já and nunca are incompatible."
+            },
+            {
+              "q": "'De repente' significa:",
+              "choices": ["slowly", "suddenly", "again", "finally"],
+              "answer": 1,
+              "why": "Sudden change in the story."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4-l6",
+      "title": "Há quanto tempo?",
+      "type": "lesson",
+      "minutes": 12,
+      "objectives": [
+        "Express duration and how long ago something happened",
+        "Use há, desde, faz … que and durante",
+        "Talk about relationships and milestones in time"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s4-time-expressions",
+          "title": "Duration and time expressions",
+          "explain": "Three structures cover almost everything. há + period means 'ago' with a past verb: 'Cheguei há dois anos'. há + period with a present verb means 'for': 'Moro aqui há dois anos'. faz … que works the same way and is very common in speech: 'Faz dois anos que moro aqui'. desde marks a starting point: 'Estudo português desde 2021'.",
+          "table": {
+            "head": ["structure", "meaning", "example"],
+            "rows": [
+              ["há + time (past verb)", "ago", "Eu cheguei há duas semanas."],
+              ["há + time (present verb)", "for / have been", "Eu moro aqui há cinco anos."],
+              ["faz + time + que", "for / have been", "Faz cinco anos que eu moro aqui."],
+              ["desde + point", "since", "Trabalho aqui desde 2019."],
+              ["durante", "during", "Dormi durante o voo."],
+              ["por + period", "for (a span)", "Morei em Lisboa por um ano."],
+              ["até", "until", "Fiquei até tarde."],
+              ["depois de / antes de", "after / before", "Depois de comer, eu saí."]
+            ]
+          },
+          "examples": [
+            { "pt": "Faz quanto tempo que você estuda português?", "en": "How long have you been studying Portuguese?" },
+            { "pt": "Conheci ela há três anos numa festa.", "en": "I met her three years ago at a party." },
+            { "pt": "A gente namora desde 2022.", "en": "We've been dating since 2022." },
+            { "pt": "Fiquei dois meses no Brasil.", "en": "I stayed in Brazil for two months." }
+          ],
+          "mistakes": [
+            { "wrong": "Eu moro aqui por dois anos.", "right": "Eu moro aqui há dois anos.", "why": "'Por' with a present verb sounds like a plan; duration up to now is há." },
+            { "wrong": "Faz dois anos que eu mudei aqui há dois anos.", "right": "Faz dois anos que eu me mudei para cá.", "why": "Don't double the time marker." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Relações e datas importantes",
+          "items": [
+            { "pt": "namorar", "en": "to date / be in a relationship", "pos": "verb", "example": "Eles namoram há dois anos.", "exampleEn": "They've been dating for two years." },
+            { "pt": "o namorado / a namorada", "en": "boyfriend / girlfriend", "pos": "noun", "gender": "m", "example": "Meu namorado é de Minas.", "exampleEn": "My boyfriend is from Minas." },
+            { "pt": "casar", "en": "to marry", "pos": "verb", "example": "Eles se casaram no ano passado.", "exampleEn": "They got married last year." },
+            { "pt": "o casamento", "en": "wedding / marriage", "pos": "noun", "gender": "m", "example": "O casamento foi no campo.", "exampleEn": "The wedding was in the countryside." },
+            { "pt": "o aniversário", "en": "birthday", "pos": "noun", "gender": "m", "example": "Meu aniversário é em março.", "exampleEn": "My birthday is in March." },
+            { "pt": "conhecer", "en": "to meet / get to know", "pos": "verb", "example": "A gente se conheceu na faculdade.", "exampleEn": "We met at university." },
+            { "pt": "se separar", "en": "to separate / break up", "pos": "verb", "example": "Eles se separaram ano passado.", "exampleEn": "They broke up last year." },
+            { "pt": "a amizade", "en": "friendship", "pos": "noun", "gender": "f", "example": "Nossa amizade é antiga.", "exampleEn": "Our friendship is old." },
+            { "pt": "o colega", "en": "colleague / classmate", "pos": "noun", "gender": "m", "example": "É um colega de trabalho.", "exampleEn": "He's a work colleague." },
+            { "pt": "a festa", "en": "party", "pos": "noun", "gender": "f", "example": "Fomos numa festa junina.", "exampleEn": "We went to a June festival." },
+            { "pt": "o churrasco", "en": "barbecue", "pos": "noun", "gender": "m", "example": "No domingo tem churrasco.", "exampleEn": "On Sunday there's a barbecue." }
+          ]
+        },
+        {
+          "type": "phrases",
+          "title": "Quanto tempo",
+          "items": [
+            { "pt": "Há quanto tempo você mora aqui?", "en": "How long have you lived here?" },
+            { "pt": "Faz três anos que eu trabalho nessa empresa.", "en": "I've been working at this company for three years." },
+            { "pt": "A gente se conheceu há muito tempo.", "en": "We met a long time ago." },
+            { "pt": "Desde quando você estuda português?", "en": "Since when have you been studying Portuguese?" },
+            { "pt": "Fiquei uma semana no Rio e voltei.", "en": "I stayed a week in Rio and came back." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Duração",
+          "questions": [
+            {
+              "q": "Complete: 'Eu moro aqui ___ cinco anos.'",
+              "choices": ["por", "há", "desde", "durante"],
+              "answer": 1,
+              "why": "Duration up to now with a present verb takes há."
+            },
+            {
+              "q": "'I met her three years ago' = ?",
+              "choices": ["Conheci ela há três anos.", "Conheci ela por três anos.", "Conheço ela há três anos.", "Conheci ela desde três anos."],
+              "answer": 0,
+              "why": "há + time + perfect verb = ago."
+            },
+            {
+              "q": "Qual estrutura pede um ponto no tempo, não uma duração?",
+              "choices": ["há", "faz … que", "desde", "durante"],
+              "answer": 2,
+              "why": "desde + a date or year."
+            },
+            {
+              "q": "'Faz dois anos que eu estudo chinês' significa:",
+              "choices": ["I studied Chinese two years ago", "I've been studying Chinese for two years", "I will study Chinese in two years", "I stopped studying Chinese"],
+              "answer": 1,
+              "why": "faz … que + present = have been doing."
+            },
+            {
+              "q": "'Eles se casaram' significa:",
+              "choices": ["They got divorced", "They got married", "They met", "They broke up"],
+              "answer": 1,
+              "why": "casar-se = to get married."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4-l7",
+      "title": "A pessoa que me ensinou",
+      "type": "grammar",
+      "minutes": 14,
+      "objectives": [
+        "Join clauses with que, quem and onde",
+        "Describe people and places in your past",
+        "Handle celebrations and memorable events vocabulary"
+      ],
+      "blocks": [
+        {
+          "type": "grammar",
+          "id": "s4-relative-pronouns",
+          "title": "Relative pronouns — que, quem, onde",
+          "explain": "Que is the default relative pronoun for people and things: 'o amigo que morava comigo'. Quem is used after a preposition or when the antecedent is a person and the clause is parenthetical: 'a pessoa com quem eu aprendi'. Onde refers only to places: 'a casa onde eu cresci'. Unlike English, Portuguese rarely drops the relative pronoun: 'the book I read' is 'o livro que eu li'.",
+          "table": {
+            "head": ["pronoun", "refers to", "example"],
+            "rows": [
+              ["que", "people and things", "A professora que me ensinou era ótima."],
+              ["quem", "people, after prepositions", "O amigo com quem eu viajei mora aqui."],
+              ["onde", "places", "A cidade onde eu nasci é pequena."],
+              ["o qual / a qual", "formal, with prepositions", "O projeto no qual trabalhei terminou."]
+            ]
+          },
+          "examples": [
+            { "pt": "Essa é a história que eu sempre conto.", "en": "This is the story I always tell." },
+            { "pt": "Ele é o professor que me ensinou a ler.", "en": "He's the teacher who taught me to read." },
+            { "pt": "Foi uma festa onde todo mundo chorou.", "en": "It was a party where everyone cried." },
+            { "pt": "A pessoa com quem eu aprendi mais foi minha avó.", "en": "The person I learned the most from was my grandmother." }
+          ],
+          "mistakes": [
+            { "wrong": "A cidade que eu nasci é pequena.", "right": "A cidade onde eu nasci é pequena.", "why": "Use onde for places." },
+            { "wrong": "O amigo que eu viajei com ele mora aqui.", "right": "O amigo com quem eu viajei mora aqui.", "why": "Don't repeat the object with a pronoun." }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Celebrações",
+          "items": [
+            { "pt": "o Carnaval", "en": "Carnival", "pos": "noun", "gender": "m", "example": "No Carnaval eu fico no bloco.", "exampleEn": "At Carnival I stay with the street party." },
+            { "pt": "a festa junina", "en": "June festival", "pos": "noun", "gender": "f", "example": "A festa junina da escola foi linda.", "exampleEn": "The school's June festival was lovely." },
+            { "pt": "o réveillon", "en": "New Year's Eve", "pos": "noun", "gender": "m", "example": "Passamos o réveillon na praia.", "exampleEn": "We spent New Year's Eve at the beach." },
+            { "pt": "o aniversário", "en": "birthday party", "pos": "noun", "gender": "m", "example": "O aniversário dela foi ontem.", "exampleEn": "Her birthday was yesterday." },
+            { "pt": "o bolo", "en": "cake", "pos": "noun", "gender": "m", "example": "Tinha bolo de chocolate.", "exampleEn": "There was chocolate cake." },
+            { "pt": "a bebida", "en": "drink", "pos": "noun", "gender": "f", "example": "Levei as bebidas.", "exampleEn": "I brought the drinks." },
+            { "pt": "dançar", "en": "to dance", "pos": "verb", "example": "Dançamos até de manhã.", "exampleEn": "We danced until morning." },
+            { "pt": "brindar", "en": "to toast (with a drink)", "pos": "verb", "example": "Brindamos com espumante.", "exampleEn": "We toasted with sparkling wine." },
+            { "pt": "a lembrancinha", "en": "party favour", "pos": "noun", "gender": "f", "example": "Ela fez lembrancinhas para todos.", "exampleEn": "She made favours for everyone." },
+            { "pt": "a virada do ano", "en": "the turn of the year", "pos": "noun", "gender": "f", "example": "Na virada do ano todo mundo abraça.", "exampleEn": "At New Year everyone hugs." }
+          ]
+        },
+        {
+          "type": "read",
+          "title": "A festa que mudou tudo",
+          "pt": "Foi numa festa junina, em 2018, na cidade onde eu cresci. Eu estava com vinte anos e não conhecia quase ninguém. Uma amiga que estudava comigo me apresentou o irmão dela, um rapaz quieto que dançava muito mal. A gente conversou a noite toda, embaixo da barraca de milho. Dois anos depois a gente se casou. Hoje ele dança um pouco melhor.",
+          "en": "It was at a June festival, in 2018, in the town where I grew up. I was twenty and knew almost no one. A friend who studied with me introduced me to her brother, a quiet guy who danced very badly. We talked all night under the corn stall. Two years later we got married. Today he dances a little better.",
+          "glossary": [
+            { "pt": "a barraca", "en": "stall" },
+            { "pt": "o milho", "en": "corn" },
+            { "pt": "apresentar", "en": "to introduce" },
+            { "pt": "embaixo de", "en": "under" }
+          ],
+          "questions": [
+            { "q": "Onde eles se conheceram?", "a": "Numa festa junina, na cidade onde ela cresceu." },
+            { "q": "Quem apresentou o rapaz?", "a": "Uma amiga que estudava com ela — o irmão dela." },
+            { "q": "O que aconteceu dois anos depois?", "a": "Eles se casaram." }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Relativos",
+          "questions": [
+            {
+              "q": "Complete: 'A cidade ___ eu nasci é pequena.'",
+              "choices": ["que", "quem", "onde", "qual"],
+              "answer": 2,
+              "why": "Places take onde."
+            },
+            {
+              "q": "Complete: 'O amigo com ___ eu viajei mora aqui.'",
+              "choices": ["que", "quem", "onde", "o qual"],
+              "answer": 1,
+              "why": "After a preposition referring to a person: com quem."
+            },
+            {
+              "q": "Qual frase está correta?",
+              "choices": ["A pessoa que eu falei é minha tia.", "A pessoa com quem eu falei é minha tia.", "A pessoa quem eu falei é minha tia.", "A pessoa onde eu falei é minha tia."],
+              "answer": 1,
+              "why": "'Falar com' keeps the preposition before quem."
+            },
+            {
+              "q": "'Brindar' numa festa é:",
+              "choices": ["to dance", "to toast", "to sing", "to leave"],
+              "answer": 1,
+              "why": "Raise your glass and say something."
+            },
+            {
+              "q": "Qual pronome relativo é mais formal?",
+              "choices": ["que", "quem", "onde", "o qual"],
+              "answer": 3,
+              "why": "'O qual' belongs to formal written style."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4-l8",
+      "title": "Checkpoint: a história da minha vida",
+      "type": "checkpoint",
+      "minutes": 20,
+      "objectives": [
+        "Tell a coherent three-minute story in the past",
+        "Control the difference between perfect and imperfect under pressure",
+        "Use time expressions and relative clauses naturally"
+      ],
+      "blocks": [
+        {
+          "type": "quiz",
+          "title": "Checkpoint do estágio 4",
+          "questions": [
+            {
+              "q": "Complete: 'Quando eu era criança, eu ___ no interior.'",
+              "choices": ["morei", "morava", "moro", "vou morar"],
+              "answer": 1,
+              "why": "Childhood state = imperfect."
+            },
+            {
+              "q": "Complete: 'Ontem eu ___ ao mercado e ___ frutas.'",
+              "choices": ["ia / comprava", "fui / comprei", "vou / compro", "ia / comprei"],
+              "answer": 1,
+              "why": "Two completed events = perfect."
+            },
+            {
+              "q": "Qual é o passado de 'trazer' (eu)?",
+              "choices": ["trazi", "trouxe", "trazia", "trouxer"],
+              "answer": 1,
+              "why": "trazer → trouxe."
+            },
+            {
+              "q": "'I've never been to the Northeast' = ?",
+              "choices": ["Nunca fui ao Nordeste.", "Já fui ao Nordeste.", "Ainda não vou ao Nordeste.", "Sempre fui ao Nordeste."],
+              "answer": 0,
+              "why": "nunca + perfect."
+            },
+            {
+              "q": "Complete: 'Faz dois anos que eu ___ aqui.'",
+              "choices": ["morei", "moro", "morava", "vou morar"],
+              "answer": 1,
+              "why": "faz … que + present for ongoing duration."
+            },
+            {
+              "q": "Complete: 'A cidade ___ eu cresci é no Sul.'",
+              "choices": ["que", "quem", "onde", "cujo"],
+              "answer": 2,
+              "why": "Place → onde."
+            }
+          ]
+        },
+        {
+          "type": "read",
+          "title": "Como eu cheguei aqui",
+          "pt": "Eu nasci numa cidade pequena, onde não tinha nem cinema. Quando eu tinha dezoito anos, me mudei para São Paulo para estudar. No começo foi difícil: eu não conhecia ninguém, o aluguel era caro e eu sentia saudade da minha família. Mas eu arrumei um trabalho num café, conheci gente de todo o Brasil e comecei a entender que a cidade tinha um ritmo próprio. Hoje, dez anos depois, eu não me imagino morando em outro lugar.",
+          "en": "I was born in a small town where there wasn't even a cinema. When I was eighteen, I moved to São Paulo to study. At first it was hard: I knew no one, rent was expensive and I missed my family. But I got a job in a café, met people from all over Brazil and began to understand that the city had a rhythm of its own. Today, ten years later, I can't imagine living anywhere else.",
+          "glossary": [
+            { "pt": "o aluguel", "en": "rent" },
+            { "pt": "arrumar um trabalho", "en": "to get a job" },
+            { "pt": "o ritmo", "en": "rhythm / pace" },
+            { "pt": "me imagino", "en": "I imagine myself" }
+          ],
+          "questions": [
+            { "q": "Por que ele se mudou para São Paulo?", "a": "Para estudar." },
+            { "q": "Quais foram as dificuldades no começo?", "a": "Não conhecia ninguém, o aluguel era caro e sentia saudade da família." },
+            { "q": "O que mudou a experiência dele?", "a": "Arrumou um trabalho num café e conheceu gente de todo o Brasil." }
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Escreva a história de uma mudança importante na sua vida: onde você estava, o que aconteceu, como você se sentiu e o que aprendeu. Use o perfeito para os eventos e o imperfeito para o cenário.",
+          "hint": "Estrutura sugerida: 'Eu tinha … anos quando…' → 'Naquele dia…' → 'No começo…' → 'Hoje…'.",
+          "minWords": 120
+        },
+        {
+          "type": "speak",
+          "title": "Conte em voz alta (3 minutos)",
+          "items": [
+            { "pt": "Eu cresci numa cidade pequena e morava com os meus pais.", "en": "I grew up in a small town and lived with my parents." },
+            { "pt": "Quando eu tinha dezoito anos, me mudei para a capital.", "en": "When I was eighteen, I moved to the capital." },
+            { "pt": "No começo foi difícil, mas depois eu fiz amigos.", "en": "At first it was hard, but later I made friends." },
+            { "pt": "Foi a melhor decisão que eu tomei.", "en": "It was the best decision I made." }
+          ]
+        },
+        {
+          "type": "checkpoint",
+          "items": [
+            "Tell a three-minute story about your past without switching to English",
+            "Use at least five irregular perfect verbs correctly",
+            "Switch between perfect and imperfect at least three times in one story",
+            "Use já, ainda, nunca and sempre in a conversation about experiences",
+            "Ask someone how long they have lived somewhere and answer the same question",
+            "Describe a person and a place using que, quem and onde"
+          ]
+        }
+      ]
+    }
+  ]
+}
