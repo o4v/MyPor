@@ -6,8 +6,8 @@ import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 
 /* ---------------------------------------------------------------------------
- * Models. Everything the UI shows comes from ../content/*.json, which the
- * build copies into assets. No curriculum text lives in Kotlin.
+ * Models. Everything the UI shows comes from the JSON files in ../content,
+ * which the build copies into assets. No curriculum text lives in Kotlin.
  * ------------------------------------------------------------------------- */
 
 data class StageRef(
