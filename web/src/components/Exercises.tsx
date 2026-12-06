@@ -19,6 +19,17 @@ function splitBlank(text: string): [string, string] {
   return [text.slice(0, index).trimEnd(), text.slice(index + 3).trimStart()];
 }
 
+/** The reasoning behind an answer. Rendered only after the item is checked. */
+export function Reason({ text }: { text?: string }) {
+  const t = useT();
+  if (!text) return null;
+  return (
+    <div className="tiny muted" style={{ marginTop: 4 }}>
+      <strong className="muted">{t("lesson.whyLabel")}:</strong> {text}
+    </div>
+  );
+}
+
 export function Fill({
   block,
   onResult,
@@ -95,6 +106,7 @@ export function Fill({
                   </span>
                 ) : null}
               </div>
+              {isChecked ? <Reason text={item.why} /> : null}
               {item.note ? <div className="tiny muted">{item.note}</div> : null}
             </div>
           );
@@ -115,6 +127,8 @@ export function Translate({
   const items = itemsOf(block.items);
   const [drafts, setDrafts] = useState<Record<number, string>>({});
   const [checked, setChecked] = useState<Record<number, boolean>>({});
+  // "Show answer" fills in the expected text; it must still read as a miss.
+  const [revealed, setRevealed] = useState<Record<number, boolean>>({});
   const title =
     block.title && !GENERIC_TRANSLATE.has(block.title) ? block.title : t("lesson.translateTitle");
 
@@ -129,6 +143,8 @@ export function Translate({
           const isChecked = checked[i] === true;
           const matches = isChecked ? compareWords(expected ?? "", draft) : [];
           const score = scoreOf(matches);
+          const isPassed =
+            !revealed[i] && score.total > 0 && score.matched / score.total >= 0.6;
           const placeholder = t(toPortuguese ? "lesson.writePlaceholder" : "lesson.writePlaceholderEn");
 
           return (
@@ -156,20 +172,27 @@ export function Translate({
                 >
                   {t("common.check")}
                 </button>
-                <button
-                  className="btn ghost small"
-                  onClick={() => {
-                    setDrafts({ ...drafts, [i]: expected ?? "" });
-                    setChecked({ ...checked, [i]: true });
-                    // Revealing the answer is not a correct attempt.
-                    onResult?.(i, false);
-                  }}
-                >
+                                  <button
+                    className="btn ghost small"
+                    onClick={() => {
+                      setDrafts({ ...drafts, [i]: expected ?? "" });
+                      setChecked({ ...checked, [i]: true });
+                      setRevealed({ ...revealed, [i]: true });
+                      // Revealing the answer is not a correct attempt.
+                      onResult?.(i, false);
+                    }}
+                  >
                   {t("lesson.showAnswerBtn")}
                 </button>
               </div>
               {isChecked ? (
                 <>
+                  <div
+                    className={`small ${isPassed ? "ok-text" : "miss-text"}`}
+                    style={{ marginTop: 4 }}
+                  >
+                    {isPassed ? t("lesson.correctShort") : t("lesson.notQuite")}
+                  </div>
                   <div className="practice-words">
                     {matches.map((match, j) => (
                       <span key={j} className={`word ${match.ok ? "ok" : "miss"}`}>
@@ -184,6 +207,7 @@ export function Translate({
                       answer: expected ?? "",
                     })}
                   </div>
+                  <Reason text={item.why} />
                 </>
               ) : null}
             </div>

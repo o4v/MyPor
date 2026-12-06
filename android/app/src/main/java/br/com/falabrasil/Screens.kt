@@ -516,7 +516,11 @@ private fun MistakesReview(
                     style = MaterialTheme.typography.bodyMedium,
                 )
                 if (mistake.why.isNotBlank()) {
-                    Text(mistake.why, style = MaterialTheme.typography.labelSmall)
+                    Text(
+                        "${Strings.s("lesson.whyLabel")}: ${mistake.why}",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
                 }
                 Button(
                     onClick = {

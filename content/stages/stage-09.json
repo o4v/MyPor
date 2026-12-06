@@ -26,26 +26,85 @@
           "title": "Concessivas, causais e consecutivas",
           "explain": "Concessive clauses admit an obstacle (embora, ainda que, mesmo que, por mais que, apesar de que) and take the subjunctive. Causal clauses give the reason (porque, já que, uma vez que, visto que, pois) and take the indicative. Consecutive clauses state the result (tanto... que, de modo que, de forma que). Getting the mood right is what separates B2 from C1 writing.",
           "table": {
-            "head": ["Relation", "Connectors", "Mood", "Example"],
+            "head": [
+              "Relation",
+              "Connectors",
+              "Mood",
+              "Example"
+            ],
             "rows": [
-              ["Concessive", "embora, ainda que, mesmo que, por mais que, apesar de que", "subjunctive", "Embora o prazo fosse curto, entregaram tudo."],
-              ["Causal", "porque, já que, uma vez que, visto que, pois", "indicative", "Já que o prazo era curto, priorizamos o essencial."],
-              ["Consecutive", "tanto... que, de modo que, de forma que", "indicative", "Falou tanto que perdeu a voz."],
-              ["Conditional", "caso, desde que, contanto que, a menos que", "subjunctive", "Caso chova, o evento será cancelado."],
-              ["Final", "para que, a fim de que", "subjunctive", "Falou devagar para que todos entendessem."],
-              ["Temporal", "assim que, enquanto, sempre que, depois que", "indicative", "Assim que chegou, começou a trabalhar."]
+              [
+                "Concessive",
+                "embora, ainda que, mesmo que, por mais que, apesar de que",
+                "subjunctive",
+                "Embora o prazo fosse curto, entregaram tudo."
+              ],
+              [
+                "Causal",
+                "porque, já que, uma vez que, visto que, pois",
+                "indicative",
+                "Já que o prazo era curto, priorizamos o essencial."
+              ],
+              [
+                "Consecutive",
+                "tanto... que, de modo que, de forma que",
+                "indicative",
+                "Falou tanto que perdeu a voz."
+              ],
+              [
+                "Conditional",
+                "caso, desde que, contanto que, a menos que",
+                "subjunctive",
+                "Caso chova, o evento será cancelado."
+              ],
+              [
+                "Final",
+                "para que, a fim de que",
+                "subjunctive",
+                "Falou devagar para que todos entendessem."
+              ],
+              [
+                "Temporal",
+                "assim que, enquanto, sempre que, depois que",
+                "indicative",
+                "Assim que chegou, começou a trabalhar."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Por mais que a proposta pareça simples, ela exige mudanças estruturais.", "en": "However simple the proposal may seem, it requires structural changes." },
-            { "pt": "Uma vez que os dados são públicos, qualquer cidadão pode consultá-los.", "en": "Since the data is public, any citizen can consult it." },
-            { "pt": "O projeto cresceu de tal modo que a equipe precisou ser ampliada.", "en": "The project grew to such an extent that the team had to be expanded." },
-            { "pt": "Ainda que ninguém concordasse, ele manteve a decisão.", "en": "Even though nobody agreed, he kept the decision." }
+            {
+              "pt": "Por mais que a proposta pareça simples, ela exige mudanças estruturais.",
+              "en": "However simple the proposal may seem, it requires structural changes."
+            },
+            {
+              "pt": "Uma vez que os dados são públicos, qualquer cidadão pode consultá-los.",
+              "en": "Since the data is public, any citizen can consult it."
+            },
+            {
+              "pt": "O projeto cresceu de tal modo que a equipe precisou ser ampliada.",
+              "en": "The project grew to such an extent that the team had to be expanded."
+            },
+            {
+              "pt": "Ainda que ninguém concordasse, ele manteve a decisão.",
+              "en": "Even though nobody agreed, he kept the decision."
+            }
           ],
           "mistakes": [
-            { "wrong": "Embora o prazo era curto, entregaram tudo.", "right": "Embora o prazo fosse curto, entregaram tudo.", "why": "Embora always takes the subjunctive: fosse, not era." },
-            { "wrong": "Apesar de que o prazo era curto...", "right": "Apesar de o prazo ser curto... / Embora o prazo fosse curto...", "why": "Apesar de que exists but is clumsy; apesar de + infinitive or embora is cleaner." },
-            { "wrong": "Já que o prazo fosse curto, priorizamos.", "right": "Já que o prazo era curto, priorizamos.", "why": "Causal já que states a fact — indicative." }
+            {
+              "wrong": "Embora o prazo era curto, entregaram tudo.",
+              "right": "Embora o prazo fosse curto, entregaram tudo.",
+              "why": "Embora always takes the subjunctive: fosse, not era."
+            },
+            {
+              "wrong": "Apesar de que o prazo era curto...",
+              "right": "Apesar de o prazo ser curto... / Embora o prazo fosse curto...",
+              "why": "Apesar de que exists but is clumsy; apesar de + infinitive or embora is cleaner."
+            },
+            {
+              "wrong": "Já que o prazo fosse curto, priorizamos.",
+              "right": "Já que o prazo era curto, priorizamos.",
+              "why": "Causal já que states a fact — indicative."
+            }
           ]
         },
         {
@@ -54,44 +113,126 @@
           "pt": "Embora a digitalização tenha ampliado o acesso à informação, ela não reduziu a desigualdade educacional, uma vez que o acesso à tecnologia continua distribuído de forma desigual; por isso, qualquer política que se pretenda inclusiva precisa começar pela infraestrutura, e não apenas pelo conteúdo.",
           "en": "Although digitalisation has widened access to information, it has not reduced educational inequality, since access to technology remains unevenly distributed; for that reason, any policy that intends to be inclusive must begin with infrastructure, not merely with content.",
           "glossary": [
-            { "pt": "a digitalização", "en": "digitalisation" },
-            { "pt": "ampliar", "en": "to widen, to expand" },
-            { "pt": "uma vez que", "en": "since, given that" },
-            { "pt": "pretender-se", "en": "to intend to be" },
-            { "pt": "a infraestrutura", "en": "infrastructure" }
+            {
+              "pt": "a digitalização",
+              "en": "digitalisation"
+            },
+            {
+              "pt": "ampliar",
+              "en": "to widen, to expand"
+            },
+            {
+              "pt": "uma vez que",
+              "en": "since, given that"
+            },
+            {
+              "pt": "pretender-se",
+              "en": "to intend to be"
+            },
+            {
+              "pt": "a infraestrutura",
+              "en": "infrastructure"
+            }
           ],
           "questions": [
-            { "q": "Qual é a tese do parágrafo?", "a": "A digitalização ampliou o acesso, mas não reduziu a desigualdade; políticas precisam começar pela infraestrutura." },
-            { "q": "Que relação o conector \"uma vez que\" estabelece?", "a": "Causa: o acesso à tecnologia continua desigual." },
-            { "q": "Qual é a função do ponto e vírgula?", "a": "Separar duas orações independentes que mantêm a mesma linha de argumento." }
+            {
+              "q": "Qual é a tese do parágrafo?",
+              "a": "A digitalização ampliou o acesso, mas não reduziu a desigualdade; políticas precisam começar pela infraestrutura."
+            },
+            {
+              "q": "Que relação o conector \"uma vez que\" estabelece?",
+              "a": "Causa: o acesso à tecnologia continua desigual."
+            },
+            {
+              "q": "Qual é a função do ponto e vírgula?",
+              "a": "Separar duas orações independentes que mantêm a mesma linha de argumento."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Diga em voz alta",
           "items": [
-            {"pt": "Embora o prazo fosse curto, a equipe entregou tudo.", "en": "Although the deadline was short, the team delivered everything."},
-            {"pt": "Uma vez que os dados são públicos, qualquer cidadão pode consultá-los.", "en": "Since the data is public, any citizen can consult it."},
-            {"pt": "Falei devagar para que todos entendessem o argumento.", "en": "I spoke slowly so that everyone would understand the argument."}
+            {
+              "pt": "Embora o prazo fosse curto, a equipe entregou tudo.",
+              "en": "Although the deadline was short, the team delivered everything."
+            },
+            {
+              "pt": "Uma vez que os dados são públicos, qualquer cidadão pode consultá-los.",
+              "en": "Since the data is public, any citizen can consult it."
+            },
+            {
+              "pt": "Falei devagar para que todos entendessem o argumento.",
+              "en": "I spoke slowly so that everyone would understand the argument."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Complete com o conector e o modo certos",
           "items": [
-            {"pt": "Embora o preço ___ subido, as vendas continuam boas.", "en": "Although the price has gone up, sales remain good.", "answer": "tenha", "choices": ["tem", "tenha", "tinha"], "note": "Embora exige subjuntivo."},
-            {"pt": "___ você já terminou, pode ir embora.", "en": "Since you have already finished, you may leave.", "answer": "Já que", "note": "Causa com fato: indicativo."},
-            {"pt": "Caso ___, o evento será cancelado.", "en": "If it rains, the event will be cancelled.", "answer": "chova", "choices": ["chove", "chova", "chovia"], "note": "Caso pede subjuntivo."},
-            {"pt": "O projeto cresceu de tal modo ___ a equipe precisou ser ampliada.", "en": "The project grew to such an extent that the team had to be expanded.", "answer": "que", "note": "Consecutiva: de tal modo que."}
+            {
+              "pt": "Embora o preço ___ subido, as vendas continuam boas.",
+              "en": "Although the price has gone up, sales remain good.",
+              "answer": "tenha",
+              "choices": [
+                "tem",
+                "tenha",
+                "tinha"
+              ],
+              "note": "Embora exige subjuntivo.",
+              "why": "Embora always takes the subjunctive: 'tenha subido', never 'tem subido'."
+            },
+            {
+              "pt": "___ você já terminou, pode ir embora.",
+              "en": "Since you have already finished, you may leave.",
+              "answer": "Já que",
+              "note": "Causa com fato: indicativo.",
+              "why": "'Já que' states a real, known cause, so the indicative 'você já terminou' follows."
+            },
+            {
+              "pt": "Caso ___, o evento será cancelado.",
+              "en": "If it rains, the event will be cancelled.",
+              "answer": "chova",
+              "choices": [
+                "chove",
+                "chova",
+                "chovia"
+              ],
+              "note": "Caso pede subjuntivo.",
+              "why": "'Caso' is a conditional conjunction and needs the subjunctive: 'chova', not 'chove'."
+            },
+            {
+              "pt": "O projeto cresceu de tal modo ___ a equipe precisou ser ampliada.",
+              "en": "The project grew to such an extent that the team had to be expanded.",
+              "answer": "que",
+              "note": "Consecutiva: de tal modo que.",
+              "why": "'De tal modo que' is the consecutive pair: such an extent that something happened."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "Ainda que ninguém concordasse, ele manteve a decisão.", "en": "Even though nobody agreed, he kept the decision.", "direction": "pt-en"},
-            {"pt": "Já que o prazo era curto, priorizamos o essencial.", "en": "Since the deadline was short, we prioritised the essentials.", "direction": "en-pt"},
-            {"pt": "O projeto cresceu tanto que a equipe precisou ser ampliada.", "en": "The project grew so much that the team had to be expanded.", "direction": "pt-en"}
+            {
+              "pt": "Ainda que ninguém concordasse, ele manteve a decisão.",
+              "en": "Even though nobody agreed, he kept the decision.",
+              "direction": "pt-en",
+              "why": "'Ainda que' plus the imperfect subjunctive 'concordasse' renders 'even though nobody agreed'."
+            },
+            {
+              "pt": "Já que o prazo era curto, priorizamos o essencial.",
+              "en": "Since the deadline was short, we prioritised the essentials.",
+              "direction": "en-pt",
+              "why": "'Já que' introduces a known cause and keeps the indicative 'era', not a subjunctive."
+            },
+            {
+              "pt": "O projeto cresceu tanto que a equipe precisou ser ampliada.",
+              "en": "The project grew so much that the team had to be expanded.",
+              "direction": "pt-en",
+              "why": "'Tanto ... que' is the consecutive pair for 'so much that'; it cannot be split."
+            }
           ]
         },
         {
@@ -100,31 +241,56 @@
           "questions": [
             {
               "q": "Complete: \"____ o preço tenha subido, as vendas continuam boas.\"",
-              "choices": ["Porque", "Embora", "Já que", "Visto que"],
+              "choices": [
+                "Porque",
+                "Embora",
+                "Já que",
+                "Visto que"
+              ],
               "answer": 1,
               "why": "The clause concedes an obstacle and uses the subjunctive tenha — embora."
             },
             {
               "q": "Complete: \"____ você já terminou, pode ir embora.\"",
-              "choices": ["Embora", "Mesmo que", "Já que", "A menos que"],
+              "choices": [
+                "Embora",
+                "Mesmo que",
+                "Já que",
+                "A menos que"
+              ],
               "answer": 2,
               "why": "It states a fact as a reason, with indicative: já que."
             },
             {
               "q": "Qual frase está correta?",
-              "choices": ["Caso chova, o evento será cancelado.", "Caso chove, o evento será cancelado.", "Caso chovesse, o evento será cancelado.", "Caso chover, o evento será cancelado."],
+              "choices": [
+                "Caso chova, o evento será cancelado.",
+                "Caso chove, o evento será cancelado.",
+                "Caso chovesse, o evento será cancelado.",
+                "Caso chover, o evento será cancelado."
+              ],
               "answer": 0,
               "why": "Caso + present subjunctive for a real future possibility."
             },
             {
               "q": "Qual conector é mais formal?",
-              "choices": ["porque", "já que", "visto que", "pois é"],
+              "choices": [
+                "porque",
+                "já que",
+                "visto que",
+                "pois é"
+              ],
               "answer": 2,
               "why": "Visto que belongs to written argument; pois é is spoken agreement."
             },
             {
               "q": "\"Falou tanto que ficou rouco\" expressa...",
-              "choices": ["concessão", "consequência", "condição", "finalidade"],
+              "choices": [
+                "concessão",
+                "consequência",
+                "condição",
+                "finalidade"
+              ],
               "answer": 1,
               "why": "tanto... que introduces the result — consecutive."
             }
@@ -160,71 +326,250 @@
           "title": "Do verbo ao substantivo",
           "explain": "Nominalisation replaces a clause with a noun phrase. The verb's subject becomes a possessive or a de-phrase, and the object becomes de + noun. Suffixes do most of the work: -ção/-são (avaliar → avaliação), -mento (crescer → crescimento), -dade (responsável → responsabilidade), -ência (existir → existência), -ismo (capital → capitalismo). Support verbs (realizar, efetuar, proceder a, levar a cabo) let you keep a verb while the real action hides in a noun.",
           "table": {
-            "head": ["Verbal (spoken)", "Nominal (written)"],
+            "head": [
+              "Verbal (spoken)",
+              "Nominal (written)"
+            ],
             "rows": [
-              ["O governo decidiu aumentar os impostos.", "A decisão do governo de aumentar os impostos."],
-              ["A empresa avaliou os riscos.", "A avaliação dos riscos pela empresa."],
-              ["O país cresceu rapidamente.", "O rápido crescimento do país."],
-              ["Precisamos resolver o problema.", "É necessária a resolução do problema."],
-              ["Eles não cumpriram o prazo.", "O não cumprimento do prazo por parte deles."],
-              ["Vamos analisar os dados.", "Procederemos à análise dos dados."]
+              [
+                "O governo decidiu aumentar os impostos.",
+                "A decisão do governo de aumentar os impostos."
+              ],
+              [
+                "A empresa avaliou os riscos.",
+                "A avaliação dos riscos pela empresa."
+              ],
+              [
+                "O país cresceu rapidamente.",
+                "O rápido crescimento do país."
+              ],
+              [
+                "Precisamos resolver o problema.",
+                "É necessária a resolução do problema."
+              ],
+              [
+                "Eles não cumpriram o prazo.",
+                "O não cumprimento do prazo por parte deles."
+              ],
+              [
+                "Vamos analisar os dados.",
+                "Procederemos à análise dos dados."
+              ]
             ]
           },
           "examples": [
-            { "pt": "A implementação da política dependeu da aprovação do Congresso.", "en": "The implementation of the policy depended on Congress's approval." },
-            { "pt": "Verificou-se um aumento significativo da demanda.", "en": "A significant increase in demand was observed." },
-            { "pt": "É imprescindível a revisão dos critérios adotados.", "en": "A review of the criteria adopted is indispensable." },
-            { "pt": "A não observância das normas implica sanções.", "en": "Failure to observe the rules entails penalties." }
+            {
+              "pt": "A implementação da política dependeu da aprovação do Congresso.",
+              "en": "The implementation of the policy depended on Congress's approval."
+            },
+            {
+              "pt": "Verificou-se um aumento significativo da demanda.",
+              "en": "A significant increase in demand was observed."
+            },
+            {
+              "pt": "É imprescindível a revisão dos critérios adotados.",
+              "en": "A review of the criteria adopted is indispensable."
+            },
+            {
+              "pt": "A não observância das normas implica sanções.",
+              "en": "Failure to observe the rules entails penalties."
+            }
           ],
           "mistakes": [
-            { "wrong": "Foi feita a realização da avaliação dos dados.", "right": "Os dados foram avaliados. / Procedeu-se à avaliação dos dados.", "why": "Stacking support verbs (feita + realização) is empty weight — one verb is enough." },
-            { "wrong": "A decisão do governo de que aumentaria os impostos.", "right": "A decisão do governo de aumentar os impostos.", "why": "After a noun, use de + infinitive, not a que-clause." }
+            {
+              "wrong": "Foi feita a realização da avaliação dos dados.",
+              "right": "Os dados foram avaliados. / Procedeu-se à avaliação dos dados.",
+              "why": "Stacking support verbs (feita + realização) is empty weight — one verb is enough."
+            },
+            {
+              "wrong": "A decisão do governo de que aumentaria os impostos.",
+              "right": "A decisão do governo de aumentar os impostos.",
+              "why": "After a noun, use de + infinitive, not a que-clause."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Verbos de apoio e substantivos abstratos",
           "items": [
-            { "pt": "proceder a", "en": "to carry out (formal)", "pos": "verb", "example": "Procederemos à análise dos documentos.", "exampleEn": "We will carry out the analysis of the documents." },
-            { "pt": "efetuar", "en": "to carry out, to effect", "pos": "verb", "example": "O pagamento foi efetuado ontem.", "exampleEn": "The payment was made yesterday." },
-            { "pt": "a implementação", "en": "implementation", "pos": "noun", "gender": "f", "example": "A implementação da lei levou dois anos.", "exampleEn": "The implementation of the law took two years." },
-            { "pt": "o crescimento", "en": "growth", "pos": "noun", "gender": "m", "example": "O crescimento econômico desacelerou.", "exampleEn": "Economic growth slowed down." },
-            { "pt": "a avaliação", "en": "assessment, evaluation", "pos": "noun", "gender": "f", "example": "A avaliação dos riscos foi positiva.", "exampleEn": "The risk assessment was positive." },
-            { "pt": "a resolução", "en": "resolution, solving", "pos": "noun", "gender": "f", "example": "A resolução do conflito é urgente.", "exampleEn": "Resolving the conflict is urgent." },
-            { "pt": "o cumprimento", "en": "fulfilment, compliance", "pos": "noun", "gender": "m", "example": "O cumprimento das metas foi irregular.", "exampleEn": "Meeting the targets was uneven." },
-            { "pt": "a observância", "en": "observance, compliance", "pos": "noun", "gender": "f", "example": "A observância das normas é obrigatória.", "exampleEn": "Observance of the rules is mandatory." },
-            { "pt": "imprescindível", "en": "indispensable", "pos": "adjective", "example": "É imprescindível revisar os critérios.", "exampleEn": "It is indispensable to review the criteria." },
-            { "pt": "significativo", "en": "significant", "pos": "adjective", "example": "Houve um aumento significativo.", "exampleEn": "There was a significant increase." },
-            { "pt": "a demanda", "en": "demand", "pos": "noun", "gender": "f", "example": "A demanda por energia cresceu.", "exampleEn": "Demand for energy grew." },
-            { "pt": "a eficácia", "en": "effectiveness", "pos": "noun", "gender": "f", "example": "A eficácia da medida é discutível.", "exampleEn": "The measure's effectiveness is debatable." }
+            {
+              "pt": "proceder a",
+              "en": "to carry out (formal)",
+              "pos": "verb",
+              "example": "Procederemos à análise dos documentos.",
+              "exampleEn": "We will carry out the analysis of the documents."
+            },
+            {
+              "pt": "efetuar",
+              "en": "to carry out, to effect",
+              "pos": "verb",
+              "example": "O pagamento foi efetuado ontem.",
+              "exampleEn": "The payment was made yesterday."
+            },
+            {
+              "pt": "a implementação",
+              "en": "implementation",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A implementação da lei levou dois anos.",
+              "exampleEn": "The implementation of the law took two years."
+            },
+            {
+              "pt": "o crescimento",
+              "en": "growth",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O crescimento econômico desacelerou.",
+              "exampleEn": "Economic growth slowed down."
+            },
+            {
+              "pt": "a avaliação",
+              "en": "assessment, evaluation",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A avaliação dos riscos foi positiva.",
+              "exampleEn": "The risk assessment was positive."
+            },
+            {
+              "pt": "a resolução",
+              "en": "resolution, solving",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A resolução do conflito é urgente.",
+              "exampleEn": "Resolving the conflict is urgent."
+            },
+            {
+              "pt": "o cumprimento",
+              "en": "fulfilment, compliance",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O cumprimento das metas foi irregular.",
+              "exampleEn": "Meeting the targets was uneven."
+            },
+            {
+              "pt": "a observância",
+              "en": "observance, compliance",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A observância das normas é obrigatória.",
+              "exampleEn": "Observance of the rules is mandatory."
+            },
+            {
+              "pt": "imprescindível",
+              "en": "indispensable",
+              "pos": "adjective",
+              "example": "É imprescindível revisar os critérios.",
+              "exampleEn": "It is indispensable to review the criteria."
+            },
+            {
+              "pt": "significativo",
+              "en": "significant",
+              "pos": "adjective",
+              "example": "Houve um aumento significativo.",
+              "exampleEn": "There was a significant increase."
+            },
+            {
+              "pt": "a demanda",
+              "en": "demand",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A demanda por energia cresceu.",
+              "exampleEn": "Demand for energy grew."
+            },
+            {
+              "pt": "a eficácia",
+              "en": "effectiveness",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A eficácia da medida é discutível.",
+              "exampleEn": "The measure's effectiveness is debatable."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Leia como um texto acadêmico",
           "items": [
-            {"pt": "A implementação da política dependeu da aprovação do Congresso.", "en": "The implementation of the policy depended on Congress's approval."},
-            {"pt": "Verificou-se um aumento significativo da demanda.", "en": "A significant increase in demand was observed."},
-            {"pt": "Procederemos à análise dos dados na próxima semana.", "en": "We will carry out the analysis of the data next week."}
+            {
+              "pt": "A implementação da política dependeu da aprovação do Congresso.",
+              "en": "The implementation of the policy depended on Congress's approval."
+            },
+            {
+              "pt": "Verificou-se um aumento significativo da demanda.",
+              "en": "A significant increase in demand was observed."
+            },
+            {
+              "pt": "Procederemos à análise dos dados na próxima semana.",
+              "en": "We will carry out the analysis of the data next week."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Nominalize",
           "items": [
-            {"pt": "A ___ do projeto pela prefeitura demorou meses.", "en": "The project's approval by the city government took months.", "answer": "aprovação", "choices": ["aprovação", "aprovar", "aprovado"], "note": "aprovar → a aprovação."},
-            {"pt": "É imprescindível a ___ dos critérios adotados.", "en": "A review of the criteria adopted is indispensable.", "answer": "revisão", "note": "revisar → a revisão."},
-            {"pt": "O não ___ do prazo implica sanções.", "en": "Failure to meet the deadline entails penalties.", "answer": "cumprimento", "choices": ["cumprimento", "cumprir", "cumprido"], "note": "O não + substantivo é típico do registro formal."},
-            {"pt": "Houve um ___ significativo da demanda.", "en": "There was a significant increase in demand.", "answer": "aumento", "note": "aumentar → o aumento."}
+            {
+              "pt": "A ___ do projeto pela prefeitura demorou meses.",
+              "en": "The project's approval by the city government took months.",
+              "answer": "aprovação",
+              "choices": [
+                "aprovação",
+                "aprovar",
+                "aprovado"
+              ],
+              "note": "aprovar → a aprovação.",
+              "why": "Nominalising 'aprovar' gives the feminine noun 'a aprovação'; a verb cannot follow 'a'."
+            },
+            {
+              "pt": "É imprescindível a ___ dos critérios adotados.",
+              "en": "A review of the criteria adopted is indispensable.",
+              "answer": "revisão",
+              "note": "revisar → a revisão.",
+              "why": "'Revisar' becomes the feminine noun 'a revisão', which 'a' requires here."
+            },
+            {
+              "pt": "O não ___ do prazo implica sanções.",
+              "en": "Failure to meet the deadline entails penalties.",
+              "answer": "cumprimento",
+              "choices": [
+                "cumprimento",
+                "cumprir",
+                "cumprido"
+              ],
+              "note": "O não + substantivo é típico do registro formal.",
+              "why": "'O não + noun' is a formal pattern: 'o não cumprimento' = failure to comply."
+            },
+            {
+              "pt": "Houve um ___ significativo da demanda.",
+              "en": "There was a significant increase in demand.",
+              "answer": "aumento",
+              "note": "aumentar → o aumento.",
+              "why": "'Aumentar' becomes the masculine noun 'o aumento'; 'houve um' needs a noun."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "A avaliação dos riscos foi feita pela empresa.", "en": "The risk assessment was carried out by the company.", "direction": "pt-en"},
-            {"pt": "The implementation of the law took two years.", "en": "A implementação da lei levou dois anos.", "direction": "en-pt"},
-            {"pt": "É necessária a resolução do problema.", "en": "Solving the problem is necessary.", "direction": "pt-en"}
+            {
+              "pt": "A avaliação dos riscos foi feita pela empresa.",
+              "en": "The risk assessment was carried out by the company.",
+              "direction": "pt-en",
+              "why": "The passive 'foi feita pela empresa' keeps the agent with 'por' and uses the noun 'avaliação'."
+            },
+            {
+              "pt": "The implementation of the law took two years.",
+              "en": "A implementação da lei levou dois anos.",
+              "direction": "en-pt",
+              "why": "Portuguese prefers the noun 'a implementação' where English says 'the implementation of'."
+            },
+            {
+              "pt": "É necessária a resolução do problema.",
+              "en": "Solving the problem is necessary.",
+              "direction": "pt-en",
+              "why": "'É necessária a resolução' agrees the adjective with the feminine noun."
+            }
           ]
         },
         {
@@ -233,31 +578,56 @@
           "questions": [
             {
               "q": "Qual versão nominaliza corretamente \"A prefeitura aprovou o projeto\"?",
-              "choices": ["A aprovação do projeto pela prefeitura", "A aprovação da prefeitura pelo projeto", "O projeto aprovou a prefeitura", "A prefeitura é aprovada do projeto"],
+              "choices": [
+                "A aprovação do projeto pela prefeitura",
+                "A aprovação da prefeitura pelo projeto",
+                "O projeto aprovou a prefeitura",
+                "A prefeitura é aprovada do projeto"
+              ],
               "answer": 0,
               "why": "The agent becomes por + agent, the object becomes de + noun."
             },
             {
               "q": "Qual é o substantivo de \"crescer\"?",
-              "choices": ["crescimento", "crescença", "crescidão", "crescimento da ação"],
+              "choices": [
+                "crescimento",
+                "crescença",
+                "crescidão",
+                "crescimento da ação"
+              ],
               "answer": 0,
               "why": "crescer → o crescimento (-mento)."
             },
             {
               "q": "Qual frase é um exemplo de nominalização excessiva (peso vazio)?",
-              "choices": ["Os dados foram avaliados.", "Foi realizada a execução da avaliação dos dados.", "Avaliamos os dados.", "A avaliação dos dados foi feita."],
+              "choices": [
+                "Os dados foram avaliados.",
+                "Foi realizada a execução da avaliação dos dados.",
+                "Avaliamos os dados.",
+                "A avaliação dos dados foi feita."
+              ],
               "answer": 1,
               "why": "realizada + execução + avaliação stacks empty support nouns."
             },
             {
               "q": "O que a nominalização pode esconder?",
-              "choices": ["O tempo verbal", "O agente da ação", "A pontuação", "O gênero do substantivo"],
+              "choices": [
+                "O tempo verbal",
+                "O agente da ação",
+                "A pontuação",
+                "O gênero do substantivo"
+              ],
               "answer": 1,
               "why": "\"A decisão foi tomada\" hides who decided."
             },
             {
               "q": "\"Procederemos à análise\" equivale a...",
-              "choices": ["Vamos analisar", "Vamos analisar depois", "Já analisamos", "Não vamos analisar"],
+              "choices": [
+                "Vamos analisar",
+                "Vamos analisar depois",
+                "Já analisamos",
+                "Não vamos analisar"
+              ],
               "answer": 0,
               "why": "It is a formal future way of saying we will analyse."
             }
@@ -293,28 +663,88 @@
           "title": "Da fala para a escrita",
           "explain": "Everyday connectors are not wrong — they are just marked as spoken. In an essay, mas becomes contudo/todavia/entretanto, então becomes portanto/logo/por conseguinte, também becomes além disso/ademais, por isso becomes por essa razão/dessa forma, e por exemplo becomes a título de exemplo. Choose one register per text and keep it consistent.",
           "table": {
-            "head": ["Spoken", "Written (formal)", "Relation"],
+            "head": [
+              "Spoken",
+              "Written (formal)",
+              "Relation"
+            ],
             "rows": [
-              ["mas", "contudo, todavia, entretanto, no entanto", "contrast"],
-              ["então", "portanto, logo, por conseguinte", "conclusion"],
-              ["também", "além disso, ademais, outrossim", "addition"],
-              ["por isso", "por essa razão, dessa forma, assim", "consequence"],
-              ["ou seja", "isto é, vale dizer, em outras palavras", "reformulation"],
-              ["primeiro... depois", "em primeiro lugar... em seguida... por fim", "ordering"],
-              ["por exemplo", "a título de exemplo, como ilustração", "exemplification"],
-              ["resumindo", "em suma, em síntese, resumidamente", "summary"]
+              [
+                "mas",
+                "contudo, todavia, entretanto, no entanto",
+                "contrast"
+              ],
+              [
+                "então",
+                "portanto, logo, por conseguinte",
+                "conclusion"
+              ],
+              [
+                "também",
+                "além disso, ademais, outrossim",
+                "addition"
+              ],
+              [
+                "por isso",
+                "por essa razão, dessa forma, assim",
+                "consequence"
+              ],
+              [
+                "ou seja",
+                "isto é, vale dizer, em outras palavras",
+                "reformulation"
+              ],
+              [
+                "primeiro... depois",
+                "em primeiro lugar... em seguida... por fim",
+                "ordering"
+              ],
+              [
+                "por exemplo",
+                "a título de exemplo, como ilustração",
+                "exemplification"
+              ],
+              [
+                "resumindo",
+                "em suma, em síntese, resumidamente",
+                "summary"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Os dados são insuficientes; além disso, a metodologia é frágil.", "en": "The data is insufficient; moreover, the methodology is weak." },
-            { "pt": "A medida foi aprovada; contudo, seus efeitos ainda são incertos.", "en": "The measure was approved; however, its effects are still uncertain." },
-            { "pt": "O prazo era curto; por conseguinte, priorizamos o essencial.", "en": "The deadline was short; consequently, we prioritised the essentials." },
-            { "pt": "Em suma, o projeto é viável, mas exige financiamento estável.", "en": "In short, the project is viable but requires stable funding." }
+            {
+              "pt": "Os dados são insuficientes; além disso, a metodologia é frágil.",
+              "en": "The data is insufficient; moreover, the methodology is weak."
+            },
+            {
+              "pt": "A medida foi aprovada; contudo, seus efeitos ainda são incertos.",
+              "en": "The measure was approved; however, its effects are still uncertain."
+            },
+            {
+              "pt": "O prazo era curto; por conseguinte, priorizamos o essencial.",
+              "en": "The deadline was short; consequently, we prioritised the essentials."
+            },
+            {
+              "pt": "Em suma, o projeto é viável, mas exige financiamento estável.",
+              "en": "In short, the project is viable but requires stable funding."
+            }
           ],
           "mistakes": [
-            { "wrong": "Mas, portanto, o projeto falhou.", "right": "Contudo, o projeto falhou.", "why": "mas and portanto mark opposite relations; using both cancels the meaning." },
-            { "wrong": "Além disso, por outro lado, também...", "right": "Além disso, ...", "why": "One addition marker per sentence is enough; stacking is a common C1 trap." },
-            { "wrong": "A pesquisa, outrossim, foi concluída.", "right": "A pesquisa, ademais, foi concluída.", "why": "Outrossim is legal-document Portuguese; it sounds archaic in an essay." }
+            {
+              "wrong": "Mas, portanto, o projeto falhou.",
+              "right": "Contudo, o projeto falhou.",
+              "why": "mas and portanto mark opposite relations; using both cancels the meaning."
+            },
+            {
+              "wrong": "Além disso, por outro lado, também...",
+              "right": "Além disso, ...",
+              "why": "One addition marker per sentence is enough; stacking is a common C1 trap."
+            },
+            {
+              "wrong": "A pesquisa, outrossim, foi concluída.",
+              "right": "A pesquisa, ademais, foi concluída.",
+              "why": "Outrossim is legal-document Portuguese; it sounds archaic in an essay."
+            }
           ]
         },
         {
@@ -323,44 +753,131 @@
           "pt": "A prefeitura anunciou um novo plano de mobilidade. Esse plano prevê a ampliação das ciclovias e a redução do número de faixas para carros. Tal medida, porém, gerou reação imediata dos comerciantes, que temem perder clientes. Diante disso, a administração prometeu abrir uma consulta pública. Essa consulta, contudo, ainda não tem data para começar.",
           "en": "The city government announced a new mobility plan. This plan provides for expanding cycle lanes and reducing the number of car lanes. Such a measure, however, triggered an immediate reaction from shopkeepers, who fear losing customers. Faced with this, the administration promised to open a public consultation. That consultation, however, still has no start date.",
           "glossary": [
-            { "pt": "a mobilidade", "en": "mobility" },
-            { "pt": "a ciclovia", "en": "cycle lane" },
-            { "pt": "a faixa", "en": "lane" },
-            { "pt": "temer", "en": "to fear" },
-            { "pt": "diante disso", "en": "in view of this" }
+            {
+              "pt": "a mobilidade",
+              "en": "mobility"
+            },
+            {
+              "pt": "a ciclovia",
+              "en": "cycle lane"
+            },
+            {
+              "pt": "a faixa",
+              "en": "lane"
+            },
+            {
+              "pt": "temer",
+              "en": "to fear"
+            },
+            {
+              "pt": "diante disso",
+              "en": "in view of this"
+            }
           ],
           "questions": [
-            { "q": "Que expressões retomam \"plano\" e \"medida\"?", "a": "Esse plano, tal medida — demonstratives keep the chain alive." },
-            { "q": "Qual é a função de \"Diante disso\"?", "a": "Mark consequence: because of the reaction, the administration acted." },
-            { "q": "Por que o parágrafo termina com \"contudo\"?", "a": "To contrast the promise with the fact that no date exists." }
+            {
+              "q": "Que expressões retomam \"plano\" e \"medida\"?",
+              "a": "Esse plano, tal medida — demonstratives keep the chain alive."
+            },
+            {
+              "q": "Qual é a função de \"Diante disso\"?",
+              "a": "Mark consequence: because of the reaction, the administration acted."
+            },
+            {
+              "q": "Por que o parágrafo termina com \"contudo\"?",
+              "a": "To contrast the promise with the fact that no date exists."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Conectores em voz alta",
           "items": [
-            {"pt": "Os dados são insuficientes; além disso, a metodologia é frágil.", "en": "The data is insufficient; moreover, the methodology is weak."},
-            {"pt": "A medida foi aprovada; contudo, seus efeitos ainda são incertos.", "en": "The measure was approved; however, its effects are still uncertain."},
-            {"pt": "Em suma, o projeto é viável, mas exige financiamento estável.", "en": "In short, the project is viable but requires stable funding."}
+            {
+              "pt": "Os dados são insuficientes; além disso, a metodologia é frágil.",
+              "en": "The data is insufficient; moreover, the methodology is weak."
+            },
+            {
+              "pt": "A medida foi aprovada; contudo, seus efeitos ainda são incertos.",
+              "en": "The measure was approved; however, its effects are still uncertain."
+            },
+            {
+              "pt": "Em suma, o projeto é viável, mas exige financiamento estável.",
+              "en": "In short, the project is viable but requires stable funding."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Escolha o conector formal",
           "items": [
-            {"pt": "A pesquisa foi concluída; ___, os resultados não foram publicados.", "en": "The research was completed; however, the results were not published.", "answer": "contudo", "choices": ["contudo", "portanto", "isto é"], "note": "Contraste, não conclusão."},
-            {"pt": "O prazo era curto; ___, priorizamos o essencial.", "en": "The deadline was short; consequently, we prioritised the essentials.", "answer": "por conseguinte", "choices": ["por conseguinte", "no entanto", "além disso"], "note": "Conclusão/consequência."},
-            {"pt": "Os dados são frágeis; ___, a amostra é pequena.", "en": "The data is fragile; moreover, the sample is small.", "answer": "ademais", "note": "Adição em registro escrito."},
-            {"pt": "___ do exposto, a política precisa de financiamento.", "en": "Given the above, the policy needs funding.", "answer": "Diante", "choices": ["Diante", "Além", "Apesar"], "note": "Diante do exposto = given the above."}
+            {
+              "pt": "A pesquisa foi concluída; ___, os resultados não foram publicados.",
+              "en": "The research was completed; however, the results were not published.",
+              "answer": "contudo",
+              "choices": [
+                "contudo",
+                "portanto",
+                "isto é"
+              ],
+              "note": "Contraste, não conclusão.",
+              "why": "'Contudo' marks contrast; 'portanto' would wrongly announce a conclusion."
+            },
+            {
+              "pt": "O prazo era curto; ___, priorizamos o essencial.",
+              "en": "The deadline was short; consequently, we prioritised the essentials.",
+              "answer": "por conseguinte",
+              "choices": [
+                "por conseguinte",
+                "no entanto",
+                "além disso"
+              ],
+              "note": "Conclusão/consequência.",
+              "why": "'Por conseguinte' introduces a consequence; 'no entanto' would reverse the logic."
+            },
+            {
+              "pt": "Os dados são frágeis; ___, a amostra é pequena.",
+              "en": "The data is fragile; moreover, the sample is small.",
+              "answer": "ademais",
+              "note": "Adição em registro escrito.",
+              "why": "'Ademais' adds a second point in written register; it is not a contrast."
+            },
+            {
+              "pt": "___ do exposto, a política precisa de financiamento.",
+              "en": "Given the above, the policy needs funding.",
+              "answer": "Diante",
+              "choices": [
+                "Diante",
+                "Além",
+                "Apesar"
+              ],
+              "note": "Diante do exposto = given the above.",
+              "why": "The fixed formula is 'diante do exposto' = given the above; 'apesar' would need 'de'."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "Contudo, os efeitos da medida ainda são incertos.", "en": "However, the effects of the measure are still uncertain.", "direction": "pt-en"},
-            {"pt": "Moreover, the sample is too small.", "en": "Além disso, a amostra é pequena demais.", "direction": "en-pt"},
-            {"pt": "Em suma, o projeto é viável.", "en": "In short, the project is viable.", "direction": "pt-en"}
+            {
+              "pt": "Contudo, os efeitos da medida ainda são incertos.",
+              "en": "However, the effects of the measure are still uncertain.",
+              "direction": "pt-en",
+              "why": "'Contudo' is the written 'however'; the clause after it reverses direction."
+            },
+            {
+              "pt": "Moreover, the sample is too small.",
+              "en": "Além disso, a amostra é pequena demais.",
+              "direction": "en-pt",
+              "why": "'Além disso' is the natural addition connector in written Portuguese."
+            },
+            {
+              "pt": "Em suma, o projeto é viável.",
+              "en": "In short, the project is viable.",
+              "direction": "pt-en",
+              "why": "'Em suma' closes a summary; 'in short' is its fixed equivalent."
+            }
           ]
         },
         {
@@ -369,31 +886,56 @@
           "questions": [
             {
               "q": "Substitua \"mas\" em registro formal:",
-              "choices": ["porém / contudo", "portanto", "ademais", "ou seja"],
+              "choices": [
+                "porém / contudo",
+                "portanto",
+                "ademais",
+                "ou seja"
+              ],
               "answer": 0,
               "why": "porém, contudo, todavia, entretanto all mark contrast."
             },
             {
               "q": "Qual conector introduz conclusão?",
-              "choices": ["No entanto", "Por conseguinte", "Além disso", "Isto é"],
+              "choices": [
+                "No entanto",
+                "Por conseguinte",
+                "Além disso",
+                "Isto é"
+              ],
               "answer": 1,
               "why": "por conseguinte = consequently."
             },
             {
               "q": "Qual par de conectores é contraditório?",
-              "choices": ["além disso / ademais", "contudo / no entanto", "portanto / todavia", "em suma / em síntese"],
+              "choices": [
+                "além disso / ademais",
+                "contudo / no entanto",
+                "portanto / todavia",
+                "em suma / em síntese"
+              ],
               "answer": 2,
               "why": "portanto concludes; todavia contrasts — they cannot follow each other."
             },
             {
               "q": "\"Tal medida\" serve para...",
-              "choices": ["introduzir um tema novo", "retomar algo já mencionado", "negar a frase anterior", "citar uma fonte"],
+              "choices": [
+                "introduzir um tema novo",
+                "retomar algo já mencionado",
+                "negar a frase anterior",
+                "citar uma fonte"
+              ],
               "answer": 1,
               "why": "tal + noun is a reference chain device."
             },
             {
               "q": "Qual opção é excessivamente jurídica para um ensaio?",
-              "choices": ["ademais", "outrossim", "além disso", "igualmente"],
+              "choices": [
+                "ademais",
+                "outrossim",
+                "além disso",
+                "igualmente"
+              ],
               "answer": 1,
               "why": "outrossim belongs to legal register."
             }
@@ -429,34 +971,136 @@
           "pt": "Meu avô desenhava mapas de lugares que nunca visitou. Na parede da cozinha, entre o calendário e o retrato da avó, havia uma ilha com nome de gente e um rio que corria para dentro da terra, não para o mar. Quando perguntei por que o rio não chegava à praia, ele disse que nem toda água quer ser mar. Levei vinte anos para entender que ele falava de si mesmo.",
           "en": "My grandfather drew maps of places he never visited. On the kitchen wall, between the calendar and my grandmother's portrait, there was an island with a person's name and a river that ran inland, not to the sea. When I asked why the river never reached the beach, he said that not all water wants to be sea. It took me twenty years to understand that he was talking about himself.",
           "glossary": [
-            { "pt": "o mapa", "en": "map" },
-            { "pt": "a ilha", "en": "island" },
-            { "pt": "correr para", "en": "to run towards" },
-            { "pt": "a praia", "en": "beach" },
-            { "pt": "levar tempo para", "en": "to take time to" }
+            {
+              "pt": "o mapa",
+              "en": "map"
+            },
+            {
+              "pt": "a ilha",
+              "en": "island"
+            },
+            {
+              "pt": "correr para",
+              "en": "to run towards"
+            },
+            {
+              "pt": "a praia",
+              "en": "beach"
+            },
+            {
+              "pt": "levar tempo para",
+              "en": "to take time to"
+            }
           ],
           "questions": [
-            { "q": "O que o rio que corre para dentro simboliza?", "a": "Uma vida voltada para si, que recusa a foz pública — o avô fala de si." },
-            { "q": "Que contraste espacial organiza o texto?", "a": "Mar (abertura, destino) versus terra adentro (interior, recolhimento)." },
-            { "q": "Como o texto evita dizer a interpretação diretamente?", "a": "Fecha com uma revelação indireta: \"ele falava de si mesmo\"." }
+            {
+              "q": "O que o rio que corre para dentro simboliza?",
+              "a": "Uma vida voltada para si, que recusa a foz pública — o avô fala de si."
+            },
+            {
+              "q": "Que contraste espacial organiza o texto?",
+              "a": "Mar (abertura, destino) versus terra adentro (interior, recolhimento)."
+            },
+            {
+              "q": "Como o texto evita dizer a interpretação diretamente?",
+              "a": "Fecha com uma revelação indireta: \"ele falava de si mesmo\"."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Expressões figuradas frequentes",
           "items": [
-            { "pt": "engolir sapos", "en": "to swallow your pride (put up with humiliation)", "pos": "idiom", "example": "No trabalho, ela engole sapos todo dia.", "exampleEn": "At work she swallows her pride every day." },
-            { "pt": "chutar o balde", "en": "to lose your temper / throw it all away", "pos": "idiom", "example": "Ele chutou o balde e pediu demissão.", "exampleEn": "He lost it and quit." },
-            { "pt": "vestir a camisa", "en": "to commit fully to a cause", "pos": "idiom", "example": "A equipe vestiu a camisa do projeto.", "exampleEn": "The team threw itself into the project." },
-            { "pt": "dar com os burros n'água", "en": "to fail completely", "pos": "idiom", "example": "O plano deu com os burros n'água.", "exampleEn": "The plan failed completely." },
-            { "pt": "meter os pés pelas mãos", "en": "to make a mess of things", "pos": "idiom", "example": "Ele meteu os pés pelas mãos na reunião.", "exampleEn": "He made a mess of it in the meeting." },
-            { "pt": "estar com a corda no pescoço", "en": "to be in dire straits", "pos": "idiom", "example": "A empresa está com a corda no pescoço.", "exampleEn": "The company is in dire straits." },
-            { "pt": "a metáfora", "en": "metaphor", "pos": "noun", "gender": "f", "example": "A metáfora do rio atravessa o romance.", "exampleEn": "The river metaphor runs through the novel." },
-            { "pt": "o símbolo", "en": "symbol", "pos": "noun", "gender": "m", "example": "A casa é um símbolo de ordem.", "exampleEn": "The house is a symbol of order." },
-            { "pt": "o sentido figurado", "en": "figurative meaning", "pos": "noun", "gender": "m", "example": "\"Fogo\" aqui tem sentido figurado.", "exampleEn": "\"Fire\" here has a figurative meaning." },
-            { "pt": "a imagem", "en": "image (literary)", "pos": "noun", "gender": "f", "example": "A imagem do mar retorna no último capítulo.", "exampleEn": "The sea image returns in the last chapter." },
-            { "pt": "o sertão", "en": "the arid backlands (a key Brazilian symbol)", "pos": "noun", "gender": "m", "example": "O sertão é um espaço interior antes de ser geografia.", "exampleEn": "The sertão is an inner space before it is geography." },
-            { "pt": "a entrelinha", "en": "what is implied between the lines", "pos": "noun", "gender": "f", "example": "A crítica está na entrelinha.", "exampleEn": "The criticism is between the lines." }
+            {
+              "pt": "engolir sapos",
+              "en": "to swallow your pride (put up with humiliation)",
+              "pos": "idiom",
+              "example": "No trabalho, ela engole sapos todo dia.",
+              "exampleEn": "At work she swallows her pride every day."
+            },
+            {
+              "pt": "chutar o balde",
+              "en": "to lose your temper / throw it all away",
+              "pos": "idiom",
+              "example": "Ele chutou o balde e pediu demissão.",
+              "exampleEn": "He lost it and quit."
+            },
+            {
+              "pt": "vestir a camisa",
+              "en": "to commit fully to a cause",
+              "pos": "idiom",
+              "example": "A equipe vestiu a camisa do projeto.",
+              "exampleEn": "The team threw itself into the project."
+            },
+            {
+              "pt": "dar com os burros n'água",
+              "en": "to fail completely",
+              "pos": "idiom",
+              "example": "O plano deu com os burros n'água.",
+              "exampleEn": "The plan failed completely."
+            },
+            {
+              "pt": "meter os pés pelas mãos",
+              "en": "to make a mess of things",
+              "pos": "idiom",
+              "example": "Ele meteu os pés pelas mãos na reunião.",
+              "exampleEn": "He made a mess of it in the meeting."
+            },
+            {
+              "pt": "estar com a corda no pescoço",
+              "en": "to be in dire straits",
+              "pos": "idiom",
+              "example": "A empresa está com a corda no pescoço.",
+              "exampleEn": "The company is in dire straits."
+            },
+            {
+              "pt": "a metáfora",
+              "en": "metaphor",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A metáfora do rio atravessa o romance.",
+              "exampleEn": "The river metaphor runs through the novel."
+            },
+            {
+              "pt": "o símbolo",
+              "en": "symbol",
+              "pos": "noun",
+              "gender": "m",
+              "example": "A casa é um símbolo de ordem.",
+              "exampleEn": "The house is a symbol of order."
+            },
+            {
+              "pt": "o sentido figurado",
+              "en": "figurative meaning",
+              "pos": "noun",
+              "gender": "m",
+              "example": "\"Fogo\" aqui tem sentido figurado.",
+              "exampleEn": "\"Fire\" here has a figurative meaning."
+            },
+            {
+              "pt": "a imagem",
+              "en": "image (literary)",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A imagem do mar retorna no último capítulo.",
+              "exampleEn": "The sea image returns in the last chapter."
+            },
+            {
+              "pt": "o sertão",
+              "en": "the arid backlands (a key Brazilian symbol)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O sertão é um espaço interior antes de ser geografia.",
+              "exampleEn": "The sertão is an inner space before it is geography."
+            },
+            {
+              "pt": "a entrelinha",
+              "en": "what is implied between the lines",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A crítica está na entrelinha.",
+              "exampleEn": "The criticism is between the lines."
+            }
           ]
         },
         {
@@ -465,52 +1109,160 @@
           "title": "Comparação, metáfora e ironia",
           "explain": "Comparação names the link (como, parecia, tal qual): \"a cidade parecia um formigueiro\". Metáfora deletes the link: \"a cidade é um formigueiro\". Ironia says the opposite of what is meant and relies on tone or context: \"Que organização impecável\" said in front of a chaotic office. In writing, inversion and hyperbole sharpen irony; in speech, it is carried by intonation.",
           "table": {
-            "head": ["Figure", "Marker", "Example"],
+            "head": [
+              "Figure",
+              "Marker",
+              "Example"
+            ],
             "rows": [
-              ["Comparação", "como, parecia, tal qual", "O silêncio era como uma pedra."],
-              ["Metáfora", "no marker, direct identification", "O silêncio é uma pedra."],
-              ["Metonímia", "part for whole", "A cidade acordou cedo. (its people)"],
-              ["Personificação", "human traits to things", "A noite abraçou a rua."],
-              ["Hipérbole", "exaggeration", "Já falei isso um milhão de vezes."],
-              ["Ironia", "opposite of the literal", "Que pontualidade! (after two hours late)"]
+              [
+                "Comparação",
+                "como, parecia, tal qual",
+                "O silêncio era como uma pedra."
+              ],
+              [
+                "Metáfora",
+                "no marker, direct identification",
+                "O silêncio é uma pedra."
+              ],
+              [
+                "Metonímia",
+                "part for whole",
+                "A cidade acordou cedo. (its people)"
+              ],
+              [
+                "Personificação",
+                "human traits to things",
+                "A noite abraçou a rua."
+              ],
+              [
+                "Hipérbole",
+                "exaggeration",
+                "Já falei isso um milhão de vezes."
+              ],
+              [
+                "Ironia",
+                "opposite of the literal",
+                "Que pontualidade! (after two hours late)"
+              ]
             ]
           },
           "examples": [
-            { "pt": "A rua era uma boca aberta esperando os meninos.", "en": "The street was an open mouth waiting for the boys." },
-            { "pt": "Ele tinha um coração de pedra e uma paciência de monge.", "en": "He had a heart of stone and the patience of a monk." },
-            { "pt": "— Chegou cedo hoje, hein? — Cheguei, só duas horas depois.", "en": "\"You're early today, huh?\" \"I am — only two hours late.\"" }
+            {
+              "pt": "A rua era uma boca aberta esperando os meninos.",
+              "en": "The street was an open mouth waiting for the boys."
+            },
+            {
+              "pt": "Ele tinha um coração de pedra e uma paciência de monge.",
+              "en": "He had a heart of stone and the patience of a monk."
+            },
+            {
+              "pt": "— Chegou cedo hoje, hein? — Cheguei, só duas horas depois.",
+              "en": "\"You're early today, huh?\" \"I am — only two hours late.\""
+            }
           ],
           "mistakes": [
-            { "wrong": "Ele é como um leão (metáfora).", "right": "Ele é como um leão is a comparison; \"Ele é um leão\" is the metaphor.", "why": "The marker como creates comparison, not metaphor." },
-            { "wrong": "A ironia só existe no texto escrito.", "right": "Irony lives in tone in speech and in context in writing.", "why": "Intonation is the main carrier in spoken Portuguese." }
+            {
+              "wrong": "Ele é como um leão (metáfora).",
+              "right": "Ele é como um leão is a comparison; \"Ele é um leão\" is the metaphor.",
+              "why": "The marker como creates comparison, not metaphor."
+            },
+            {
+              "wrong": "A ironia só existe no texto escrito.",
+              "right": "Irony lives in tone in speech and in context in writing.",
+              "why": "Intonation is the main carrier in spoken Portuguese."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Diga as imagens em voz alta",
           "items": [
-            {"pt": "Nem toda água quer ser mar.", "en": "Not all water wants to be sea."},
-            {"pt": "A rua era uma boca aberta esperando os meninos.", "en": "The street was an open mouth waiting for the boys."},
-            {"pt": "Ele tinha um coração de pedra e uma paciência de monge.", "en": "He had a heart of stone and the patience of a monk."}
+            {
+              "pt": "Nem toda água quer ser mar.",
+              "en": "Not all water wants to be sea."
+            },
+            {
+              "pt": "A rua era uma boca aberta esperando os meninos.",
+              "en": "The street was an open mouth waiting for the boys."
+            },
+            {
+              "pt": "Ele tinha um coração de pedra e uma paciência de monge.",
+              "en": "He had a heart of stone and the patience of a monk."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Comparação ou metáfora?",
           "items": [
-            {"pt": "O silêncio ___ uma pedra.", "en": "The silence is a stone.", "answer": "é", "choices": ["é", "como", "parece"], "note": "Sem marcador, é metáfora."},
-            {"pt": "O silêncio era ___ uma pedra.", "en": "The silence was like a stone.", "answer": "como", "choices": ["como", "é", "nada"], "note": "Com como, é comparação."},
-            {"pt": "No trabalho, ela ___ sapos todo dia.", "en": "At work she puts up with humiliations every day.", "answer": "engole", "choices": ["engole", "come", "chuta"], "note": "Engolir sapos = aceitar humilhações."},
-            {"pt": "A empresa está com a corda no ___.", "en": "The company is in dire straits.", "answer": "pescoço", "note": "Estar com a corda no pescoço = estar em situação difícil."}
+            {
+              "pt": "O silêncio ___ uma pedra.",
+              "en": "The silence is a stone.",
+              "answer": "é",
+              "choices": [
+                "é",
+                "como",
+                "parece"
+              ],
+              "note": "Sem marcador, é metáfora.",
+              "why": "With no 'como' or 'parece', the sentence states a metaphor outright: silence is a stone."
+            },
+            {
+              "pt": "O silêncio era ___ uma pedra.",
+              "en": "The silence was like a stone.",
+              "answer": "como",
+              "choices": [
+                "como",
+                "é",
+                "nada"
+              ],
+              "note": "Com como, é comparação.",
+              "why": "Adding 'como' turns the metaphor into an explicit comparison, 'like a stone'."
+            },
+            {
+              "pt": "No trabalho, ela ___ sapos todo dia.",
+              "en": "At work she puts up with humiliations every day.",
+              "answer": "engole",
+              "choices": [
+                "engole",
+                "come",
+                "chuta"
+              ],
+              "note": "Engolir sapos = aceitar humilhações.",
+              "why": "'Engolir sapos' is the idiom for swallowing humiliation; 'comer' would be literal."
+            },
+            {
+              "pt": "A empresa está com a corda no ___.",
+              "en": "The company is in dire straits.",
+              "answer": "pescoço",
+              "note": "Estar com a corda no pescoço = estar em situação difícil.",
+              "why": "'Estar com a corda no pescoço' is the fixed idiom for being in dire straits."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "A cidade acordou cedo.", "en": "The city woke up early.", "direction": "pt-en"},
-            {"pt": "He lost his temper and quit.", "en": "Ele chutou o balde e pediu demissão.", "direction": "en-pt"},
-            {"pt": "O plano deu com os burros n'água.", "en": "The plan failed completely.", "direction": "pt-en"}
+            {
+              "pt": "A cidade acordou cedo.",
+              "en": "The city woke up early.",
+              "direction": "pt-en",
+              "why": "The simple past 'acordou' matches 'woke up'; it also suggests the city coming to life."
+            },
+            {
+              "pt": "He lost his temper and quit.",
+              "en": "Ele chutou o balde e pediu demissão.",
+              "direction": "en-pt",
+              "why": "'Chutar o balde' is the idiom for losing your temper; 'pedir demissão' is to quit."
+            },
+            {
+              "pt": "O plano deu com os burros n'água.",
+              "en": "The plan failed completely.",
+              "direction": "pt-en",
+              "why": "'Dar com os burros n'água' is the fixed idiom meaning to fail completely."
+            }
           ]
         },
         {
@@ -519,31 +1271,56 @@
           "questions": [
             {
               "q": "\"O rio que corre para dentro\" é...",
-              "choices": ["uma comparação explícita", "uma metáfora/símbolo do recolhimento", "uma hipérbole", "uma ironia"],
+              "choices": [
+                "uma comparação explícita",
+                "uma metáfora/símbolo do recolhimento",
+                "uma hipérbole",
+                "uma ironia"
+              ],
               "answer": 1,
               "why": "It works as symbol without any comparison marker."
             },
             {
               "q": "\"Engolir sapos\" significa...",
-              "choices": ["comer algo ruim", "aceitar humilhações calado", "mentir para alguém", "falar rápido"],
+              "choices": [
+                "comer algo ruim",
+                "aceitar humilhações calado",
+                "mentir para alguém",
+                "falar rápido"
+              ],
               "answer": 1,
               "why": "To swallow frogs = to put up with indignities."
             },
             {
               "q": "Em \"Que silêncio agradável!\", dito numa festa barulhenta, há...",
-              "choices": ["comparação", "ironia", "personificação", "metonímia"],
+              "choices": [
+                "comparação",
+                "ironia",
+                "personificação",
+                "metonímia"
+              ],
               "answer": 1,
               "why": "The literal meaning contradicts the situation."
             },
             {
               "q": "\"A cidade acordou cedo\" é exemplo de...",
-              "choices": ["metonímia", "hipérbole", "ironia", "comparação"],
+              "choices": [
+                "metonímia",
+                "hipérbole",
+                "ironia",
+                "comparação"
+              ],
               "answer": 0,
               "why": "The city stands for its inhabitants."
             },
             {
               "q": "Qual marcador cria comparação, não metáfora?",
-              "choices": ["é", "como", "nada", "até"],
+              "choices": [
+                "é",
+                "como",
+                "nada",
+                "até"
+              ],
               "answer": 1,
               "why": "como/parecia/tal qual make the link explicit."
             }
@@ -579,25 +1356,74 @@
           "title": "Três registros, um conteúdo",
           "explain": "Brazilian formality is marked by pronoun (você / o senhor / a senhora), by verb choice (quer / gostaria / solicito), by contraction (pra / para), by greeting (Oi / Olá / Prezado) and by closing (Abraço / Atenciosamente). Emails to unknown institutions still use Prezados senhores and Atenciosamente; internal emails are usually informal even in large companies.",
           "table": {
-            "head": ["Informal", "Neutro", "Formal"],
+            "head": [
+              "Informal",
+              "Neutro",
+              "Formal"
+            ],
             "rows": [
-              ["E aí, tudo bem?", "Olá, tudo bem?", "Prezado senhor,"],
-              ["me manda o arquivo", "pode enviar o arquivo?", "solicito o envio do arquivo"],
-              ["preciso pra ontem", "preciso até amanhã", "o prazo solicitado é amanhã"],
-              ["valeu / abraço", "obrigado / até logo", "Atenciosamente,"],
-              ["deu ruim", "houve um problema", "ocorreu um contratempo"],
-              ["tô fora", "não vou participar", "não poderei participar"]
+              [
+                "E aí, tudo bem?",
+                "Olá, tudo bem?",
+                "Prezado senhor,"
+              ],
+              [
+                "me manda o arquivo",
+                "pode enviar o arquivo?",
+                "solicito o envio do arquivo"
+              ],
+              [
+                "preciso pra ontem",
+                "preciso até amanhã",
+                "o prazo solicitado é amanhã"
+              ],
+              [
+                "valeu / abraço",
+                "obrigado / até logo",
+                "Atenciosamente,"
+              ],
+              [
+                "deu ruim",
+                "houve um problema",
+                "ocorreu um contratempo"
+              ],
+              [
+                "tô fora",
+                "não vou participar",
+                "não poderei participar"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Prezados senhores, solicito o envio da documentação complementar. Atenciosamente, ...", "en": "Dear Sirs, I request the sending of the complementary documentation. Yours faithfully, ..." },
-            { "pt": "Olá, Mariana, tudo bem? Consegue revisar o texto até sexta? Obrigado!", "en": "Hi Mariana, how are you? Can you review the text by Friday? Thanks!" },
-            { "pt": "E aí, cara, deu ruim no servidor, mas já resolvi.", "en": "Hey man, the server broke, but I've fixed it." }
+            {
+              "pt": "Prezados senhores, solicito o envio da documentação complementar. Atenciosamente, ...",
+              "en": "Dear Sirs, I request the sending of the complementary documentation. Yours faithfully, ..."
+            },
+            {
+              "pt": "Olá, Mariana, tudo bem? Consegue revisar o texto até sexta? Obrigado!",
+              "en": "Hi Mariana, how are you? Can you review the text by Friday? Thanks!"
+            },
+            {
+              "pt": "E aí, cara, deu ruim no servidor, mas já resolvi.",
+              "en": "Hey man, the server broke, but I've fixed it."
+            }
           ],
           "mistakes": [
-            { "wrong": "Prezado senhor, tô enviando o anexo, valeu.", "right": "Prezado senhor, envio o anexo em anexo. Atenciosamente,", "why": "Never mix Prezado with contractions and slang." },
-            { "wrong": "Atenciosamente, abraço!", "right": "Atenciosamente, / Abraço,", "why": "One closing only; they belong to different registers." },
-            { "wrong": "Prezado senhor, você pode...", "right": "Prezado senhor, o senhor pode...", "why": "Prezado signals o senhor; você breaks the register." }
+            {
+              "wrong": "Prezado senhor, tô enviando o anexo, valeu.",
+              "right": "Prezado senhor, envio o anexo em anexo. Atenciosamente,",
+              "why": "Never mix Prezado with contractions and slang."
+            },
+            {
+              "wrong": "Atenciosamente, abraço!",
+              "right": "Atenciosamente, / Abraço,",
+              "why": "One closing only; they belong to different registers."
+            },
+            {
+              "wrong": "Prezado senhor, você pode...",
+              "right": "Prezado senhor, o senhor pode...",
+              "why": "Prezado signals o senhor; você breaks the register."
+            }
           ]
         },
         {
@@ -606,44 +1432,131 @@
           "pt": "Prezados senhores, venho, por meio desta, registrar uma reclamação referente ao pedido nº 4821, realizado em 3 de março. Apesar do prazo de entrega de cinco dias úteis, o produto não foi entregue até a presente data. Solicito, portanto, a verificação do ocorrido e a entrega do pedido no prazo de quarenta e oito horas. Coloco-me à disposição para quaisquer esclarecimentos. Atenciosamente, Helena Prado.",
           "en": "Dear Sirs, I write to register a complaint regarding order no. 4821, placed on 3 March. Despite the five-working-day delivery period, the product has not been delivered to date. I therefore request that the matter be checked and the order delivered within forty-eight hours. I remain available for any clarification. Yours faithfully, Helena Prado.",
           "glossary": [
-            { "pt": "por meio desta", "en": "by means of this letter" },
-            { "pt": "referente a", "en": "regarding" },
-            { "pt": "até a presente data", "en": "to date" },
-            { "pt": "o ocorrido", "en": "what happened, the incident" },
-            { "pt": "colocar-se à disposição", "en": "to remain available" }
+            {
+              "pt": "por meio desta",
+              "en": "by means of this letter"
+            },
+            {
+              "pt": "referente a",
+              "en": "regarding"
+            },
+            {
+              "pt": "até a presente data",
+              "en": "to date"
+            },
+            {
+              "pt": "o ocorrido",
+              "en": "what happened, the incident"
+            },
+            {
+              "pt": "colocar-se à disposição",
+              "en": "to remain available"
+            }
           ],
           "questions": [
-            { "q": "Que fórmula abre a carta?", "a": "Prezados senhores + venho, por meio desta, registrar..." },
-            { "q": "Que prazo a cliente exige?", "a": "Quarenta e oito horas." },
-            { "q": "Qual é o fecho?", "a": "Atenciosamente, seguido do nome." }
+            {
+              "q": "Que fórmula abre a carta?",
+              "a": "Prezados senhores + venho, por meio desta, registrar..."
+            },
+            {
+              "q": "Que prazo a cliente exige?",
+              "a": "Quarenta e oito horas."
+            },
+            {
+              "q": "Qual é o fecho?",
+              "a": "Atenciosamente, seguido do nome."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "O mesmo conteúdo, três registros",
           "items": [
-            {"pt": "Prezados senhores, solicito o envio da documentação complementar.", "en": "Dear Sirs, I request the sending of the complementary documentation."},
-            {"pt": "Olá, Mariana, tudo bem? Consegue revisar o texto até sexta?", "en": "Hi Mariana, how are you? Can you review the text by Friday?"},
-            {"pt": "E aí, cara, deu ruim no servidor, mas já resolvi.", "en": "Hey man, the server broke, but I've already fixed it."}
+            {
+              "pt": "Prezados senhores, solicito o envio da documentação complementar.",
+              "en": "Dear Sirs, I request the sending of the complementary documentation."
+            },
+            {
+              "pt": "Olá, Mariana, tudo bem? Consegue revisar o texto até sexta?",
+              "en": "Hi Mariana, how are you? Can you review the text by Friday?"
+            },
+            {
+              "pt": "E aí, cara, deu ruim no servidor, mas já resolvi.",
+              "en": "Hey man, the server broke, but I've already fixed it."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Registro formal",
           "items": [
-            {"pt": "Prezado senhor, ___ o envio do arquivo.", "en": "Dear Sir, I request the sending of the file.", "answer": "solicito", "choices": ["solicito", "me manda", "manda"], "note": "Solicito pertence ao registro formal."},
-            {"pt": "Ocorreu um ___ no sistema.", "en": "There was a problem with the system.", "answer": "contratempo", "choices": ["contratempo", "deu ruim", "bug"], "note": "Ocorreu um contratempo é a versão neutra/formal."},
-            {"pt": "___ senhores, informamos a nova data.", "en": "Dear Sirs, we inform you of the new date.", "answer": "Prezados", "choices": ["Prezados", "Oi", "Fala"], "note": "Abertura formal."},
-            {"pt": "Coloco-me à ___ para esclarecimentos.", "en": "I remain available for clarification.", "answer": "disposição", "note": "Fórmula fixa de fecho."}
+            {
+              "pt": "Prezado senhor, ___ o envio do arquivo.",
+              "en": "Dear Sir, I request the sending of the file.",
+              "answer": "solicito",
+              "choices": [
+                "solicito",
+                "me manda",
+                "manda"
+              ],
+              "note": "Solicito pertence ao registro formal.",
+              "why": "'Solicito' is the first-person formal verb of request; 'me manda' is colloquial."
+            },
+            {
+              "pt": "Ocorreu um ___ no sistema.",
+              "en": "There was a problem with the system.",
+              "answer": "contratempo",
+              "choices": [
+                "contratempo",
+                "deu ruim",
+                "bug"
+              ],
+              "note": "Ocorreu um contratempo é a versão neutra/formal.",
+              "why": "'Um contratempo' is the neutral formal word; 'deu ruim' is slang."
+            },
+            {
+              "pt": "___ senhores, informamos a nova data.",
+              "en": "Dear Sirs, we inform you of the new date.",
+              "answer": "Prezados",
+              "choices": [
+                "Prezados",
+                "Oi",
+                "Fala"
+              ],
+              "note": "Abertura formal.",
+              "why": "'Prezados senhores' is the standard formal salutation; 'oi' and 'fala' are informal."
+            },
+            {
+              "pt": "Coloco-me à ___ para esclarecimentos.",
+              "en": "I remain available for clarification.",
+              "answer": "disposição",
+              "note": "Fórmula fixa de fecho.",
+              "why": "'Coloco-me à disposição' is a fixed closing formula, not a free choice of noun."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "Solicito a verificação do ocorrido.", "en": "I request that the matter be checked.", "direction": "pt-en"},
-            {"pt": "Could you send the file by Friday?", "en": "Você pode enviar o arquivo até sexta?", "direction": "en-pt"},
-            {"pt": "O pagamento foi efetuado ontem.", "en": "The payment was made yesterday.", "direction": "pt-en"}
+            {
+              "pt": "Solicito a verificação do ocorrido.",
+              "en": "I request that the matter be checked.",
+              "direction": "pt-en",
+              "why": "Formal register prefers the noun phrase 'a verificação do ocorrido' over a subordinate clause."
+            },
+            {
+              "pt": "Could you send the file by Friday?",
+              "en": "Você pode enviar o arquivo até sexta?",
+              "direction": "en-pt",
+              "why": "'Você pode enviar' keeps the polite question; 'até sexta' means by Friday."
+            },
+            {
+              "pt": "O pagamento foi efetuado ontem.",
+              "en": "The payment was made yesterday.",
+              "direction": "pt-en",
+              "why": "'Foi efetuado' is the formal passive for payments; 'foi feito' would be plainer."
+            }
           ]
         },
         {
@@ -652,31 +1565,56 @@
           "questions": [
             {
               "q": "Qual abertura combina com \"Atenciosamente\"?",
-              "choices": ["E aí, tudo bem?", "Oi, pessoal!", "Prezados senhores,", "Fala, mano!"],
+              "choices": [
+                "E aí, tudo bem?",
+                "Oi, pessoal!",
+                "Prezados senhores,",
+                "Fala, mano!"
+              ],
               "answer": 2,
               "why": "Formal opening pairs with formal closing."
             },
             {
               "q": "Qual frase está no registro formal?",
-              "choices": ["Deu ruim no sistema.", "Ocorreu um problema no sistema.", "Tô com um problema no sistema.", "O sistema tá bugado."],
+              "choices": [
+                "Deu ruim no sistema.",
+                "Ocorreu um problema no sistema.",
+                "Tô com um problema no sistema.",
+                "O sistema tá bugado."
+              ],
               "answer": 1,
               "why": "ocorreu um problema is the neutral/formal option."
             },
             {
               "q": "Depois de \"Prezado senhor\", use...",
-              "choices": ["você", "tu", "o senhor", "a gente"],
+              "choices": [
+                "você",
+                "tu",
+                "o senhor",
+                "a gente"
+              ],
               "answer": 2,
               "why": "Pronoun agreement keeps the register consistent."
             },
             {
               "q": "Qual fecho é inadequado numa carta a um órgão público?",
-              "choices": ["Atenciosamente,", "Respeitosamente,", "Abraço,", "Cordialmente,"],
+              "choices": [
+                "Atenciosamente,",
+                "Respeitosamente,",
+                "Abraço,",
+                "Cordialmente,"
+              ],
               "answer": 2,
               "why": "Abraço is for people you know."
             },
             {
               "q": "Qual é o erro do texto \"Prezado senhor, tô enviando o anexo, valeu\"?",
-              "choices": ["Falta de pontuação", "Mistura de registros", "Concordância verbal", "Uso de gerúndio"],
+              "choices": [
+                "Falta de pontuação",
+                "Mistura de registros",
+                "Concordância verbal",
+                "Uso de gerúndio"
+              ],
               "answer": 1,
               "why": "Formal greeting plus slang plus contraction = broken register."
             }
@@ -712,49 +1650,145 @@
           "title": "Fórmulas de argumentação",
           "explain": "These frames are the skeleton of formal argument in Portuguese. They are not decoration: each one signals to the reader what the paragraph is doing, so a long text stays readable.",
           "table": {
-            "head": ["Function", "Frame"],
+            "head": [
+              "Function",
+              "Frame"
+            ],
             "rows": [
-              ["Opening / context", "É consenso que... / Nos últimos anos, ..."],
-              ["Thesis", "Este texto defende que... / Argumenta-se, aqui, que..."],
-              ["First argument", "Em primeiro lugar, ... / Convém destacar que..."],
-              ["Evidence", "Segundo dados de..., ... / Como mostra o caso de..., ..."],
-              ["Concession", "É verdade que...; no entanto, ..."],
-              ["Refutation", "Tal objeção, porém, não se sustenta, pois..."],
-              ["Conclusion", "Diante do exposto, ... / Em suma, ..."]
+              [
+                "Opening / context",
+                "É consenso que... / Nos últimos anos, ..."
+              ],
+              [
+                "Thesis",
+                "Este texto defende que... / Argumenta-se, aqui, que..."
+              ],
+              [
+                "First argument",
+                "Em primeiro lugar, ... / Convém destacar que..."
+              ],
+              [
+                "Evidence",
+                "Segundo dados de..., ... / Como mostra o caso de..., ..."
+              ],
+              [
+                "Concession",
+                "É verdade que...; no entanto, ..."
+              ],
+              [
+                "Refutation",
+                "Tal objeção, porém, não se sustenta, pois..."
+              ],
+              [
+                "Conclusion",
+                "Diante do exposto, ... / Em suma, ..."
+              ]
             ]
           },
           "examples": [
-            { "pt": "É consenso que o transporte público determina a qualidade de vida urbana.", "en": "It is widely agreed that public transport determines urban quality of life." },
-            { "pt": "É verdade que a medida reduz custos; no entanto, transfere o problema para o usuário.", "en": "It is true that the measure cuts costs; however, it shifts the problem onto the user." },
-            { "pt": "Diante do exposto, conclui-se que a política precisa de prazo e financiamento.", "en": "Given the above, the policy needs both a deadline and funding." }
+            {
+              "pt": "É consenso que o transporte público determina a qualidade de vida urbana.",
+              "en": "It is widely agreed that public transport determines urban quality of life."
+            },
+            {
+              "pt": "É verdade que a medida reduz custos; no entanto, transfere o problema para o usuário.",
+              "en": "It is true that the measure cuts costs; however, it shifts the problem onto the user."
+            },
+            {
+              "pt": "Diante do exposto, conclui-se que a política precisa de prazo e financiamento.",
+              "en": "Given the above, the policy needs both a deadline and funding."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Fórmulas do ensaio em voz alta",
           "items": [
-            {"pt": "É consenso que o transporte público determina a qualidade de vida urbana.", "en": "It is widely agreed that public transport determines urban quality of life."},
-            {"pt": "É verdade que a medida reduz custos; no entanto, transfere o problema para o usuário.", "en": "It is true that the measure cuts costs; however, it shifts the problem onto the user."},
-            {"pt": "Diante do exposto, conclui-se que a política precisa de prazo e financiamento.", "en": "Given the above, the policy needs both a deadline and funding."}
+            {
+              "pt": "É consenso que o transporte público determina a qualidade de vida urbana.",
+              "en": "It is widely agreed that public transport determines urban quality of life."
+            },
+            {
+              "pt": "É verdade que a medida reduz custos; no entanto, transfere o problema para o usuário.",
+              "en": "It is true that the measure cuts costs; however, it shifts the problem onto the user."
+            },
+            {
+              "pt": "Diante do exposto, conclui-se que a política precisa de prazo e financiamento.",
+              "en": "Given the above, the policy needs both a deadline and funding."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Complete o esqueleto do ensaio",
           "items": [
-            {"pt": "Este texto ___ que a leitura literária continua necessária.", "en": "This text argues that literary reading is still necessary.", "answer": "defende", "choices": ["defende", "defendeu", "defender"], "note": "Tese no presente."},
-            {"pt": "___ primeiro lugar, convém destacar o acesso.", "en": "First of all, it is worth highlighting access.", "answer": "Em", "choices": ["Em", "No", "A"], "note": "Em primeiro lugar."},
-            {"pt": "Tal objeção, porém, não se ___, pois há dados.", "en": "Such an objection, however, does not hold, since there is data.", "answer": "sustenta", "note": "Refutação: não se sustenta."},
-            {"pt": "___ do exposto, a política precisa de prazo.", "en": "Given the above, the policy needs a deadline.", "answer": "Diante", "choices": ["Diante", "Além", "Apesar"], "note": "Fórmula de conclusão."}
+            {
+              "pt": "Este texto ___ que a leitura literária continua necessária.",
+              "en": "This text argues that literary reading is still necessary.",
+              "answer": "defende",
+              "choices": [
+                "defende",
+                "defendeu",
+                "defender"
+              ],
+              "note": "Tese no presente.",
+              "why": "An essay's thesis sits in the present tense: 'o texto defende'."
+            },
+            {
+              "pt": "___ primeiro lugar, convém destacar o acesso.",
+              "en": "First of all, it is worth highlighting access.",
+              "answer": "Em",
+              "choices": [
+                "Em",
+                "No",
+                "A"
+              ],
+              "note": "Em primeiro lugar.",
+              "why": "The fixed connector is 'em primeiro lugar'; 'no lugar' would be spatial, not enumerative."
+            },
+            {
+              "pt": "Tal objeção, porém, não se ___, pois há dados.",
+              "en": "Such an objection, however, does not hold, since there is data.",
+              "answer": "sustenta",
+              "note": "Refutação: não se sustenta.",
+              "why": "'Não se sustenta' is the fixed refutation: the objection does not hold."
+            },
+            {
+              "pt": "___ do exposto, a política precisa de prazo.",
+              "en": "Given the above, the policy needs a deadline.",
+              "answer": "Diante",
+              "choices": [
+                "Diante",
+                "Além",
+                "Apesar"
+              ],
+              "note": "Fórmula de conclusão.",
+              "why": "'Diante do exposto' closes an argument, meaning 'given the above'."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "É verdade que a medida reduz custos; no entanto, transfere o problema.", "en": "It is true that the measure cuts costs; however, it shifts the problem.", "direction": "pt-en"},
-            {"pt": "In short, the project is viable but requires stable funding.", "en": "Em suma, o projeto é viável, mas exige financiamento estável.", "direction": "en-pt"},
-            {"pt": "Segundo dados do IBGE, o desemprego caiu.", "en": "According to IBGE data, unemployment fell.", "direction": "pt-en"}
+            {
+              "pt": "É verdade que a medida reduz custos; no entanto, transfere o problema.",
+              "en": "It is true that the measure cuts costs; however, it shifts the problem.",
+              "direction": "pt-en",
+              "why": "'É verdade que ... no entanto' keeps the concession and then the contrast."
+            },
+            {
+              "pt": "In short, the project is viable but requires stable funding.",
+              "en": "Em suma, o projeto é viável, mas exige financiamento estável.",
+              "direction": "en-pt",
+              "why": "'Em suma' opens the conclusion; 'mas' marks the caveat inside it."
+            },
+            {
+              "pt": "Segundo dados do IBGE, o desemprego caiu.",
+              "en": "According to IBGE data, unemployment fell.",
+              "direction": "pt-en",
+              "why": "'Segundo' plus a source attributes the claim; 'segundo dados do IBGE' is the pattern."
+            }
           ]
         },
         {
@@ -775,31 +1809,56 @@
           "questions": [
             {
               "q": "Onde a tese deve aparecer?",
-              "choices": ["Só na conclusão", "No primeiro parágrafo, explicitamente", "No título", "Nunca — deve ficar implícita"],
+              "choices": [
+                "Só na conclusão",
+                "No primeiro parágrafo, explicitamente",
+                "No título",
+                "Nunca — deve ficar implícita"
+              ],
               "answer": 1,
               "why": "Brazilian essay convention wants an explicit thesis up front."
             },
             {
               "q": "Para que serve uma concessão?",
-              "choices": ["Para abandonar a tese", "Para reconhecer o argumento contrário e reforçar a própria posição", "Para enrolar o leitor", "Para citar autores"],
+              "choices": [
+                "Para abandonar a tese",
+                "Para reconhecer o argumento contrário e reforçar a própria posição",
+                "Para enrolar o leitor",
+                "Para citar autores"
+              ],
               "answer": 1,
               "why": "Concede then refute — it strengthens credibility."
             },
             {
               "q": "Qual fórmula introduz evidência?",
-              "choices": ["Diante do exposto", "Segundo dados de...", "Em suma", "É consenso que"],
+              "choices": [
+                "Diante do exposto",
+                "Segundo dados de...",
+                "Em suma",
+                "É consenso que"
+              ],
               "answer": 1,
               "why": "Segundo dados de + source introduces evidence."
             },
             {
               "q": "O que uma resenha deve evitar?",
-              "choices": ["Julgamento", "Resumo completo da trama", "Recomendação", "Comparação"],
+              "choices": [
+                "Julgamento",
+                "Resumo completo da trama",
+                "Recomendação",
+                "Comparação"
+              ],
               "answer": 1,
               "why": "A review evaluates; it does not retell the whole plot."
             },
             {
               "q": "\"Tal objeção não se sustenta, pois...\" introduz...",
-              "choices": ["uma concessão", "uma refutação", "uma citação", "uma conclusão"],
+              "choices": [
+                "uma concessão",
+                "uma refutação",
+                "uma citação",
+                "uma conclusão"
+              ],
               "answer": 1,
               "why": "It dismisses the counter-argument with a reason."
             }

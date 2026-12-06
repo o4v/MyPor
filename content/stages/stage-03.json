@@ -219,7 +219,8 @@
                 "acordo",
                 "acordo-me"
               ],
-              "note": "Acordar não é reflexivo: eu acordo."
+              "note": "Acordar não é reflexivo: eu acordo.",
+              "why": "Acordar is not reflexive in Brazilian Portuguese, so no pronoun: eu acordo."
             },
             {
               "pt": "Ela ___ em vinte minutos e sai para o trabalho.",
@@ -228,18 +229,21 @@
               "answers": [
                 "se arruma",
                 "arruma-se"
-              ]
+              ],
+              "why": "Spoken Brazilian puts the pronoun before the verb: ela se arruma; enclisis is formal."
             },
             {
               "pt": "De manhã eu ___ os dentes antes do café.",
               "en": "In the morning I brush my teeth before breakfast.",
               "answer": "escovo",
-              "note": "Escovar não leva pronome: eu escovo."
+              "note": "Escovar não leva pronome: eu escovo.",
+              "why": "Escovar os dentes takes no pronoun; the reflexive would mean brushing yourself."
             },
             {
               "pt": "Nós ___ às seis para pegar o ônibus.",
               "en": "We get up at six to catch the bus.",
-              "answer": "nos levantamos"
+              "answer": "nos levantamos",
+              "why": "Levantar-se is reflexive, so the first-person plural keeps nos before the verb."
             },
             {
               "pt": "A gente ___ cedo no domingo.",
@@ -249,7 +253,8 @@
                 "se levanta",
                 "nos levantamos",
                 "se levantam"
-              ]
+              ],
+              "why": "A gente takes the third-person singular, so se levanta, not nos levantamos."
             }
           ]
         },
@@ -260,17 +265,20 @@
             {
               "pt": "Eu me levanto às seis e me visto rápido.",
               "en": "I get up at six and get dressed quickly.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Two reflexive verbs, so each keeps its pronoun before the verb: me levanto, me visto."
             },
             {
               "pt": "Depois do almoço eu me sinto com sono.",
               "en": "After lunch I feel sleepy.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Sentir-se is reflexive and takes com sono for 'sleepy'; the pronoun sits before the verb."
             },
             {
               "pt": "Antes de dormir, eu leio um pouco.",
               "en": "Before sleeping, I read a little.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Antes de takes the infinitive dormir, not a conjugated tense."
             }
           ]
         },
@@ -577,7 +585,8 @@
               "answers": [
                 "estou",
                 "tô"
-              ]
+              ],
+              "why": "First person of estar is estou; tô is the spoken contraction of the same form."
             },
             {
               "pt": "Ela ___ estudando para a prova.",
@@ -586,17 +595,20 @@
               "answers": [
                 "está",
                 "tá"
-              ]
+              ],
+              "why": "Third-person singular estar is está; the gerund estudando does not change with the subject."
             },
             {
               "pt": "Nós ___ morando em Curitiba este ano.",
               "en": "We're living in Curitiba this year.",
-              "answer": "estamos"
+              "answer": "estamos",
+              "why": "Nós takes estamos, and the gerund stays unchanged."
             },
             {
               "pt": "Eles ___ almoçando agora.",
               "en": "They're having lunch now.",
-              "answer": "estão"
+              "answer": "estão",
+              "why": "Third-person plural estar is estão — the circumflex marks the nasal ending."
             },
             {
               "pt": "Eu ___ a resposta.",
@@ -607,7 +619,8 @@
                 "sei",
                 "sabendo"
               ],
-              "note": "Verbos de estado ficam no presente simples."
+              "note": "Verbos de estado ficam no presente simples.",
+              "why": "Saber is a state verb here: 'I know' is eu sei, not the progressive estou sabendo."
             }
           ]
         },
@@ -618,17 +631,20 @@
             {
               "pt": "Estou esperando você.",
               "en": "I'm waiting for you.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "The progressive is estar + gerund; esperando stays invariable and você is the object."
             },
             {
               "pt": "Estou aprendendo português há seis meses.",
               "en": "I've been learning Portuguese for six months.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Portuguese keeps the present progressive plus há for an action still going on; English needs the perfect."
             },
             {
               "pt": "O que você está fazendo agora?",
               "en": "What are you doing now?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Question word plus estar in the second person: você está, with the gerund at the end."
             }
           ]
         },
@@ -958,17 +974,20 @@
             {
               "pt": "Amanhã eu ___ viajar para o Rio.",
               "en": "Tomorrow I'm going to travel to Rio.",
-              "answer": "vou"
+              "answer": "vou",
+              "why": "Ir + infinitive is the everyday future: eu vou viajar."
             },
             {
               "pt": "Nós ___ à praia no domingo.",
               "en": "We're going to the beach on Sunday.",
-              "answer": "vamos"
+              "answer": "vamos",
+              "why": "First-person plural of ir is vamos, used for 'we're going to'."
             },
             {
               "pt": "Eles ___ chegar tarde.",
               "en": "They're going to arrive late.",
-              "answer": "vão"
+              "answer": "vão",
+              "why": "Third-person plural of ir is vão; the tilde marks the nasal diphthong."
             },
             {
               "pt": "Você ___ almoçar com a gente?",
@@ -978,7 +997,8 @@
                 "vai",
                 "vou",
                 "vão"
-              ]
+              ],
+              "why": "Você takes the third-person singular vai, not the eu form vou."
             }
           ]
         },
@@ -989,17 +1009,20 @@
             {
               "pt": "Vou estudar amanhã.",
               "en": "I'm going to study tomorrow.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Portuguese prefers ir + infinitive for a near future where English says 'going to'."
             },
             {
               "pt": "Bora tomar uma cerveja hoje?",
               "en": "Shall we grab a beer today?",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Bora is the colloquial shortening of vamos embora; here it means 'shall we' plus an infinitive."
             },
             {
               "pt": "A gente vai à praia no sábado.",
               "en": "We're going to the beach on Saturday.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "A gente takes the third-person singular vai, and a + a contracts to à."
             }
           ]
         },
@@ -1302,7 +1325,8 @@
             {
               "pt": "Essa camisa é ___ barata que aquela.",
               "en": "This shirt is cheaper than that one.",
-              "answer": "mais"
+              "answer": "mais",
+              "why": "Comparisons of inequality use mais … que: mais barata que."
             },
             {
               "pt": "Esse celular é ___ que o meu.",
@@ -1312,23 +1336,27 @@
                 "mais bom",
                 "melhor",
                 "boníssimo"
-              ]
+              ],
+              "why": "Bom has the irregular comparative melhor; mais bom is never used."
             },
             {
               "pt": "Qual é o ___ barato da loja?",
               "en": "Which is the cheapest one in the shop?",
               "answer": "mais",
-              "note": "Superlativo: o mais + adjetivo."
+              "note": "Superlativo: o mais + adjetivo.",
+              "why": "The superlative is o mais + adjective: o mais barato."
             },
             {
               "pt": "Aqui é ___ caro do que no centro.",
               "en": "Here it's more expensive than downtown.",
-              "answer": "mais"
+              "answer": "mais",
+              "why": "Mais caro do que keeps mais even when the comparison uses do que."
             },
             {
               "pt": "É ___ levar dois, sai mais em conta.",
               "en": "It's better to take two, it works out cheaper.",
-              "answer": "melhor"
+              "answer": "melhor",
+              "why": "É melhor + infinitive means 'it's better to', using the irregular comparative."
             }
           ]
         },
@@ -1339,17 +1367,20 @@
             {
               "pt": "Quanto custa essa camiseta?",
               "en": "How much is this T-shirt?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Custar stays singular for one item, and the demonstrative agrees with feminine camiseta."
             },
             {
               "pt": "Aceita Pix?",
               "en": "Do you take Pix?",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Third-person singular aceita without a pronoun is how shopkeepers address you."
             },
             {
               "pt": "Tem uma opção mais barata?",
               "en": "Do you have a cheaper option?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Tem is the everyday 'is there / do you have'; the adjective agrees with feminine opção."
             }
           ]
         },
@@ -1709,7 +1740,8 @@
               "pt": "Me ___ uma água, por favor.",
               "en": "Can I get a water, please.",
               "answer": "vê",
-              "note": "No bar, 'me vê' é o pedido natural."
+              "note": "No bar, 'me vê' é o pedido natural.",
+              "why": "Me vê is the standard bar order; ver in the third person gives vê."
             },
             {
               "pt": "___ o cardápio, por favor.",
@@ -1719,17 +1751,20 @@
                 "traz",
                 "traga",
                 "trazer"
-              ]
+              ],
+              "why": "A formal request uses the imperative traga; traz is the informal tu form."
             },
             {
               "pt": "___ cá, senta com a gente.",
               "en": "Come here, sit with us. (informal)",
-              "answer": "vem"
+              "answer": "vem",
+              "why": "The informal imperative of vir is vem; venha is the formal one."
             },
             {
               "pt": "A ___, por favor.",
               "en": "The bill, please.",
-              "answer": "conta"
+              "answer": "conta",
+              "why": "A conta is the fixed expression for the bill."
             }
           ]
         },
@@ -1740,17 +1775,20 @@
             {
               "pt": "A conta, por favor.",
               "en": "The bill, please.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Conta is feminine, so the article is a; por favor softens the request."
             },
             {
               "pt": "Tem mesa para dois?",
               "en": "Do you have a table for two?",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Tem is used impersonally for availability, and para dois means 'for two people'."
             },
             {
               "pt": "Eu queria o prato do dia.",
               "en": "I'd like the dish of the day.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "The imperfect queria is the polite way to order, softer than quero."
             }
           ]
         },
@@ -2136,7 +2174,8 @@
               "pt": "Eu ___ falar inglês.",
               "en": "I know how to speak English.",
               "answer": "sei",
-              "note": "Habilidade = saber + infinitivo."
+              "note": "Habilidade = saber + infinitivo.",
+              "why": "Knowing how to do something is saber + infinitive: eu sei falar."
             },
             {
               "pt": "Você ___ o Rio de Janeiro?",
@@ -2146,17 +2185,20 @@
                 "sabe",
                 "conhece",
                 "sei"
-              ]
+              ],
+              "why": "Conhecer is for being familiar with places and people; saber covers facts and skills."
             },
             {
               "pt": "Me ___ o sal, por favor.",
               "en": "Pass me the salt, please.",
-              "answer": "passa"
+              "answer": "passa",
+              "why": "The informal imperative of passar is passa, and me is the indirect object."
             },
             {
               "pt": "Eu ___ ligo amanhã.",
               "en": "I'll call you tomorrow.",
-              "answer": "te"
+              "answer": "te",
+              "why": "The object pronoun te goes before the verb in spoken Brazilian: eu te ligo."
             },
             {
               "pt": "Vou chamar ___.",
@@ -2164,7 +2206,8 @@
               "answer": "eles",
               "answers": [
                 "eles"
-              ]
+              ],
+              "why": "Chamar takes a direct object, so the pronoun is eles; clipped forms like los are not used in speech."
             }
           ]
         },
@@ -2175,17 +2218,20 @@
             {
               "pt": "Pego o ônibus todo dia.",
               "en": "I take the bus every day.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Pegar is the verb for taking transport, and todo dia needs no article."
             },
             {
               "pt": "Preciso fazer baldeação?",
               "en": "Do I need to change lines?",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Baldeação is the fixed noun for changing lines; fazer is the verb that goes with it."
             },
             {
               "pt": "Onde eu desço para o museu?",
               "en": "Where do I get off for the museum?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Descer para means to get off for a place, and desço is the irregular first person."
             }
           ]
         },
@@ -2685,27 +2731,32 @@
                 "está",
                 "Tá",
                 "tá"
-              ]
+              ],
+              "why": "Impersonal 'it is' takes estar in the third person singular: está chovendo."
             },
             {
               "pt": "Vou ___ casa agora.",
               "en": "I'm going home now.",
-              "answer": "pra"
+              "answer": "pra",
+              "why": "Pra is the spoken contraction of para; para a casa becomes pra casa."
             },
             {
               "pt": "Vou ___ trabalho de ônibus.",
               "en": "I go to work by bus.",
-              "answer": "pro"
+              "answer": "pro",
+              "why": "Pro contracts para + o for masculine nouns: pro trabalho."
             },
             {
               "pt": "No verão faz muito ___ no Rio.",
               "en": "In summer it's very hot in Rio.",
-              "answer": "calor"
+              "answer": "calor",
+              "why": "Weather uses fazer: faz calor, not é calor."
             },
             {
               "pt": "Leva o ___ porque vai chover.",
               "en": "Take the umbrella because it's going to rain.",
-              "answer": "guarda-chuva"
+              "answer": "guarda-chuva",
+              "why": "Guarda-chuva is masculine and invariable despite ending in -a."
             }
           ]
         },
@@ -2716,17 +2767,20 @@
             {
               "pt": "Tá muito calor hoje, né?",
               "en": "It's very hot today, isn't it?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Tá is the spoken form of está, and né is the tag question 'isn't it'."
             },
             {
               "pt": "No fim de semana eu jogo bola com os amigos.",
               "en": "At the weekend I play football with friends.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Jogar bola is the fixed expression for playing football, and no fim de semana takes no article."
             },
             {
               "pt": "Tô num bar com os amigos.",
               "en": "I'm at a bar with friends.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Num contracts em + um, and tá replaces está in speech."
             }
           ]
         },
@@ -2870,7 +2924,8 @@
             {
               "pt": "No sábado eu ___ às oito.",
               "en": "On Saturday I wake up at eight.",
-              "answer": "acordo"
+              "answer": "acordo",
+              "why": "Acordar is not reflexive: eu acordo."
             },
             {
               "pt": "A gente ___ num restaurante por quilo.",
@@ -2879,17 +2934,20 @@
               "answers": [
                 "almoça",
                 "almoçamos"
-              ]
+              ],
+              "why": "A gente takes the third-person singular almoça; almoçamos is the nós form."
             },
             {
               "pt": "O ônibus ___ lotado.",
               "en": "The bus was packed.",
-              "answer": "estava"
+              "answer": "estava",
+              "why": "A past state is reported with the imperfect estava."
             },
             {
               "pt": "Vou ___ o metrô para o centro.",
               "en": "I'm going to take the metro downtown.",
-              "answer": "pegar"
+              "answer": "pegar",
+              "why": "Vou takes the bare infinitive pegar for a future plan."
             }
           ]
         },
@@ -2900,17 +2958,20 @@
             {
               "pt": "Vou pegar o metrô para o centro.",
               "en": "I'm going to take the metro downtown.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "A future plan is ir + infinitive, and transport takes pegar."
             },
             {
               "pt": "Desculpa, eu pedi sem cebola.",
               "en": "Sorry, I asked without onion.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Pedi is the irregular preterite of pedir, and sem takes no article."
             },
             {
               "pt": "Onde eu desço para a praça?",
               "en": "Where do I get off for the square?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Descer para + place, with the irregular first person desço."
             }
           ]
         },

@@ -108,6 +108,7 @@ export function mistakes(): Mistake[] {
             choices: item.choices,
             answer: accepted[0],
             accepted,
+            why: item.why,
           },
           order: [found.stageOrder, found.lessonOrder, blockIndex, itemIndex],
         });
@@ -123,6 +124,7 @@ export function mistakes(): Mistake[] {
             prompt,
             answer,
             direction: item.direction,
+            why: item.why,
           },
           order: [found.stageOrder, found.lessonOrder, blockIndex, itemIndex],
         });

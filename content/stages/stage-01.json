@@ -299,7 +299,8 @@
                 "dia",
                 "tarde",
                 "noite"
-              ]
+              ],
+              "why": "'Bom dia' is the morning greeting; bom agrees with masculine dia."
             },
             {
               "pt": "Boa ___, até amanhã.",
@@ -309,7 +310,8 @@
                 "tarde",
                 "noite",
                 "dia"
-              ]
+              ],
+              "why": "'Boa noite' is the evening farewell; boa agrees with feminine noite."
             },
             {
               "pt": "___ , tudo bem?",
@@ -319,12 +321,14 @@
                 "Oi",
                 "Obrigado",
                 "Tchau"
-              ]
+              ],
+              "why": "'Oi' is the everyday 'hi'; obrigado thanks and tchau says goodbye."
             },
             {
               "pt": "___ pela ajuda.",
               "en": "Thank you for the help. (said by a man)",
-              "answer": "Obrigado"
+              "answer": "Obrigado",
+              "why": "A man says 'obrigado', a woman 'obrigada' — the ending matches the speaker."
             }
           ]
         },
@@ -335,12 +339,14 @@
             {
               "pt": "Olá, tudo bem?",
               "en": "Hello, how are you?",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'Tudo bem?' literally 'all good?' is the standard 'how are you?', not a health question."
             },
             {
               "pt": "Meu nome é Alex.",
               "en": "My name is Alex.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Portuguese says 'meu nome é', and there is no article before a first name."
             }
           ]
         },
@@ -609,12 +615,14 @@
                 "agá",
                 "jota",
                 "erre"
-              ]
+              ],
+              "why": "The letter h is silent, so its name 'agá' starts with the a sound."
             },
             {
               "pt": "A letra J se chama ___.",
               "en": "The letter J is called jota.",
-              "answer": "jota"
+              "answer": "jota",
+              "why": "J is called 'jota', written with j — not with g."
             },
             {
               "pt": "A letra ___ é muda no começo de hotel.",
@@ -624,7 +632,8 @@
                 "h",
                 "j",
                 "r"
-              ]
+              ],
+              "why": "H is the mute letter: it is not pronounced at the start of hotel."
             }
           ]
         },
@@ -635,12 +644,14 @@
             {
               "pt": "Meu nome é Ana.",
               "en": "My name is Ana.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'Meu' agrees with masculine nome; the pattern is 'meu nome é + name'."
             },
             {
               "pt": "How do you spell your name?",
               "en": "Como se escreve o seu nome?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Portuguese asks 'como se escreve' (how does one write it), not a literal 'spell'."
             }
           ]
         },
@@ -883,7 +894,8 @@
               "choices": [
                 "avó",
                 "avô"
-              ]
+              ],
+              "why": "avó with an open o is grandmother; avô with a closed o is grandfather."
             },
             {
               "pt": "Meu ___ joga xadrez.",
@@ -892,12 +904,14 @@
               "choices": [
                 "avó",
                 "avô"
-              ]
+              ],
+              "why": "avô has the closed o and pairs with masculine 'meu'."
             },
             {
               "pt": "O café está ___.",
               "en": "The coffee is hot.",
-              "answer": "quente"
+              "answer": "quente",
+              "why": "'quente' is invariable — the same form for masculine and feminine."
             }
           ]
         },
@@ -908,12 +922,14 @@
             {
               "pt": "O café está quente.",
               "en": "The coffee is hot.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'está' states a current condition; 'quente' does not change for gender."
             },
             {
               "pt": "My grandmother makes cake.",
               "en": "Minha avó faz bolo.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "'faz' is the third person of fazer, and 'minha avó' keeps the open o."
             }
           ]
         },
@@ -1105,7 +1121,8 @@
                 "pão",
                 "pau",
                 "pano"
-              ]
+              ],
+              "why": "'pão' carries the nasal ão; 'pau' and 'pano' are different words."
             },
             {
               "pt": "Minha ___ é professora.",
@@ -1115,7 +1132,8 @@
                 "mãe",
                 "mae",
                 "mão"
-              ]
+              ],
+              "why": "'mãe' has the nasal ã; without the tilde it is misspelled."
             },
             {
               "pt": "Eu ___ entendo.",
@@ -1125,7 +1143,8 @@
                 "não",
                 "nao",
                 "nau"
-              ]
+              ],
+              "why": "'não' is written with the tilde; 'nao' is not a word."
             }
           ]
         },
@@ -1136,12 +1155,14 @@
             {
               "pt": "Eu não entendo.",
               "en": "I don't understand.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'não' before the verb makes the sentence negative; entendo is first person."
             },
             {
               "pt": "My mother eats bread.",
               "en": "Minha mãe come pão.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "'mãe' keeps its tilde and 'pão' its ão; 'come' agrees with ela/minha mãe."
             }
           ]
         },
@@ -1354,7 +1375,8 @@
                 "trabalho",
                 "trabaio",
                 "trabalo"
-              ]
+              ],
+              "why": "lh spells one sound, like 'ly' in million; 'trabaio' and 'trabalo' misspell it."
             },
             {
               "pt": "Eu tomo ___ de manhã.",
@@ -1364,12 +1386,14 @@
                 "banho",
                 "bano",
                 "banjo"
-              ]
+              ],
+              "why": "nh is a single nasal sound; 'bano' loses it completely."
             },
             {
               "pt": "Hoje está ___.",
               "en": "It is raining today.",
-              "answer": "chovendo"
+              "answer": "chovendo",
+              "why": "ch spells the 'sh' sound, and the gerund 'chovendo' follows 'está'."
             }
           ]
         },
@@ -1380,12 +1404,14 @@
             {
               "pt": "Eu trabalho no centro.",
               "en": "I work downtown.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'trabalho' is both the noun and 'I work'; 'no' is em + o."
             },
             {
               "pt": "It is raining today.",
               "en": "Hoje está chovendo.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Weather happening now uses 'está chovendo' (estar + gerund)."
             }
           ]
         },
@@ -1601,7 +1627,8 @@
               "choices": [
                 "caro",
                 "carro"
-              ]
+              ],
+              "why": "rr is the long rolled r; 'caro' means expensive, a different word."
             },
             {
               "pt": "Eu bebo café na ___.",
@@ -1610,12 +1637,14 @@
               "choices": [
                 "xícara",
                 "chícara"
-              ]
+              ],
+              "why": "xícara starts with x pronounced 'sh'; 'chícara' is a common misspelling."
             },
             {
               "pt": "A ___ está aberta.",
               "en": "The window is open.",
-              "answer": "janela"
+              "answer": "janela",
+              "why": "j sounds like the 'zh' in measure; 'janela' means window."
             }
           ]
         },
@@ -1626,12 +1655,14 @@
             {
               "pt": "Meu carro é novo.",
               "en": "My car is new.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'carro' keeps the rr, and 'novo' agrees with masculine carro."
             },
             {
               "pt": "The window is open.",
               "en": "A janela está aberta.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "'A janela' is feminine, so the adjective takes the feminine 'aberta'."
             }
           ]
         },
@@ -1897,7 +1928,8 @@
                 "onibus",
                 "ônibus",
                 "onibos"
-              ]
+              ],
+              "why": "ônibus is stressed on the first syllable, which is why it carries the circumflex."
             },
             {
               "pt": "Eu bebo ___.",
@@ -1906,12 +1938,14 @@
               "choices": [
                 "agua",
                 "água"
-              ]
+              ],
+              "why": "água needs the acute accent on the stressed á."
             },
             {
               "pt": "Eu bebo ___ todo dia.",
               "en": "I drink coffee every day.",
-              "answer": "café"
+              "answer": "café",
+              "why": "café is oxytone, so the stressed final e takes an acute accent."
             }
           ]
         },
@@ -1922,12 +1956,14 @@
             {
               "pt": "Eu bebo água.",
               "en": "I drink water.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'bebo' is the first person of beber, and água keeps its accent."
             },
             {
               "pt": "I drink coffee every day.",
               "en": "Eu bebo café todo dia.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "'todo dia' means every day; café keeps its acute accent."
             }
           ]
         },
@@ -2099,12 +2135,14 @@
                 "gatos",
                 "gatoes",
                 "gato"
-              ]
+              ],
+              "why": "Words in -o take -s in the plural; 'gatoes' is not a form."
             },
             {
               "pt": "O plural de mulher é ___.",
               "en": "The plural of mulher is mulheres.",
-              "answer": "mulheres"
+              "answer": "mulheres",
+              "why": "Words ending in -r add -es: mulher becomes mulheres."
             },
             {
               "pt": "No fim da palavra, o o soa como ___.",
@@ -2114,7 +2152,8 @@
                 "u",
                 "o",
                 "a"
-              ]
+              ],
+              "why": "Final unstressed o is pronounced u in Brazilian Portuguese, though still written o."
             }
           ]
         },
@@ -2125,12 +2164,14 @@
             {
               "pt": "O gato é preto.",
               "en": "The cat is black.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'preto' agrees with masculine gato."
             },
             {
               "pt": "The cats are black.",
               "en": "Os gatos são pretos.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Article, noun and adjective all go plural: os gatos pretos."
             }
           ]
         },
@@ -2402,12 +2443,14 @@
                 "dois",
                 "dez",
                 "doze"
-              ]
+              ],
+              "why": "dez is ten; dois is two and doze is twelve — easy to mix up."
             },
             {
               "pt": "São ___ horas.",
               "en": "It is two o'clock.",
-              "answer": "duas"
+              "answer": "duas",
+              "why": "Hours are feminine because 'horas' is feminine, so duas, not dois."
             },
             {
               "pt": "Um, dois, ___, quatro.",
@@ -2416,7 +2459,8 @@
               "choices": [
                 "três",
                 "tres"
-              ]
+              ],
+              "why": "três needs the circumflex; 'tres' without it is misspelled."
             }
           ]
         },
@@ -2427,12 +2471,14 @@
             {
               "pt": "Eu tenho dois irmãos.",
               "en": "I have two brothers.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'tenho' expresses having, and irmão goes to irmãos in the plural."
             },
             {
               "pt": "It is three o'clock.",
               "en": "São três horas.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Telling the time uses 'São três horas' — plural verb with plural hours."
             }
           ]
         },
@@ -2744,7 +2790,8 @@
                 "segunda-feira",
                 "segunda feira",
                 "domingo"
-              ]
+              ],
+              "why": "Days of the week are hyphenated compounds; two separate words is wrong."
             },
             {
               "pt": "Meu aniversário é em ___.",
@@ -2753,12 +2800,14 @@
               "choices": [
                 "março",
                 "marco"
-              ]
+              ],
+              "why": "março (March) has the cedilla; 'marco' is a different word, a landmark."
             },
             {
               "pt": "O céu está ___.",
               "en": "The sky is blue.",
-              "answer": "azul"
+              "answer": "azul",
+              "why": "azul is invariable — one form for masculine and feminine."
             }
           ]
         },
@@ -2769,12 +2818,14 @@
             {
               "pt": "Hoje é segunda-feira.",
               "en": "Today is Monday.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'Hoje é' names the day, and the hyphen is part of segunda-feira."
             },
             {
               "pt": "The sky is blue.",
               "en": "O céu está azul.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "'O céu' is masculine, and azul does not change with gender."
             }
           ]
         },
@@ -3207,7 +3258,8 @@
                 "O",
                 "A",
                 "Um"
-              ]
+              ],
+              "why": "'problema' is masculine despite the -a ending, so it takes o."
             },
             {
               "pt": "As ___ estão na escola.",
@@ -3216,7 +3268,8 @@
               "choices": [
                 "crianças",
                 "criançãs"
-              ]
+              ],
+              "why": "crianças keeps the tilde ã and adds plural -s."
             },
             {
               "pt": "Eu moro ___ cidade.",
@@ -3226,7 +3279,8 @@
                 "na",
                 "no",
                 "em a"
-              ]
+              ],
+              "why": "em + a cidade contracts to na, because cidade is feminine."
             }
           ]
         },
@@ -3237,12 +3291,14 @@
             {
               "pt": "Os homens estão aqui.",
               "en": "The men are here.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "homens keeps the plural -ns, and 'estão' agrees with the plural subject."
             },
             {
               "pt": "I live in the city.",
               "en": "Eu moro na cidade.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "moro takes em, and em + a contracts to na before cidade."
             }
           ]
         },
@@ -3337,7 +3393,8 @@
                 "sou",
                 "estou",
                 "é"
-              ]
+              ],
+              "why": "Identity is permanent, so it uses ser: 'sou brasileiro'."
             },
             {
               "pt": "Eu ___ vinte anos.",
@@ -3347,12 +3404,14 @@
                 "sou",
                 "tenho",
                 "estou"
-              ]
+              ],
+              "why": "Age uses ter, not ser: 'tenho vinte anos'."
             },
             {
               "pt": "Boa ___! Até amanhã.",
               "en": "Good night! See you tomorrow.",
-              "answer": "noite"
+              "answer": "noite",
+              "why": "The night farewell is 'boa noite'; boa agrees with feminine noite."
             }
           ]
         },
@@ -3363,12 +3422,14 @@
             {
               "pt": "Meu nome é Alex e eu sou dos Estados Unidos.",
               "en": "My name is Alex and I am from the United States.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Origin uses ser + de, and de + os contracts to 'dos' Estados Unidos."
             },
             {
               "pt": "I don't understand. Can you repeat, please?",
               "en": "Eu não entendo. Você pode repetir, por favor?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "'não entendo' negates the verb, and 'você pode repetir' means can you repeat."
             }
           ]
         },

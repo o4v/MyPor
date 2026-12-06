@@ -70,6 +70,11 @@ export function PracticeRow({
 
       {phase === "done" ? (
         <>
+          <div className={`small ${score.matched === score.total && score.total > 0 ? "ok-text" : "miss-text"}`}>
+            {score.matched === score.total && score.total > 0
+              ? t("lesson.speakAllHeard")
+              : t("lesson.speakMissing")}
+          </div>
           <div className="practice-words">
             {matches.map((match, i) => (
               <span key={i} className={`word ${match.ok ? "ok" : "miss"}`}>

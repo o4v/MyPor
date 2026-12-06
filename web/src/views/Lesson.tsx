@@ -310,6 +310,7 @@ function QuestionCard({
   chosen?: number;
   onChoose: (i: number) => void;
 }) {
+  const t = useT();
   const answered = chosen !== undefined;
   return (
     <div style={{ marginBottom: 14 }}>
@@ -332,7 +333,11 @@ function QuestionCard({
           </button>
         );
       })}
-      {answered && question.why ? <div className="tiny muted">{question.why}</div> : null}
+      {answered && question.why ? (
+        <div className="tiny muted">
+          {t("lesson.whyLabel")}: {question.why}
+        </div>
+      ) : null}
     </div>
   );
 }

@@ -254,7 +254,8 @@
               "pt": "Espero que você ___ amanhã.",
               "en": "I hope you come tomorrow.",
               "answer": "venha",
-              "note": "vir → venha"
+              "note": "vir → venha",
+              "why": "Espero que venha — esperar que takes the present subjunctive, not the indicative vem."
             },
             {
               "pt": "É importante que nós ___ a verdade.",
@@ -264,7 +265,8 @@
                 "dizemos",
                 "digamos",
                 "dissemos"
-              ]
+              ],
+              "why": "É importante que digamos — impersonal expressions of importance take the subjunctive."
             },
             {
               "pt": "Duvido que ele ___ terminar hoje.",
@@ -274,18 +276,21 @@
                 "consegue",
                 "consiga",
                 "conseguiu"
-              ]
+              ],
+              "why": "Duvido que consiga — doubt triggers the subjunctive; consegue is indicative."
             },
             {
               "pt": "Peço que todos ___ o texto.",
               "en": "I ask that everyone read the text.",
-              "answer": "leiam"
+              "answer": "leiam",
+              "why": "Peço que todos leiam — pedir que takes the subjunctive, here the 3rd-person plural."
             },
             {
               "pt": "Não acho que ele ___ razão.",
               "en": "I don't think he's right.",
               "answer": "tenha",
-              "note": "A negated opinion takes the subjunctive."
+              "note": "A negated opinion takes the subjunctive.",
+              "why": "Não acho que tenha — a negated opinion of doubt takes the subjunctive."
             }
           ]
         },
@@ -296,22 +301,26 @@
             {
               "pt": "Duvido que ele consiga terminar hoje.",
               "en": "I doubt he can finish today.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Duvido que + subjunctive consiga; English 'doubt he can' hides the mood switch."
             },
             {
               "pt": "I hope you enjoy the trip.",
               "en": "Espero que você aproveite a viagem.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Espero que + subjunctive: aproveite, not the indicative aproveita."
             },
             {
               "pt": "É fundamental que a gente saiba os riscos.",
               "en": "It's essential that we know the risks.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "É fundamental que + subjunctive saiba; English 'that we know' reads as indicative."
             },
             {
               "pt": "I insist that you be present.",
               "en": "Faço questão de que você esteja presente.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Faço questão de que + subjunctive esteja; insistence takes the subjunctive."
             }
           ]
         },
@@ -632,7 +641,8 @@
               "pt": "Se eu ___ tempo, eu viajaria mais.",
               "en": "If I had time, I would travel more.",
               "answer": "tivesse",
-              "note": "ter → tivesse"
+              "note": "ter → tivesse",
+              "why": "Se tivesse — an unreal present condition takes the imperfect subjunctive."
             },
             {
               "pt": "Queria que você ___ aqui hoje.",
@@ -642,12 +652,14 @@
                 "está",
                 "estivesse",
                 "estiver"
-              ]
+              ],
+              "why": "Queria que estivesse — queria que takes the imperfect subjunctive, not está."
             },
             {
               "pt": "Se eles ___ o segredo, teriam contado.",
               "en": "If they knew the secret, they would have told.",
-              "answer": "soubessem"
+              "answer": "soubessem",
+              "why": "Se soubessem — unreal past condition; the result stays conditional (teriam contado)."
             },
             {
               "pt": "Seria melhor se a gente ___ mais cedo.",
@@ -657,12 +669,14 @@
                 "sai",
                 "saísse",
                 "sairia"
-              ]
+              ],
+              "why": "Seria melhor se a gente saísse — the if-clause takes the imperfect subjunctive."
             },
             {
               "pt": "Ele agiu como se nada ___ acontecido.",
               "en": "He acted as if nothing had happened.",
-              "answer": "tivesse"
+              "answer": "tivesse",
+              "why": "Como se + imperfect subjunctive: tivesse acontecido marks the counterfactual."
             }
           ]
         },
@@ -673,22 +687,26 @@
             {
               "pt": "Se eu soubesse, teria avisado você.",
               "en": "If I had known, I would have warned you.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Se + imperfect subjunctive soubesse with the conditional result teria avisado."
             },
             {
               "pt": "It would be better if we left earlier.",
               "en": "Seria melhor se a gente saísse mais cedo.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Seria melhor se ... saísse — the if-clause never takes the conditional."
             },
             {
               "pt": "Queria que você viesse com a gente.",
               "en": "I wanted you to come with us.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Queria que viesse — queria que takes the imperfect subjunctive, not vinha."
             },
             {
               "pt": "He spoke as if he owned the company.",
               "en": "Ele falou como se fosse o dono da empresa.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Como se fosse — 'as if' always takes the subjunctive."
             }
           ]
         },
@@ -958,7 +976,8 @@
               "pt": "Quando eu ___ o trabalho, te aviso.",
               "en": "When I finish the work, I'll let you know.",
               "answer": "terminar",
-              "note": "terminaram → terminar"
+              "note": "terminaram → terminar",
+              "why": "Quando + future subjunctive terminar; Portuguese avoids the present for a future 'when'."
             },
             {
               "pt": "Se você ___ tempo, passa aqui.",
@@ -968,12 +987,14 @@
                 "tem",
                 "tiver",
                 "terá"
-              ]
+              ],
+              "why": "Se tiver — future subjunctive for a real future condition; tem is present indicative."
             },
             {
               "pt": "Assim que eles ___, a gente começa.",
               "en": "As soon as they arrive, we start.",
-              "answer": "chegarem"
+              "answer": "chegarem",
+              "why": "Assim que eles chegarem — assim que takes the future subjunctive."
             },
             {
               "pt": "Enquanto ___ dúvidas, vamos discutir.",
@@ -983,12 +1004,14 @@
                 "há",
                 "houver",
                 "haverá"
-              ]
+              ],
+              "why": "Enquanto houver — future subjunctive of haver, not the present há."
             },
             {
               "pt": "Quem quer que ___, pode entrar.",
               "en": "Whoever it is may come in.",
-              "answer": "seja"
+              "answer": "seja",
+              "why": "Quem quer que seja — an indefinite relative takes the subjunctive."
             }
           ]
         },
@@ -999,22 +1022,26 @@
             {
               "pt": "Quando eu terminar, te ligo.",
               "en": "When I finish, I'll call you.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Quando eu terminar — future subjunctive after quando, though English uses the present."
             },
             {
               "pt": "As soon as they arrive, we'll start.",
               "en": "Assim que eles chegarem, começamos.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Assim que + future subjunctive chegarem; the main clause stays present (começamos)."
             },
             {
               "pt": "Enquanto houver vida, há esperança.",
               "en": "As long as there is life, there is hope.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Enquanto houver — future subjunctive of haver is the form to remember."
             },
             {
               "pt": "If you can, come early.",
               "en": "Se você puder, venha cedo.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Se você puder — future subjunctive of poder after a real se."
             }
           ]
         },
@@ -1326,7 +1353,8 @@
               "pt": "Eu ___ estudado todos os dias.",
               "en": "I have been studying every day.",
               "answer": "tenho",
-              "note": "tenho + particípio"
+              "note": "tenho + particípio",
+              "why": "Tenho estudado — present perfect continuous is ter in the present + participle."
             },
             {
               "pt": "Quando cheguei, ele já ___ saído.",
@@ -1336,12 +1364,14 @@
                 "tem",
                 "tinha",
                 "teria"
-              ]
+              ],
+              "why": "Já tinha saído — pluperfect: tinha + participle for 'had left'."
             },
             {
               "pt": "Até sexta eu ___ terminado o relatório.",
               "en": "By Friday I will have finished the report.",
-              "answer": "terei"
+              "answer": "terei",
+              "why": "Até sexta eu terei terminado — future perfect: terei + participle."
             },
             {
               "pt": "Espero que você ___ entendido.",
@@ -1351,12 +1381,14 @@
                 "tem",
                 "tenha",
                 "tinha"
-              ]
+              ],
+              "why": "Espero que tenha entendido — perfect subjunctive after espero que."
             },
             {
               "pt": "Se eu ___ sabido, teria vindo.",
               "en": "If I had known, I would have come.",
-              "answer": "tivesse"
+              "answer": "tivesse",
+              "why": "Se eu tivesse sabido — the unreal past uses tivesse + participle."
             }
           ]
         },
@@ -1367,22 +1399,26 @@
             {
               "pt": "Tenho trabalhado muito esta semana.",
               "en": "I have been working a lot this week.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Tenho trabalhado — 'have been working' is ter in the present + participle."
             },
             {
               "pt": "When you called, I had already left.",
               "en": "Quando você ligou, eu já tinha saído.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Já tinha saído — pluperfect for an action completed before another past action."
             },
             {
               "pt": "I hope you enjoyed it.",
               "en": "Espero que você tenha gostado.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Espero que tenha gostado — perfect subjunctive after espero que."
             },
             {
               "pt": "Até domingo, eles terão voltado.",
               "en": "By Sunday, they will have come back.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Terão voltado — future perfect: terão + participle for 'will have come back'."
             }
           ]
         },
@@ -1655,7 +1691,8 @@
               "pt": "Embora ___ caro, vou comprar.",
               "en": "Although it is expensive, I'll buy it.",
               "answer": "seja",
-              "note": "embora + subjuntivo"
+              "note": "embora + subjuntivo",
+              "why": "Embora seja — embora always takes the subjunctive."
             },
             {
               "pt": "Mesmo que a gente ___, precisamos decidir.",
@@ -1665,18 +1702,21 @@
                 "discorda",
                 "discorde",
                 "discordou"
-              ]
+              ],
+              "why": "Mesmo que a gente discorde — mesmo que takes the subjunctive, not discorda."
             },
             {
               "pt": "Apesar de ___ cansado, ele foi.",
               "en": "Despite being tired, he went.",
               "answer": "estar",
-              "note": "apesar de + infinitivo"
+              "note": "apesar de + infinitivo",
+              "why": "Apesar de estar — a pesar de takes the infinitive, never a conjugated verb."
             },
             {
               "pt": "Caso você ___ de ideia, me avise.",
               "en": "If you change your mind, let me know.",
-              "answer": "mude"
+              "answer": "mude",
+              "why": "Caso você mude — caso is a conditional connector that requires the subjunctive."
             },
             {
               "pt": "Por mais que eu ___, não consigo.",
@@ -1686,7 +1726,8 @@
                 "tento",
                 "tente",
                 "tentei"
-              ]
+              ],
+              "why": "Por mais que eu tente — the concessive takes the subjunctive."
             }
           ]
         },
@@ -1697,22 +1738,26 @@
             {
               "pt": "Embora o preço seja alto, a qualidade compensa.",
               "en": "Although the price is high, the quality makes up for it.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Embora + subjunctive seja; the concessive keeps its mood in translation."
             },
             {
               "pt": "Even if we disagree, we need to decide.",
               "en": "Mesmo que a gente discorde, precisamos decidir.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Mesmo que + subjunctive discorde; English 'even if we disagree' is indicative."
             },
             {
               "pt": "Apesar de não ter experiência, ele foi contratado.",
               "en": "Despite having no experience, he was hired.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Apesar de + infinitive ter, not a conjugated form."
             },
             {
               "pt": "If you change your mind, let me know.",
               "en": "Caso você mude de ideia, me avise.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Caso + subjunctive mude; caso works as the formal 'if'."
             }
           ]
         },
@@ -2043,7 +2088,8 @@
               "pt": "É um autor ___ livros eu admiro.",
               "en": "He's an author whose books I admire.",
               "answer": "cujos",
-              "note": "concorda com 'livros'"
+              "note": "concorda com 'livros'",
+              "why": "Cujos livros — cujo agrees with the following noun (livros), not with the owner."
             },
             {
               "pt": "A lei ___ lutamos foi aprovada.",
@@ -2053,17 +2099,20 @@
                 "que",
                 "pela qual",
                 "cuja"
-              ]
+              ],
+              "why": "A lei pela qual lutamos — lutar por keeps its preposition inside the relative."
             },
             {
               "pt": "A cidade ___ nasci cresceu muito.",
               "en": "The city where I was born has grown a lot.",
-              "answer": "onde"
+              "answer": "onde",
+              "why": "A cidade onde nasci — onde for place, with no preposition needed."
             },
             {
               "pt": "___ quem diga que é exagero.",
               "en": "Some say it is an exaggeration.",
-              "answer": "Há"
+              "answer": "Há",
+              "why": "Há quem diga — a fixed impersonal construction with the subjunctive diga."
             },
             {
               "pt": "___-se que os preços subiram.",
@@ -2073,7 +2122,8 @@
                 "Verifica",
                 "Verificar",
                 "Verificou"
-              ]
+              ],
+              "why": "Verifica-se que — impersonal se with a third-person singular verb."
             }
           ]
         },
@@ -2084,22 +2134,26 @@
             {
               "pt": "É um autor cujas ideias influenciaram gerações.",
               "en": "He is an author whose ideas influenced generations.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Cujas ideias — cujo agrees with ideias, feminine plural."
             },
             {
               "pt": "Some say the reform is inevitable.",
               "en": "Há quem diga que a reforma é inevitável.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Há quem diga — impersonal há + subjunctive; this is not 'alguns dizem'."
             },
             {
               "pt": "Constata-se que a violência caiu no estado.",
               "en": "It is observed that violence has fallen in the state.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Constata-se que — impersonal se keeps the verb singular."
             },
             {
               "pt": "The author whose book I read lives in Bahia.",
               "en": "O autor cujo livro eu li mora na Bahia.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Cujo livro — cujo agrees with livro, the possessed noun."
             }
           ]
         },
@@ -2438,18 +2492,21 @@
                 "porque",
                 "portanto",
                 "embora"
-              ]
+              ],
+              "why": "Porque gives the cause; portanto would state a conclusion instead."
             },
             {
               "pt": "Ele falou tão rápido ___ eu não entendi nada.",
               "en": "He spoke so fast that I understood nothing.",
-              "answer": "que"
+              "answer": "que",
+              "why": "Tão rápido que — the correlative tão ... que builds the consequence."
             },
             {
               "pt": "Deixei o recado para que ela ___.",
               "en": "I left the message so that she would know.",
               "answer": "soubesse",
-              "note": "para que + subjuntivo"
+              "note": "para que + subjuntivo",
+              "why": "Para que ela soubesse — a purpose clause with para que takes the subjunctive."
             },
             {
               "pt": "Não houve acordo; ___, a reunião terminou.",
@@ -2459,12 +2516,14 @@
                 "portanto",
                 "porque",
                 "caso"
-              ]
+              ],
+              "why": "Portanto marks the conclusion after a semicolon; porque would give a cause."
             },
             {
               "pt": "Estudamos ___ passar no exame.",
               "en": "We studied in order to pass the exam.",
-              "answer": "a fim de"
+              "answer": "a fim de",
+              "why": "A fim de + infinitive expresses purpose, like 'in order to'."
             }
           ]
         },
@@ -2475,22 +2534,26 @@
             {
               "pt": "Já que você insiste, eu explico.",
               "en": "Since you insist, I'll explain.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Já que introduces a cause the speaker treats as already known."
             },
             {
               "pt": "Since no one objects, let's approve it.",
               "en": "Já que ninguém se opõe, vamos aprovar.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Já que ninguém se opõe — the same causal connector in Portuguese."
             },
             {
               "pt": "Choveu; portanto, cancelamos.",
               "en": "It rained; therefore, we cancelled.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Choveu; portanto — a consequence connector after the semicolon."
             },
             {
               "pt": "We request that the document be sent by Friday.",
               "en": "Solicitamos o envio do documento até sexta-feira.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Solicitamos o envio — formal requests prefer the noun (o envio) to a que-clause."
             }
           ]
         },
@@ -2622,7 +2685,8 @@
             {
               "pt": "Embora ___ difícil, vamos tentar.",
               "en": "Although it is difficult, we'll try.",
-              "answer": "seja"
+              "answer": "seja",
+              "why": "Embora seja — the concessive subjunctive, same rule as s7-l5."
             },
             {
               "pt": "Quando eu ___, eu te aviso.",
@@ -2632,22 +2696,26 @@
                 "chego",
                 "chegar",
                 "chegarei"
-              ]
+              ],
+              "why": "Quando eu chegar — future subjunctive after quando; chego is present."
             },
             {
               "pt": "Ele já ___ saído quando liguei.",
               "en": "He had already left when I called.",
-              "answer": "tinha"
+              "answer": "tinha",
+              "why": "Já tinha saído — pluperfect before another past action."
             },
             {
               "pt": "Espero que você ___ o convite.",
               "en": "I hope you have received the invitation.",
-              "answer": "tenha recebido"
+              "answer": "tenha recebido",
+              "why": "Espero que tenha recebido — perfect subjunctive after espero que."
             },
             {
               "pt": "É um autor ___ obra estudei.",
               "en": "He is an author whose work I studied.",
-              "answer": "cuja"
+              "answer": "cuja",
+              "why": "Cuja obra — cuja agrees with obra, feminine singular."
             }
           ]
         },
@@ -2658,22 +2726,26 @@
             {
               "pt": "Embora o custo seja alto, o retorno social é maior.",
               "en": "Although the cost is high, the social return is greater.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Embora + subjunctive seja; the concessive stays subjunctive."
             },
             {
               "pt": "I would have gone, but it rained.",
               "en": "Eu teria ido, mas choveu.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Eu teria ido — conditional perfect for the unreal result; mas choveu gives the real cause."
             },
             {
               "pt": "As soon as they arrive, we'll start.",
               "en": "Assim que eles chegarem, começamos.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Assim que + future subjunctive chegarem; the main clause stays present."
             },
             {
               "pt": "Para concluir, defendo um modelo gradual.",
               "en": "To conclude, I argue for a gradual model.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Para concluir — a fixed infinitive connector meaning 'to conclude'."
             }
           ]
         },

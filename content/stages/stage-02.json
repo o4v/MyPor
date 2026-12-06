@@ -183,7 +183,8 @@
               "choices": [
                 "sou",
                 "estou"
-              ]
+              ],
+              "why": "Nationality is identity, so it takes ser: 'sou americano'."
             },
             {
               "pt": "Ela ___ cansada hoje.",
@@ -192,7 +193,8 @@
               "choices": [
                 "é",
                 "está"
-              ]
+              ],
+              "why": "Being tired today is a temporary state, so estar: 'está cansada'."
             },
             {
               "pt": "Onde ___ o banheiro?",
@@ -201,7 +203,8 @@
               "choices": [
                 "é",
                 "está"
-              ]
+              ],
+              "why": "The location of a person or thing takes estar: 'onde está'."
             },
             {
               "pt": "Eu ___ com fome.",
@@ -210,7 +213,8 @@
               "choices": [
                 "sou",
                 "estou"
-              ]
+              ],
+              "why": "Hunger is a passing state, expressed with estar + com: 'estou com fome'."
             }
           ]
         },
@@ -221,12 +225,14 @@
             {
               "pt": "Ela está cansada hoje.",
               "en": "She is tired today.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "estar marks a temporary condition, and cansada agrees with feminine ela."
             },
             {
               "pt": "I am Brazilian.",
               "en": "Eu sou brasileiro.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Nationality uses ser, so 'eu sou brasileiro'."
             }
           ]
         },
@@ -600,7 +606,8 @@
                 "somos",
                 "são",
                 "é"
-              ]
+              ],
+              "why": "nós takes somos in the present of ser."
             },
             {
               "pt": "A gente ___ de São Paulo.",
@@ -609,7 +616,8 @@
               "choices": [
                 "somos",
                 "é"
-              ]
+              ],
+              "why": "'a gente' means we but takes the third-person singular é."
             },
             {
               "pt": "Vocês ___ estudantes?",
@@ -619,7 +627,8 @@
                 "são",
                 "é",
                 "somos"
-              ]
+              ],
+              "why": "vocês takes são, the same form as eles."
             }
           ]
         },
@@ -630,12 +639,14 @@
             {
               "pt": "Nós somos amigos.",
               "en": "We are friends.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "somos agrees with nós, and amigos goes plural with it."
             },
             {
               "pt": "He is an engineer.",
               "en": "Ele é engenheiro.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Professions take no article: 'ele é engenheiro', not 'um engenheiro'."
             }
           ]
         },
@@ -927,12 +938,14 @@
               "choices": [
                 "sou",
                 "estou"
-              ]
+              ],
+              "why": "Location takes estar: 'estou em casa'."
             },
             {
               "pt": "O restaurante ___ fechado hoje.",
               "en": "The restaurant is closed today.",
-              "answer": "está"
+              "answer": "está",
+              "why": "A restaurant being closed today is temporary, so está."
             },
             {
               "pt": "Nós ___ prontos.",
@@ -941,7 +954,8 @@
               "choices": [
                 "estamos",
                 "estão"
-              ]
+              ],
+              "why": "nós takes estamos; 'estão' would be eles."
             }
           ]
         },
@@ -952,12 +966,14 @@
             {
               "pt": "Eu estou no trabalho.",
               "en": "I am at work.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "estar for location, and 'no' is em + o trabalho."
             },
             {
               "pt": "They are at the beach.",
               "en": "Eles estão na praia.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "eles takes estão, and 'na praia' is em + a."
             }
           ]
         },
@@ -1267,7 +1283,8 @@
               "choices": [
                 "sou",
                 "tenho"
-              ]
+              ],
+              "why": "Possession uses ter, never ser, so 'eu tenho dois irmãos'."
             },
             {
               "pt": "Você ___ tempo hoje?",
@@ -1276,7 +1293,8 @@
               "choices": [
                 "tem",
                 "têm"
-              ]
+              ],
+              "why": "você takes tem; 'têm' with the circumflex is for eles."
             },
             {
               "pt": "___ um mercado perto daqui.",
@@ -1286,7 +1304,8 @@
                 "Tem",
                 "Tenho",
                 "É"
-              ]
+              ],
+              "why": "Spoken Brazilian uses tem for existential 'there is', not 'há'."
             }
           ]
         },
@@ -1297,12 +1316,14 @@
             {
               "pt": "Eu tenho que trabalhar amanhã.",
               "en": "I have to work tomorrow.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'ter que' + infinitive expresses obligation: 'tenho que trabalhar'."
             },
             {
               "pt": "There is a bathroom here.",
               "en": "Tem um banheiro aqui.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Existential 'there is' is 'tem' in everyday speech."
             }
           ]
         },
@@ -1652,7 +1673,8 @@
               "choices": [
                 "moro",
                 "mora"
-              ]
+              ],
+              "why": "eu takes the -o ending: moro."
             },
             {
               "pt": "Nós ___ arroz e feijão.",
@@ -1661,7 +1683,8 @@
               "choices": [
                 "comemos",
                 "comem"
-              ]
+              ],
+              "why": "nós takes the -mos ending: comemos."
             },
             {
               "pt": "A gente ___ perto daqui.",
@@ -1670,7 +1693,8 @@
               "choices": [
                 "moramos",
                 "mora"
-              ]
+              ],
+              "why": "'a gente' takes the third-person singular mora, not moramos."
             }
           ]
         },
@@ -1681,12 +1705,14 @@
             {
               "pt": "Eu falo português.",
               "en": "I speak Portuguese.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "falar becomes falo for eu, and languages stay lowercase."
             },
             {
               "pt": "We study at night.",
               "en": "Nós estudamos à noite.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "estudar becomes estudamos for nós, and 'à noite' takes the crase."
             }
           ]
         },
@@ -1973,7 +1999,8 @@
               "choices": [
                 "vou",
                 "vai"
-              ]
+              ],
+              "why": "ir is irregular: eu vou, but ele vai."
             },
             {
               "pt": "Eles ___ dois filhos.",
@@ -1982,7 +2009,8 @@
               "choices": [
                 "tem",
                 "têm"
-              ]
+              ],
+              "why": "eles takes têm with a circumflex; tem is singular."
             },
             {
               "pt": "Eu não ___ o nome dele.",
@@ -1991,7 +2019,8 @@
               "choices": [
                 "sabo",
                 "sei"
-              ]
+              ],
+              "why": "saber is irregular in the first person: eu sei, never 'sabo'."
             }
           ]
         },
@@ -2002,12 +2031,14 @@
             {
               "pt": "Eu quero viajar em julho.",
               "en": "I want to travel in July.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "querer + infinitive, and months are lowercase in Portuguese."
             },
             {
               "pt": "Can you speak more slowly?",
               "en": "Você pode falar mais devagar?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "'pode falar' means can you speak; 'mais devagar' is more slowly."
             }
           ]
         },
@@ -2385,17 +2416,20 @@
               "choices": [
                 "acordo",
                 "acorda"
-              ]
+              ],
+              "why": "acordar is not reflexive: 'eu acordo', with no pronoun."
             },
             {
               "pt": "Eu ___ banho de manhã.",
               "en": "I take a shower in the morning.",
-              "answer": "tomo"
+              "answer": "tomo",
+              "why": "The expression is 'tomar banho', so eu tomo banho."
             },
             {
               "pt": "São ___ horas.",
               "en": "It is two o'clock.",
-              "answer": "duas"
+              "answer": "duas",
+              "why": "Hours are feminine, so 'duas horas', not dois."
             }
           ]
         },
@@ -2406,12 +2440,14 @@
             {
               "pt": "Eu almoço ao meio-dia.",
               "en": "I have lunch at noon.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "almoçar becomes almoço for eu, and 'ao meio-dia' means at noon."
             },
             {
               "pt": "I go to sleep at eleven.",
               "en": "Eu durmo às onze.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "dormir expresses going to sleep, and time uses 'às onze'."
             }
           ]
         },
@@ -2669,12 +2705,14 @@
                 "Onde",
                 "Quem",
                 "Quando"
-              ]
+              ],
+              "why": "'onde' asks about place; 'quem' would ask who."
             },
             {
               "pt": "___ custa o café?",
               "en": "How much is the coffee?",
-              "answer": "Quanto"
+              "answer": "Quanto",
+              "why": "'quanto custa' is the fixed way to ask a price."
             },
             {
               "pt": "___ você está triste?",
@@ -2683,7 +2721,8 @@
               "choices": [
                 "Por que",
                 "Porque"
-              ]
+              ],
+              "why": "In a question it is two words, 'por que'; 'porque' means because."
             }
           ]
         },
@@ -2694,12 +2733,14 @@
             {
               "pt": "Onde você mora?",
               "en": "Where do you live?",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'onde' asks place, and mora is the você form of morar."
             },
             {
               "pt": "How old are you?",
               "en": "Quantos anos você tem?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Age uses ter: 'quantos anos você tem', not ser."
             }
           ]
         },
@@ -2994,7 +3035,8 @@
               "choices": [
                 "Meu",
                 "Minha"
-              ]
+              ],
+              "why": "casa is feminine, so the possessive is minha."
             },
             {
               "pt": "O irmão ___ é médico.",
@@ -3003,7 +3045,8 @@
               "choices": [
                 "dele",
                 "dela"
-              ]
+              ],
+              "why": "'dela' means her; 'dele' would mean his."
             },
             {
               "pt": "___ pai é professor.",
@@ -3012,7 +3055,8 @@
               "choices": [
                 "Meu",
                 "Minha"
-              ]
+              ],
+              "why": "pai is masculine, so the possessive is meu."
             }
           ]
         },
@@ -3023,12 +3067,14 @@
             {
               "pt": "Minha família mora no Brasil.",
               "en": "My family lives in Brazil.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "família is feminine, and mora agrees with it in the third person."
             },
             {
               "pt": "Her house is near the beach.",
               "en": "A casa dela é perto da praia.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Possession with dela follows the noun: 'a casa dela'; 'perto da' is near the."
             }
           ]
         },
@@ -3278,7 +3324,8 @@
                 "Este",
                 "Esta",
                 "Isto"
-              ]
+              ],
+              "why": "livro is masculine, so este; 'isto' is a pronoun, not an adjective."
             },
             {
               "pt": "Eu gosto ___ filme.",
@@ -3287,7 +3334,8 @@
               "choices": [
                 "desse",
                 "deste"
-              ]
+              ],
+              "why": "desse points to something near you; deste points to something near me."
             },
             {
               "pt": "Eu moro ___ rua.",
@@ -3296,7 +3344,8 @@
               "choices": [
                 "nesta",
                 "naquela"
-              ]
+              ],
+              "why": "naquela means that one over there; nesta would mean this one here."
             }
           ]
         },
@@ -3307,12 +3356,14 @@
             {
               "pt": "Este café está ótimo.",
               "en": "This coffee is excellent.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "este refers to what is near the speaker, and café is masculine."
             },
             {
               "pt": "How much is this shirt?",
               "en": "Quanto custa esta camisa?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "camisa is feminine, so 'esta camisa'; price uses 'quanto custa'."
             }
           ]
         },
@@ -3547,7 +3598,8 @@
                 "no",
                 "na",
                 "em o"
-              ]
+              ],
+              "why": "Brasil is masculine, so em + o contracts to no."
             },
             {
               "pt": "Eu sou ___ Estados Unidos.",
@@ -3556,7 +3608,8 @@
               "choices": [
                 "dos",
                 "das"
-              ]
+              ],
+              "why": "Estados Unidos is plural masculine, so de + os becomes dos."
             },
             {
               "pt": "Ela vai ___ praia.",
@@ -3566,7 +3619,8 @@
                 "à",
                 "ao",
                 "a a"
-              ]
+              ],
+              "why": "'ir a + a praia' contracts to à praia, with the crase."
             }
           ]
         },
@@ -3577,12 +3631,14 @@
             {
               "pt": "Eu vou ao trabalho às oito.",
               "en": "I go to work at eight.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "'ao trabalho' is a + o, and 'às oito' takes the crase."
             },
             {
               "pt": "She is from Brazil.",
               "en": "Ela é do Brasil.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Origin uses ser + de, and de + o Brasil becomes do Brasil."
             }
           ]
         },
@@ -3676,7 +3732,8 @@
               "choices": [
                 "sou",
                 "estou"
-              ]
+              ],
+              "why": "A profession is identity, so it takes ser: 'sou professor'."
             },
             {
               "pt": "Hoje eu ___ em casa.",
@@ -3685,12 +3742,14 @@
               "choices": [
                 "sou",
                 "estou"
-              ]
+              ],
+              "why": "Being at home today is a temporary state, so estar: 'estou em casa'."
             },
             {
               "pt": "Eu ___ trinta anos.",
               "en": "I am thirty years old.",
-              "answer": "tenho"
+              "answer": "tenho",
+              "why": "Age uses ter, not ser: 'tenho trinta anos'."
             }
           ]
         },
@@ -3701,12 +3760,14 @@
             {
               "pt": "Eu acordo às sete e vou para o trabalho de trem.",
               "en": "I wake up at seven and go to work by train.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "acordar takes no pronoun, and 'de trem' names the transport."
             },
             {
               "pt": "My family lives in Brazil.",
               "en": "Minha família mora no Brasil.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "família is feminine, and 'no Brasil' is em + o."
             }
           ]
         },

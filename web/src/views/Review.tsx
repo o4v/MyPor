@@ -5,6 +5,7 @@ import { mistakes, type Mistake } from "../lib/mistakes";
 import { compareWords, scoreOf, sameText } from "../lib/match";
 import { useT } from "../lib/i18n";
 import { Section, SpeakButtons } from "../components/ui";
+import { Reason } from "../components/Exercises";
 import type { VocabEntry } from "../lib/types";
 
 /** Course words plus homework words, so a missed homework card can be shown. */
@@ -273,7 +274,7 @@ function MistakeCard({
               </button>
             );
           })}
-          {answered && mistake.why ? <div className="tiny muted">{mistake.why}</div> : null}
+          {answered ? <Reason text={mistake.why} /> : null}
         </div>
       ) : mistake.kind === "fill" ? (
         <div style={{ marginTop: 8 }}>
@@ -315,11 +316,14 @@ function MistakeCard({
               </button>
             </div>
           )}
-          {answered && !correct ? (
-            <div className="tiny miss-text">
-              {t("lesson.answerIs", { answer: mistake.answer })}
+          {answered ? (
+            <div className={`tiny ${correct ? "ok-text" : "miss-text"}`}>
+              {correct
+                ? t("lesson.correctShort")
+                : t("lesson.answerIs", { answer: mistake.answer })}
             </div>
           ) : null}
+          {answered ? <Reason text={mistake.why} /> : null}
         </div>
       ) : (
         <div style={{ marginTop: 8 }}>
@@ -348,11 +352,14 @@ function MistakeCard({
           >
             {t("common.check")}
           </button>
-          {answered && !correct ? (
-            <div className="tiny miss-text">
-              {t("lesson.answerIs", { answer: mistake.answer })}
+          {answered ? (
+            <div className={`tiny ${correct ? "ok-text" : "miss-text"}`}>
+              {correct
+                ? t("lesson.correctShort")
+                : t("lesson.answerIs", { answer: mistake.answer })}
             </div>
           ) : null}
+          {answered ? <Reason text={mistake.why} /> : null}
         </div>
       )}
 

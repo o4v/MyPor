@@ -20,6 +20,8 @@ export type Item = {
   answers?: string[];
   choices?: string[];
   direction?: string;
+  /* why the answer is what it is; shown after the item is checked */
+  why?: string;
 };
 
 export type Question = { q: string; choices?: string[]; answer?: number; why?: string };

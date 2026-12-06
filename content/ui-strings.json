@@ -317,5 +317,12 @@
   "review.mistakeDone": {
     "en": "That is every mistake for now.",
     "pt": "Por enquanto, todos os erros foram corrigidos."
-  }
+  },
+  "lesson.whyLabel": { "en": "Why", "pt": "Por quê" },
+  "lesson.notQuite": { "en": "Not quite", "pt": "Ainda não" },
+  "lesson.speakMissing": {
+    "en": "Words in red were not heard — say them slowly and separately.",
+    "pt": "As palavras em vermelho não foram ouvidas — diga devagar e separadas."
+  },
+  "lesson.speakAllHeard": { "en": "Every word was heard.", "pt": "Todas as palavras foram ouvidas." }
 }

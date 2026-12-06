@@ -242,7 +242,8 @@
               "pt": "Segundo a Defesa Civil, foram ___ quarenta e duas ocorrências.",
               "en": "According to Civil Defence, forty-two incidents were recorded.",
               "answer": "registradas",
-              "note": "o particípio concorda com 'ocorrências'"
+              "note": "o particípio concorda com 'ocorrências'",
+              "why": "Foram registradas — passive ser + participle agreeing with ocorrências (feminine plural)."
             },
             {
               "pt": "Duas pessoas ___ feridas e levadas ao hospital.",
@@ -252,17 +253,20 @@
                 "ficou",
                 "ficaram",
                 "ficavam"
-              ]
+              ],
+              "why": "Duas pessoas ficaram feridas — ficar + adjective describes the resulting state."
             },
             {
               "pt": "A ___ é de mais chuva durante a madrugada.",
               "en": "More rain is forecast overnight.",
-              "answer": "previsão"
+              "answer": "previsão",
+              "why": "A previsão é de — previsão is feminine, so a previsão, and the forecast is 'of' rain."
             },
             {
               "pt": "___ acordo com a prefeitura, as aulas estão suspensas.",
               "en": "According to the city government, classes are suspended.",
-              "answer": "De"
+              "answer": "De",
+              "why": "De acordo com — a fixed phrase; 'em acordo' would mean an agreement."
             },
             {
               "pt": "Espera-se que a chuva ___ à noite.",
@@ -272,7 +276,8 @@
                 "diminui",
                 "diminua",
                 "diminuiu"
-              ]
+              ],
+              "why": "Espera-se que a chuva diminua — espera-se que takes the subjunctive."
             }
           ]
         },
@@ -283,22 +288,26 @@
             {
               "pt": "Foram registradas quarenta e duas ocorrências de alagamento.",
               "en": "Forty-two flooding incidents were recorded.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Foram registradas — passive with ser, participle agreeing with ocorrências."
             },
             {
               "pt": "According to Civil Defence, nobody was injured.",
               "en": "Segundo a Defesa Civil, ninguém ficou ferido.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Ninguém ficou ferido — ficar + adjective for the state, and ninguém is singular."
             },
             {
               "pt": "A previsão é de mais chuva durante a madrugada.",
               "en": "More rain is forecast overnight.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "A previsão é de — keep the preposition de after previsão é."
             },
             {
               "pt": "Two people were taken to hospital.",
               "en": "Duas pessoas foram levadas ao hospital.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Foram levadas — passive with ser; the participle agrees with pessoas, feminine plural."
             }
           ]
         },
@@ -615,12 +624,14 @@
             {
               "pt": "___ , tipo assim, eu morei em Curitiba dois anos.",
               "en": "So, like, I lived in Curitiba for two years.",
-              "answer": "Então"
+              "answer": "Então",
+              "why": "Então opens a spoken narrative, much like 'so'."
             },
             {
               "pt": "___ ele chegou e falou que ia embora.",
               "en": "Then he arrived and said he was leaving.",
-              "answer": "Aí"
+              "answer": "Aí",
+              "why": "Aí marks the next beat in a spoken story, like 'then'."
             },
             {
               "pt": "É difícil, ___?",
@@ -630,12 +641,14 @@
                 "né",
                 "tipo",
                 "enfim"
-              ]
+              ],
+              "why": "Né? is the spoken tag question for 'isn't it?'."
             },
             {
               "pt": "___ é, a vida é assim.",
               "en": "Tell me about it, that's life.",
-              "answer": "Pois"
+              "answer": "Pois",
+              "why": "Pois é agrees with what was just said; pois alone is not the phrase."
             },
             {
               "pt": "Não ___ mais esse calor.",
@@ -645,7 +658,8 @@
                 "aguento",
                 "aguenta",
                 "aguentei"
-              ]
+              ],
+              "why": "Eu não aguento — first person aguento to match eu."
             }
           ]
         },
@@ -656,22 +670,26 @@
             {
               "pt": "Eu não sei como você aguentou o frio.",
               "en": "I don't know how you put up with the cold.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Aguentou — pretérito perfeito of aguentar for você."
             },
             {
               "pt": "By the way, did you see the email?",
               "en": "Aliás, você viu o e-mail?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Aliás is the spoken 'by the way'."
             },
             {
               "pt": "Enfim, foi um dia longo.",
               "en": "Anyway, it was a long day.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Enfim closes a topic, like 'anyway'."
             },
             {
               "pt": "I don't know, maybe in a few years.",
               "en": "Sei lá, talvez daqui a uns anos.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Sei lá — a fixed spoken phrase for 'I don't know'."
             }
           ]
         },
@@ -951,7 +969,8 @@
             {
               "pt": "Há ___ tempo a senhora cozinha aqui?",
               "en": "How long have you cooked here?",
-              "answer": "quanto"
+              "answer": "quanto",
+              "why": "Há quanto tempo — duration questions use há + quanto tempo."
             },
             {
               "pt": "Eu comecei ___ dezessete anos.",
@@ -961,18 +980,21 @@
                 "com",
                 "em",
                 "aos"
-              ]
+              ],
+              "why": "Comecei com dezessete anos — com for the age at which an activity started."
             },
             {
               "pt": "Ela disse que o tempero ___ memória.",
               "en": "She said seasoning is memory.",
               "answer": "é",
-              "note": "o discurso indireto mantém o presente"
+              "note": "o discurso indireto mantém o presente",
+              "why": "Disse que ... é — a general truth stays in the present inside reported speech."
             },
             {
               "pt": "Quando perguntaram, ela respondeu que não ___ contar.",
               "en": "When they asked, she answered that she wasn't going to tell.",
-              "answer": "ia"
+              "answer": "ia",
+              "why": "Respondeu que não ia contar — ia is the future-in-the-past of ir."
             },
             {
               "pt": "O entrevistado ___ da pergunta duas vezes.",
@@ -982,7 +1004,8 @@
                 "desviou",
                 "desvia",
                 "desviar"
-              ]
+              ],
+              "why": "Desviou da pergunta — pretérito perfeito for the completed evasion."
             }
           ]
         },
@@ -993,22 +1016,26 @@
             {
               "pt": "Dona Nilda contou que começou a cozinhar aos dezessete anos.",
               "en": "Dona Nilda said she started cooking at seventeen.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Contou que começou — reported speech moves the verb into the pretérito perfeito."
             },
             {
               "pt": "She said seasoning is memory, not a recipe.",
               "en": "Ela disse que tempero é memória, não receita.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Disse que tempero é memória — general truths stay present in reported speech."
             },
             {
               "pt": "Ela pediu ao filho que sentasse ali.",
               "en": "She asked her son to sit there.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Pediu ao filho que sentasse — pedir que takes the imperfect subjunctive."
             },
             {
               "pt": "The reporter pressed the question twice.",
               "en": "A repórter insistiu na pergunta duas vezes.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Insistiu na pergunta — insistir em, in the pretérito perfeito."
             }
           ]
         },
@@ -1329,7 +1356,8 @@
             {
               "pt": "Retificado, canalizado e ___, o rio desapareceu.",
               "en": "Straightened, channelled and covered over, the river vanished.",
-              "answer": "coberto"
+              "answer": "coberto",
+              "why": "Coberto agrees with rio, masculine singular, in the fronted participle phrase."
             },
             {
               "pt": "As casas ___ construídas depois da obra.",
@@ -1339,17 +1367,20 @@
                 "foi",
                 "foram",
                 "era"
-              ]
+              ],
+              "why": "As casas foram construídas — passive ser + participle agreeing with casas."
             },
             {
               "pt": "Onde hoje passa uma avenida, ___ uma várzea.",
               "en": "Where an avenue now runs, there was a flood plain.",
-              "answer": "havia"
+              "answer": "havia",
+              "why": "Havia uma várzea — the imperfect of haver for what used to exist."
             },
             {
               "pt": "A enchente ___ as casas de madeira.",
               "en": "The flood took the wooden houses.",
-              "answer": "levou"
+              "answer": "levou",
+              "why": "A enchente levou — pretérito perfeito for the completed event."
             },
             {
               "pt": "O documentário ___ a desigualdade urbana.",
@@ -1359,7 +1390,8 @@
                 "aborda",
                 "aborde",
                 "abordou"
-              ]
+              ],
+              "why": "O documentário aborda — present tense for what the film does."
             }
           ]
         },
@@ -1370,22 +1402,26 @@
             {
               "pt": "Construída em 1940, a avenida segue o leito do antigo rio.",
               "en": "Built in 1940, the avenue follows the bed of the old river.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Construída agrees with a avenida, feminine, in the fronted participle clause."
             },
             {
               "pt": "Today it's cars, it's noise, it's all asphalt.",
               "en": "Hoje é carro, é barulho, é tudo asfalto.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Hoje é carro, é barulho — repeated é for a list, with no article."
             },
             {
               "pt": "Concluído o documentário, a equipe voltou ao bairro.",
               "en": "Once the documentary was finished, the crew went back to the neighbourhood.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Concluído o documentário — absolute participle clause agreeing with documentário."
             },
             {
               "pt": "The river changed shape and purpose.",
               "en": "O rio mudou de forma e de função.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Mudou de forma e de função — mudar de for a change of form or purpose."
             }
           ]
         },
@@ -1658,12 +1694,14 @@
             {
               "pt": "A graça está no ___ da piada.",
               "en": "The funny part is at the end of the joke.",
-              "answer": "final"
+              "answer": "final",
+              "why": "No final — 'at the end', with final masculine here."
             },
             {
               "pt": "Ele contou uma piada sem ___.",
               "en": "He told a lame joke.",
-              "answer": "graça"
+              "answer": "graça",
+              "why": "Sem graça — a fixed expression meaning 'flat' or 'unfunny'."
             },
             {
               "pt": "A plateia ___ na hora.",
@@ -1673,17 +1711,20 @@
                 "riu",
                 "ria",
                 "ri"
-              ]
+              ],
+              "why": "A plateia riu — pretérito perfeito for the completed reaction."
             },
             {
               "pt": "A piada depende de um duplo ___.",
               "en": "The joke depends on a double meaning.",
-              "answer": "sentido"
+              "answer": "sentido",
+              "why": "Duplo sentido — the fixed collocation for a double meaning."
             },
             {
               "pt": "O show é todo de ___.",
               "en": "The show is entirely improvised.",
-              "answer": "improviso"
+              "answer": "improviso",
+              "why": "Todo de improviso — de + noun after todo."
             }
           ]
         },
@@ -1694,22 +1735,26 @@
             {
               "pt": "A graça está no final.",
               "en": "The funny part is at the end.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "A graça está no final — estar for where the funny part sits."
             },
             {
               "pt": "He told a joke and the audience laughed.",
               "en": "Ele contou uma piada e a plateia riu.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "A plateia riu — pretérito perfeito of rir, third person plural."
             },
             {
               "pt": "A autoironia é marca do humor brasileiro.",
               "en": "Self-mockery is a mark of Brazilian humour.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "A autoironia é marca — ser for a defining characteristic."
             },
             {
               "pt": "Sabe por que o livro de matemática se matou? Porque tinha muitos problemas.",
               "en": "Know why the maths book killed itself? Because it had too many problems.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Tinha muitos problemas — imperfect for the joke's setup; the pun needs problemas."
             }
           ]
         },
@@ -2020,12 +2065,14 @@
             {
               "pt": "Não existe um \"sotaque brasileiro\" ___.",
               "en": "There is no single Brazilian accent.",
-              "answer": "único"
+              "answer": "único",
+              "why": "Único — 'single, one only', agreeing with um sotaque, masculine."
             },
             {
               "pt": "No Rio de Janeiro, o s final soa como ___.",
               "en": "In Rio, the final s sounds like 'sh'.",
-              "answer": "ch"
+              "answer": "ch",
+              "why": "Soa como ch — the carioca final s is described by its 'sh' sound."
             },
             {
               "pt": "Em Minas Gerais, \"ocê\" é a redução de ___.",
@@ -2035,12 +2082,14 @@
                 "você",
                 "tu",
                 "senhor"
-              ]
+              ],
+              "why": "Ocê is a Minas reduction of você, not a different pronoun."
             },
             {
               "pt": "No Sul, dizem \"bah, ___\" para mostrar espanto.",
               "en": "In the South they say 'bah, tchê' to show surprise.",
-              "answer": "tchê"
+              "answer": "tchê",
+              "why": "Bah, tchê — a fixed Southern interjection."
             },
             {
               "pt": "No Nordeste, o ___ é mais cantado.",
@@ -2050,7 +2099,8 @@
                 "ritmo",
                 "sotaque",
                 "tempo"
-              ]
+              ],
+              "why": "O ritmo é mais cantado — the accent's rhythm, not its 'time'."
             }
           ]
         },
@@ -2061,22 +2111,26 @@
             {
               "pt": "Variação regional não é erro.",
               "en": "Regional variation is not a mistake.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Variação regional não é erro — ser for a judgement, not a temporary state."
             },
             {
               "pt": "In São Paulo the unstressed vowel almost disappears.",
               "en": "Em São Paulo, a vogal átona quase some.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "A vogal átona quase some — átona is the unstressed vowel; some from sumir."
             },
             {
               "pt": "O sotaque dela é carioca.",
               "en": "Her accent is from Rio.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "O sotaque dela é carioca — dele/dela for possession; carioca never changes form."
             },
             {
               "pt": "Train your ear for features, not stereotypes.",
               "en": "Treine o ouvido para traços, não para estereótipos.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Treine o ouvido — imperative treine, and traços for 'features'."
             }
           ]
         },

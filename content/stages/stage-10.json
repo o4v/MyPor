@@ -26,16 +26,40 @@
           "pt": "Ao verme que primeiro roeu as frias carnes do meu cadáver dedico com saudosa lembrança estas memórias póstumas.",
           "en": "To the worm that first gnawed at the cold flesh of my corpse, I dedicate with fond remembrance these posthumous memoirs.",
           "glossary": [
-            { "pt": "o verme", "en": "worm" },
-            { "pt": "roer", "en": "to gnaw" },
-            { "pt": "o cadáver", "en": "corpse" },
-            { "pt": "saudosa lembrança", "en": "fond remembrance" },
-            { "pt": "póstumo", "en": "posthumous" }
+            {
+              "pt": "o verme",
+              "en": "worm"
+            },
+            {
+              "pt": "roer",
+              "en": "to gnaw"
+            },
+            {
+              "pt": "o cadáver",
+              "en": "corpse"
+            },
+            {
+              "pt": "saudosa lembrança",
+              "en": "fond remembrance"
+            },
+            {
+              "pt": "póstumo",
+              "en": "posthumous"
+            }
           ],
           "questions": [
-            { "q": "A quem o narrador dedica o livro?", "a": "Ao verme que roeu seu cadáver — não a uma pessoa." },
-            { "q": "Que efeito a escolha produz?", "a": "Ironia e autoescárnio: o narrador morto zomba da solenidade das dedicatórias." },
-            { "q": "O que a dedicatória anuncia sobre o resto do livro?", "a": "Que a voz narrativa será irreverente e que a morte organiza o olhar sobre a vida." }
+            {
+              "q": "A quem o narrador dedica o livro?",
+              "a": "Ao verme que roeu seu cadáver — não a uma pessoa."
+            },
+            {
+              "q": "Que efeito a escolha produz?",
+              "a": "Ironia e autoescárnio: o narrador morto zomba da solenidade das dedicatórias."
+            },
+            {
+              "q": "O que a dedicatória anuncia sobre o resto do livro?",
+              "a": "Que a voz narrativa será irreverente e que a morte organiza o olhar sobre a vida."
+            }
           ]
         },
         {
@@ -47,45 +71,178 @@
           "type": "vocab",
           "title": "Vocabulário de análise literária",
           "items": [
-            { "pt": "o narrador / a narradora", "en": "narrator", "pos": "noun", "example": "O narrador de Brás Cubas já está morto.", "exampleEn": "The narrator of Brás Cubas is already dead." },
-            { "pt": "o foco narrativo", "en": "narrative point of view", "pos": "noun", "gender": "m", "example": "O foco narrativo é a primeira pessoa.", "exampleEn": "The narrative point of view is first person." },
-            { "pt": "a ironia", "en": "irony", "pos": "noun", "gender": "f", "example": "A ironia machadiana é discreta e constante.", "exampleEn": "Machadian irony is discreet and constant." },
-            { "pt": "o narrador não confiável", "en": "unreliable narrator", "pos": "phrase", "gender": "m", "example": "Bento Santiago é um narrador não confiável.", "exampleEn": "Bento Santiago is an unreliable narrator." },
-            { "pt": "a crítica social", "en": "social critique", "pos": "noun", "gender": "f", "example": "O romance faz crítica social pelo riso.", "exampleEn": "The novel delivers social critique through laughter." },
-            { "pt": "o favor", "en": "the favour (a key social mechanism)", "pos": "noun", "gender": "m", "example": "A sociedade de favores sustenta o personagem.", "exampleEn": "The favour economy sustains the character." },
-            { "pt": "a aparência", "en": "appearance, outward show", "pos": "noun", "gender": "f", "example": "O romance separa aparência e interesse.", "exampleEn": "The novel separates appearance from self-interest." },
-            { "pt": "a hipocrisia", "en": "hypocrisy", "pos": "noun", "gender": "f", "example": "A hipocrisia social é tema central.", "exampleEn": "Social hypocrisy is a central theme." },
-            { "pt": "o narrador onisciente", "en": "omniscient narrator", "pos": "phrase", "gender": "m", "example": "Já no Realismo, o narrador onisciente julga os personagens.", "exampleEn": "In Realism the omniscient narrator judges the characters." },
-            { "pt": "a sátira", "en": "satire", "pos": "noun", "gender": "f", "example": "O conto é uma sátira da ciência da época.", "exampleEn": "The story satirises the science of its time." },
-            { "pt": "o defunto autor", "en": "the dead author (Brás Cubas's self-description)", "pos": "phrase", "gender": "m", "example": "\"Defunto autor\" é como ele se apresenta.", "exampleEn": "\"Dead author\" is how he introduces himself." }
+            {
+              "pt": "o narrador / a narradora",
+              "en": "narrator",
+              "pos": "noun",
+              "example": "O narrador de Brás Cubas já está morto.",
+              "exampleEn": "The narrator of Brás Cubas is already dead."
+            },
+            {
+              "pt": "o foco narrativo",
+              "en": "narrative point of view",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O foco narrativo é a primeira pessoa.",
+              "exampleEn": "The narrative point of view is first person."
+            },
+            {
+              "pt": "a ironia",
+              "en": "irony",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A ironia machadiana é discreta e constante.",
+              "exampleEn": "Machadian irony is discreet and constant."
+            },
+            {
+              "pt": "o narrador não confiável",
+              "en": "unreliable narrator",
+              "pos": "phrase",
+              "gender": "m",
+              "example": "Bento Santiago é um narrador não confiável.",
+              "exampleEn": "Bento Santiago is an unreliable narrator."
+            },
+            {
+              "pt": "a crítica social",
+              "en": "social critique",
+              "pos": "noun",
+              "gender": "f",
+              "example": "O romance faz crítica social pelo riso.",
+              "exampleEn": "The novel delivers social critique through laughter."
+            },
+            {
+              "pt": "o favor",
+              "en": "the favour (a key social mechanism)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "A sociedade de favores sustenta o personagem.",
+              "exampleEn": "The favour economy sustains the character."
+            },
+            {
+              "pt": "a aparência",
+              "en": "appearance, outward show",
+              "pos": "noun",
+              "gender": "f",
+              "example": "O romance separa aparência e interesse.",
+              "exampleEn": "The novel separates appearance from self-interest."
+            },
+            {
+              "pt": "a hipocrisia",
+              "en": "hypocrisy",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A hipocrisia social é tema central.",
+              "exampleEn": "Social hypocrisy is a central theme."
+            },
+            {
+              "pt": "o narrador onisciente",
+              "en": "omniscient narrator",
+              "pos": "phrase",
+              "gender": "m",
+              "example": "Já no Realismo, o narrador onisciente julga os personagens.",
+              "exampleEn": "In Realism the omniscient narrator judges the characters."
+            },
+            {
+              "pt": "a sátira",
+              "en": "satire",
+              "pos": "noun",
+              "gender": "f",
+              "example": "O conto é uma sátira da ciência da época.",
+              "exampleEn": "The story satirises the science of its time."
+            },
+            {
+              "pt": "o defunto autor",
+              "en": "the dead author (Brás Cubas's self-description)",
+              "pos": "phrase",
+              "gender": "m",
+              "example": "\"Defunto autor\" é como ele se apresenta.",
+              "exampleEn": "\"Dead author\" is how he introduces himself."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Leia o texto e o comentário",
           "items": [
-            {"pt": "Ao verme que primeiro roeu as frias carnes do meu cadáver dedico estas memórias póstumas.", "en": "To the worm that first gnawed at the cold flesh of my corpse, I dedicate these posthumous memoirs."},
-            {"pt": "O narrador de Brás Cubas já está morto quando começa a contar a própria vida.", "en": "The narrator of Brás Cubas is already dead when he starts telling his own life."},
-            {"pt": "A ironia machadiana critica a sociedade de favores e de aparências.", "en": "Machadian irony criticises the society of favours and appearances."}
+            {
+              "pt": "Ao verme que primeiro roeu as frias carnes do meu cadáver dedico estas memórias póstumas.",
+              "en": "To the worm that first gnawed at the cold flesh of my corpse, I dedicate these posthumous memoirs."
+            },
+            {
+              "pt": "O narrador de Brás Cubas já está morto quando começa a contar a própria vida.",
+              "en": "The narrator of Brás Cubas is already dead when he starts telling his own life."
+            },
+            {
+              "pt": "A ironia machadiana critica a sociedade de favores e de aparências.",
+              "en": "Machadian irony criticises the society of favours and appearances."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Machado e o Realismo",
           "items": [
-            {"pt": "Memórias Póstumas de Brás Cubas foi publicado em ___.", "en": "Memórias Póstumas de Brás Cubas was published in 1881.", "answer": "1881", "choices": ["1836", "1881", "1922"], "note": "Marco do Realismo brasileiro."},
-            {"pt": "O narrador de Brás Cubas se apresenta como um ___ autor.", "en": "The narrator presents himself as a dead author.", "answer": "defunto", "note": "Defunto autor é a fórmula dele."},
-            {"pt": "Em Dom Casmurro, Bento Santiago é um narrador não ___.", "en": "In Dom Casmurro, Bento Santiago is an unreliable narrator.", "answer": "confiável", "choices": ["confiável", "onisciente", "onipresente"], "note": "Tudo passa pelo ciúme dele."},
-            {"pt": "O Realismo brasileiro começa com a obra de ___ de Assis.", "en": "Brazilian Realism begins with the work of Machado de Assis.", "answer": "Machado"}
+            {
+              "pt": "Memórias Póstumas de Brás Cubas foi publicado em ___.",
+              "en": "Memórias Póstumas de Brás Cubas was published in 1881.",
+              "answer": "1881",
+              "choices": [
+                "1836",
+                "1881",
+                "1922"
+              ],
+              "note": "Marco do Realismo brasileiro.",
+              "why": "Memórias Póstumas came out in 1881; 1836 marks Romanticism and 1922 Modernism."
+            },
+            {
+              "pt": "O narrador de Brás Cubas se apresenta como um ___ autor.",
+              "en": "The narrator presents himself as a dead author.",
+              "answer": "defunto",
+              "note": "Defunto autor é a fórmula dele.",
+              "why": "'Defunto autor' is Brás Cubas's own formula: a dead author narrating."
+            },
+            {
+              "pt": "Em Dom Casmurro, Bento Santiago é um narrador não ___.",
+              "en": "In Dom Casmurro, Bento Santiago is an unreliable narrator.",
+              "answer": "confiável",
+              "choices": [
+                "confiável",
+                "onisciente",
+                "onipresente"
+              ],
+              "note": "Tudo passa pelo ciúme dele.",
+              "why": "'Narrador não confiável' is the term for an unreliable narrator, and Bento's jealousy filters everything."
+            },
+            {
+              "pt": "O Realismo brasileiro começa com a obra de ___ de Assis.",
+              "en": "Brazilian Realism begins with the work of Machado de Assis.",
+              "answer": "Machado",
+              "why": "Brazilian Realism opens with Machado de Assis, so the surname completes the name."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "O romance faz crítica social pelo riso.", "en": "The novel delivers social critique through laughter.", "direction": "pt-en"},
-            {"pt": "The narrator is unreliable.", "en": "O narrador não é confiável.", "direction": "en-pt"},
-            {"pt": "A sociedade de favores sustenta o personagem.", "en": "The favour economy sustains the character.", "direction": "pt-en"}
+            {
+              "pt": "O romance faz crítica social pelo riso.",
+              "en": "The novel delivers social critique through laughter.",
+              "direction": "pt-en",
+              "why": "The simple present 'faz' and 'pelo riso' (through laughter) carry the critique."
+            },
+            {
+              "pt": "The narrator is unreliable.",
+              "en": "O narrador não é confiável.",
+              "direction": "en-pt",
+              "why": "'Não é confiável' negates before the verb; 'confiável' does not change form here."
+            },
+            {
+              "pt": "A sociedade de favores sustenta o personagem.",
+              "en": "The favour economy sustains the character.",
+              "direction": "pt-en",
+              "why": "'Sustentar', to uphold, fits 'a sociedade de favores', the favour economy."
+            }
           ]
         },
         {
@@ -94,31 +251,56 @@
           "questions": [
             {
               "q": "Em que ano começa o Realismo brasileiro, segundo o marco habitual?",
-              "choices": ["1836", "1881", "1922", "1930"],
+              "choices": [
+                "1836",
+                "1881",
+                "1922",
+                "1930"
+              ],
               "answer": 1,
               "why": "Memórias Póstumas de Brás Cubas, 1881."
             },
             {
               "q": "Quem narra Memórias Póstumas?",
-              "choices": ["Um menino", "Um defunto que escreve", "Um jornalista", "Uma professora"],
+              "choices": [
+                "Um menino",
+                "Um defunto que escreve",
+                "Um jornalista",
+                "Uma professora"
+              ],
               "answer": 1,
               "why": "Brás Cubas narrates after death."
             },
             {
               "q": "Qual é o traço romântico que o Realismo abandona?",
-              "choices": ["O herói idealizado e a natureza grandiosa", "A ironia", "A vida urbana", "O narrador em primeira pessoa"],
+              "choices": [
+                "O herói idealizado e a natureza grandiosa",
+                "A ironia",
+                "A vida urbana",
+                "O narrador em primeira pessoa"
+              ],
               "answer": 0,
               "why": "Realism replaces idealised heroes with self-interested, ordinary people."
             },
             {
               "q": "Em Dom Casmurro, por que Bento é chamado de narrador não confiável?",
-              "choices": ["Porque mente sobre a idade", "Porque narra a suspeita de traição a partir do próprio ciúme", "Porque não sabe escrever", "Porque conta a história em terceira pessoa"],
+              "choices": [
+                "Porque mente sobre a idade",
+                "Porque narra a suspeita de traição a partir do próprio ciúme",
+                "Porque não sabe escrever",
+                "Porque conta a história em terceira pessoa"
+              ],
               "answer": 1,
               "why": "Everything we know about Capitu comes through his jealousy."
             },
             {
               "q": "O que a dedicatória ao verme revela sobre o tom do livro?",
-              "choices": ["Solenidade religiosa", "Ironia e desprezo pela própria importância", "Tristeza romântica", "Preocupação científica"],
+              "choices": [
+                "Solenidade religiosa",
+                "Ironia e desprezo pela própria importância",
+                "Tristeza romântica",
+                "Preocupação científica"
+              ],
               "answer": 1,
               "why": "It mocks the grand dedication convention."
             }
@@ -159,32 +341,130 @@
           "pt": "O projeto modernista tinha uma dimensão linguística explícita: aproximar a escrita da fala brasileira. Isso significou ritmo livre, versos curtos, gíria, sintaxe oral e o fim da obrigação da rima. A consequência foi política: se a língua escrita podia ser brasileira, a literatura também podia deixar de pedir licença a Lisboa.",
           "en": "The modernist project had an explicitly linguistic dimension: bringing writing closer to Brazilian speech. That meant free rhythm, short lines, slang, oral syntax and no obligation to rhyme. The consequence was political: if written language could be Brazilian, literature could also stop asking Lisbon for permission.",
           "glossary": [
-            { "pt": "o verso livre", "en": "free verse" },
-            { "pt": "a rima", "en": "rhyme" },
-            { "pt": "a sintaxe oral", "en": "oral syntax" },
-            { "pt": "pedir licença", "en": "to ask permission" },
-            { "pt": "o marco", "en": "landmark, milestone" }
+            {
+              "pt": "o verso livre",
+              "en": "free verse"
+            },
+            {
+              "pt": "a rima",
+              "en": "rhyme"
+            },
+            {
+              "pt": "a sintaxe oral",
+              "en": "oral syntax"
+            },
+            {
+              "pt": "pedir licença",
+              "en": "to ask permission"
+            },
+            {
+              "pt": "o marco",
+              "en": "landmark, milestone"
+            }
           ],
           "questions": [
-            { "q": "Qual foi a dimensão linguística do Modernismo?", "a": "Aproximar a escrita da fala brasileira: verso livre, gíria, sintaxe oral." },
-            { "q": "Por que isso tem consequência política?", "a": "Porque reivindica autonomia cultural em relação a Portugal." }
+            {
+              "q": "Qual foi a dimensão linguística do Modernismo?",
+              "a": "Aproximar a escrita da fala brasileira: verso livre, gíria, sintaxe oral."
+            },
+            {
+              "q": "Por que isso tem consequência política?",
+              "a": "Porque reivindica autonomia cultural em relação a Portugal."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Movimentos e conceitos",
           "items": [
-            { "pt": "o Modernismo", "en": "Modernism", "pos": "noun", "gender": "m", "example": "O Modernismo brasileiro começa em 1922.", "exampleEn": "Brazilian Modernism begins in 1922." },
-            { "pt": "a Semana de Arte Moderna", "en": "the Modern Art Week (1922)", "pos": "proper noun", "gender": "f", "example": "A Semana aconteceu no Theatro Municipal.", "exampleEn": "The Week took place at the Municipal Theatre." },
-            { "pt": "a antropofagia", "en": "anthropophagy (cultural devouring)", "pos": "noun", "gender": "f", "example": "A antropofagia é uma metáfora cultural.", "exampleEn": "Anthropophagy is a cultural metaphor." },
-            { "pt": "o verso livre", "en": "free verse", "pos": "noun", "gender": "m", "example": "O verso livre dispensa a métrica fixa.", "exampleEn": "Free verse does without fixed metre." },
-            { "pt": "a vanguarda", "en": "avant-garde", "pos": "noun", "gender": "f", "example": "As vanguardas europeias influenciaram o grupo.", "exampleEn": "European avant-gardes influenced the group." },
-            { "pt": "a paródia", "en": "parody", "pos": "noun", "gender": "f", "example": "Macunaíma é também uma paródia.", "exampleEn": "Macunaíma is also a parody." },
-            { "pt": "o academicismo", "en": "academicism (rule-bound art)", "pos": "noun", "gender": "m", "example": "Os modernistas atacaram o academicismo.", "exampleEn": "The modernists attacked academicism." },
-            { "pt": "a identidade nacional", "en": "national identity", "pos": "noun", "gender": "f", "example": "A identidade nacional é tema central.", "exampleEn": "National identity is a central theme." },
-            { "pt": "o mito", "en": "myth", "pos": "noun", "gender": "m", "example": "Macunaíma retoma mitos indígenas.", "exampleEn": "Macunaíma draws on Indigenous myths." },
-            { "pt": "a ruptura", "en": "break, rupture", "pos": "noun", "gender": "f", "example": "A ruptura modernista foi estética e política.", "exampleEn": "The modernist rupture was aesthetic and political." },
-            { "pt": "o prefácio", "en": "preface", "pos": "noun", "gender": "m", "example": "O prefácio explica o projeto do livro.", "exampleEn": "The preface explains the book's project." }
+            {
+              "pt": "o Modernismo",
+              "en": "Modernism",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O Modernismo brasileiro começa em 1922.",
+              "exampleEn": "Brazilian Modernism begins in 1922."
+            },
+            {
+              "pt": "a Semana de Arte Moderna",
+              "en": "the Modern Art Week (1922)",
+              "pos": "proper noun",
+              "gender": "f",
+              "example": "A Semana aconteceu no Theatro Municipal.",
+              "exampleEn": "The Week took place at the Municipal Theatre."
+            },
+            {
+              "pt": "a antropofagia",
+              "en": "anthropophagy (cultural devouring)",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A antropofagia é uma metáfora cultural.",
+              "exampleEn": "Anthropophagy is a cultural metaphor."
+            },
+            {
+              "pt": "o verso livre",
+              "en": "free verse",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O verso livre dispensa a métrica fixa.",
+              "exampleEn": "Free verse does without fixed metre."
+            },
+            {
+              "pt": "a vanguarda",
+              "en": "avant-garde",
+              "pos": "noun",
+              "gender": "f",
+              "example": "As vanguardas europeias influenciaram o grupo.",
+              "exampleEn": "European avant-gardes influenced the group."
+            },
+            {
+              "pt": "a paródia",
+              "en": "parody",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Macunaíma é também uma paródia.",
+              "exampleEn": "Macunaíma is also a parody."
+            },
+            {
+              "pt": "o academicismo",
+              "en": "academicism (rule-bound art)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Os modernistas atacaram o academicismo.",
+              "exampleEn": "The modernists attacked academicism."
+            },
+            {
+              "pt": "a identidade nacional",
+              "en": "national identity",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A identidade nacional é tema central.",
+              "exampleEn": "National identity is a central theme."
+            },
+            {
+              "pt": "o mito",
+              "en": "myth",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Macunaíma retoma mitos indígenas.",
+              "exampleEn": "Macunaíma draws on Indigenous myths."
+            },
+            {
+              "pt": "a ruptura",
+              "en": "break, rupture",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A ruptura modernista foi estética e política.",
+              "exampleEn": "The modernist rupture was aesthetic and political."
+            },
+            {
+              "pt": "o prefácio",
+              "en": "preface",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O prefácio explica o projeto do livro.",
+              "exampleEn": "The preface explains the book's project."
+            }
           ]
         },
         {
@@ -193,46 +473,137 @@
           "title": "Como ler verso livre em voz alta",
           "explain": "Free verse does not mean no rhythm; it means rhythm carried by syntax and breath rather than fixed metre. Read by sense groups, pause at the end of an idea, and let enjambment pull you into the next line. In modernist Brazilian poetry, colloquial phrasing is deliberate: \"No meio do caminho tinha uma pedra\" is flat on purpose, and the repetition is the poem's engine.",
           "table": {
-            "head": ["Device", "Effect", "Example"],
+            "head": [
+              "Device",
+              "Effect",
+              "Example"
+            ],
             "rows": [
-              ["Repetition", "insistence, chant-like force", "tinha uma pedra / tinha uma pedra"],
-              ["Enjambment", "suspense across the line break", "… e nunca me esquecerei desse acontecimento / na vida de minhas retinas"],
-              ["Colloquial syntax", "speech-like intimacy", "tinha uma pedra no meio do caminho"],
-              ["Short line", "isolation of a word or image", "no meio do caminho"],
-              ["Ellipsis of punctuation", "speed, breathlessness", "verso corrido sem pausa"]
+              [
+                "Repetition",
+                "insistence, chant-like force",
+                "tinha uma pedra / tinha uma pedra"
+              ],
+              [
+                "Enjambment",
+                "suspense across the line break",
+                "… e nunca me esquecerei desse acontecimento / na vida de minhas retinas"
+              ],
+              [
+                "Colloquial syntax",
+                "speech-like intimacy",
+                "tinha uma pedra no meio do caminho"
+              ],
+              [
+                "Short line",
+                "isolation of a word or image",
+                "no meio do caminho"
+              ],
+              [
+                "Ellipsis of punctuation",
+                "speed, breathlessness",
+                "verso corrido sem pausa"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Leia devagar e em voz alta; a pausa é parte do sentido.", "en": "Read slowly and aloud; the pause is part of the meaning." },
-            { "pt": "Não procure rima; procure o ritmo da frase.", "en": "Don't look for rhyme; look for the rhythm of the sentence." }
+            {
+              "pt": "Leia devagar e em voz alta; a pausa é parte do sentido.",
+              "en": "Read slowly and aloud; the pause is part of the meaning."
+            },
+            {
+              "pt": "Não procure rima; procure o ritmo da frase.",
+              "en": "Don't look for rhyme; look for the rhythm of the sentence."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Modernismo em voz alta",
           "items": [
-            {"pt": "A Semana de Arte Moderna aconteceu em São Paulo, em fevereiro de 1922.", "en": "The Modern Art Week took place in São Paulo in February 1922."},
-            {"pt": "O Manifesto Antropófago propõe devorar a cultura europeia em vez de imitá-la.", "en": "The Anthropophagic Manifesto proposes devouring European culture instead of imitating it."},
-            {"pt": "O projeto modernista aproximou a escrita da fala brasileira.", "en": "The modernist project brought writing closer to Brazilian speech."}
+            {
+              "pt": "A Semana de Arte Moderna aconteceu em São Paulo, em fevereiro de 1922.",
+              "en": "The Modern Art Week took place in São Paulo in February 1922."
+            },
+            {
+              "pt": "O Manifesto Antropófago propõe devorar a cultura europeia em vez de imitá-la.",
+              "en": "The Anthropophagic Manifesto proposes devouring European culture instead of imitating it."
+            },
+            {
+              "pt": "O projeto modernista aproximou a escrita da fala brasileira.",
+              "en": "The modernist project brought writing closer to Brazilian speech."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "1922 e a língua",
           "items": [
-            {"pt": "A Semana de Arte Moderna ocorreu em ___.", "en": "The Modern Art Week took place in 1922.", "answer": "1922", "choices": ["1881", "1922", "1930"]},
-            {"pt": "O Manifesto ___ foi escrito por Oswald de Andrade.", "en": "The Anthropophagic Manifesto was written by Oswald de Andrade.", "answer": "Antropófago", "choices": ["Antropófago", "Realista", "Romântico"], "note": "Publicado em 1928."},
-            {"pt": "O modernismo valorizou o ___ livre.", "en": "Modernism valued free verse.", "answer": "verso", "choices": ["verso", "soneto", "acordo"], "note": "Verso livre, sem métrica fixa."},
-            {"pt": "A ___ nacional é um tema central do movimento.", "en": "National identity is a central theme of the movement.", "answer": "identidade"}
+            {
+              "pt": "A Semana de Arte Moderna ocorreu em ___.",
+              "en": "The Modern Art Week took place in 1922.",
+              "answer": "1922",
+              "choices": [
+                "1881",
+                "1922",
+                "1930"
+              ],
+              "why": "The Semana de Arte Moderna took place in 1922; 1881 is the start of Realism."
+            },
+            {
+              "pt": "O Manifesto ___ foi escrito por Oswald de Andrade.",
+              "en": "The Anthropophagic Manifesto was written by Oswald de Andrade.",
+              "answer": "Antropófago",
+              "choices": [
+                "Antropófago",
+                "Realista",
+                "Romântico"
+              ],
+              "note": "Publicado em 1928.",
+              "why": "Oswald's 1928 text is the 'Manifesto Antropófago', the anthropophagic manifesto."
+            },
+            {
+              "pt": "O modernismo valorizou o ___ livre.",
+              "en": "Modernism valued free verse.",
+              "answer": "verso",
+              "choices": [
+                "verso",
+                "soneto",
+                "acordo"
+              ],
+              "note": "Verso livre, sem métrica fixa.",
+              "why": "'Verso livre' is free verse; modernism deliberately dropped fixed metre."
+            },
+            {
+              "pt": "A ___ nacional é um tema central do movimento.",
+              "en": "National identity is a central theme of the movement.",
+              "answer": "identidade",
+              "why": "'Identidade nacional' is the collocation, and the article 'a' is feminine."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "Ler verso livre exige atenção ao ritmo da frase.", "en": "Reading free verse requires attention to the rhythm of the sentence.", "direction": "pt-en"},
-            {"pt": "The Modernists wanted to break with academicism.", "en": "Os modernistas queriam romper com o academicismo.", "direction": "en-pt"},
-            {"pt": "O Brasil devora a cultura europeia em vez de imitá-la.", "en": "Brazil devours European culture instead of imitating it.", "direction": "pt-en"}
+            {
+              "pt": "Ler verso livre exige atenção ao ritmo da frase.",
+              "en": "Reading free verse requires attention to the rhythm of the sentence.",
+              "direction": "pt-en",
+              "why": "'Exige atenção ao ritmo': exigir takes a direct object, and 'ao' contracts a + o."
+            },
+            {
+              "pt": "The Modernists wanted to break with academicism.",
+              "en": "Os modernistas queriam romper com o academicismo.",
+              "direction": "en-pt",
+              "why": "'Queriam romper com' means wanted to break with; 'romper' keeps its 'com'."
+            },
+            {
+              "pt": "O Brasil devora a cultura europeia em vez de imitá-la.",
+              "en": "Brazil devours European culture instead of imitating it.",
+              "direction": "pt-en",
+              "why": "'Em vez de imitá-la' means instead of imitating it, with the pronoun on the infinitive."
+            }
           ]
         },
         {
@@ -241,31 +612,56 @@
           "questions": [
             {
               "q": "Onde e quando aconteceu a Semana de Arte Moderna?",
-              "choices": ["Rio de Janeiro, 1922", "São Paulo, 1922", "Salvador, 1930", "Belo Horizonte, 1945"],
+              "choices": [
+                "Rio de Janeiro, 1922",
+                "São Paulo, 1922",
+                "Salvador, 1930",
+                "Belo Horizonte, 1945"
+              ],
               "answer": 1,
               "why": "Theatro Municipal de São Paulo, fevereiro de 1922."
             },
             {
               "q": "Quem escreveu Macunaíma (1928)?",
-              "choices": ["Oswald de Andrade", "Mário de Andrade", "Carlos Drummond de Andrade", "Graciliano Ramos"],
+              "choices": [
+                "Oswald de Andrade",
+                "Mário de Andrade",
+                "Carlos Drummond de Andrade",
+                "Graciliano Ramos"
+              ],
               "answer": 1,
               "why": "Mário de Andrade — Oswald wrote the Manifesto Antropófago."
             },
             {
               "q": "O que a antropofagia propõe?",
-              "choices": ["Copiar a Europa fielmente", "Rejeitar toda influência estrangeira", "Absorver e transformar a cultura estrangeira em algo próprio", "Voltar ao Romantismo"],
+              "choices": [
+                "Copiar a Europa fielmente",
+                "Rejeitar toda influência estrangeira",
+                "Absorver e transformar a cultura estrangeira em algo próprio",
+                "Voltar ao Romantismo"
+              ],
               "answer": 2,
               "why": "Devour, transform, return as one's own."
             },
             {
               "q": "Qual traço é tipicamente modernista?",
-              "choices": ["Soneto com rima rica", "Verso livre e fala coloquial", "Linguagem jurídica", "Métrica grega"],
+              "choices": [
+                "Soneto com rima rica",
+                "Verso livre e fala coloquial",
+                "Linguagem jurídica",
+                "Métrica grega"
+              ],
               "answer": 1,
               "why": "Free verse plus colloquial speech is the modernist signature."
             },
             {
               "q": "Por que a escolha linguística modernista é política?",
-              "choices": ["Porque cria novas regras gramaticais", "Porque reivindica autonomia cultural brasileira", "Porque proíbe o português de Portugal", "Porque introduz o inglês"],
+              "choices": [
+                "Porque cria novas regras gramaticais",
+                "Porque reivindica autonomia cultural brasileira",
+                "Porque proíbe o português de Portugal",
+                "Porque introduz o inglês"
+              ],
               "answer": 1,
               "why": "Writing Brazilian Portuguese was a claim of cultural independence."
             }
@@ -306,33 +702,134 @@
           "pt": "O esquema recorrente é este: uma personagem comum faz uma tarefa banal; um detalhe insignificante — uma barata, um cego mascando chiclete, uma galinha — interrompe a rotina; a personagem perde o chão; e o texto termina sem resolver nada, mas com uma consciência nova. A revelação não vem de um acontecimento grande, e sim de uma atenção incomum ao pequeno. A frase acompanha esse movimento: começa doméstica e termina metafísica, no mesmo período.",
           "en": "The recurring scheme is this: an ordinary character does a banal task; an insignificant detail — a cockroach, a blind man chewing gum, a chicken — interrupts the routine; the character loses her footing; and the text ends without resolving anything, but with a new awareness. The revelation does not come from a big event but from unusual attention to something small. The sentence follows that movement: it starts domestic and ends metaphysical, within the same period.",
           "glossary": [
-            { "pt": "a epifania", "en": "epiphany" },
-            { "pt": "o cotidiano", "en": "everyday life" },
-            { "pt": "a personagem", "en": "character" },
-            { "pt": "perder o chão", "en": "to lose one's footing" },
-            { "pt": "a consciência", "en": "awareness, consciousness" },
-            { "pt": "o período", "en": "sentence (grammatical)" }
+            {
+              "pt": "a epifania",
+              "en": "epiphany"
+            },
+            {
+              "pt": "o cotidiano",
+              "en": "everyday life"
+            },
+            {
+              "pt": "a personagem",
+              "en": "character"
+            },
+            {
+              "pt": "perder o chão",
+              "en": "to lose one's footing"
+            },
+            {
+              "pt": "a consciência",
+              "en": "awareness, consciousness"
+            },
+            {
+              "pt": "o período",
+              "en": "sentence (grammatical)"
+            }
           ],
           "questions": [
-            { "q": "Qual é a estrutura típica de uma narrativa clariciana?", "a": "Cena banal → detalhe que interrompe → crise → consciência nova, sem resolução." },
-            { "q": "Por que a frase longa é funcional, e não um vício de estilo?", "a": "Porque imita o movimento do pensamento que se corrige e se estende." }
+            {
+              "q": "Qual é a estrutura típica de uma narrativa clariciana?",
+              "a": "Cena banal → detalhe que interrompe → crise → consciência nova, sem resolução."
+            },
+            {
+              "q": "Por que a frase longa é funcional, e não um vício de estilo?",
+              "a": "Porque imita o movimento do pensamento que se corrige e se estende."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Vocabulário de interioridade",
           "items": [
-            { "pt": "a epifania", "en": "epiphany", "pos": "noun", "gender": "f", "example": "A epifania acontece no meio do dia comum.", "exampleEn": "The epiphany happens in the middle of an ordinary day." },
-            { "pt": "o monólogo interior", "en": "interior monologue", "pos": "phrase", "gender": "m", "example": "O monólogo interior substitui a ação.", "exampleEn": "Interior monologue replaces action." },
-            { "pt": "a introspecção", "en": "introspection", "pos": "noun", "gender": "f", "example": "O romance é um exercício de introspecção.", "exampleEn": "The novel is an exercise in introspection." },
-            { "pt": "o fluxo de consciência", "en": "stream of consciousness", "pos": "phrase", "gender": "m", "example": "O fluxo de consciência embaralha tempo e memória.", "exampleEn": "Stream of consciousness scrambles time and memory." },
-            { "pt": "o cotidiano", "en": "daily life", "pos": "noun", "gender": "m", "example": "O cotidiano é o cenário do drama.", "exampleEn": "Daily life is the stage of the drama." },
-            { "pt": "a angústia", "en": "anguish", "pos": "noun", "gender": "f", "example": "A angústia não tem causa aparente.", "exampleEn": "The anguish has no apparent cause." },
-            { "pt": "o silêncio", "en": "silence", "pos": "noun", "gender": "m", "example": "O silêncio é personagem do conto.", "exampleEn": "Silence is a character in the story." },
-            { "pt": "o insólito", "en": "the uncanny, the strange", "pos": "noun", "gender": "m", "example": "O insólito nasce do detalhe mínimo.", "exampleEn": "The uncanny is born from the smallest detail." },
-            { "pt": "a revelação", "en": "revelation", "pos": "noun", "gender": "f", "example": "A revelação não resolve o enredo.", "exampleEn": "The revelation does not resolve the plot." },
-            { "pt": "a linguagem", "en": "language", "pos": "noun", "gender": "f", "example": "A linguagem é o tema e o método.", "exampleEn": "Language is both theme and method." },
-            { "pt": "o instante", "en": "the instant, the moment", "pos": "noun", "gender": "m", "example": "O instante banal ganha peso.", "exampleEn": "The banal instant gains weight." }
+            {
+              "pt": "a epifania",
+              "en": "epiphany",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A epifania acontece no meio do dia comum.",
+              "exampleEn": "The epiphany happens in the middle of an ordinary day."
+            },
+            {
+              "pt": "o monólogo interior",
+              "en": "interior monologue",
+              "pos": "phrase",
+              "gender": "m",
+              "example": "O monólogo interior substitui a ação.",
+              "exampleEn": "Interior monologue replaces action."
+            },
+            {
+              "pt": "a introspecção",
+              "en": "introspection",
+              "pos": "noun",
+              "gender": "f",
+              "example": "O romance é um exercício de introspecção.",
+              "exampleEn": "The novel is an exercise in introspection."
+            },
+            {
+              "pt": "o fluxo de consciência",
+              "en": "stream of consciousness",
+              "pos": "phrase",
+              "gender": "m",
+              "example": "O fluxo de consciência embaralha tempo e memória.",
+              "exampleEn": "Stream of consciousness scrambles time and memory."
+            },
+            {
+              "pt": "o cotidiano",
+              "en": "daily life",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O cotidiano é o cenário do drama.",
+              "exampleEn": "Daily life is the stage of the drama."
+            },
+            {
+              "pt": "a angústia",
+              "en": "anguish",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A angústia não tem causa aparente.",
+              "exampleEn": "The anguish has no apparent cause."
+            },
+            {
+              "pt": "o silêncio",
+              "en": "silence",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O silêncio é personagem do conto.",
+              "exampleEn": "Silence is a character in the story."
+            },
+            {
+              "pt": "o insólito",
+              "en": "the uncanny, the strange",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O insólito nasce do detalhe mínimo.",
+              "exampleEn": "The uncanny is born from the smallest detail."
+            },
+            {
+              "pt": "a revelação",
+              "en": "revelation",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A revelação não resolve o enredo.",
+              "exampleEn": "The revelation does not resolve the plot."
+            },
+            {
+              "pt": "a linguagem",
+              "en": "language",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A linguagem é o tema e o método.",
+              "exampleEn": "Language is both theme and method."
+            },
+            {
+              "pt": "o instante",
+              "en": "the instant, the moment",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O instante banal ganha peso.",
+              "exampleEn": "The banal instant gains weight."
+            }
           ]
         },
         {
@@ -341,46 +838,135 @@
           "title": "A sintaxe do pensamento",
           "explain": "Clarice's sentences use coordination chained with e, appositions that redefine the same noun, and self-correction (ou melhor, quero dizer). These devices slow the reading and make the sentence feel like thinking aloud. You can imitate the technique in your own creative writing — but in an essay, one such sentence per page is the maximum.",
           "table": {
-            "head": ["Device", "Example", "Effect"],
+            "head": [
+              "Device",
+              "Example",
+              "Effect"
+            ],
             "rows": [
-              ["Chained e", "Ela abriu a porta e viu e não entendeu e continuou.", "Breathless continuity"],
-              ["Apposition that redefines", "A barata, o animal mais antigo do mundo, estava ali.", "Widens from object to cosmos"],
-              ["Self-correction", "Não era medo, era outra coisa, era uma espécie de vergonha.", "Thought revising itself"],
-              ["Abstract noun as subject", "O silêncio ocupou o quarto.", "Interior state becomes agent"],
-              ["Unfinished comparison", "Como se algo estivesse para acontecer.", "Suspense without resolution"]
+              [
+                "Chained e",
+                "Ela abriu a porta e viu e não entendeu e continuou.",
+                "Breathless continuity"
+              ],
+              [
+                "Apposition that redefines",
+                "A barata, o animal mais antigo do mundo, estava ali.",
+                "Widens from object to cosmos"
+              ],
+              [
+                "Self-correction",
+                "Não era medo, era outra coisa, era uma espécie de vergonha.",
+                "Thought revising itself"
+              ],
+              [
+                "Abstract noun as subject",
+                "O silêncio ocupou o quarto.",
+                "Interior state becomes agent"
+              ],
+              [
+                "Unfinished comparison",
+                "Como se algo estivesse para acontecer.",
+                "Suspense without resolution"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Ela olhou o relógio, o relógio que nunca atrasava, e pensou que talvez estivesse atrasada por dentro.", "en": "She looked at the clock, the clock that was never late, and thought that perhaps she was late inside." },
-            { "pt": "Não era tristeza, era uma espécie de cansaço lúcido.", "en": "It wasn't sadness, it was a kind of lucid tiredness." }
+            {
+              "pt": "Ela olhou o relógio, o relógio que nunca atrasava, e pensou que talvez estivesse atrasada por dentro.",
+              "en": "She looked at the clock, the clock that was never late, and thought that perhaps she was late inside."
+            },
+            {
+              "pt": "Não era tristeza, era uma espécie de cansaço lúcido.",
+              "en": "It wasn't sadness, it was a kind of lucid tiredness."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "A sintaxe de Clarice em voz alta",
           "items": [
-            {"pt": "Não era tristeza, era uma espécie de cansaço lúcido.", "en": "It wasn't sadness, it was a kind of lucid tiredness."},
-            {"pt": "Ela olhou o relógio e pensou que talvez estivesse atrasada por dentro.", "en": "She looked at the clock and thought that perhaps she was late inside."},
-            {"pt": "A narrativa de Clarice acontece por dentro das personagens.", "en": "Clarice's narrative happens inside the characters."}
+            {
+              "pt": "Não era tristeza, era uma espécie de cansaço lúcido.",
+              "en": "It wasn't sadness, it was a kind of lucid tiredness."
+            },
+            {
+              "pt": "Ela olhou o relógio e pensou que talvez estivesse atrasada por dentro.",
+              "en": "She looked at the clock and thought that perhaps she was late inside."
+            },
+            {
+              "pt": "A narrativa de Clarice acontece por dentro das personagens.",
+              "en": "Clarice's narrative happens inside the characters."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Interioridade",
           "items": [
-            {"pt": "O momento de revelação súbita na narrativa chama-se ___.", "en": "The moment of sudden revelation in narrative is called an epiphany.", "answer": "epifania", "choices": ["epifania", "metáfora", "paráfrase"]},
-            {"pt": "Clarice usa o ___ interior para mostrar o pensamento.", "en": "Clarice uses interior monologue to show thought.", "answer": "monólogo"},
-            {"pt": "A personagem faz uma tarefa ___ quando algo se revela.", "en": "The character is doing an everyday task when something is revealed.", "answer": "cotidiana", "choices": ["cotidiana", "heroica", "jurídica"]},
-            {"pt": "Não era tristeza, era uma espécie de cansaço ___.", "en": "It wasn't sadness, it was a kind of lucid tiredness.", "answer": "lúcido", "choices": ["lúcido", "escuro", "antigo"]}
+            {
+              "pt": "O momento de revelação súbita na narrativa chama-se ___.",
+              "en": "The moment of sudden revelation in narrative is called an epiphany.",
+              "answer": "epifania",
+              "choices": [
+                "epifania",
+                "metáfora",
+                "paráfrase"
+              ],
+              "why": "An epiphany is the sudden revelation; a metaphor is a figure of speech, not a plot moment."
+            },
+            {
+              "pt": "Clarice usa o ___ interior para mostrar o pensamento.",
+              "en": "Clarice uses interior monologue to show thought.",
+              "answer": "monólogo",
+              "why": "'Monólogo interior' is the fixed term for interior monologue."
+            },
+            {
+              "pt": "A personagem faz uma tarefa ___ quando algo se revela.",
+              "en": "The character is doing an everyday task when something is revealed.",
+              "answer": "cotidiana",
+              "choices": [
+                "cotidiana",
+                "heroica",
+                "jurídica"
+              ],
+              "why": "The epiphany interrupts an everyday task, so 'cotidiana' agrees with 'tarefa'."
+            },
+            {
+              "pt": "Não era tristeza, era uma espécie de cansaço ___.",
+              "en": "It wasn't sadness, it was a kind of lucid tiredness.",
+              "answer": "lúcido",
+              "choices": [
+                "lúcido",
+                "escuro",
+                "antigo"
+              ],
+              "why": "'Cansaço lúcido' is Clarice's oxymoronic collocation, and 'lúcido' agrees with the masculine noun."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "Não era tristeza, era uma espécie de cansaço lúcido.", "en": "It wasn't sadness, it was a kind of lucid tiredness.", "direction": "pt-en"},
-            {"pt": "The story happens inside the character.", "en": "A história acontece dentro da personagem.", "direction": "en-pt"},
-            {"pt": "O detalhe insignificante transforma o dia.", "en": "The insignificant detail transforms the day.", "direction": "pt-en"}
+            {
+              "pt": "Não era tristeza, era uma espécie de cansaço lúcido.",
+              "en": "It wasn't sadness, it was a kind of lucid tiredness.",
+              "direction": "pt-en",
+              "why": "'Não era X, era Y' keeps the correction, and 'espécie de' softens the noun."
+            },
+            {
+              "pt": "The story happens inside the character.",
+              "en": "A história acontece dentro da personagem.",
+              "direction": "en-pt",
+              "why": "'Acontece dentro da personagem' renders happens inside the character."
+            },
+            {
+              "pt": "O detalhe insignificante transforma o dia.",
+              "en": "The insignificant detail transforms the day.",
+              "direction": "pt-en",
+              "why": "'O detalhe insignificante' is the subject, so 'transforma' agrees with it."
+            }
           ]
         },
         {
@@ -389,31 +975,56 @@
           "questions": [
             {
               "q": "Qual romance é de Clarice Lispector?",
-              "choices": ["Dom Casmurro", "A Hora da Estrela", "Vidas Secas", "Grande Sertão: Veredas"],
+              "choices": [
+                "Dom Casmurro",
+                "A Hora da Estrela",
+                "Vidas Secas",
+                "Grande Sertão: Veredas"
+              ],
               "answer": 1,
               "why": "A Hora da Estrela, 1977, her last novel."
             },
             {
               "q": "Em que a narrativa clariciana se baseia?",
-              "choices": ["Em grandes acontecimentos históricos", "Em um detalhe banal que provoca crise interior", "Em diálogos de aventura", "Em descrições de viagens"],
+              "choices": [
+                "Em grandes acontecimentos históricos",
+                "Em um detalhe banal que provoca crise interior",
+                "Em diálogos de aventura",
+                "Em descrições de viagens"
+              ],
               "answer": 1,
               "why": "The epiphany comes from the ordinary detail."
             },
             {
               "q": "A frase longa de Clarice serve para...",
-              "choices": ["encher página", "imitar o movimento do pensamento", "esconder o narrador", "criar rima"],
+              "choices": [
+                "encher página",
+                "imitar o movimento do pensamento",
+                "esconder o narrador",
+                "criar rima"
+              ],
               "answer": 1,
               "why": "Syntax mirrors thought: self-correction, extension, doubt."
             },
             {
               "q": "Por que este curso não reproduz trechos dela?",
-              "choices": ["Porque o texto é difícil", "Porque a obra ainda está protegida por direitos autorais", "Porque o texto se perdeu", "Porque é domínio público"],
+              "choices": [
+                "Porque o texto é difícil",
+                "Porque a obra ainda está protegida por direitos autorais",
+                "Porque o texto se perdeu",
+                "Porque é domínio público"
+              ],
               "answer": 1,
               "why": "Lispector died in 1977; her work is still in copyright."
             },
             {
               "q": "\"Não era medo, era outra coisa\" é exemplo de...",
-              "choices": ["autocorreção do pensamento", "rima interna", "citação direta", "ironia dramática"],
+              "choices": [
+                "autocorreção do pensamento",
+                "rima interna",
+                "citação direta",
+                "ironia dramática"
+              ],
               "answer": 0,
               "why": "The sentence redefines itself as it goes."
             }
@@ -454,34 +1065,142 @@
           "pt": "A prosa de Vidas Secas imita a seca: períodos curtos, coordenação, vocabulário concreto, quase nenhum adjetivo. Fabiano e a família não são heróis; são trabalhadores que perdem o emprego quando a chuva chega, porque a fazenda não precisa mais deles. O romance denuncia sem discurso: a violência está na estrutura da frase e na repetição do abandono.",
           "en": "The prose of Vidas Secas imitates the drought: short periods, coordination, concrete vocabulary, almost no adjectives. Fabiano and his family are not heroes; they are labourers who lose work when the rains come, because the farm no longer needs them. The novel denounces without a speech: the violence lies in the sentence structure and in the repetition of abandonment.",
           "glossary": [
-            { "pt": "o retirante", "en": "migrant fleeing the drought" },
-            { "pt": "a seca", "en": "drought" },
-            { "pt": "a fazenda", "en": "farm, ranch" },
-            { "pt": "a denúncia", "en": "denunciation" },
-            { "pt": "a coordenação", "en": "coordination (grammar)" },
-            { "pt": "o abandono", "en": "abandonment" }
+            {
+              "pt": "o retirante",
+              "en": "migrant fleeing the drought"
+            },
+            {
+              "pt": "a seca",
+              "en": "drought"
+            },
+            {
+              "pt": "a fazenda",
+              "en": "farm, ranch"
+            },
+            {
+              "pt": "a denúncia",
+              "en": "denunciation"
+            },
+            {
+              "pt": "a coordenação",
+              "en": "coordination (grammar)"
+            },
+            {
+              "pt": "o abandono",
+              "en": "abandonment"
+            }
           ],
           "questions": [
-            { "q": "Como a sintaxe de Graciliano produz sentido?", "a": "Períodos curtos e coordenados imitam a aridez e a falta de alternativas." },
-            { "q": "Por que a família perde o trabalho quando chove?", "a": "Porque a fazenda já não precisa de mão de obra: a seca era a condição do emprego." }
+            {
+              "q": "Como a sintaxe de Graciliano produz sentido?",
+              "a": "Períodos curtos e coordenados imitam a aridez e a falta de alternativas."
+            },
+            {
+              "q": "Por que a família perde o trabalho quando chove?",
+              "a": "Porque a fazenda já não precisa de mão de obra: a seca era a condição do emprego."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Vocabulário do sertão e do regionalismo",
           "items": [
-            { "pt": "o sertão", "en": "the arid interior backlands", "pos": "noun", "gender": "m", "example": "O sertão é o cenário de Grande Sertão: Veredas.", "exampleEn": "The sertão is the setting of Grande Sertão: Veredas." },
-            { "pt": "a vereda", "en": "a palm-lined watercourse in the cerrado", "pos": "noun", "gender": "f", "example": "As veredas marcam o caminho no sertão.", "exampleEn": "The veredas mark the route through the backlands." },
-            { "pt": "o retirante", "en": "drought migrant", "pos": "noun", "gender": "m", "example": "Os retirantes caminham até a cidade.", "exampleEn": "The migrants walk to the city." },
-            { "pt": "a travessia", "en": "crossing, journey across", "pos": "noun", "gender": "f", "example": "A travessia é o eixo do romance.", "exampleEn": "The crossing is the novel's axis." },
-            { "pt": "o jagunço", "en": "hired gunman of the backlands", "pos": "noun", "gender": "m", "example": "Riobaldo foi jagunço antes de contar a história.", "exampleEn": "Riobaldo was a gunman before telling the story." },
-            { "pt": "o coronel", "en": "local landowner-boss (backlands power)", "pos": "noun", "gender": "m", "example": "O coronel controlava a cidade.", "exampleEn": "The colonel controlled the town." },
-            { "pt": "o cangaço", "en": "banditry of the backlands", "pos": "noun", "gender": "m", "example": "O cangaço marcou o Nordeste dos anos 1920.", "exampleEn": "Banditry marked the 1920s Northeast." },
-            { "pt": "a seca", "en": "drought", "pos": "noun", "gender": "f", "example": "A seca empurra as famílias para o litoral.", "exampleEn": "The drought pushes families to the coast." },
-            { "pt": "o neologismo", "en": "neologism, invented word", "pos": "noun", "gender": "m", "example": "Rosa cria neologismos o tempo todo.", "exampleEn": "Rosa invents words constantly." },
-            { "pt": "o arcaísmo", "en": "archaism, old form kept alive", "pos": "noun", "gender": "m", "example": "O arcaísmo dá idade à fala sertaneja.", "exampleEn": "The archaism gives the backlands speech its age." },
-            { "pt": "o regionalismo", "en": "regionalism", "pos": "noun", "gender": "m", "example": "O regionalismo de 1930 é social e crítico.", "exampleEn": "The regionalism of the 1930s is social and critical." },
-            { "pt": "a oralidade", "en": "orality, speech-like quality", "pos": "noun", "gender": "f", "example": "A oralidade é construída, não espontânea.", "exampleEn": "Orality here is constructed, not spontaneous." }
+            {
+              "pt": "o sertão",
+              "en": "the arid interior backlands",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O sertão é o cenário de Grande Sertão: Veredas.",
+              "exampleEn": "The sertão is the setting of Grande Sertão: Veredas."
+            },
+            {
+              "pt": "a vereda",
+              "en": "a palm-lined watercourse in the cerrado",
+              "pos": "noun",
+              "gender": "f",
+              "example": "As veredas marcam o caminho no sertão.",
+              "exampleEn": "The veredas mark the route through the backlands."
+            },
+            {
+              "pt": "o retirante",
+              "en": "drought migrant",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Os retirantes caminham até a cidade.",
+              "exampleEn": "The migrants walk to the city."
+            },
+            {
+              "pt": "a travessia",
+              "en": "crossing, journey across",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A travessia é o eixo do romance.",
+              "exampleEn": "The crossing is the novel's axis."
+            },
+            {
+              "pt": "o jagunço",
+              "en": "hired gunman of the backlands",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Riobaldo foi jagunço antes de contar a história.",
+              "exampleEn": "Riobaldo was a gunman before telling the story."
+            },
+            {
+              "pt": "o coronel",
+              "en": "local landowner-boss (backlands power)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O coronel controlava a cidade.",
+              "exampleEn": "The colonel controlled the town."
+            },
+            {
+              "pt": "o cangaço",
+              "en": "banditry of the backlands",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O cangaço marcou o Nordeste dos anos 1920.",
+              "exampleEn": "Banditry marked the 1920s Northeast."
+            },
+            {
+              "pt": "a seca",
+              "en": "drought",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A seca empurra as famílias para o litoral.",
+              "exampleEn": "The drought pushes families to the coast."
+            },
+            {
+              "pt": "o neologismo",
+              "en": "neologism, invented word",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Rosa cria neologismos o tempo todo.",
+              "exampleEn": "Rosa invents words constantly."
+            },
+            {
+              "pt": "o arcaísmo",
+              "en": "archaism, old form kept alive",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O arcaísmo dá idade à fala sertaneja.",
+              "exampleEn": "The archaism gives the backlands speech its age."
+            },
+            {
+              "pt": "o regionalismo",
+              "en": "regionalism",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O regionalismo de 1930 é social e crítico.",
+              "exampleEn": "The regionalism of the 1930s is social and critical."
+            },
+            {
+              "pt": "a oralidade",
+              "en": "orality, speech-like quality",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A oralidade é construída, não espontânea.",
+              "exampleEn": "Orality here is constructed, not spontaneous."
+            }
           ]
         },
         {
@@ -490,46 +1209,136 @@
           "title": "Duas sintaxes, dois sertões",
           "explain": "Graciliano's style is paratactic: clauses chained with e, few subordinates, concrete nouns. Guimarães Rosa's is hypotactic and inventive: long periods, unusual word order, invented compounds, and words recycled from archaic Portuguese and Tupi. Both are \"regionalist\"; their grammar is where the ideology lives.",
           "table": {
-            "head": ["Feature", "Graciliano (Vidas Secas)", "Rosa (Grande Sertão)"],
+            "head": [
+              "Feature",
+              "Graciliano (Vidas Secas)",
+              "Rosa (Grande Sertão)"
+            ],
             "rows": [
-              ["Sentence length", "short, chained", "very long, subordinated"],
-              ["Vocabulary", "concrete, scarce", "invented, archaic, metaphorical"],
-              ["Narrator", "third person, distant", "first person, oral storytelling"],
-              ["Reader's work", "follow the silence", "decipher the language"],
-              ["Political effect", "exposure of abandonment", "mythologising of the backlands"]
+              [
+                "Sentence length",
+                "short, chained",
+                "very long, subordinated"
+              ],
+              [
+                "Vocabulary",
+                "concrete, scarce",
+                "invented, archaic, metaphorical"
+              ],
+              [
+                "Narrator",
+                "third person, distant",
+                "first person, oral storytelling"
+              ],
+              [
+                "Reader's work",
+                "follow the silence",
+                "decipher the language"
+              ],
+              [
+                "Political effect",
+                "exposure of abandonment",
+                "mythologising of the backlands"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Graciliano: sujeito, verbo, objeto. Nada mais. A frase parece pedra.", "en": "Graciliano: subject, verb, object. Nothing more. The sentence looks like stone." },
-            { "pt": "Rosa: a frase se dobra, retoma, inventa uma palavra e segue adiante.", "en": "Rosa: the sentence folds, doubles back, invents a word and moves on." }
+            {
+              "pt": "Graciliano: sujeito, verbo, objeto. Nada mais. A frase parece pedra.",
+              "en": "Graciliano: subject, verb, object. Nothing more. The sentence looks like stone."
+            },
+            {
+              "pt": "Rosa: a frase se dobra, retoma, inventa uma palavra e segue adiante.",
+              "en": "Rosa: the sentence folds, doubles back, invents a word and moves on."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Dois sertões em voz alta",
           "items": [
-            {"pt": "A prosa de Vidas Secas imita a seca: frases curtas e quase nenhum adjetivo.", "en": "The prose of Vidas Secas imitates the drought: short sentences and almost no adjectives."},
-            {"pt": "Guimarães Rosa inventa palavras e dobra a sintaxe.", "en": "Guimarães Rosa invents words and bends syntax."},
-            {"pt": "O retirante atravessa o sertão em busca de água e de trabalho.", "en": "The migrant crosses the backlands in search of water and work."}
+            {
+              "pt": "A prosa de Vidas Secas imita a seca: frases curtas e quase nenhum adjetivo.",
+              "en": "The prose of Vidas Secas imitates the drought: short sentences and almost no adjectives."
+            },
+            {
+              "pt": "Guimarães Rosa inventa palavras e dobra a sintaxe.",
+              "en": "Guimarães Rosa invents words and bends syntax."
+            },
+            {
+              "pt": "O retirante atravessa o sertão em busca de água e de trabalho.",
+              "en": "The migrant crosses the backlands in search of water and work."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Regionalismo",
           "items": [
-            {"pt": "Vidas Secas foi escrito por Graciliano ___.", "en": "Vidas Secas was written by Graciliano Ramos.", "answer": "Ramos"},
-            {"pt": "Guimarães Rosa é conhecido pelos ___ — palavras inventadas.", "en": "Guimarães Rosa is known for his coinages — invented words.", "answer": "neologismos", "choices": ["neologismos", "arcaísmos", "empréstimos"]},
-            {"pt": "A prosa de Graciliano usa frases ___.", "en": "Graciliano's prose uses short sentences.", "answer": "curtas", "choices": ["curtas", "longas", "rimadas"], "note": "A frase imita a paisagem seca."},
-            {"pt": "A pessoa que migra por causa da seca é o ___.", "en": "The person who migrates because of the drought is the retirante.", "answer": "retirante", "choices": ["retirante", "jagunço", "coronel"]}
+            {
+              "pt": "Vidas Secas foi escrito por Graciliano ___.",
+              "en": "Vidas Secas was written by Graciliano Ramos.",
+              "answer": "Ramos",
+              "why": "Vidas Secas is by Graciliano Ramos, so the surname completes the name."
+            },
+            {
+              "pt": "Guimarães Rosa é conhecido pelos ___ — palavras inventadas.",
+              "en": "Guimarães Rosa is known for his coinages — invented words.",
+              "answer": "neologismos",
+              "choices": [
+                "neologismos",
+                "arcaísmos",
+                "empréstimos"
+              ],
+              "why": "Rosa invents words, so 'neologismos'; 'arcaísmos' would be archaic forms."
+            },
+            {
+              "pt": "A prosa de Graciliano usa frases ___.",
+              "en": "Graciliano's prose uses short sentences.",
+              "answer": "curtas",
+              "choices": [
+                "curtas",
+                "longas",
+                "rimadas"
+              ],
+              "note": "A frase imita a paisagem seca.",
+              "why": "Graciliano's short sentences mirror the dry landscape, so 'curtas' agrees with 'frases'."
+            },
+            {
+              "pt": "A pessoa que migra por causa da seca é o ___.",
+              "en": "The person who migrates because of the drought is the retirante.",
+              "answer": "retirante",
+              "choices": [
+                "retirante",
+                "jagunço",
+                "coronel"
+              ],
+              "why": "The retirante is the drought migrant; a jagunço is a hired gunman."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "A frase parece pedra.", "en": "\"The sentence looks like stone.\"", "direction": "pt-en"},
-            {"pt": "Rosa's sentence folds back on itself.", "en": "A frase de Rosa se dobra sobre si mesma.", "direction": "en-pt"},
-            {"pt": "O sertão é um espaço interior antes de ser geografia.", "en": "The sertão is an inner space before it is geography.", "direction": "pt-en"}
+            {
+              "pt": "A frase parece pedra.",
+              "en": "\"The sentence looks like stone.\"",
+              "direction": "pt-en",
+              "why": "'Parece pedra' takes no article after 'parecer', unlike the noun phrase."
+            },
+            {
+              "pt": "Rosa's sentence folds back on itself.",
+              "en": "A frase de Rosa se dobra sobre si mesma.",
+              "direction": "en-pt",
+              "why": "'Dobra sobre si mesma' means folds back on itself; the reflexive 'se' is required."
+            },
+            {
+              "pt": "O sertão é um espaço interior antes de ser geografia.",
+              "en": "The sertão is an inner space before it is geography.",
+              "direction": "pt-en",
+              "why": "'Antes de ser geografia' means before being geography: 'antes de' plus infinitive."
+            }
           ]
         },
         {
@@ -538,31 +1347,56 @@
           "questions": [
             {
               "q": "Quem escreveu Grande Sertão: Veredas?",
-              "choices": ["Graciliano Ramos", "João Guimarães Rosa", "Jorge Amado", "Rachel de Queiroz"],
+              "choices": [
+                "Graciliano Ramos",
+                "João Guimarães Rosa",
+                "Jorge Amado",
+                "Rachel de Queiroz"
+              ],
               "answer": 1,
               "why": "Guimarães Rosa, 1956."
             },
             {
               "q": "Qual romance mostra uma família de retirantes?",
-              "choices": ["Gabriela, Cravo e Canela", "Vidas Secas", "Capitães da Areia", "Sagarana"],
+              "choices": [
+                "Gabriela, Cravo e Canela",
+                "Vidas Secas",
+                "Capitães da Areia",
+                "Sagarana"
+              ],
               "answer": 1,
               "why": "Vidas Secas, 1938."
             },
             {
               "q": "O que caracteriza a prosa de Graciliano?",
-              "choices": ["Períodos longos e neologismos", "Períodos curtos e vocabulário concreto", "Humor e ironia constante", "Poesia em verso livre"],
+              "choices": [
+                "Períodos longos e neologismos",
+                "Períodos curtos e vocabulário concreto",
+                "Humor e ironia constante",
+                "Poesia em verso livre"
+              ],
               "answer": 1,
               "why": "Dry, paratactic prose that mirrors the drought."
             },
             {
               "q": "Capitães da Areia trata de...",
-              "choices": ["meninos de rua em Salvador", "sertanejos em Minas", "imigrantes em São Paulo", "índios no Amazonas"],
+              "choices": [
+                "meninos de rua em Salvador",
+                "sertanejos em Minas",
+                "imigrantes em São Paulo",
+                "índios no Amazonas"
+              ],
               "answer": 0,
               "why": "Street children in Salvador, Jorge Amado, 1937."
             },
             {
               "q": "Por que a lição não reproduz trechos de Rosa e Amado?",
-              "choices": ["Porque os textos são curtos", "Porque as obras ainda estão protegidas por direitos autorais", "Porque são domínio público", "Porque estão em português antigo"],
+              "choices": [
+                "Porque os textos são curtos",
+                "Porque as obras ainda estão protegidas por direitos autorais",
+                "Porque são domínio público",
+                "Porque estão em português antigo"
+              ],
               "answer": 1,
               "why": "Guimarães Rosa (d. 1967) and Jorge Amado (d. 2001) are still in copyright."
             }
@@ -603,34 +1437,142 @@
           "pt": "O português brasileiro é atravessado por línguas africanas e indígenas. Do tupi vêm palavras do cotidiano e da geografia: abacaxi, mandioca, tatu, jacaré, pipoca, mingau, e tantos topônimos — Ipanema, Tietê, Itabira, Curitiba. Das línguas bantas e do iorubá vieram samba, capoeira, caçula, moleque, quitanda, fubá, dendê, axé. Reconhecer essa camada é reconhecer que a língua nacional foi feita por muitas mãos, inclusive as que a historiografia oficial ignorou.",
           "en": "Brazilian Portuguese is crossed by African and Indigenous languages. From Tupi come everyday and geographic words: abacaxi (pineapple), mandioca (cassava), tatu (armadillo), jacaré (alligator), pipoca (popcorn), mingau (porridge), and many place names — Ipanema, Tietê, Itabira, Curitiba. From Bantu languages and Yoruba came samba, capoeira, caçula (youngest child), moleque (kid), quitanda (greengrocer's), fubá (cornmeal), dendê (palm oil), axé. Recognising this layer means recognising that the national language was made by many hands, including those official historiography ignored.",
           "glossary": [
-            { "pt": "atravessado por", "en": "crossed, threaded by" },
-            { "pt": "o topônimo", "en": "place name" },
-            { "pt": "a camada", "en": "layer" },
-            { "pt": "a historiografia", "en": "historiography" },
-            { "pt": "a escrevivência", "en": "Evaristo's term: writing from lived community experience" }
+            {
+              "pt": "atravessado por",
+              "en": "crossed, threaded by"
+            },
+            {
+              "pt": "o topônimo",
+              "en": "place name"
+            },
+            {
+              "pt": "a camada",
+              "en": "layer"
+            },
+            {
+              "pt": "a historiografia",
+              "en": "historiography"
+            },
+            {
+              "pt": "a escrevivência",
+              "en": "Evaristo's term: writing from lived community experience"
+            }
           ],
           "questions": [
-            { "q": "Cite três palavras de origem tupi.", "a": "abacaxi, mandioca, tatu (também jacaré, pipoca, mingau)." },
-            { "q": "Cite três palavras de origem africana.", "a": "samba, caçula, moleque (também quitanda, fubá, dendê, axé)." },
-            { "q": "O que Conceição Evaristo chama de escrevivência?", "a": "Escrita que nasce da experiência vivida de uma comunidade." }
+            {
+              "q": "Cite três palavras de origem tupi.",
+              "a": "abacaxi, mandioca, tatu (também jacaré, pipoca, mingau)."
+            },
+            {
+              "q": "Cite três palavras de origem africana.",
+              "a": "samba, caçula, moleque (também quitanda, fubá, dendê, axé)."
+            },
+            {
+              "q": "O que Conceição Evaristo chama de escrevivência?",
+              "a": "Escrita que nasce da experiência vivida de uma comunidade."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Cultura afro-brasileira e indígena",
           "items": [
-            { "pt": "a escrevivência", "en": "writing from lived community experience (Evaristo)", "pos": "noun", "gender": "f", "example": "A escrevivência une literatura e experiência coletiva.", "exampleEn": "Escrevivência joins literature and collective experience." },
-            { "pt": "o quilombo", "en": "maroon settlement of escaped enslaved people", "pos": "noun", "gender": "m", "example": "Palmares foi o maior quilombo do país.", "exampleEn": "Palmares was the country's largest quilombo." },
-            { "pt": "a capoeira", "en": "capoeira (Afro-Brazilian martial art)", "pos": "noun", "gender": "f", "example": "A capoeira mistura luta, dança e música.", "exampleEn": "Capoeira mixes fight, dance and music." },
-            { "pt": "o candomblé", "en": "Candomblé (Afro-Brazilian religion)", "pos": "noun", "gender": "m", "example": "O candomblé preserva línguas rituais iorubás.", "exampleEn": "Candomblé preserves Yoruba ritual languages." },
-            { "pt": "o terreiro", "en": "Candomblé/Umbanda house of worship", "pos": "noun", "gender": "m", "example": "O terreiro é também espaço comunitário.", "exampleEn": "The terreiro is also a community space." },
-            { "pt": "o acarajé", "en": "acarajé (Bahian bean fritter)", "pos": "noun", "gender": "m", "example": "O acarajé é vendido pelas baianas de tabuleiro.", "exampleEn": "Acarajé is sold by Bahian street vendors." },
-            { "pt": "o maracatu", "en": "maracatu (Pernambuco carnival rhythm)", "pos": "noun", "gender": "m", "example": "O maracatu desfila no carnaval do Recife.", "exampleEn": "Maracatu parades in Recife's carnival." },
-            { "pt": "a oralidade", "en": "oral tradition", "pos": "noun", "gender": "f", "example": "A oralidade indígena guarda histórias sem escrita.", "exampleEn": "Indigenous orality keeps stories without writing." },
-            { "pt": "o xamã", "en": "shaman", "pos": "noun", "gender": "m", "example": "O xamã narra a origem do mundo.", "exampleEn": "The shaman narrates the origin of the world." },
-            { "pt": "a aldeia", "en": "village (Indigenous)", "pos": "noun", "gender": "f", "example": "A aldeia fica às margens do rio.", "exampleEn": "The village lies on the riverbank." },
-            { "pt": "o racismo estrutural", "en": "structural racism", "pos": "phrase", "gender": "m", "example": "O conceito de racismo estrutural ganhou força no debate público.", "exampleEn": "The concept of structural racism gained force in public debate." },
-            { "pt": "a resistência", "en": "resistance", "pos": "noun", "gender": "f", "example": "A resistência cultural mantém a memória viva.", "exampleEn": "Cultural resistance keeps memory alive." }
+            {
+              "pt": "a escrevivência",
+              "en": "writing from lived community experience (Evaristo)",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A escrevivência une literatura e experiência coletiva.",
+              "exampleEn": "Escrevivência joins literature and collective experience."
+            },
+            {
+              "pt": "o quilombo",
+              "en": "maroon settlement of escaped enslaved people",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Palmares foi o maior quilombo do país.",
+              "exampleEn": "Palmares was the country's largest quilombo."
+            },
+            {
+              "pt": "a capoeira",
+              "en": "capoeira (Afro-Brazilian martial art)",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A capoeira mistura luta, dança e música.",
+              "exampleEn": "Capoeira mixes fight, dance and music."
+            },
+            {
+              "pt": "o candomblé",
+              "en": "Candomblé (Afro-Brazilian religion)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O candomblé preserva línguas rituais iorubás.",
+              "exampleEn": "Candomblé preserves Yoruba ritual languages."
+            },
+            {
+              "pt": "o terreiro",
+              "en": "Candomblé/Umbanda house of worship",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O terreiro é também espaço comunitário.",
+              "exampleEn": "The terreiro is also a community space."
+            },
+            {
+              "pt": "o acarajé",
+              "en": "acarajé (Bahian bean fritter)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O acarajé é vendido pelas baianas de tabuleiro.",
+              "exampleEn": "Acarajé is sold by Bahian street vendors."
+            },
+            {
+              "pt": "o maracatu",
+              "en": "maracatu (Pernambuco carnival rhythm)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O maracatu desfila no carnaval do Recife.",
+              "exampleEn": "Maracatu parades in Recife's carnival."
+            },
+            {
+              "pt": "a oralidade",
+              "en": "oral tradition",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A oralidade indígena guarda histórias sem escrita.",
+              "exampleEn": "Indigenous orality keeps stories without writing."
+            },
+            {
+              "pt": "o xamã",
+              "en": "shaman",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O xamã narra a origem do mundo.",
+              "exampleEn": "The shaman narrates the origin of the world."
+            },
+            {
+              "pt": "a aldeia",
+              "en": "village (Indigenous)",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A aldeia fica às margens do rio.",
+              "exampleEn": "The village lies on the riverbank."
+            },
+            {
+              "pt": "o racismo estrutural",
+              "en": "structural racism",
+              "pos": "phrase",
+              "gender": "m",
+              "example": "O conceito de racismo estrutural ganhou força no debate público.",
+              "exampleEn": "The concept of structural racism gained force in public debate."
+            },
+            {
+              "pt": "a resistência",
+              "en": "resistance",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A resistência cultural mantém a memória viva.",
+              "exampleEn": "Cultural resistance keeps memory alive."
+            }
           ]
         },
         {
@@ -639,50 +1581,136 @@
           "title": "Como citar e como não citar",
           "explain": "Academic Brazilian Portuguese marks citation explicitly: segundo + author, conforme + work, como argumenta + author. When paraphrasing, keep the author's claim but change the syntax; when quoting, keep the exact words and mark them. Never present a living author's words as your own, and never paraphrase a still-copyrighted text so closely that it becomes a copy.",
           "table": {
-            "head": ["Function", "Frame"],
+            "head": [
+              "Function",
+              "Frame"
+            ],
             "rows": [
-              ["Direct citation", "Como escreve Evaristo (2014): \"...\"."],
-              ["Paraphrase", "Segundo Evaristo, a escrita nasce da experiência coletiva."],
-              ["Emphasis", "Vale sublinhar que, para Krenak, ..."],
-              ["Distance", "O autor sustenta que... (sem concordar)"],
-              ["Source note", "Fonte: Obra citada, editora, ano."]
+              [
+                "Direct citation",
+                "Como escreve Evaristo (2014): \"...\"."
+              ],
+              [
+                "Paraphrase",
+                "Segundo Evaristo, a escrita nasce da experiência coletiva."
+              ],
+              [
+                "Emphasis",
+                "Vale sublinhar que, para Krenak, ..."
+              ],
+              [
+                "Distance",
+                "O autor sustenta que... (sem concordar)"
+              ],
+              [
+                "Source note",
+                "Fonte: Obra citada, editora, ano."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Segundo Conceição Evaristo, a escrevivência parte da experiência da comunidade.", "en": "According to Conceição Evaristo, escrevivência starts from the community's experience." },
-            { "pt": "Como argumenta Krenak, é preciso adiar o fim do mundo — e adiar, aqui, significa agir.", "en": "As Krenak argues, we must postpone the end of the world — and postponing, here, means acting." }
+            {
+              "pt": "Segundo Conceição Evaristo, a escrevivência parte da experiência da comunidade.",
+              "en": "According to Conceição Evaristo, escrevivência starts from the community's experience."
+            },
+            {
+              "pt": "Como argumenta Krenak, é preciso adiar o fim do mundo — e adiar, aqui, significa agir.",
+              "en": "As Krenak argues, we must postpone the end of the world — and postponing, here, means acting."
+            }
           ],
           "mistakes": [
-            { "wrong": "Citar sem indicar autor e obra.", "right": "Indicar autor, obra e ano em toda citação.", "why": "Unattributed citation is plagiarism, even in a language exercise." },
-            { "wrong": "Parafrasear trocando só duas palavras.", "right": "Reformular a estrutura e manter o sentido, citando a fonte.", "why": "A close paraphrase of a protected text is still a copy." }
+            {
+              "wrong": "Citar sem indicar autor e obra.",
+              "right": "Indicar autor, obra e ano em toda citação.",
+              "why": "Unattributed citation is plagiarism, even in a language exercise."
+            },
+            {
+              "wrong": "Parafrasear trocando só duas palavras.",
+              "right": "Reformular a estrutura e manter o sentido, citando a fonte.",
+              "why": "A close paraphrase of a protected text is still a copy."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Vozes e citações",
           "items": [
-            {"pt": "Segundo Conceição Evaristo, a escrevivência parte da experiência da comunidade.", "en": "According to Conceição Evaristo, escrevivência starts from the community's experience."},
-            {"pt": "Como argumenta Ailton Krenak, é preciso adiar o fim do mundo.", "en": "As Ailton Krenak argues, we must postpone the end of the world."},
-            {"pt": "Do tupi vêm palavras do cotidiano brasileiro.", "en": "Words of Brazilian everyday life come from Tupi."}
+            {
+              "pt": "Segundo Conceição Evaristo, a escrevivência parte da experiência da comunidade.",
+              "en": "According to Conceição Evaristo, escrevivência starts from the community's experience."
+            },
+            {
+              "pt": "Como argumenta Ailton Krenak, é preciso adiar o fim do mundo.",
+              "en": "As Ailton Krenak argues, we must postpone the end of the world."
+            },
+            {
+              "pt": "Do tupi vêm palavras do cotidiano brasileiro.",
+              "en": "Words of Brazilian everyday life come from Tupi."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Cultura afro-brasileira e indígena",
           "items": [
-            {"pt": "O conceito de ___ foi proposto por Conceição Evaristo.", "en": "The concept of escrevivência was proposed by Conceição Evaristo.", "answer": "escrevivência"},
-            {"pt": "Segundo ___ Evaristo, a escrita parte da comunidade.", "en": "According to Conceição Evaristo, writing starts from the community.", "answer": "Conceição"},
-            {"pt": "Krenak escreve sobre adiar o ___ do mundo.", "en": "Krenak writes about postponing the end of the world.", "answer": "fim", "choices": ["fim", "meio", "começo"]},
-            {"pt": "Do ___ vêm palavras como mingau e pipoca.", "en": "Words such as mingau and pipoca come from Tupi.", "answer": "tupi", "choices": ["tupi", "latim", "grego"]}
+            {
+              "pt": "O conceito de ___ foi proposto por Conceição Evaristo.",
+              "en": "The concept of escrevivência was proposed by Conceição Evaristo.",
+              "answer": "escrevivência",
+              "why": "Conceição Evaristo coined 'escrevivência': writing from lived community experience."
+            },
+            {
+              "pt": "Segundo ___ Evaristo, a escrita parte da comunidade.",
+              "en": "According to Conceição Evaristo, writing starts from the community.",
+              "answer": "Conceição",
+              "why": "The first name completes 'Segundo Conceição Evaristo', the attribution formula."
+            },
+            {
+              "pt": "Krenak escreve sobre adiar o ___ do mundo.",
+              "en": "Krenak writes about postponing the end of the world.",
+              "answer": "fim",
+              "choices": [
+                "fim",
+                "meio",
+                "começo"
+              ],
+              "why": "Krenak's book is 'Ideias para adiar o fim do mundo', postponing the end of the world."
+            },
+            {
+              "pt": "Do ___ vêm palavras como mingau e pipoca.",
+              "en": "Words such as mingau and pipoca come from Tupi.",
+              "answer": "tupi",
+              "choices": [
+                "tupi",
+                "latim",
+                "grego"
+              ],
+              "why": "Mingau and pipoca came into Portuguese from Tupi, not from Latin or Greek."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "A literatura afro-brasileira não é um apêndice recente.", "en": "Afro-Brazilian literature is not a recent appendage.", "direction": "pt-en"},
-            {"pt": "According to the author, language carries history.", "en": "Segundo o autor, a língua carrega história.", "direction": "en-pt"},
-            {"pt": "O racismo estrutural aparece na linguagem.", "en": "Structural racism shows up in language.", "direction": "pt-en"}
+            {
+              "pt": "A literatura afro-brasileira não é um apêndice recente.",
+              "en": "Afro-Brazilian literature is not a recent appendage.",
+              "direction": "pt-en",
+              "why": "'Não é um apêndice recente' negates before 'é' and keeps the noun 'apêndice'."
+            },
+            {
+              "pt": "According to the author, language carries history.",
+              "en": "Segundo o autor, a língua carrega história.",
+              "direction": "en-pt",
+              "why": "'Segundo o autor' attributes the claim; 'carrega história' means carries history."
+            },
+            {
+              "pt": "O racismo estrutural aparece na linguagem.",
+              "en": "Structural racism shows up in language.",
+              "direction": "pt-en",
+              "why": "'Aparece na linguagem' means shows up in language, with 'na' contracting em + a."
+            }
           ]
         },
         {
@@ -691,31 +1719,56 @@
           "questions": [
             {
               "q": "Quem escreveu Quarto de Despejo?",
-              "choices": ["Conceição Evaristo", "Carolina Maria de Jesus", "Clarice Lispector", "Lélia Gonzalez"],
+              "choices": [
+                "Conceição Evaristo",
+                "Carolina Maria de Jesus",
+                "Clarice Lispector",
+                "Lélia Gonzalez"
+              ],
               "answer": 1,
               "why": "Published in 1960, from her diaries as a paper collector in São Paulo."
             },
             {
               "q": "O que é \"escrevivência\"?",
-              "choices": ["Um gênero de cordel", "A escrita nascida da experiência vivida de uma comunidade (Conceição Evaristo)", "Uma técnica de tradução", "Um movimento modernista"],
+              "choices": [
+                "Um gênero de cordel",
+                "A escrita nascida da experiência vivida de uma comunidade (Conceição Evaristo)",
+                "Uma técnica de tradução",
+                "Um movimento modernista"
+              ],
               "answer": 1,
               "why": "Evaristo's concept, central to contemporary Afro-Brazilian criticism."
             },
             {
               "q": "Qual palavra NÃO vem do tupi?",
-              "choices": ["abacaxi", "mandioca", "jacaré", "samba"],
+              "choices": [
+                "abacaxi",
+                "mandioca",
+                "jacaré",
+                "samba"
+              ],
               "answer": 3,
               "why": "samba comes from African languages (Bantu), not Tupi."
             },
             {
               "q": "Quem são autores indígenas contemporâneos citados na lição?",
-              "choices": ["Ailton Krenak, Davi Kopenawa e Daniel Munduruku", "Mário e Oswald de Andrade", "Graciliano e Rachel de Queiroz", "Machado e Lima Barreto"],
+              "choices": [
+                "Ailton Krenak, Davi Kopenawa e Daniel Munduruku",
+                "Mário e Oswald de Andrade",
+                "Graciliano e Rachel de Queiroz",
+                "Machado e Lima Barreto"
+              ],
               "answer": 0,
               "why": "All three are contemporary Indigenous writers."
             },
             {
               "q": "Qual é a forma correta de citar uma autora viva?",
-              "choices": ["Copiar o trecho sem indicar a fonte", "Segundo Evaristo (2014), ...", "Dizer que é de domínio público", "Trocar duas palavras e não citar"],
+              "choices": [
+                "Copiar o trecho sem indicar a fonte",
+                "Segundo Evaristo (2014), ...",
+                "Dizer que é de domínio público",
+                "Trocar duas palavras e não citar"
+              ],
               "answer": 1,
               "why": "Author + year, with the work in the references."
             }
@@ -749,18 +1802,102 @@
           "type": "vocab",
           "title": "Vocabulário histórico-linguístico",
           "items": [
-            { "pt": "a língua geral", "en": "the general language (Tupi-based lingua franca)", "pos": "noun", "gender": "f", "example": "A língua geral dominava o interior paulista.", "exampleEn": "The língua geral dominated the São Paulo interior." },
-            { "pt": "o contato linguístico", "en": "language contact", "pos": "phrase", "gender": "m", "example": "O contato linguístico moldou o português brasileiro.", "exampleEn": "Language contact shaped Brazilian Portuguese." },
-            { "pt": "o empréstimo", "en": "loanword", "pos": "noun", "gender": "m", "example": "\"Samba\" é um empréstimo africano.", "exampleEn": "\"Samba\" is an African loanword." },
-            { "pt": "a ortografia", "en": "spelling, orthography", "pos": "noun", "gender": "f", "example": "O acordo ortográfico mudou a grafia de algumas palavras.", "exampleEn": "The spelling agreement changed some words' spelling." },
-            { "pt": "a norma culta", "en": "the standard (educated) norm", "pos": "phrase", "gender": "f", "example": "A norma culta não é a única variedade legítima.", "exampleEn": "The standard norm is not the only legitimate variety." },
-            { "pt": "a variedade", "en": "variety (of a language)", "pos": "noun", "gender": "f", "example": "Há muitas variedades do português.", "exampleEn": "There are many varieties of Portuguese." },
-            { "pt": "o acordo ortográfico", "en": "the orthographic agreement", "pos": "phrase", "gender": "m", "example": "O acordo de 1990 entrou em vigor no Brasil em 2009.", "exampleEn": "The 1990 agreement took effect in Brazil in 2009." },
-            { "pt": "a fonética", "en": "phonetics", "pos": "noun", "gender": "f", "example": "A fonética brasileira reduziu vogais átonas.", "exampleEn": "Brazilian phonetics reduced unstressed vowels." },
-            { "pt": "o léxico", "en": "lexicon, vocabulary", "pos": "noun", "gender": "m", "example": "O léxico brasileiro tem base tupi e africana.", "exampleEn": "The Brazilian lexicon has Tupi and African roots." },
-            { "pt": "a colonização", "en": "colonisation", "pos": "noun", "gender": "f", "example": "A colonização impôs uma língua e apagou outras.", "exampleEn": "Colonisation imposed one language and erased others." },
-            { "pt": "a imigração", "en": "immigration", "pos": "noun", "gender": "f", "example": "A imigração italiana marcou São Paulo.", "exampleEn": "Italian immigration marked São Paulo." },
-            { "pt": "o preconceito linguístico", "en": "linguistic prejudice", "pos": "phrase", "gender": "m", "example": "O preconceito linguístico confunde variedade com erro.", "exampleEn": "Linguistic prejudice confuses variety with error." }
+            {
+              "pt": "a língua geral",
+              "en": "the general language (Tupi-based lingua franca)",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A língua geral dominava o interior paulista.",
+              "exampleEn": "The língua geral dominated the São Paulo interior."
+            },
+            {
+              "pt": "o contato linguístico",
+              "en": "language contact",
+              "pos": "phrase",
+              "gender": "m",
+              "example": "O contato linguístico moldou o português brasileiro.",
+              "exampleEn": "Language contact shaped Brazilian Portuguese."
+            },
+            {
+              "pt": "o empréstimo",
+              "en": "loanword",
+              "pos": "noun",
+              "gender": "m",
+              "example": "\"Samba\" é um empréstimo africano.",
+              "exampleEn": "\"Samba\" is an African loanword."
+            },
+            {
+              "pt": "a ortografia",
+              "en": "spelling, orthography",
+              "pos": "noun",
+              "gender": "f",
+              "example": "O acordo ortográfico mudou a grafia de algumas palavras.",
+              "exampleEn": "The spelling agreement changed some words' spelling."
+            },
+            {
+              "pt": "a norma culta",
+              "en": "the standard (educated) norm",
+              "pos": "phrase",
+              "gender": "f",
+              "example": "A norma culta não é a única variedade legítima.",
+              "exampleEn": "The standard norm is not the only legitimate variety."
+            },
+            {
+              "pt": "a variedade",
+              "en": "variety (of a language)",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Há muitas variedades do português.",
+              "exampleEn": "There are many varieties of Portuguese."
+            },
+            {
+              "pt": "o acordo ortográfico",
+              "en": "the orthographic agreement",
+              "pos": "phrase",
+              "gender": "m",
+              "example": "O acordo de 1990 entrou em vigor no Brasil em 2009.",
+              "exampleEn": "The 1990 agreement took effect in Brazil in 2009."
+            },
+            {
+              "pt": "a fonética",
+              "en": "phonetics",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A fonética brasileira reduziu vogais átonas.",
+              "exampleEn": "Brazilian phonetics reduced unstressed vowels."
+            },
+            {
+              "pt": "o léxico",
+              "en": "lexicon, vocabulary",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O léxico brasileiro tem base tupi e africana.",
+              "exampleEn": "The Brazilian lexicon has Tupi and African roots."
+            },
+            {
+              "pt": "a colonização",
+              "en": "colonisation",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A colonização impôs uma língua e apagou outras.",
+              "exampleEn": "Colonisation imposed one language and erased others."
+            },
+            {
+              "pt": "a imigração",
+              "en": "immigration",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A imigração italiana marcou São Paulo.",
+              "exampleEn": "Italian immigration marked São Paulo."
+            },
+            {
+              "pt": "o preconceito linguístico",
+              "en": "linguistic prejudice",
+              "pos": "phrase",
+              "gender": "m",
+              "example": "O preconceito linguístico confunde variedade com erro.",
+              "exampleEn": "Linguistic prejudice confuses variety with error."
+            }
           ]
         },
         {
@@ -769,51 +1906,148 @@
           "title": "Português brasileiro e europeu: o que muda",
           "explain": "The two norms share a written standard but differ systematically in speech: pronoun use (você/a gente vs. tu + 2nd person in Portugal), gerund vs. infinitive constructions (estou fazendo vs. estou a fazer), clitic placement (me diz vs. diz-me), and phonology (post-vocalic /l/ becomes [w] in Brazil: Brasil [bɾaˈziw]). None is a corruption of the other; they are two national norms.",
           "table": {
-            "head": ["Feature", "Brazil", "Portugal"],
+            "head": [
+              "Feature",
+              "Brazil",
+              "Portugal"
+            ],
             "rows": [
-              ["2nd person", "você / a gente", "tu (with 2nd-person verb)"],
-              ["Progressive", "estou fazendo", "estou a fazer"],
-              ["Object pronoun", "me diz / ele me disse", "diz-me / ele disse-me"],
-              ["Final -l", "[w]: Brasil, animal", "[l]: Brasil, animal"],
-              ["Final -r", "[h]/[ɾ]/silent", "[ɾ] tapped"],
-              ["Gerund", "very common", "rare in speech"]
+              [
+                "2nd person",
+                "você / a gente",
+                "tu (with 2nd-person verb)"
+              ],
+              [
+                "Progressive",
+                "estou fazendo",
+                "estou a fazer"
+              ],
+              [
+                "Object pronoun",
+                "me diz / ele me disse",
+                "diz-me / ele disse-me"
+              ],
+              [
+                "Final -l",
+                "[w]: Brasil, animal",
+                "[l]: Brasil, animal"
+              ],
+              [
+                "Final -r",
+                "[h]/[ɾ]/silent",
+                "[ɾ] tapped"
+              ],
+              [
+                "Gerund",
+                "very common",
+                "rare in speech"
+              ]
             ]
           },
           "examples": [
-            { "pt": "BR: A gente está falando disso agora. / PT: Estamos a falar disso agora.", "en": "We're talking about that now." },
-            { "pt": "BR: Ele me ligou ontem. / PT: Ele ligou-me ontem.", "en": "He called me yesterday." }
+            {
+              "pt": "BR: A gente está falando disso agora. / PT: Estamos a falar disso agora.",
+              "en": "We're talking about that now."
+            },
+            {
+              "pt": "BR: Ele me ligou ontem. / PT: Ele ligou-me ontem.",
+              "en": "He called me yesterday."
+            }
           ],
           "mistakes": [
-            { "wrong": "Dizer que o português de Portugal é \"mais correto\".", "right": "São duas normas nacionais, cada uma com sua gramática.", "why": "Standard written Portuguese is shared; spoken norms differ legitimately." },
-            { "wrong": "Misturar \"tu\" com verbo de 3ª pessoa em texto formal brasileiro.", "right": "Em registro formal, use você ou o senhor.", "why": "Tu + 3rd person is regional speech, not formal writing." }
+            {
+              "wrong": "Dizer que o português de Portugal é \"mais correto\".",
+              "right": "São duas normas nacionais, cada uma com sua gramática.",
+              "why": "Standard written Portuguese is shared; spoken norms differ legitimately."
+            },
+            {
+              "wrong": "Misturar \"tu\" com verbo de 3ª pessoa em texto formal brasileiro.",
+              "right": "Em registro formal, use você ou o senhor.",
+              "why": "Tu + 3rd person is regional speech, not formal writing."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Português brasileiro e europeu",
           "items": [
-            {"pt": "No Brasil, dizemos a gente está falando; em Portugal, estamos a falar.", "en": "In Brazil we say a gente está falando; in Portugal, estamos a falar."},
-            {"pt": "O acordo ortográfico unificou a grafia nos países de língua portuguesa.", "en": "The orthographic agreement unified spelling across Portuguese-speaking countries."},
-            {"pt": "O contato com línguas africanas e indígenas transformou o português brasileiro.", "en": "Contact with African and Indigenous languages transformed Brazilian Portuguese."}
+            {
+              "pt": "No Brasil, dizemos a gente está falando; em Portugal, estamos a falar.",
+              "en": "In Brazil we say a gente está falando; in Portugal, estamos a falar."
+            },
+            {
+              "pt": "O acordo ortográfico unificou a grafia nos países de língua portuguesa.",
+              "en": "The orthographic agreement unified spelling across Portuguese-speaking countries."
+            },
+            {
+              "pt": "O contato com línguas africanas e indígenas transformou o português brasileiro.",
+              "en": "Contact with African and Indigenous languages transformed Brazilian Portuguese."
+            }
           ]
         },
         {
           "type": "fill",
           "title": "História da língua",
           "items": [
-            {"pt": "Em Portugal, diz-se estamos ___ falar.", "en": "In Portugal they say estamos a falar.", "answer": "a", "choices": ["a", "para", "de"], "note": "Gerúndio no Brasil, a + infinitivo em Portugal."},
-            {"pt": "A língua geral era baseada no ___.", "en": "The general language was based on Tupi.", "answer": "tupi", "choices": ["tupi", "espanhol", "francês"]},
-            {"pt": "O ___ ortográfico de 1990 unificou a grafia.", "en": "The 1990 orthographic agreement unified spelling.", "answer": "acordo"},
-            {"pt": "Chamar uma variedade linguística de errada é ___ linguístico.", "en": "Calling a language variety wrong is linguistic prejudice.", "answer": "preconceito"}
+            {
+              "pt": "Em Portugal, diz-se estamos ___ falar.",
+              "en": "In Portugal they say estamos a falar.",
+              "answer": "a",
+              "choices": [
+                "a",
+                "para",
+                "de"
+              ],
+              "note": "Gerúndio no Brasil, a + infinitivo em Portugal.",
+              "why": "European Portuguese uses 'a + infinitive' (estamos a falar); Brazil prefers the gerund."
+            },
+            {
+              "pt": "A língua geral era baseada no ___.",
+              "en": "The general language was based on Tupi.",
+              "answer": "tupi",
+              "choices": [
+                "tupi",
+                "espanhol",
+                "francês"
+              ],
+              "why": "The língua geral was based on Tupi, the language used along the coast and inland."
+            },
+            {
+              "pt": "O ___ ortográfico de 1990 unificou a grafia.",
+              "en": "The 1990 orthographic agreement unified spelling.",
+              "answer": "acordo",
+              "why": "'Acordo ortográfico' is the fixed name of the 1990 spelling agreement."
+            },
+            {
+              "pt": "Chamar uma variedade linguística de errada é ___ linguístico.",
+              "en": "Calling a language variety wrong is linguistic prejudice.",
+              "answer": "preconceito",
+              "why": "'Preconceito linguístico' is the term for judging a variety as wrong."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza",
           "items": [
-            {"pt": "Ele me ligou ontem.", "en": "He called me yesterday.", "direction": "pt-en"},
-            {"pt": "We are talking about that now.", "en": "A gente está falando disso agora.", "direction": "en-pt"},
-            {"pt": "A norma culta é uma variedade entre outras.", "en": "The standard norm is one variety among others.", "direction": "pt-en"}
+            {
+              "pt": "Ele me ligou ontem.",
+              "en": "He called me yesterday.",
+              "direction": "pt-en",
+              "why": "'Ele me ligou' puts the object pronoun before the verb, as Brazilian speech does."
+            },
+            {
+              "pt": "We are talking about that now.",
+              "en": "A gente está falando disso agora.",
+              "direction": "en-pt",
+              "why": "'A gente está falando' is the colloquial equivalent of 'we are talking'."
+            },
+            {
+              "pt": "A norma culta é uma variedade entre outras.",
+              "en": "The standard norm is one variety among others.",
+              "direction": "pt-en",
+              "why": "'Uma variedade entre outras' means one variety among others."
+            }
           ]
         },
         {
@@ -822,31 +2056,56 @@
           "questions": [
             {
               "q": "O que era a \"língua geral\"?",
-              "choices": ["O latim trazido pelos jesuítas", "Uma língua de base tupi usada no interior", "O português dos tribunais", "Um dialeto africano"],
+              "choices": [
+                "O latim trazido pelos jesuítas",
+                "Uma língua de base tupi usada no interior",
+                "O português dos tribunais",
+                "Um dialeto africano"
+              ],
               "answer": 1,
               "why": "A Tupi-based lingua franca used by settlers, missionaries and bandeirantes."
             },
             {
               "q": "Em que ano o Marquês de Pombal tornou o português obrigatório?",
-              "choices": ["1500", "1758", "1808", "1922"],
+              "choices": [
+                "1500",
+                "1758",
+                "1808",
+                "1922"
+              ],
               "answer": 1,
               "why": "1758 — the directive that banned the língua geral in the colony."
             },
             {
               "q": "Qual é a diferença de gerúndio entre Brasil e Portugal?",
-              "choices": ["O Brasil usa estou fazendo; Portugal, estou a fazer", "Portugal usa estou fazendo; o Brasil, estou a fazer", "Nenhum dos dois usa gerúndio", "Só o Brasil usa gerúndio na escrita"],
+              "choices": [
+                "O Brasil usa estou fazendo; Portugal, estou a fazer",
+                "Portugal usa estou fazendo; o Brasil, estou a fazer",
+                "Nenhum dos dois usa gerúndio",
+                "Só o Brasil usa gerúndio na escrita"
+              ],
               "answer": 0,
               "why": "Brazilian speech prefers the gerund."
             },
             {
               "q": "Como se pronuncia o -l final de \"Brasil\" no Brasil?",
-              "choices": ["Como [l]", "Como [w]", "Não se pronuncia", "Como [r]"],
+              "choices": [
+                "Como [l]",
+                "Como [w]",
+                "Não se pronuncia",
+                "Como [r]"
+              ],
               "answer": 1,
               "why": "Vocalised to [w]: [bɾaˈziw]."
             },
             {
               "q": "O preconceito linguístico consiste em...",
-              "choices": ["estudar gramática", "tratar uma variedade legítima como erro", "falar várias línguas", "usar gíria"],
+              "choices": [
+                "estudar gramática",
+                "tratar uma variedade legítima como erro",
+                "falar várias línguas",
+                "usar gíria"
+              ],
               "answer": 1,
               "why": "It confuses social variety with incorrectness."
             }

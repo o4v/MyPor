@@ -67,19 +67,19 @@
           "type": "fill",
           "title": "O vocabulário da leitura longa",
           "items": [
-            { "pt": "Perdi o ___ narrativo no meio do livro e voltei dois capítulos.", "en": "I lost the narrative thread halfway through and went back two chapters.", "answer": "fio" },
-            { "pt": "O capítulo inteiro é uma ___ de vinte anos.", "en": "The whole chapter is a twenty-year flashback.", "answer": "analepse", "choices": ["analepse", "analogia", "análise"] },
-            { "pt": "A ___ é o Rio dos anos 1950.", "en": "The setting is 1950s Rio.", "answer": "ambientação" },
-            { "pt": "Li três ___ ontem, sem consultar o dicionário.", "en": "I read three chapters yesterday without reaching for the dictionary.", "answer": "capítulos" }
+            { "pt": "Perdi o ___ narrativo no meio do livro e voltei dois capítulos.", "en": "I lost the narrative thread halfway through and went back two chapters.", "answer": "fio", "why": "'Fio narrativo' is the fixed metaphor — the thread of the story." },
+            { "pt": "O capítulo inteiro é uma ___ de vinte anos.", "en": "The whole chapter is a twenty-year flashback.", "answer": "analepse", "choices": ["analepse", "analogia", "análise"] , "why": "'Analepse' is the technical term for flashback; analogia and análise are lookalikes." },
+            { "pt": "A ___ é o Rio dos anos 1950.", "en": "The setting is 1950s Rio.", "answer": "ambientação", "why": "'Ambientação' is the setting of a narrative; the article 'a' agrees with it." },
+            { "pt": "Li três ___ ontem, sem consultar o dicionário.", "en": "I read three chapters yesterday without reaching for the dictionary.", "answer": "capítulos", "why": "'Três' forces the plural, so 'capítulos' with its -s ending." }
           ]
         },
         {
           "type": "translate",
           "title": "Narrar no passado",
           "items": [
-            { "pt": "Chovia quando ele chegou.", "en": "It was raining when he arrived.", "direction": "pt-en" },
-            { "pt": "Ela já tinha lido o bilhete duas vezes antes de responder.", "en": "She had already read the note twice before answering.", "direction": "en-pt" },
-            { "pt": "Quando chegou, ela já tinha saído.", "en": "When he arrived, she had already left.", "direction": "pt-en" }
+            { "pt": "Chovia quando ele chegou.", "en": "It was raining when he arrived.", "direction": "pt-en", "why": "'Chovia' is the imperfect setting the scene; 'chegou' is the single event." },
+            { "pt": "Ela já tinha lido o bilhete duas vezes antes de responder.", "en": "She had already read the note twice before answering.", "direction": "en-pt", "why": "'Já tinha lido' is the pluperfect; 'antes de responder' keeps the infinitive." },
+            { "pt": "Quando chegou, ela já tinha saído.", "en": "When he arrived, she had already left.", "direction": "pt-en", "why": "Keep 'já tinha saído' as pluperfect: leaving happened before arriving." }
           ]
         },
         {
@@ -196,19 +196,19 @@
           "type": "fill",
           "title": "Fala rápida do cinema",
           "items": [
-            { "pt": "Tô ___ pra casa, tá? Depois cê me liga.", "en": "I'm going home, OK? Call me later.", "answer": "indo" },
-            { "pt": "___ lá que o filme já começou.", "en": "Let's go, the film has already started.", "answer": "Vamo", "choices": ["Vamo", "Vamos nós", "Vai"] },
-            { "pt": "Cê vai ___ à festa ou desistiu?", "en": "Are you really going to the party or did you give up?", "answer": "mesmo" },
-            { "pt": "Fiquei até tarde ontem; amanhã eu ___.", "en": "I stayed late yesterday; tomorrow I'll make up for it.", "answer": "compenso" }
+            { "pt": "Tô ___ pra casa, tá? Depois cê me liga.", "en": "I'm going home, OK? Call me later.", "answer": "indo", "why": "'Tô indo' is the reduced 'estou indo'; the gerund carries the progressive." },
+            { "pt": "___ lá que o filme já começou.", "en": "Let's go, the film has already started.", "answer": "Vamo", "choices": ["Vamo", "Vamos nós", "Vai"] , "why": "'Vamo' drops the final -s of 'vamos' in casual speech; the other options are not the reduced form." },
+            { "pt": "Cê vai ___ à festa ou desistiu?", "en": "Are you really going to the party or did you give up?", "answer": "mesmo", "why": "'Cê vai mesmo' — mesmo intensifies the question, like 'really'." },
+            { "pt": "Fiquei até tarde ontem; amanhã eu ___.", "en": "I stayed late yesterday; tomorrow I'll make up for it.", "answer": "compenso", "why": "'Compenso' is first person: I make up for it tomorrow." }
           ]
         },
         {
           "type": "translate",
           "title": "Do padrão para a fala do filme",
           "items": [
-            { "pt": "Estou indo para casa, você sabe.", "en": "I'm going home, you know.", "direction": "pt-en" },
-            { "pt": "Não dá para ficar até mais tarde hoje.", "en": "I can't stay late today.", "direction": "en-pt" },
-            { "pt": "Você está ligado que o trabalho começa às seis?", "en": "You know the shift starts at six?", "direction": "pt-en" }
+            { "pt": "Estou indo para casa, você sabe.", "en": "I'm going home, you know.", "direction": "pt-en", "why": "'Você sabe' works as a tag; render 'estou indo' as the full progressive." },
+            { "pt": "Não dá para ficar até mais tarde hoje.", "en": "I can't stay late today.", "direction": "en-pt", "why": "'Não dá para' is the spoken 'can't'; 'mais tarde' is later." },
+            { "pt": "Você está ligado que o trabalho começa às seis?", "en": "You know the shift starts at six?", "direction": "pt-en", "why": "'Você está ligado que' is the colloquial 'you're aware that'." }
           ]
         },
         {
@@ -331,19 +331,19 @@
           "type": "fill",
           "title": "Anatomia da canção",
           "items": [
-            { "pt": "O ___ se repete quatro vezes e é o que fica na cabeça.", "en": "The chorus repeats four times and is what sticks.", "answer": "refrão" },
-            { "pt": "A ___ poética permite cortar uma sílaba para caber no compasso.", "en": "Poetic licence allows cutting a syllable to fit the bar.", "answer": "licença", "choices": ["licença", "licença linguística", "permissão"] },
-            { "pt": "O ___ lírico não é necessariamente o compositor.", "en": "The lyric speaker is not necessarily the songwriter.", "answer": "eu" },
-            { "pt": "A ___ alinha a sílaba tônica ao tempo forte.", "en": "Prosody aligns the stressed syllable with the strong beat.", "answer": "prosódia" }
+            { "pt": "O ___ se repete quatro vezes e é o que fica na cabeça.", "en": "The chorus repeats four times and is what sticks.", "answer": "refrão", "why": "'Refrão' is the chorus; it repeats and stays in the ear." },
+            { "pt": "A ___ poética permite cortar uma sílaba para caber no compasso.", "en": "Poetic licence allows cutting a syllable to fit the bar.", "answer": "licença", "choices": ["licença", "licença linguística", "permissão"] , "why": "'Licença poética' is the fixed term; the longer phrase and 'permissão' are not the idiom." },
+            { "pt": "O ___ lírico não é necessariamente o compositor.", "en": "The lyric speaker is not necessarily the songwriter.", "answer": "eu", "why": "'Eu lírico' is the lyric speaker — the 'I' of the poem, not the songwriter." },
+            { "pt": "A ___ alinha a sílaba tônica ao tempo forte.", "en": "Prosody aligns the stressed syllable with the strong beat.", "answer": "prosódia", "why": "'Prosódia' is the alignment of stress and beat; the article 'a' agrees." }
           ]
         },
         {
           "type": "translate",
           "title": "Descrever sem copiar a letra",
           "items": [
-            { "pt": "A letra fala de saudade, mas não nomeia quem partiu.", "en": "The lyrics are about longing, but never name who left.", "direction": "pt-en" },
-            { "pt": "A inversão serve à rima, não à clareza.", "en": "Inversion serves rhyme, not clarity.", "direction": "en-pt" },
-            { "pt": "A melodia sobe na última sílaba de cada verso.", "en": "The melody rises on the last syllable of each line.", "direction": "pt-en" }
+            { "pt": "A letra fala de saudade, mas não nomeia quem partiu.", "en": "The lyrics are about longing, but never name who left.", "direction": "pt-en", "why": "'Falar de' takes the preposition; 'quem partiu' is who left." },
+            { "pt": "A inversão serve à rima, não à clareza.", "en": "Inversion serves rhyme, not clarity.", "direction": "en-pt", "why": "'Inversão' serves 'rima', not 'clareza' — keep the parallel 'não'." },
+            { "pt": "A melodia sobe na última sílaba de cada verso.", "en": "The melody rises on the last syllable of each line.", "direction": "pt-en", "why": "'Sobe' is rises and 'verso' is a line; 'cada' takes a singular noun." }
           ]
         },
         {
@@ -463,19 +463,19 @@
           "type": "fill",
           "title": "Fórmulas do texto profissional",
           "items": [
-            { "pt": "___: Solicitação de orçamento — reforma do 3º andar", "en": "Subject: Quote request — 3rd floor renovation", "answer": "Assunto" },
-            { "pt": "Venho por meio ___ solicitar o envio da proposta comercial.", "en": "I write to request the commercial proposal.", "answer": "deste", "choices": ["deste", "desse", "desta"] },
-            { "pt": "Os dados ___ para uma redução de 18% no tempo de atendimento.", "en": "The data point to an 18% reduction in service time.", "answer": "apontam" },
-            { "pt": "___ a execução do projeto em três etapas, com entrega em noventa dias.", "en": "We propose executing the project in three stages, delivery in ninety days.", "answer": "Propomos", "choices": ["Propomos", "Proponho", "Propõe"] }
+            { "pt": "___: Solicitação de orçamento — reforma do 3º andar", "en": "Subject: Quote request — 3rd floor renovation", "answer": "Assunto", "why": "In a formal message 'Assunto' is the subject line, capitalised as a label." },
+            { "pt": "Venho por meio ___ solicitar o envio da proposta comercial.", "en": "I write to request the commercial proposal.", "answer": "deste", "choices": ["deste", "desse", "desta"] , "why": "'Por meio deste' is the fixed formula; 'deste' agrees with the implied masculine 'documento'." },
+            { "pt": "Os dados ___ para uma redução de 18% no tempo de atendimento.", "en": "The data point to an 18% reduction in service time.", "answer": "apontam", "why": "'Os dados' is plural, so the verb is 'apontam', not 'aponta'." },
+            { "pt": "___ a execução do projeto em três etapas, com entrega em noventa dias.", "en": "We propose executing the project in three stages, delivery in ninety days.", "answer": "Propomos", "choices": ["Propomos", "Proponho", "Propõe"] , "why": "The company writes as 'nós', so 'Propomos'; 'proponho' would be one person." }
           ]
         },
         {
           "type": "translate",
           "title": "Do relatório ao e-mail",
           "items": [
-            { "pt": "Os dados apontam para uma redução de 18% no tempo de atendimento.", "en": "The data point to an 18% reduction in service time.", "direction": "pt-en" },
-            { "pt": "Venho por meio deste solicitar a proposta comercial até 12 de maio.", "en": "I write to request the commercial proposal by 12 May.", "direction": "en-pt" },
-            { "pt": "Recomenda-se manter o plantão noturno.", "en": "It is recommended to keep the night shift.", "direction": "pt-en" }
+            { "pt": "Os dados apontam para uma redução de 18% no tempo de atendimento.", "en": "The data point to an 18% reduction in service time.", "direction": "pt-en", "why": "Keep 'apontam para' — apontar para, to point to — with plural 'dados'." },
+            { "pt": "Venho por meio deste solicitar a proposta comercial até 12 de maio.", "en": "I write to request the commercial proposal by 12 May.", "direction": "en-pt", "why": "'Venho por meio deste solicitar' is the fixed opening formula of a formal letter." },
+            { "pt": "Recomenda-se manter o plantão noturno.", "en": "It is recommended to keep the night shift.", "direction": "pt-en", "why": "'Recomenda-se' is the impersonal se-passive: it is recommended." }
           ]
         },
         {
@@ -588,19 +588,19 @@
           "type": "fill",
           "title": "Entrevista e falso amigo",
           "items": [
-            { "pt": "Pedi ___ para gravar a conversa antes de começar.", "en": "I asked permission to record the conversation before starting.", "answer": "autorização" },
-            { "pt": "Ele puxa o ___ do chefe desde que chegou.", "en": "He's been sucking up to the boss since day one.", "answer": "saco" },
-            { "pt": "___, trabalho em casa; eventualmente, vou ao escritório.", "en": "Currently I work from home; occasionally I go to the office.", "answer": "Atualmente", "choices": ["Atualmente", "Atualizadamente", "Realmente"] },
-            { "pt": "A tradução busca ___ de efeito, não de palavra.", "en": "Translation aims for equivalence of effect, not of word.", "answer": "equivalência" }
+            { "pt": "Pedi ___ para gravar a conversa antes de começar.", "en": "I asked permission to record the conversation before starting.", "answer": "autorização", "why": "'Pedi autorização' — pedir takes the direct object here, with no preposition." },
+            { "pt": "Ele puxa o ___ do chefe desde que chegou.", "en": "He's been sucking up to the boss since day one.", "answer": "saco", "why": "'Puxar o saco' is the idiom for sucking up; the literal bag is the joke." },
+            { "pt": "___, trabalho em casa; eventualmente, vou ao escritório.", "en": "Currently I work from home; occasionally I go to the office.", "answer": "Atualmente", "choices": ["Atualmente", "Atualizadamente", "Realmente"] , "why": "'Atualmente' means currently; 'atualizadamente' is not a word and 'realmente' means really." },
+            { "pt": "A tradução busca ___ de efeito, não de palavra.", "en": "Translation aims for equivalence of effect, not of word.", "answer": "equivalência", "why": "'Equivalência de efeito' is the translation-studies term; the article 'a' agrees." }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza pelo efeito",
           "items": [
-            { "pt": "Ele puxa o saco do chefe desde que chegou.", "en": "He's been sucking up to the boss since day one.", "direction": "pt-en" },
-            { "pt": "Quebra esse galho pra mim hoje?", "en": "Can you bail me out today?", "direction": "en-pt" },
-            { "pt": "Atualmente, trabalho em casa.", "en": "Currently, I work from home.", "direction": "pt-en" }
+            { "pt": "Ele puxa o saco do chefe desde que chegou.", "en": "He's been sucking up to the boss since day one.", "direction": "pt-en", "why": "Keep the idiom 'puxa o saco'; 'desde que chegou' is since he arrived." },
+            { "pt": "Quebra esse galho pra mim hoje?", "en": "Can you bail me out today?", "direction": "en-pt", "why": "'Quebrar um galho' is the idiom for bailing someone out." },
+            { "pt": "Atualmente, trabalho em casa.", "en": "Currently, I work from home.", "direction": "pt-en", "why": "'Atualmente' opens the sentence as the time adverb; keep the comma." }
           ]
         },
         {
@@ -704,19 +704,19 @@
           "type": "fill",
           "title": "As fórmulas que dão mapa ao ouvinte",
           "items": [
-            { "pt": "Neste trabalho, eu vou ___ que a memória da cidade ainda importa.", "en": "In this piece I'll show that the city's memory still matters.", "answer": "mostrar" },
-            { "pt": "Voltando à ___ inicial: é possível preservar sem congelar a cidade?", "en": "Returning to the opening question: can it be preserved without freezing the city?", "answer": "pergunta" },
-            { "pt": "Primeiro... em seguida... por ___.", "en": "First... then... finally.", "answer": "último", "choices": ["último", "fim", "finalmente"] },
-            { "pt": "É verdade que avançamos; ___ assim, falta o orçamento.", "en": "It's true we advanced; even so, the budget is missing.", "answer": "ainda", "choices": ["ainda", "mesmo", "mais"] }
+            { "pt": "Neste trabalho, eu vou ___ que a memória da cidade ainda importa.", "en": "In this piece I'll show that the city's memory still matters.", "answer": "mostrar", "why": "'Vou mostrar' — ir plus infinitive states what the essay will show." },
+            { "pt": "Voltando à ___ inicial: é possível preservar sem congelar a cidade?", "en": "Returning to the opening question: can it be preserved without freezing the city?", "answer": "pergunta", "why": "'Voltando à pergunta' — à is a + a, because 'pergunta' is feminine." },
+            { "pt": "Primeiro... em seguida... por ___.", "en": "First... then... finally.", "answer": "último", "choices": ["último", "fim", "finalmente"] , "why": "'Por último' completes the fixed sequence primeiro, em seguida, por último." },
+            { "pt": "É verdade que avançamos; ___ assim, falta o orçamento.", "en": "It's true we advanced; even so, the budget is missing.", "answer": "ainda", "choices": ["ainda", "mesmo", "mais"] , "why": "'Ainda assim' is the standard written connector here; 'mesmo assim' is also common, this drill uses the formal one." }
           ]
         },
         {
           "type": "translate",
           "title": "Abrir e fechar um projeto",
           "items": [
-            { "pt": "Voltando à pergunta inicial: é possível preservar a memória sem congelar a cidade?", "en": "Returning to the opening question: can memory be preserved without freezing the city?", "direction": "pt-en" },
-            { "pt": "As fontes estão listadas no final.", "en": "The sources are listed at the end.", "direction": "en-pt" },
-            { "pt": "Isso nos leva ao segundo ponto.", "en": "That takes us to the second point.", "direction": "pt-en" }
+            { "pt": "Voltando à pergunta inicial: é possível preservar a memória sem congelar a cidade?", "en": "Returning to the opening question: can memory be preserved without freezing the city?", "direction": "pt-en", "why": "Keep the crase: 'voltar à pergunta' is voltar a + a pergunta." },
+            { "pt": "As fontes estão listadas no final.", "en": "The sources are listed at the end.", "direction": "en-pt", "why": "'Estão listadas' is estar plus participle, agreeing with plural 'fontes'." },
+            { "pt": "Isso nos leva ao segundo ponto.", "en": "That takes us to the second point.", "direction": "pt-en", "why": "'Levar a + o' contracts to 'ao': 'nos leva ao segundo ponto'." }
           ]
         },
         {

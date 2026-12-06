@@ -180,22 +180,26 @@
             {
               "pt": "Ontem eu ___ até tarde.",
               "en": "Yesterday I worked until late.",
-              "answer": "trabalhei"
+              "answer": "trabalhei",
+              "why": "Regular -ar verbs take -ei in the first person of the preterite: trabalhei."
             },
             {
               "pt": "Ela ___ feijoada no almoço.",
               "en": "She ate feijoada for lunch.",
-              "answer": "comeu"
+              "answer": "comeu",
+              "why": "Comer is regular in the preterite, third person singular: comeu."
             },
             {
               "pt": "Nós ___ pouco essa noite.",
               "en": "We slept little last night.",
-              "answer": "dormimos"
+              "answer": "dormimos",
+              "why": "Dormir keeps -imos in the nós preterite, and the stem does not change here."
             },
             {
               "pt": "Vocês ___ cedo?",
               "en": "Did you arrive early?",
-              "answer": "chegaram"
+              "answer": "chegaram",
+              "why": "The third-person plural of a regular -ar preterite is -aram: chegaram."
             }
           ]
         },
@@ -206,17 +210,20 @@
             {
               "pt": "Ontem eu trabalhei até tarde.",
               "en": "Yesterday I worked until late.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Ontem marks a finished past, so the preterite trabalhei is required."
             },
             {
               "pt": "Eu fui ao cinema e jantei com a minha irmã.",
               "en": "I went to the cinema and had dinner with my sister.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Ir is irregular in the preterite (fui), and two finished actions both take it."
             },
             {
               "pt": "Você dormiu bem?",
               "en": "Did you sleep well?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Dormir becomes dormiu in the third person, which is the form você takes."
             }
           ]
         },
@@ -597,27 +604,32 @@
                 "fazi",
                 "fiz",
                 "fez"
-              ]
+              ],
+              "why": "Fazer is irregular: the eu preterite is fiz, not fazi."
             },
             {
               "pt": "No ano passado eu ___ para Salvador.",
               "en": "Last year I went to Salvador.",
-              "answer": "fui"
+              "answer": "fui",
+              "why": "Ir and ser share the preterite fui; context decides which one it is."
             },
             {
               "pt": "Ela não ___ vir, estava doente.",
               "en": "She couldn't come, she was sick.",
-              "answer": "pôde"
+              "answer": "pôde",
+              "why": "Poder takes the circumflex in the third-person preterite pôde, to tell it apart from present pode."
             },
             {
               "pt": "Nós ___ o pôr do sol na praia.",
               "en": "We saw the sunset at the beach.",
-              "answer": "vimos"
+              "answer": "vimos",
+              "why": "Ver has an irregular preterite stem: eu vi, nós vimos."
             },
             {
               "pt": "Eles ___ um problema com o voo.",
               "en": "They had a problem with the flight.",
-              "answer": "tiveram"
+              "answer": "tiveram",
+              "why": "Ter has the irregular preterite stem tiv-: eles tiveram."
             }
           ]
         },
@@ -628,17 +640,20 @@
             {
               "pt": "No ano passado eu fui para Salvador.",
               "en": "Last year I went to Salvador.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Ir is irregular in the preterite, and 'last year' fixes the action as finished."
             },
             {
               "pt": "A gente teve um problema com o voo.",
               "en": "We had a problem with the flight.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "A gente takes the third person, and ter's preterite stem is tiv-: teve."
             },
             {
               "pt": "Eu vi o pôr do sol na praia.",
               "en": "I saw the sunset at the beach.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Ver's first-person preterite is vi, and pôr do sol keeps its circumflex."
             }
           ]
         },
@@ -950,22 +965,26 @@
             {
               "pt": "Quando eu ___ criança, morava no interior.",
               "en": "When I was a child, I lived in the countryside.",
-              "answer": "era"
+              "answer": "era",
+              "why": "The imperfect describes an ongoing childhood state: eu era criança."
             },
             {
               "pt": "A gente ___ na rua até escurecer.",
               "en": "We used to play in the street until dark.",
-              "answer": "brincava"
+              "answer": "brincava",
+              "why": "Repeated past actions take the imperfect: brincava."
             },
             {
               "pt": "Eu ___ um cachorro chamado Bidu.",
               "en": "I had a dog called Bidu.",
-              "answer": "tinha"
+              "answer": "tinha",
+              "why": "Past possession is described with the imperfect tinha."
             },
             {
               "pt": "Ela sempre ___ atrasada.",
               "en": "She always used to arrive late.",
-              "answer": "chegava"
+              "answer": "chegava",
+              "why": "Sempre signals a habit, which needs the imperfect chegava."
             }
           ]
         },
@@ -976,17 +995,20 @@
             {
               "pt": "Quando eu era criança, morava no interior.",
               "en": "When I was a child, I lived in the countryside.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Both clauses describe background states, so both stay in the imperfect."
             },
             {
               "pt": "Eu não gostava de estudar, mas adorava ler.",
               "en": "I didn't like studying, but I loved reading.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Gostar takes de plus an infinitive, and both habits sit in the imperfect."
             },
             {
               "pt": "A gente passava as férias na casa da praia.",
               "en": "We used to spend the holidays at the beach house.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "A repeated holiday routine takes the imperfect passava."
             }
           ]
         },
@@ -1219,7 +1241,8 @@
             {
               "pt": "Eu ___ em casa quando ela ligou.",
               "en": "I was at home when she called.",
-              "answer": "estava"
+              "answer": "estava",
+              "why": "A background state interrupted by an event takes the imperfect: estava."
             },
             {
               "pt": "Todo domingo eu ___ à praia.",
@@ -1229,17 +1252,20 @@
                 "fui",
                 "ia",
                 "vou"
-              ]
+              ],
+              "why": "Todo domingo marks a habit, so the imperfect ia, not the preterite fui."
             },
             {
               "pt": "Ele ___ por três horas e depois saiu.",
               "en": "He studied for three hours and then went out.",
-              "answer": "estudou"
+              "answer": "estudou",
+              "why": "A finished block of time (three hours) takes the preterite estudou."
             },
             {
               "pt": "Naquela época a gente não ___ carro.",
               "en": "Back then we didn't have a car.",
-              "answer": "tinha"
+              "answer": "tinha",
+              "why": "Naquela época describes a past state, which needs the imperfect tinha."
             }
           ]
         },
@@ -1250,17 +1276,20 @@
             {
               "pt": "Eu estava em casa quando ela ligou.",
               "en": "I was at home when she called.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "The ongoing situation is imperfect estava; the interrupting call is preterite ligou."
             },
             {
               "pt": "Chovia e fazia frio.",
               "en": "It was raining and cold.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Weather as background is imperfect: chovia, fazia frio."
             },
             {
               "pt": "Ele estudou por três horas e depois saiu.",
               "en": "He studied for three hours and then went out.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Both actions are completed, so both take the preterite."
             }
           ]
         },
@@ -1552,22 +1581,26 @@
             {
               "pt": "Ainda não ___.",
               "en": "I haven't had lunch yet.",
-              "answer": "almocei"
+              "answer": "almocei",
+              "why": "Ainda não takes the preterite: ainda não almocei."
             },
             {
               "pt": "Você já ___ ao Brasil?",
               "en": "Have you ever been to Brazil?",
-              "answer": "foi"
+              "answer": "foi",
+              "why": "Já asks about an experience, and the preterite of ir is foi."
             },
             {
               "pt": "Eu ___ fui ao Nordeste.",
               "en": "I've never been to the Northeast.",
-              "answer": "nunca"
+              "answer": "nunca",
+              "why": "Nunca goes before the verb and forces the preterite: nunca fui."
             },
             {
               "pt": "Eu ___ dormindo quando ele chegou.",
               "en": "I was sleeping when he arrived.",
-              "answer": "estava"
+              "answer": "estava",
+              "why": "An action in progress when something happened takes the imperfect estava."
             }
           ]
         },
@@ -1578,17 +1611,20 @@
             {
               "pt": "Ainda não almocei.",
               "en": "I haven't had lunch yet.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Ainda não plus the preterite is how Portuguese says 'not yet'."
             },
             {
               "pt": "Você já viu esse filme?",
               "en": "Have you seen this film?",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Já asks about life experience, so the preterite viu, and esse agrees with filme."
             },
             {
               "pt": "Eu estava tomando banho quando você ligou.",
               "en": "I was taking a shower when you called.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Progressive background in the imperfect, interrupting action in the preterite."
             }
           ]
         },
@@ -1892,12 +1928,14 @@
             {
               "pt": "Eu moro aqui ___ cinco anos.",
               "en": "I've lived here for five years.",
-              "answer": "há"
+              "answer": "há",
+              "why": "Durations up to now use há: moro aqui há cinco anos."
             },
             {
               "pt": "Eu cheguei ___ duas semanas.",
               "en": "I arrived two weeks ago.",
-              "answer": "há"
+              "answer": "há",
+              "why": "Ago is also há, placed after the time expression: cheguei há duas semanas."
             },
             {
               "pt": "Trabalho aqui ___ 2019.",
@@ -1907,12 +1945,14 @@
                 "há",
                 "desde",
                 "durante"
-              ]
+              ],
+              "why": "Desde marks a starting point, while há marks a length of time."
             },
             {
               "pt": "Faz três anos que eu ___ nessa empresa.",
               "en": "I've been working at this company for three years.",
-              "answer": "trabalho"
+              "answer": "trabalho",
+              "why": "Faz … que takes the present tense for an ongoing situation: faz três anos que trabalho."
             }
           ]
         },
@@ -1923,17 +1963,20 @@
             {
               "pt": "Há quanto tempo você mora aqui?",
               "en": "How long have you lived here?",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Há quanto tempo asks duration, and the verb stays in the present."
             },
             {
               "pt": "A gente se conheceu há três anos.",
               "en": "We met three years ago.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Ago is há after the time expression, and the meeting is a finished preterite event."
             },
             {
               "pt": "Estudo português desde 2021.",
               "en": "I've been studying Portuguese since 2021.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Desde marks the starting year, and the present tense shows it continues."
             }
           ]
         },
@@ -2223,22 +2266,26 @@
             {
               "pt": "A cidade ___ eu nasci é pequena.",
               "en": "The town where I was born is small.",
-              "answer": "onde"
+              "answer": "onde",
+              "why": "Onde refers to a place: a cidade onde eu nasci."
             },
             {
               "pt": "O amigo com ___ eu viajei mora aqui.",
               "en": "The friend I travelled with lives here.",
-              "answer": "quem"
+              "answer": "quem",
+              "why": "After a preposition the relative pronoun is quem: com quem."
             },
             {
               "pt": "Essa é a professora ___ me ensinou.",
               "en": "This is the teacher who taught me.",
-              "answer": "que"
+              "answer": "que",
+              "why": "Que is the general relative pronoun for people and things."
             },
             {
               "pt": "A festa ___ todo mundo chorou foi linda.",
               "en": "The party where everyone cried was lovely.",
-              "answer": "onde"
+              "answer": "onde",
+              "why": "Onde can refer to a situation as well as a place: a festa onde."
             }
           ]
         },
@@ -2249,17 +2296,20 @@
             {
               "pt": "Ele é o professor que me ensinou a ler.",
               "en": "He's the teacher who taught me to read.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Que is the everyday relative pronoun, and ensinar takes a plus the infinitive."
             },
             {
               "pt": "A pessoa com quem eu aprendi mais foi minha avó.",
               "en": "The person I learned the most from was my grandmother.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "A preposition before the relative pronoun requires quem."
             },
             {
               "pt": "A cidade onde eu cresci é pequena.",
               "en": "The town where I grew up is small.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Onde replaces em que for places: a cidade onde cresci."
             }
           ]
         },
@@ -2362,7 +2412,8 @@
             {
               "pt": "Quando eu era criança, eu ___ no interior.",
               "en": "When I was a child, I lived in the countryside.",
-              "answer": "morava"
+              "answer": "morava",
+              "why": "Childhood background takes the imperfect morava."
             },
             {
               "pt": "Ontem eu ___ ao mercado e comprei frutas.",
@@ -2372,17 +2423,20 @@
                 "ia",
                 "fui",
                 "vou"
-              ]
+              ],
+              "why": "Ontem marks a single finished trip, so the preterite fui."
             },
             {
               "pt": "Faz dois anos que eu ___ aqui.",
               "en": "I've been living here for two years.",
-              "answer": "moro"
+              "answer": "moro",
+              "why": "Faz … que with an ongoing situation takes the present moro."
             },
             {
               "pt": "A cidade ___ eu cresci é no Sul.",
               "en": "The town where I grew up is in the South.",
-              "answer": "onde"
+              "answer": "onde",
+              "why": "The relative pronoun for a place is onde."
             }
           ]
         },
@@ -2393,17 +2447,20 @@
             {
               "pt": "Nunca fui ao Nordeste.",
               "en": "I've never been to the Northeast.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Nunca before the verb takes the preterite fui, and ao contracts a + o."
             },
             {
               "pt": "Eu nasci numa cidade pequena.",
               "en": "I was born in a small town.",
-              "direction": "pt-en"
+              "direction": "pt-en",
+              "why": "Nascer is regular in the preterite (nasci), and numa contracts em + uma."
             },
             {
               "pt": "Dez anos depois, eu não me imagino morando em outro lugar.",
               "en": "Ten years later, I can't imagine living anywhere else.",
-              "direction": "en-pt"
+              "direction": "en-pt",
+              "why": "Imaginar-se is reflexive, and imagino takes the gerund morando."
             }
           ]
         },

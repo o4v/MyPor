@@ -64,6 +64,8 @@ data class Item(
     val answers: List<String> = emptyList(),
     val choices: List<String> = emptyList(),
     val direction: String = "",
+    /** Why the answer is what it is, shown once the item is checked. */
+    val why: String = "",
 )
 
 data class Question(
@@ -388,6 +390,7 @@ object Content {
                                     choices = item.choices,
                                     answer = item.answer,
                                     accepted = item.answers,
+                                    why = item.why,
                                 )
                             }
                         }
@@ -406,6 +409,7 @@ object Content {
                                     prompt = if (toPortuguese) item.en else item.pt,
                                     answer = if (toPortuguese) item.pt else item.en,
                                     direction = item.direction,
+                                    why = item.why,
                                 )
                             }
                         }
@@ -510,6 +514,7 @@ object Content {
         answers = o.strings("answers"),
         choices = o.strings("choices"),
         direction = o.optString("direction"),
+        why = o.optString("why"),
     )
 
     /** The audio manifest maps text key -> { file }, so it parses as a map, not an array. */

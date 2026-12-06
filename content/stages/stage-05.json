@@ -21,52 +21,209 @@
           "title": "Futuro do presente",
           "explain": "The synthetic future (falarei, comerei, partirei) is formed by adding endings to the whole infinitive, which makes it easy to build: falar + ei. It belongs to writing, formal speech, predictions and promises — 'O governo anunciará medidas'. In conversation Brazilians almost always prefer ir + infinitive, so learn the synthetic form to read and to sound formal, not to order coffee.",
           "table": {
-            "head": ["", "falar", "comer", "partir", "fazer", "ter", "ser"],
+            "head": [
+              "",
+              "falar",
+              "comer",
+              "partir",
+              "fazer",
+              "ter",
+              "ser"
+            ],
             "rows": [
-              ["eu", "falarei", "comerei", "partirei", "farei", "terei", "serei"],
-              ["você / ele / ela", "falará", "comerá", "partirá", "fará", "terá", "será"],
-              ["nós", "falaremos", "comeremos", "partiremos", "faremos", "teremos", "seremos"],
-              ["vocês / eles / elas", "falarão", "comerão", "partirão", "farão", "terão", "serão"]
+              [
+                "eu",
+                "falarei",
+                "comerei",
+                "partirei",
+                "farei",
+                "terei",
+                "serei"
+              ],
+              [
+                "você / ele / ela",
+                "falará",
+                "comerá",
+                "partirá",
+                "fará",
+                "terá",
+                "será"
+              ],
+              [
+                "nós",
+                "falaremos",
+                "comeremos",
+                "partiremos",
+                "faremos",
+                "teremos",
+                "seremos"
+              ],
+              [
+                "vocês / eles / elas",
+                "falarão",
+                "comerão",
+                "partirão",
+                "farão",
+                "terão",
+                "serão"
+              ]
             ]
           },
           "examples": [
-            { "pt": "A reunião será na sexta-feira.", "en": "The meeting will be on Friday." },
-            { "pt": "Eu farei o possível para ajudar.", "en": "I'll do what I can to help." },
-            { "pt": "Será que vai chover?", "en": "I wonder if it's going to rain." },
-            { "pt": "Amanhã eu vou te ligar. (spoken)", "en": "Tomorrow I'll call you." }
+            {
+              "pt": "A reunião será na sexta-feira.",
+              "en": "The meeting will be on Friday."
+            },
+            {
+              "pt": "Eu farei o possível para ajudar.",
+              "en": "I'll do what I can to help."
+            },
+            {
+              "pt": "Será que vai chover?",
+              "en": "I wonder if it's going to rain."
+            },
+            {
+              "pt": "Amanhã eu vou te ligar. (spoken)",
+              "en": "Tomorrow I'll call you."
+            }
           ],
           "mistakes": [
-            { "wrong": "Eu vou farei o jantar.", "right": "Eu farei o jantar. / Eu vou fazer o jantar.", "why": "Never combine ir + synthetic future." },
-            { "wrong": "Nós falaremos com você amanhã cedo, tá?", "right": "A gente fala amanhã cedo, tá?", "why": "Not an error, but the mix of formal future and 'tá' clashes. Match your register." }
+            {
+              "wrong": "Eu vou farei o jantar.",
+              "right": "Eu farei o jantar. / Eu vou fazer o jantar.",
+              "why": "Never combine ir + synthetic future."
+            },
+            {
+              "wrong": "Nós falaremos com você amanhã cedo, tá?",
+              "right": "A gente fala amanhã cedo, tá?",
+              "why": "Not an error, but the mix of formal future and 'tá' clashes. Match your register."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Trabalho e carreira",
           "items": [
-            { "pt": "a carreira", "en": "career", "pos": "noun", "gender": "f", "example": "Ela construiu uma carreira sólida.", "exampleEn": "She built a solid career." },
-            { "pt": "a vaga", "en": "job opening", "pos": "noun", "gender": "f", "example": "Tem uma vaga na minha empresa.", "exampleEn": "There's an opening at my company." },
-            { "pt": "a entrevista", "en": "interview", "pos": "noun", "gender": "f", "example": "A entrevista é amanhã.", "exampleEn": "The interview is tomorrow." },
-            { "pt": "o currículo", "en": "CV / résumé", "pos": "noun", "gender": "m", "example": "Atualizei meu currículo.", "exampleEn": "I updated my CV." },
-            { "pt": "a meta", "en": "goal / target", "pos": "noun", "gender": "f", "example": "Batemos a meta do trimestre.", "exampleEn": "We hit the quarterly target." },
-            { "pt": "o prazo", "en": "deadline", "pos": "noun", "gender": "m", "example": "O prazo é na sexta.", "exampleEn": "The deadline is Friday." },
-            { "pt": "o aumento", "en": "pay rise", "pos": "noun", "gender": "m", "example": "Pedi um aumento.", "exampleEn": "I asked for a raise." },
-            { "pt": "a promoção", "en": "promotion", "pos": "noun", "gender": "f", "example": "Ele ganhou uma promoção.", "exampleEn": "He got a promotion." },
-            { "pt": "o home office", "en": "working from home", "pos": "noun", "gender": "m", "example": "Faço home office três dias.", "exampleEn": "I work from home three days." },
-            { "pt": "a equipe", "en": "team", "pos": "noun", "gender": "f", "example": "Minha equipe é pequena.", "exampleEn": "My team is small." },
-            { "pt": "demitir", "en": "to fire", "pos": "verb", "example": "A empresa demitiu dez pessoas.", "exampleEn": "The company fired ten people." },
-            { "pt": "pedir demissão", "en": "to resign", "pos": "expression", "example": "Ele pediu demissão ontem.", "exampleEn": "He resigned yesterday." }
+            {
+              "pt": "a carreira",
+              "en": "career",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Ela construiu uma carreira sólida.",
+              "exampleEn": "She built a solid career."
+            },
+            {
+              "pt": "a vaga",
+              "en": "job opening",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Tem uma vaga na minha empresa.",
+              "exampleEn": "There's an opening at my company."
+            },
+            {
+              "pt": "a entrevista",
+              "en": "interview",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A entrevista é amanhã.",
+              "exampleEn": "The interview is tomorrow."
+            },
+            {
+              "pt": "o currículo",
+              "en": "CV / résumé",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Atualizei meu currículo.",
+              "exampleEn": "I updated my CV."
+            },
+            {
+              "pt": "a meta",
+              "en": "goal / target",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Batemos a meta do trimestre.",
+              "exampleEn": "We hit the quarterly target."
+            },
+            {
+              "pt": "o prazo",
+              "en": "deadline",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O prazo é na sexta.",
+              "exampleEn": "The deadline is Friday."
+            },
+            {
+              "pt": "o aumento",
+              "en": "pay rise",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Pedi um aumento.",
+              "exampleEn": "I asked for a raise."
+            },
+            {
+              "pt": "a promoção",
+              "en": "promotion",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Ele ganhou uma promoção.",
+              "exampleEn": "He got a promotion."
+            },
+            {
+              "pt": "o home office",
+              "en": "working from home",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Faço home office três dias.",
+              "exampleEn": "I work from home three days."
+            },
+            {
+              "pt": "a equipe",
+              "en": "team",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Minha equipe é pequena.",
+              "exampleEn": "My team is small."
+            },
+            {
+              "pt": "demitir",
+              "en": "to fire",
+              "pos": "verb",
+              "example": "A empresa demitiu dez pessoas.",
+              "exampleEn": "The company fired ten people."
+            },
+            {
+              "pt": "pedir demissão",
+              "en": "to resign",
+              "pos": "expression",
+              "example": "Ele pediu demissão ontem.",
+              "exampleEn": "He resigned yesterday."
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Planos e promessas",
           "items": [
-            { "pt": "Eu farei tudo o que estiver ao meu alcance.", "en": "I'll do everything in my power." },
-            { "pt": "Será que ele vem?", "en": "Do you think he'll come?" },
-            { "pt": "Teremos notícias em breve.", "en": "We'll have news soon." },
-            { "pt": "O evento acontecerá no auditório.", "en": "The event will take place in the auditorium." },
-            { "pt": "Prometo que não vou me atrasar de novo.", "en": "I promise I won't be late again." }
+            {
+              "pt": "Eu farei tudo o que estiver ao meu alcance.",
+              "en": "I'll do everything in my power."
+            },
+            {
+              "pt": "Será que ele vem?",
+              "en": "Do you think he'll come?"
+            },
+            {
+              "pt": "Teremos notícias em breve.",
+              "en": "We'll have news soon."
+            },
+            {
+              "pt": "O evento acontecerá no auditório.",
+              "en": "The event will take place in the auditorium."
+            },
+            {
+              "pt": "Prometo que não vou me atrasar de novo.",
+              "en": "I promise I won't be late again."
+            }
           ]
         },
         {
@@ -75,31 +232,56 @@
           "questions": [
             {
               "q": "Futuro de 'fazer' (eu):",
-              "choices": ["farei", "fazerei", "faria", "faço"],
+              "choices": [
+                "farei",
+                "fazerei",
+                "faria",
+                "faço"
+              ],
               "answer": 0,
               "why": "fazer → farei."
             },
             {
               "q": "Qual frase é mais natural na conversa?",
-              "choices": ["Eu falarei com ele.", "Vou falar com ele.", "Eu falaria com ele.", "Falarei-lhe."],
+              "choices": [
+                "Eu falarei com ele.",
+                "Vou falar com ele.",
+                "Eu falaria com ele.",
+                "Falarei-lhe."
+              ],
               "answer": 1,
               "why": "Speech prefers ir + infinitive."
             },
             {
               "q": "'Será que…' significa:",
-              "choices": ["Obviously…", "I wonder whether…", "It will be that…", "Because…"],
+              "choices": [
+                "Obviously…",
+                "I wonder whether…",
+                "It will be that…",
+                "Because…"
+              ],
               "answer": 1,
               "why": "It introduces speculation."
             },
             {
               "q": "Futuro de 'ser' (eles):",
-              "choices": ["serão", "serem", "seriam", "são"],
+              "choices": [
+                "serão",
+                "serem",
+                "seriam",
+                "são"
+              ],
               "answer": 0,
               "why": "ser → serão."
             },
             {
               "q": "Qual frase está errada?",
-              "choices": ["Nós teremos tempo.", "Vou ter tempo.", "Vou terei tempo.", "Terei tempo."],
+              "choices": [
+                "Nós teremos tempo.",
+                "Vou ter tempo.",
+                "Vou terei tempo.",
+                "Terei tempo."
+              ],
               "answer": 2,
               "why": "Don't mix ir + synthetic future."
             }
@@ -109,28 +291,83 @@
           "type": "fill",
           "title": "Complete com o futuro",
           "items": [
-            { "pt": "A reunião ___ na sexta-feira.", "en": "The meeting will be on Friday.", "answer": "será", "choices": ["é", "será", "foi"], "note": "ser → será." },
-            { "pt": "Eu ___ o possível para ajudar.", "en": "I'll do what I can to help.", "answer": "farei" },
-            { "pt": "Nós ___ notícias em breve.", "en": "We'll have news soon.", "answer": "teremos" },
-            { "pt": "Eles ___ uma nova ponte em 2030.", "en": "They will build a new bridge in 2030.", "answer": "construirão", "choices": ["construíram", "construirão", "constroem"] }
+            {
+              "pt": "A reunião ___ na sexta-feira.",
+              "en": "The meeting will be on Friday.",
+              "answer": "será",
+              "choices": [
+                "é",
+                "será",
+                "foi"
+              ],
+              "note": "ser → será.",
+              "why": "Simple future of ser: será. 'Era' is habitual past, not a dated future event."
+            },
+            {
+              "pt": "Eu ___ o possível para ajudar.",
+              "en": "I'll do what I can to help.",
+              "answer": "farei",
+              "why": "Future of fazer is farei; 'vou fazer' exists but the drill wants the one-word future."
+            },
+            {
+              "pt": "Nós ___ notícias em breve.",
+              "en": "We'll have news soon.",
+              "answer": "teremos",
+              "why": "Ter in the future with nós is teremos, not temos."
+            },
+            {
+              "pt": "Eles ___ uma nova ponte em 2030.",
+              "en": "They will build a new bridge in 2030.",
+              "answer": "construirão",
+              "choices": [
+                "construíram",
+                "construirão",
+                "constroem"
+              ],
+              "why": "Construir is an -ir verb, so the third-person plural future ends in -ão: construirão."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza: futuro e promessas",
           "items": [
-            { "pt": "Eu farei o jantar hoje.", "en": "I'll make dinner today.", "direction": "en-pt" },
-            { "pt": "A reunião será na sexta-feira.", "en": "The meeting will be on Friday.", "direction": "pt-en" },
-            { "pt": "Nós teremos notícias em breve.", "en": "We'll have news soon.", "direction": "en-pt" }
+            {
+              "pt": "Eu farei o jantar hoje.",
+              "en": "I'll make dinner today.",
+              "direction": "en-pt",
+              "why": "A promise takes the simple future of fazer: eu farei."
+            },
+            {
+              "pt": "A reunião será na sexta-feira.",
+              "en": "The meeting will be on Friday.",
+              "direction": "pt-en",
+              "why": "Portuguese 'será' and English 'will be' both use the future for a scheduled event."
+            },
+            {
+              "pt": "Nós teremos notícias em breve.",
+              "en": "We'll have news soon.",
+              "direction": "en-pt",
+              "why": "Teremos is the future of ter with nós; 'em breve' points forward."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Prometa em voz alta",
           "items": [
-            { "pt": "Eu farei o possível para ajudar.", "en": "I'll do what I can to help." },
-            { "pt": "A reunião será na sexta-feira às dez.", "en": "The meeting will be on Friday at ten." },
-            { "pt": "Será que vai chover amanhã?", "en": "I wonder if it's going to rain tomorrow." }
+            {
+              "pt": "Eu farei o possível para ajudar.",
+              "en": "I'll do what I can to help."
+            },
+            {
+              "pt": "A reunião será na sexta-feira às dez.",
+              "en": "The meeting will be on Friday at ten."
+            },
+            {
+              "pt": "Será que vai chover amanhã?",
+              "en": "I wonder if it's going to rain tomorrow."
+            }
           ]
         }
       ]
@@ -152,53 +389,202 @@
           "title": "Condicional (futuro do pretérito)",
           "explain": "The conditional adds -ia to the infinitive: falaria, comeria, faria. Brazilians use it constantly for politeness — 'Eu gostaria', 'Você poderia', 'Eu preferiria' sound far softer than the present. It also expresses hypothetical results: 'Se eu tivesse dinheiro, viajaria'. Notice 'gostaria' is the polite form of 'quero' and rarely sounds too formal in Brazil.",
           "table": {
-            "head": ["", "falar", "fazer", "ter", "poder", "gostar"],
+            "head": [
+              "",
+              "falar",
+              "fazer",
+              "ter",
+              "poder",
+              "gostar"
+            ],
             "rows": [
-              ["eu", "falaria", "faria", "teria", "poderia", "gostaria"],
-              ["você / ele / ela", "falaria", "faria", "teria", "poderia", "gostaria"],
-              ["nós", "falaríamos", "faríamos", "teríamos", "poderíamos", "gostaríamos"],
-              ["vocês / eles / elas", "falariam", "fariam", "teriam", "poderiam", "gostariam"]
+              [
+                "eu",
+                "falaria",
+                "faria",
+                "teria",
+                "poderia",
+                "gostaria"
+              ],
+              [
+                "você / ele / ela",
+                "falaria",
+                "faria",
+                "teria",
+                "poderia",
+                "gostaria"
+              ],
+              [
+                "nós",
+                "falaríamos",
+                "faríamos",
+                "teríamos",
+                "poderíamos",
+                "gostaríamos"
+              ],
+              [
+                "vocês / eles / elas",
+                "falariam",
+                "fariam",
+                "teriam",
+                "poderiam",
+                "gostariam"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Eu gostaria de uma água, por favor.", "en": "I'd like a water, please." },
-            { "pt": "Você poderia me ajudar?", "en": "Could you help me?" },
-            { "pt": "No seu lugar, eu conversaria com ele.", "en": "In your place, I'd talk to him." },
-            { "pt": "Eu preferiria não opinar.", "en": "I'd rather not comment." }
+            {
+              "pt": "Eu gostaria de uma água, por favor.",
+              "en": "I'd like a water, please."
+            },
+            {
+              "pt": "Você poderia me ajudar?",
+              "en": "Could you help me?"
+            },
+            {
+              "pt": "No seu lugar, eu conversaria com ele.",
+              "en": "In your place, I'd talk to him."
+            },
+            {
+              "pt": "Eu preferiria não opinar.",
+              "en": "I'd rather not comment."
+            }
           ],
           "mistakes": [
-            { "wrong": "Eu gostaria de uma água, se possível for.", "right": "Eu gostaria de uma água, por favor.", "why": "Over-formality sounds unnatural in a café; 'por favor' is enough." },
-            { "wrong": "Eu quereria ajudar.", "right": "Eu gostaria de ajudar. / Eu queria ajudar.", "why": "'Quereria' exists but is almost never used; Brazilians say 'gostaria' or 'queria'." }
+            {
+              "wrong": "Eu gostaria de uma água, se possível for.",
+              "right": "Eu gostaria de uma água, por favor.",
+              "why": "Over-formality sounds unnatural in a café; 'por favor' is enough."
+            },
+            {
+              "wrong": "Eu quereria ajudar.",
+              "right": "Eu gostaria de ajudar. / Eu queria ajudar.",
+              "why": "'Quereria' exists but is almost never used; Brazilians say 'gostaria' or 'queria'."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Emoções e personalidade",
           "items": [
-            { "pt": "animado / animada", "en": "excited / in good spirits", "pos": "adjective", "example": "Estou animado com a viagem.", "exampleEn": "I'm excited about the trip." },
-            { "pt": "preocupado / preocupada", "en": "worried", "pos": "adjective", "example": "Ela está preocupada com o filho.", "exampleEn": "She's worried about her son." },
-            { "pt": "orgulhoso / orgulhosa", "en": "proud", "pos": "adjective", "example": "Fico orgulhoso de você.", "exampleEn": "I'm proud of you." },
-            { "pt": "com raiva", "en": "angry", "pos": "expression", "example": "Ele ficou com raiva.", "exampleEn": "He got angry." },
-            { "pt": "tranquilo / tranquila", "en": "calm", "pos": "adjective", "example": "Fica tranquilo, vai dar certo.", "exampleEn": "Relax, it'll work out." },
-            { "pt": "a vergonha", "en": "shame / embarrassment", "pos": "noun", "gender": "f", "example": "Que vergonha!", "exampleEn": "How embarrassing!" },
-            { "pt": "o medo", "en": "fear", "pos": "noun", "gender": "m", "example": "Tenho medo de altura.", "exampleEn": "I'm afraid of heights." },
-            { "pt": "a esperança", "en": "hope", "pos": "noun", "gender": "f", "example": "Não perca a esperança.", "exampleEn": "Don't lose hope." },
-            { "pt": "a saudade", "en": "longing", "pos": "noun", "gender": "f", "example": "Estou com saudade de casa.", "exampleEn": "I'm homesick." },
-            { "pt": "teimoso / teimosa", "en": "stubborn", "pos": "adjective", "example": "Ele é teimoso como o pai.", "exampleEn": "He's as stubborn as his father." },
-            { "pt": "simpático / simpática", "en": "friendly", "pos": "adjective", "example": "O vizinho é muito simpático.", "exampleEn": "The neighbour is very friendly." },
-            { "pt": "ficar chateado / chateada", "en": "to be upset", "pos": "expression", "example": "Ela ficou chateada com a notícia.", "exampleEn": "She was upset by the news." }
+            {
+              "pt": "animado / animada",
+              "en": "excited / in good spirits",
+              "pos": "adjective",
+              "example": "Estou animado com a viagem.",
+              "exampleEn": "I'm excited about the trip."
+            },
+            {
+              "pt": "preocupado / preocupada",
+              "en": "worried",
+              "pos": "adjective",
+              "example": "Ela está preocupada com o filho.",
+              "exampleEn": "She's worried about her son."
+            },
+            {
+              "pt": "orgulhoso / orgulhosa",
+              "en": "proud",
+              "pos": "adjective",
+              "example": "Fico orgulhoso de você.",
+              "exampleEn": "I'm proud of you."
+            },
+            {
+              "pt": "com raiva",
+              "en": "angry",
+              "pos": "expression",
+              "example": "Ele ficou com raiva.",
+              "exampleEn": "He got angry."
+            },
+            {
+              "pt": "tranquilo / tranquila",
+              "en": "calm",
+              "pos": "adjective",
+              "example": "Fica tranquilo, vai dar certo.",
+              "exampleEn": "Relax, it'll work out."
+            },
+            {
+              "pt": "a vergonha",
+              "en": "shame / embarrassment",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Que vergonha!",
+              "exampleEn": "How embarrassing!"
+            },
+            {
+              "pt": "o medo",
+              "en": "fear",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Tenho medo de altura.",
+              "exampleEn": "I'm afraid of heights."
+            },
+            {
+              "pt": "a esperança",
+              "en": "hope",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Não perca a esperança.",
+              "exampleEn": "Don't lose hope."
+            },
+            {
+              "pt": "a saudade",
+              "en": "longing",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Estou com saudade de casa.",
+              "exampleEn": "I'm homesick."
+            },
+            {
+              "pt": "teimoso / teimosa",
+              "en": "stubborn",
+              "pos": "adjective",
+              "example": "Ele é teimoso como o pai.",
+              "exampleEn": "He's as stubborn as his father."
+            },
+            {
+              "pt": "simpático / simpática",
+              "en": "friendly",
+              "pos": "adjective",
+              "example": "O vizinho é muito simpático.",
+              "exampleEn": "The neighbour is very friendly."
+            },
+            {
+              "pt": "ficar chateado / chateada",
+              "en": "to be upset",
+              "pos": "expression",
+              "example": "Ela ficou chateada com a notícia.",
+              "exampleEn": "She was upset by the news."
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Pedidos educados",
           "items": [
-            { "pt": "Você poderia repetir, por favor?", "en": "Could you repeat that, please?" },
-            { "pt": "Eu gostaria de fazer uma pergunta.", "en": "I'd like to ask a question." },
-            { "pt": "Seria possível mudar o horário?", "en": "Would it be possible to change the time?" },
-            { "pt": "Eu preferiria ficar em casa hoje.", "en": "I'd rather stay home today." },
-            { "pt": "No seu lugar, eu não me preocuparia.", "en": "In your place, I wouldn't worry." },
-            { "pt": "Você me faria um favor?", "en": "Would you do me a favour?" }
+            {
+              "pt": "Você poderia repetir, por favor?",
+              "en": "Could you repeat that, please?"
+            },
+            {
+              "pt": "Eu gostaria de fazer uma pergunta.",
+              "en": "I'd like to ask a question."
+            },
+            {
+              "pt": "Seria possível mudar o horário?",
+              "en": "Would it be possible to change the time?"
+            },
+            {
+              "pt": "Eu preferiria ficar em casa hoje.",
+              "en": "I'd rather stay home today."
+            },
+            {
+              "pt": "No seu lugar, eu não me preocuparia.",
+              "en": "In your place, I wouldn't worry."
+            },
+            {
+              "pt": "Você me faria um favor?",
+              "en": "Would you do me a favour?"
+            }
           ]
         },
         {
@@ -207,31 +593,56 @@
           "questions": [
             {
               "q": "Condicional de 'poder' (eu):",
-              "choices": ["posso", "poderia", "pude", "pudera"],
+              "choices": [
+                "posso",
+                "poderia",
+                "pude",
+                "pudera"
+              ],
               "answer": 1,
               "why": "poder → poderia."
             },
             {
               "q": "Forma mais educada de pedir:",
-              "choices": ["Me dá água.", "Eu quero água.", "Eu gostaria de uma água, por favor.", "Água!"],
+              "choices": [
+                "Me dá água.",
+                "Eu quero água.",
+                "Eu gostaria de uma água, por favor.",
+                "Água!"
+              ],
               "answer": 2,
               "why": "Conditional + por favor."
             },
             {
               "q": "'Seria possível…' serve para:",
-              "choices": ["afirmar um fato", "fazer um pedido educado", "contar uma história", "negar algo"],
+              "choices": [
+                "afirmar um fato",
+                "fazer um pedido educado",
+                "contar uma história",
+                "negar algo"
+              ],
               "answer": 1,
               "why": "It's a polite request frame."
             },
             {
               "q": "'No seu lugar, eu conversaria' expressa:",
-              "choices": ["um fato passado", "um conselho hipotético", "uma ordem", "uma promessa"],
+              "choices": [
+                "um fato passado",
+                "um conselho hipotético",
+                "uma ordem",
+                "uma promessa"
+              ],
               "answer": 1,
               "why": "Hypothetical advice."
             },
             {
               "q": "Qual frase soa estranha?",
-              "choices": ["Eu gostaria de ajudar.", "Eu queria ajudar.", "Eu quereria ajudar.", "Eu poderia ajudar."],
+              "choices": [
+                "Eu gostaria de ajudar.",
+                "Eu queria ajudar.",
+                "Eu quereria ajudar.",
+                "Eu poderia ajudar."
+              ],
               "answer": 2,
               "why": "'Quereria' is avoided in practice."
             }
@@ -241,27 +652,72 @@
           "type": "speak",
           "title": "Peça com educação",
           "items": [
-            { "pt": "Você poderia falar mais devagar, por favor?", "en": "Could you speak more slowly, please?" },
-            { "pt": "Eu gostaria de remarcar a consulta para sexta.", "en": "I'd like to reschedule the appointment for Friday." },
-            { "pt": "Seria possível me mandar por e-mail?", "en": "Would it be possible to send it to me by email?" }
+            {
+              "pt": "Você poderia falar mais devagar, por favor?",
+              "en": "Could you speak more slowly, please?"
+            },
+            {
+              "pt": "Eu gostaria de remarcar a consulta para sexta.",
+              "en": "I'd like to reschedule the appointment for Friday."
+            },
+            {
+              "pt": "Seria possível me mandar por e-mail?",
+              "en": "Would it be possible to send it to me by email?"
+            }
           ]
         },
         {
           "type": "fill",
           "title": "Complete com o condicional",
           "items": [
-            { "pt": "Eu ___ de uma água, por favor.", "en": "I'd like a water, please.", "answer": "gostaria", "choices": ["quero", "gostaria", "gostei"], "note": "gostaria is the polite form of quero." },
-            { "pt": "Você ___ me ajudar?", "en": "Could you help me?", "answer": "poderia" },
-            { "pt": "No seu lugar, eu ___ com ele.", "en": "In your place, I'd talk to him.", "answer": "conversaria" }
+            {
+              "pt": "Eu ___ de uma água, por favor.",
+              "en": "I'd like a water, please.",
+              "answer": "gostaria",
+              "choices": [
+                "quero",
+                "gostaria",
+                "gostei"
+              ],
+              "note": "gostaria is the polite form of quero.",
+              "why": "Gostaria is the conditional of gostar, the polite way to order; quero sounds blunt."
+            },
+            {
+              "pt": "Você ___ me ajudar?",
+              "en": "Could you help me?",
+              "answer": "poderia",
+              "why": "Conditional poderia softens a request; pode would be a plain question about ability."
+            },
+            {
+              "pt": "No seu lugar, eu ___ com ele.",
+              "en": "In your place, I'd talk to him.",
+              "answer": "conversaria",
+              "why": "The hypothetical 'no seu lugar' needs the conditional conversaria."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza: pedidos educados",
           "items": [
-            { "pt": "Você poderia repetir, por favor?", "en": "Could you repeat, please?", "direction": "en-pt" },
-            { "pt": "Eu preferiria ficar em casa hoje.", "en": "I'd rather stay home today.", "direction": "pt-en" },
-            { "pt": "Eu preferiria não opinar.", "en": "I'd rather not comment.", "direction": "en-pt" }
+            {
+              "pt": "Você poderia repetir, por favor?",
+              "en": "Could you repeat, please?",
+              "direction": "en-pt",
+              "why": "A polite request uses conditional poderia plus por favor; 'pode repetir' is the neutral form."
+            },
+            {
+              "pt": "Eu preferiria ficar em casa hoje.",
+              "en": "I'd rather stay home today.",
+              "direction": "pt-en",
+              "why": "Preferiria is the conditional of preferir, which carries English 'I'd rather'."
+            },
+            {
+              "pt": "Eu preferiria não opinar.",
+              "en": "I'd rather not comment.",
+              "direction": "en-pt",
+              "why": "Conditional preferiria plus infinitive keeps the refusal polite and non-committal."
+            }
           ]
         }
       ]
@@ -288,54 +744,210 @@
           "title": "Presente do subjuntivo",
           "explain": "For most verbs, take the eu form of the present indicative, drop the -o and add the opposite ending: falo → fale, como → coma, abro → abra. Six verbs are irregular and essential: ser (seja), estar (esteja), ir (vá), haver (haja), saber (saiba), querer (queira). The trigger expressions below almost always require it.",
           "table": {
-            "head": ["", "falar", "comer", "abrir", "ser", "ir"],
+            "head": [
+              "",
+              "falar",
+              "comer",
+              "abrir",
+              "ser",
+              "ir"
+            ],
             "rows": [
-              ["que eu", "fale", "coma", "abra", "seja", "vá"],
-              ["que você / ele", "fale", "coma", "abra", "seja", "vá"],
-              ["que nós", "falemos", "comamos", "abramos", "sejamos", "vamos"],
-              ["que vocês / eles", "falem", "comam", "abram", "sejam", "vão"]
+              [
+                "que eu",
+                "fale",
+                "coma",
+                "abra",
+                "seja",
+                "vá"
+              ],
+              [
+                "que você / ele",
+                "fale",
+                "coma",
+                "abra",
+                "seja",
+                "vá"
+              ],
+              [
+                "que nós",
+                "falemos",
+                "comamos",
+                "abramos",
+                "sejamos",
+                "vamos"
+              ],
+              [
+                "que vocês / eles",
+                "falem",
+                "comam",
+                "abram",
+                "sejam",
+                "vão"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Espero que você goste da comida.", "en": "I hope you like the food." },
-            { "pt": "É importante que a gente pratique todos os dias.", "en": "It's important that we practise every day." },
-            { "pt": "Talvez ele esteja em casa.", "en": "Maybe he's at home." },
-            { "pt": "Quero que você seja sincero comigo.", "en": "I want you to be honest with me." },
-            { "pt": "Tomara que não chova amanhã.", "en": "I hope it doesn't rain tomorrow." }
+            {
+              "pt": "Espero que você goste da comida.",
+              "en": "I hope you like the food."
+            },
+            {
+              "pt": "É importante que a gente pratique todos os dias.",
+              "en": "It's important that we practise every day."
+            },
+            {
+              "pt": "Talvez ele esteja em casa.",
+              "en": "Maybe he's at home."
+            },
+            {
+              "pt": "Quero que você seja sincero comigo.",
+              "en": "I want you to be honest with me."
+            },
+            {
+              "pt": "Tomara que não chova amanhã.",
+              "en": "I hope it doesn't rain tomorrow."
+            }
           ],
           "mistakes": [
-            { "wrong": "Espero que você gosta.", "right": "Espero que você goste.", "why": "'Esperar que' demands the subjunctive — the single most common B1 error." },
-            { "wrong": "Talvez ele está em casa.", "right": "Talvez ele esteja em casa.", "why": "'Talvez' triggers the subjunctive (though 'talvez ele está' is heard colloquially, it is not standard)." }
+            {
+              "wrong": "Espero que você gosta.",
+              "right": "Espero que você goste.",
+              "why": "'Esperar que' demands the subjunctive — the single most common B1 error."
+            },
+            {
+              "wrong": "Talvez ele está em casa.",
+              "right": "Talvez ele esteja em casa.",
+              "why": "'Talvez' triggers the subjunctive (though 'talvez ele está' is heard colloquially, it is not standard)."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Opinião e sociedade",
           "items": [
-            { "pt": "a política", "en": "politics", "pos": "noun", "gender": "f", "example": "Não gosto de falar de política.", "exampleEn": "I don't like talking about politics." },
-            { "pt": "o governo", "en": "government", "pos": "noun", "gender": "m", "example": "O governo anunciou novas medidas.", "exampleEn": "The government announced new measures." },
-            { "pt": "a eleição", "en": "election", "pos": "noun", "gender": "f", "example": "A eleição é em outubro.", "exampleEn": "The election is in October." },
-            { "pt": "a desigualdade", "en": "inequality", "pos": "noun", "gender": "f", "example": "A desigualdade é um problema antigo.", "exampleEn": "Inequality is an old problem." },
-            { "pt": "a comunidade", "en": "community", "pos": "noun", "gender": "f", "example": "A comunidade se organizou.", "exampleEn": "The community organised itself." },
-            { "pt": "o direito", "en": "right (legal)", "pos": "noun", "gender": "m", "example": "Educação é um direito.", "exampleEn": "Education is a right." },
-            { "pt": "a lei", "en": "law", "pos": "noun", "gender": "f", "example": "A lei mudou em 2023.", "exampleEn": "The law changed in 2023." },
-            { "pt": "protestar", "en": "to protest", "pos": "verb", "example": "Os estudantes protestaram no centro.", "exampleEn": "Students protested downtown." },
-            { "pt": "votar", "en": "to vote", "pos": "verb", "example": "Voto desde os dezesseis.", "exampleEn": "I've voted since I was sixteen." },
-            { "pt": "a imprensa", "en": "the press", "pos": "noun", "gender": "f", "example": "A imprensa cobriu o caso.", "exampleEn": "The press covered the case." },
-            { "pt": "concordar", "en": "to agree", "pos": "verb", "example": "Eu concordo com você.", "exampleEn": "I agree with you." },
-            { "pt": "discordar", "en": "to disagree", "pos": "verb", "example": "Respeito, mas discordo.", "exampleEn": "I respect it, but I disagree." }
+            {
+              "pt": "a política",
+              "en": "politics",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Não gosto de falar de política.",
+              "exampleEn": "I don't like talking about politics."
+            },
+            {
+              "pt": "o governo",
+              "en": "government",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O governo anunciou novas medidas.",
+              "exampleEn": "The government announced new measures."
+            },
+            {
+              "pt": "a eleição",
+              "en": "election",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A eleição é em outubro.",
+              "exampleEn": "The election is in October."
+            },
+            {
+              "pt": "a desigualdade",
+              "en": "inequality",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A desigualdade é um problema antigo.",
+              "exampleEn": "Inequality is an old problem."
+            },
+            {
+              "pt": "a comunidade",
+              "en": "community",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A comunidade se organizou.",
+              "exampleEn": "The community organised itself."
+            },
+            {
+              "pt": "o direito",
+              "en": "right (legal)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Educação é um direito.",
+              "exampleEn": "Education is a right."
+            },
+            {
+              "pt": "a lei",
+              "en": "law",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A lei mudou em 2023.",
+              "exampleEn": "The law changed in 2023."
+            },
+            {
+              "pt": "protestar",
+              "en": "to protest",
+              "pos": "verb",
+              "example": "Os estudantes protestaram no centro.",
+              "exampleEn": "Students protested downtown."
+            },
+            {
+              "pt": "votar",
+              "en": "to vote",
+              "pos": "verb",
+              "example": "Voto desde os dezesseis.",
+              "exampleEn": "I've voted since I was sixteen."
+            },
+            {
+              "pt": "a imprensa",
+              "en": "the press",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A imprensa cobriu o caso.",
+              "exampleEn": "The press covered the case."
+            },
+            {
+              "pt": "concordar",
+              "en": "to agree",
+              "pos": "verb",
+              "example": "Eu concordo com você.",
+              "exampleEn": "I agree with you."
+            },
+            {
+              "pt": "discordar",
+              "en": "to disagree",
+              "pos": "verb",
+              "example": "Respeito, mas discordo.",
+              "exampleEn": "I respect it, but I disagree."
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Desejos e dúvidas",
           "items": [
-            { "pt": "Espero que dê tudo certo.", "en": "I hope everything works out." },
-            { "pt": "Tomara que sim.", "en": "I hope so." },
-            { "pt": "Não acho que seja uma boa ideia.", "en": "I don't think it's a good idea." },
-            { "pt": "É possível que ele não venha.", "en": "It's possible he won't come." },
-            { "pt": "Faço questão de que você esteja lá.", "en": "I insist that you be there." },
-            { "pt": "Antes que eu me esqueça, parabéns!", "en": "Before I forget, congratulations!" }
+            {
+              "pt": "Espero que dê tudo certo.",
+              "en": "I hope everything works out."
+            },
+            {
+              "pt": "Tomara que sim.",
+              "en": "I hope so."
+            },
+            {
+              "pt": "Não acho que seja uma boa ideia.",
+              "en": "I don't think it's a good idea."
+            },
+            {
+              "pt": "É possível que ele não venha.",
+              "en": "It's possible he won't come."
+            },
+            {
+              "pt": "Faço questão de que você esteja lá.",
+              "en": "I insist that you be there."
+            },
+            {
+              "pt": "Antes que eu me esqueça, parabéns!",
+              "en": "Before I forget, congratulations!"
+            }
           ]
         },
         {
@@ -344,37 +956,67 @@
           "questions": [
             {
               "q": "Complete: 'Espero que você ___ feliz.' (ser)",
-              "choices": ["é", "seja", "era", "será"],
+              "choices": [
+                "é",
+                "seja",
+                "era",
+                "será"
+              ],
               "answer": 1,
               "why": "Espero que + subjunctive: seja."
             },
             {
               "q": "Complete: 'Talvez eles ___ chegar tarde.'",
-              "choices": ["vão", "vão a", "venham", "vinham"],
+              "choices": [
+                "vão",
+                "vão a",
+                "venham",
+                "vinham"
+              ],
               "answer": 2,
               "why": "Talvez + subjunctive: venham."
             },
             {
               "q": "Subjuntivo de 'falar' (que eu):",
-              "choices": ["falo", "fale", "falava", "falarei"],
+              "choices": [
+                "falo",
+                "fale",
+                "falava",
+                "falarei"
+              ],
               "answer": 1,
               "why": "falo → fale."
             },
             {
               "q": "Qual expressão NÃO pede subjuntivo?",
-              "choices": ["espero que", "talvez", "é importante que", "eu sei que"],
+              "choices": [
+                "espero que",
+                "talvez",
+                "é importante que",
+                "eu sei que"
+              ],
               "answer": 3,
               "why": "'Eu sei que' states a fact — indicative."
             },
             {
               "q": "'Tomara que…' expressa:",
-              "choices": ["certeza", "esperança", "ordem", "passado"],
+              "choices": [
+                "certeza",
+                "esperança",
+                "ordem",
+                "passado"
+              ],
               "answer": 1,
               "why": "It's a wish."
             },
             {
               "q": "Subjuntivo de 'ir' (que ele):",
-              "choices": ["vai", "vá", "fosse", "iria"],
+              "choices": [
+                "vai",
+                "vá",
+                "fosse",
+                "iria"
+              ],
               "answer": 1,
               "why": "ir → vá."
             }
@@ -384,28 +1026,83 @@
           "type": "fill",
           "title": "Complete no subjuntivo",
           "items": [
-            { "pt": "Espero que você ___ feliz.", "en": "I hope you're happy.", "answer": "seja", "choices": ["é", "seja", "era"], "note": "Esperar que takes the subjunctive." },
-            { "pt": "É importante que a gente ___ todos os dias.", "en": "It's important that we practise every day.", "answer": "pratique" },
-            { "pt": "Talvez ele ___ em casa.", "en": "Maybe he's at home.", "answer": "esteja", "choices": ["está", "esteja", "estava"] },
-            { "pt": "Tomara que não ___ amanhã.", "en": "I hope it doesn't rain tomorrow.", "answer": "chova" }
+            {
+              "pt": "Espero que você ___ feliz.",
+              "en": "I hope you're happy.",
+              "answer": "seja",
+              "choices": [
+                "é",
+                "seja",
+                "era"
+              ],
+              "note": "Esperar que takes the subjunctive.",
+              "why": "Espero que triggers the present subjunctive of ser: seja."
+            },
+            {
+              "pt": "É importante que a gente ___ todos os dias.",
+              "en": "It's important that we practise every day.",
+              "answer": "pratique",
+              "why": "É importante que also takes the subjunctive: praticar becomes pratique."
+            },
+            {
+              "pt": "Talvez ele ___ em casa.",
+              "en": "Maybe he's at home.",
+              "answer": "esteja",
+              "choices": [
+                "está",
+                "esteja",
+                "estava"
+              ],
+              "why": "Talvez signals doubt, so the subjunctive esteja, not the indicative está."
+            },
+            {
+              "pt": "Tomara que não ___ amanhã.",
+              "en": "I hope it doesn't rain tomorrow.",
+              "answer": "chova",
+              "why": "Tomara que expresses a wish, so chover becomes chova."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza: desejos e dúvidas",
           "items": [
-            { "pt": "Espero que dê tudo certo.", "en": "I hope everything works out.", "direction": "en-pt" },
-            { "pt": "Não acho que seja uma boa ideia.", "en": "I don't think it's a good idea.", "direction": "pt-en" },
-            { "pt": "É possível que ele não venha.", "en": "It's possible he won't come.", "direction": "en-pt" }
+            {
+              "pt": "Espero que dê tudo certo.",
+              "en": "I hope everything works out.",
+              "direction": "en-pt",
+              "why": "Espero que requires the subjunctive: dar becomes dê."
+            },
+            {
+              "pt": "Não acho que seja uma boa ideia.",
+              "en": "I don't think it's a good idea.",
+              "direction": "pt-en",
+              "why": "A negated opinion, 'não acho que', takes the subjunctive seja."
+            },
+            {
+              "pt": "É possível que ele não venha.",
+              "en": "It's possible he won't come.",
+              "direction": "en-pt",
+              "why": "É possível que states a doubt, so vir becomes venha."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Deseje em voz alta",
           "items": [
-            { "pt": "Espero que você goste da comida.", "en": "I hope you like the food." },
-            { "pt": "É importante que a gente pratique todos os dias.", "en": "It's important that we practise every day." },
-            { "pt": "Não acho que seja uma boa ideia.", "en": "I don't think it's a good idea." }
+            {
+              "pt": "Espero que você goste da comida.",
+              "en": "I hope you like the food."
+            },
+            {
+              "pt": "É importante que a gente pratique todos os dias.",
+              "en": "It's important that we practise every day."
+            },
+            {
+              "pt": "Não acho que seja uma boa ideia.",
+              "en": "I don't think it's a good idea."
+            }
           ]
         }
       ]
@@ -427,50 +1124,170 @@
           "title": "Frases condicionais",
           "explain": "There are three shapes you need. Real conditions use the present: 'Se eu tenho tempo, eu cozinho'. Unreal present conditions use the imperfect subjunctive plus the conditional: 'Se eu tivesse tempo, eu cozinharia'. Past counterfactuals use the pluperfect subjunctive plus the conditional perfect: 'Se eu tivesse estudado, eu teria passado'. The imperfect subjunctive comes from the third-person plural perfect minus -ram plus -sse: falaram → falasse.",
           "table": {
-            "head": ["type", "if-clause", "main clause", "example"],
+            "head": [
+              "type",
+              "if-clause",
+              "main clause",
+              "example"
+            ],
             "rows": [
-              ["real", "present", "present / future", "Se chove, eu fico em casa."],
-              ["unreal now", "imperfeito do subj.", "condicional", "Se eu tivesse dinheiro, viajaria."],
-              ["unreal past", "mais-que-perfeito do subj.", "condicional composto", "Se eu tivesse sabido, teria avisado."],
-              ["advice", "imperfeito do subj.", "imperative", "Se eu fosse você, eu falaria com ela."]
+              [
+                "real",
+                "present",
+                "present / future",
+                "Se chove, eu fico em casa."
+              ],
+              [
+                "unreal now",
+                "imperfeito do subj.",
+                "condicional",
+                "Se eu tivesse dinheiro, viajaria."
+              ],
+              [
+                "unreal past",
+                "mais-que-perfeito do subj.",
+                "condicional composto",
+                "Se eu tivesse sabido, teria avisado."
+              ],
+              [
+                "advice",
+                "imperfeito do subj.",
+                "imperative",
+                "Se eu fosse você, eu falaria com ela."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Se eu pudesse, eu moraria na praia.", "en": "If I could, I'd live at the beach." },
-            { "pt": "Se você me avisasse antes, eu teria esperado.", "en": "If you had told me earlier, I would have waited." },
-            { "pt": "Se der, eu passo aí amanhã.", "en": "If I can, I'll drop by tomorrow." },
-            { "pt": "A não ser que você prefira outro lugar.", "en": "Unless you prefer another place." }
+            {
+              "pt": "Se eu pudesse, eu moraria na praia.",
+              "en": "If I could, I'd live at the beach."
+            },
+            {
+              "pt": "Se você me avisasse antes, eu teria esperado.",
+              "en": "If you had told me earlier, I would have waited."
+            },
+            {
+              "pt": "Se der, eu passo aí amanhã.",
+              "en": "If I can, I'll drop by tomorrow."
+            },
+            {
+              "pt": "A não ser que você prefira outro lugar.",
+              "en": "Unless you prefer another place."
+            }
           ],
           "mistakes": [
-            { "wrong": "Se eu teria tempo, eu viajaria.", "right": "Se eu tivesse tempo, eu viajaria.", "why": "'Se' never takes the conditional in standard Portuguese." },
-            { "wrong": "Se eu fosse você, eu falava com ela.", "right": "Se eu fosse você, eu falaria com ela.", "why": "The main clause of a hypothetical takes the conditional." }
+            {
+              "wrong": "Se eu teria tempo, eu viajaria.",
+              "right": "Se eu tivesse tempo, eu viajaria.",
+              "why": "'Se' never takes the conditional in standard Portuguese."
+            },
+            {
+              "wrong": "Se eu fosse você, eu falava com ela.",
+              "right": "Se eu fosse você, eu falaria com ela.",
+              "why": "The main clause of a hypothetical takes the conditional."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Hipóteses e decisões",
           "items": [
-            { "pt": "se", "en": "if", "pos": "conjunction", "example": "Se chover, eu não vou.", "exampleEn": "If it rains, I'm not going." },
-            { "pt": "caso", "en": "in case / if (formal)", "pos": "conjunction", "example": "Caso precise, me liga.", "exampleEn": "If you need anything, call me." },
-            { "pt": "a não ser que", "en": "unless", "pos": "conjunction", "example": "Vou, a não ser que chova.", "exampleEn": "I'll go unless it rains." },
-            { "pt": "desde que", "en": "as long as", "pos": "conjunction", "example": "Vou desde que você venha comigo.", "exampleEn": "I'll go as long as you come with me." },
-            { "pt": "senão", "en": "otherwise", "pos": "adverb", "example": "Corre, senão você perde o ônibus.", "exampleEn": "Run, otherwise you'll miss the bus." },
-            { "pt": "a menos que", "en": "unless", "pos": "conjunction", "example": "A menos que você mude de ideia.", "exampleEn": "Unless you change your mind." },
-            { "pt": "imaginar", "en": "to imagine", "pos": "verb", "example": "Imagina se a gente ganhasse na loteria.", "exampleEn": "Imagine if we won the lottery." },
-            { "pt": "supor", "en": "to suppose", "pos": "verb", "example": "Suponhamos que seja verdade.", "exampleEn": "Let's suppose it's true." },
-            { "pt": "valer a pena", "en": "to be worth it", "pos": "expression", "example": "Vale a pena tentar.", "exampleEn": "It's worth trying." },
-            { "pt": "correr o risco", "en": "to take the risk", "pos": "expression", "example": "Não vale correr esse risco.", "exampleEn": "It's not worth taking that risk." }
+            {
+              "pt": "se",
+              "en": "if",
+              "pos": "conjunction",
+              "example": "Se chover, eu não vou.",
+              "exampleEn": "If it rains, I'm not going."
+            },
+            {
+              "pt": "caso",
+              "en": "in case / if (formal)",
+              "pos": "conjunction",
+              "example": "Caso precise, me liga.",
+              "exampleEn": "If you need anything, call me."
+            },
+            {
+              "pt": "a não ser que",
+              "en": "unless",
+              "pos": "conjunction",
+              "example": "Vou, a não ser que chova.",
+              "exampleEn": "I'll go unless it rains."
+            },
+            {
+              "pt": "desde que",
+              "en": "as long as",
+              "pos": "conjunction",
+              "example": "Vou desde que você venha comigo.",
+              "exampleEn": "I'll go as long as you come with me."
+            },
+            {
+              "pt": "senão",
+              "en": "otherwise",
+              "pos": "adverb",
+              "example": "Corre, senão você perde o ônibus.",
+              "exampleEn": "Run, otherwise you'll miss the bus."
+            },
+            {
+              "pt": "a menos que",
+              "en": "unless",
+              "pos": "conjunction",
+              "example": "A menos que você mude de ideia.",
+              "exampleEn": "Unless you change your mind."
+            },
+            {
+              "pt": "imaginar",
+              "en": "to imagine",
+              "pos": "verb",
+              "example": "Imagina se a gente ganhasse na loteria.",
+              "exampleEn": "Imagine if we won the lottery."
+            },
+            {
+              "pt": "supor",
+              "en": "to suppose",
+              "pos": "verb",
+              "example": "Suponhamos que seja verdade.",
+              "exampleEn": "Let's suppose it's true."
+            },
+            {
+              "pt": "valer a pena",
+              "en": "to be worth it",
+              "pos": "expression",
+              "example": "Vale a pena tentar.",
+              "exampleEn": "It's worth trying."
+            },
+            {
+              "pt": "correr o risco",
+              "en": "to take the risk",
+              "pos": "expression",
+              "example": "Não vale correr esse risco.",
+              "exampleEn": "It's not worth taking that risk."
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "E se…?",
           "items": [
-            { "pt": "E se a gente fosse de trem?", "en": "What if we went by train?" },
-            { "pt": "Se eu soubesse a resposta, eu te falaria.", "en": "If I knew the answer, I'd tell you." },
-            { "pt": "Se você tivesse me contado, eu teria ajudado.", "en": "If you had told me, I would have helped." },
-            { "pt": "Eu teria ido, mas estava trabalhando.", "en": "I would have gone, but I was working." },
-            { "pt": "Caso você mude de ideia, me avisa.", "en": "If you change your mind, let me know." }
+            {
+              "pt": "E se a gente fosse de trem?",
+              "en": "What if we went by train?"
+            },
+            {
+              "pt": "Se eu soubesse a resposta, eu te falaria.",
+              "en": "If I knew the answer, I'd tell you."
+            },
+            {
+              "pt": "Se você tivesse me contado, eu teria ajudado.",
+              "en": "If you had told me, I would have helped."
+            },
+            {
+              "pt": "Eu teria ido, mas estava trabalhando.",
+              "en": "I would have gone, but I was working."
+            },
+            {
+              "pt": "Caso você mude de ideia, me avisa.",
+              "en": "If you change your mind, let me know."
+            }
           ]
         },
         {
@@ -479,31 +1296,56 @@
           "questions": [
             {
               "q": "Complete: 'Se eu ___ tempo, eu viajaria.' (ter)",
-              "choices": ["tenho", "teria", "tivesse", "tinha"],
+              "choices": [
+                "tenho",
+                "teria",
+                "tivesse",
+                "tinha"
+              ],
               "answer": 2,
               "why": "Hypothetical if-clause takes the imperfect subjunctive."
             },
             {
               "q": "Complete: 'Se você tivesse estudado, você ___ passado.'",
-              "choices": ["teria", "tinha", "tem", "tivesse"],
+              "choices": [
+                "teria",
+                "tinha",
+                "tem",
+                "tivesse"
+              ],
               "answer": 0,
               "why": "Past counterfactual: teria + participle."
             },
             {
               "q": "Qual frase está errada?",
-              "choices": ["Se eu fosse você, eu esperaria.", "Se eu teria tempo, eu iria.", "Se eu pudesse, eu ajudaria.", "Se der, eu vou."],
+              "choices": [
+                "Se eu fosse você, eu esperaria.",
+                "Se eu teria tempo, eu iria.",
+                "Se eu pudesse, eu ajudaria.",
+                "Se der, eu vou."
+              ],
               "answer": 1,
               "why": "'Se' + conditional is not standard."
             },
             {
               "q": "'A não ser que' significa:",
-              "choices": ["unless", "because", "although", "therefore"],
+              "choices": [
+                "unless",
+                "because",
+                "although",
+                "therefore"
+              ],
               "answer": 0,
               "why": "It introduces an exception."
             },
             {
               "q": "Imperfeito do subjuntivo de 'fazer' (eu):",
-              "choices": ["fizesse", "faria", "fazia", "fizer"],
+              "choices": [
+                "fizesse",
+                "faria",
+                "fazia",
+                "fizer"
+              ],
               "answer": 0,
               "why": "fizeram → fizesse."
             }
@@ -518,28 +1360,78 @@
           "type": "fill",
           "title": "Complete as condicionais",
           "items": [
-            { "pt": "Se eu ___ tempo, eu viajaria.", "en": "If I had time, I'd travel.", "answer": "tivesse", "choices": ["tenho", "teria", "tivesse"], "note": "Se never takes the conditional." },
-            { "pt": "Se você tivesse estudado, você ___ passado.", "en": "If you had studied, you would have passed.", "answer": "teria" },
-            { "pt": "Se eu ___ você, eu falaria com ela.", "en": "If I were you, I'd talk to her.", "answer": "fosse" },
-            { "pt": "Se der, eu ___ aí amanhã.", "en": "If I can, I'll drop by tomorrow.", "answer": "passo" }
+            {
+              "pt": "Se eu ___ tempo, eu viajaria.",
+              "en": "If I had time, I'd travel.",
+              "answer": "tivesse",
+              "choices": [
+                "tenho",
+                "teria",
+                "tivesse"
+              ],
+              "note": "Se never takes the conditional.",
+              "why": "The 'se' clause takes the imperfect subjunctive tivesse; the conditional belongs to the result."
+            },
+            {
+              "pt": "Se você tivesse estudado, você ___ passado.",
+              "en": "If you had studied, you would have passed.",
+              "answer": "teria",
+              "why": "An unreal past pairs tivesse estudado with the conditional teria passado."
+            },
+            {
+              "pt": "Se eu ___ você, eu falaria com ela.",
+              "en": "If I were you, I'd talk to her.",
+              "answer": "fosse",
+              "why": "'Se eu fosse você' is the fixed hypothetical form of ser."
+            },
+            {
+              "pt": "Se der, eu ___ aí amanhã.",
+              "en": "If I can, I'll drop by tomorrow.",
+              "answer": "passo",
+              "why": "'Se der' is a real future condition, so the result stays in the present: eu passo."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza: hipóteses",
           "items": [
-            { "pt": "Se eu pudesse, eu moraria na praia.", "en": "If I could, I'd live at the beach.", "direction": "en-pt" },
-            { "pt": "Se você me avisasse antes, eu teria esperado.", "en": "If you had warned me earlier, I would have waited.", "direction": "pt-en" },
-            { "pt": "Eu vou, a não ser que chova.", "en": "I'll go unless it rains.", "direction": "en-pt" }
+            {
+              "pt": "Se eu pudesse, eu moraria na praia.",
+              "en": "If I could, I'd live at the beach.",
+              "direction": "en-pt",
+              "why": "A present hypothetical pairs imperfect subjunctive pudesse with conditional moraria."
+            },
+            {
+              "pt": "Se você me avisasse antes, eu teria esperado.",
+              "en": "If you had warned me earlier, I would have waited.",
+              "direction": "pt-en",
+              "why": "Past unreal: tivesse avisado pairs with the conditional teria esperado."
+            },
+            {
+              "pt": "Eu vou, a não ser que chova.",
+              "en": "I'll go unless it rains.",
+              "direction": "en-pt",
+              "why": "'A não ser que' is followed by the subjunctive chova, unlike a plain 'se'."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Diga a hipótese",
           "items": [
-            { "pt": "Se eu pudesse, eu moraria na praia.", "en": "If I could, I'd live at the beach." },
-            { "pt": "Se você tivesse me contado, eu teria ajudado.", "en": "If you had told me, I would have helped." },
-            { "pt": "Caso você mude de ideia, me avisa.", "en": "If you change your mind, let me know." }
+            {
+              "pt": "Se eu pudesse, eu moraria na praia.",
+              "en": "If I could, I'd live at the beach."
+            },
+            {
+              "pt": "Se você tivesse me contado, eu teria ajudado.",
+              "en": "If you had told me, I would have helped."
+            },
+            {
+              "pt": "Caso você mude de ideia, me avisa.",
+              "en": "If you change your mind, let me know."
+            }
           ]
         }
       ]
@@ -561,42 +1453,167 @@
           "title": "Voz passiva e 'se' impessoal",
           "explain": "The passive is ser + participle, with the participle agreeing with the subject: 'A ponte foi construída'. In speech Brazilians often prefer the active with an indefinite subject ('construíram a ponte') or the impersonal se ('construiu-se a ponte' / 'aqui se fala português'). The impersonal se is common in signs and news and takes a third-person verb.",
           "table": {
-            "head": ["structure", "example", "register"],
+            "head": [
+              "structure",
+              "example",
+              "register"
+            ],
             "rows": [
-              ["ser + participle", "A casa foi vendida.", "neutral / written"],
-              ["estar + participle", "A casa está vendida.", "state, result"],
-              ["active indefinite", "Venderam a casa.", "spoken"],
-              ["se impessoal", "Vende-se casa.", "signs / ads"],
-              ["se + 3rd person plural", "Dizem que ele saiu.", "spoken reporting"]
+              [
+                "ser + participle",
+                "A casa foi vendida.",
+                "neutral / written"
+              ],
+              [
+                "estar + participle",
+                "A casa está vendida.",
+                "state, result"
+              ],
+              [
+                "active indefinite",
+                "Venderam a casa.",
+                "spoken"
+              ],
+              [
+                "se impessoal",
+                "Vende-se casa.",
+                "signs / ads"
+              ],
+              [
+                "se + 3rd person plural",
+                "Dizem que ele saiu.",
+                "spoken reporting"
+              ]
             ]
           },
           "examples": [
-            { "pt": "O projeto foi aprovado pelo congresso.", "en": "The project was approved by congress." },
-            { "pt": "Aqui se fala português.", "en": "Portuguese is spoken here." },
-            { "pt": "Alugaram o apartamento do lado.", "en": "They rented the flat next door." },
-            { "pt": "Dizem que a empresa vai fechar.", "en": "They say the company is going to close." }
+            {
+              "pt": "O projeto foi aprovado pelo congresso.",
+              "en": "The project was approved by congress."
+            },
+            {
+              "pt": "Aqui se fala português.",
+              "en": "Portuguese is spoken here."
+            },
+            {
+              "pt": "Alugaram o apartamento do lado.",
+              "en": "They rented the flat next door."
+            },
+            {
+              "pt": "Dizem que a empresa vai fechar.",
+              "en": "They say the company is going to close."
+            }
           ],
           "mistakes": [
-            { "wrong": "A casa foi vendido.", "right": "A casa foi vendida.", "why": "The participle agrees with the subject." },
-            { "wrong": "Aqui fala-se português por todos.", "right": "Aqui se fala português.", "why": "Don't stack an agent phrase on the impersonal se." }
+            {
+              "wrong": "A casa foi vendido.",
+              "right": "A casa foi vendida.",
+              "why": "The participle agrees with the subject."
+            },
+            {
+              "wrong": "Aqui fala-se português por todos.",
+              "right": "Aqui se fala português.",
+              "why": "Don't stack an agent phrase on the impersonal se."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Notícias e atualidades",
           "items": [
-            { "pt": "a notícia", "en": "the news item", "pos": "noun", "gender": "f", "example": "Vi a notícia no jornal.", "exampleEn": "I saw the news in the paper." },
-            { "pt": "a manchete", "en": "headline", "pos": "noun", "gender": "f", "example": "A manchete era alarmante.", "exampleEn": "The headline was alarming." },
-            { "pt": "o repórter", "en": "reporter", "pos": "noun", "gender": "m", "example": "O repórter estava no local.", "exampleEn": "The reporter was on the scene." },
-            { "pt": "a reportagem", "en": "report / feature", "pos": "noun", "gender": "f", "example": "A reportagem mostrou os dois lados.", "exampleEn": "The report showed both sides." },
-            { "pt": "o aumento", "en": "increase", "pos": "noun", "gender": "m", "example": "Houve um aumento nos preços.", "exampleEn": "There was an increase in prices." },
-            { "pt": "a queda", "en": "fall / drop", "pos": "noun", "gender": "f", "example": "A queda do dólar surpreendeu.", "exampleEn": "The drop in the dollar surprised everyone." },
-            { "pt": "a pesquisa", "en": "survey / research", "pos": "noun", "gender": "f", "example": "A pesquisa ouviu duas mil pessoas.", "exampleEn": "The survey interviewed two thousand people." },
-            { "pt": "o dado", "en": "data point", "pos": "noun", "gender": "m", "example": "Os dados mostram uma melhora.", "exampleEn": "The data show an improvement." },
-            { "pt": "a fonte", "en": "source", "pos": "noun", "gender": "f", "example": "A fonte não foi revelada.", "exampleEn": "The source was not revealed." },
-            { "pt": "anunciar", "en": "to announce", "pos": "verb", "example": "O banco anunciou novas taxas.", "exampleEn": "The bank announced new fees." },
-            { "pt": "confirmar", "en": "to confirm", "pos": "verb", "example": "A empresa confirmou a demissão.", "exampleEn": "The company confirmed the dismissal." },
-            { "pt": "segundo", "en": "according to", "pos": "preposition", "example": "Segundo o jornal, foi um acidente.", "exampleEn": "According to the paper, it was an accident." }
+            {
+              "pt": "a notícia",
+              "en": "the news item",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Vi a notícia no jornal.",
+              "exampleEn": "I saw the news in the paper."
+            },
+            {
+              "pt": "a manchete",
+              "en": "headline",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A manchete era alarmante.",
+              "exampleEn": "The headline was alarming."
+            },
+            {
+              "pt": "o repórter",
+              "en": "reporter",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O repórter estava no local.",
+              "exampleEn": "The reporter was on the scene."
+            },
+            {
+              "pt": "a reportagem",
+              "en": "report / feature",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A reportagem mostrou os dois lados.",
+              "exampleEn": "The report showed both sides."
+            },
+            {
+              "pt": "o aumento",
+              "en": "increase",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Houve um aumento nos preços.",
+              "exampleEn": "There was an increase in prices."
+            },
+            {
+              "pt": "a queda",
+              "en": "fall / drop",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A queda do dólar surpreendeu.",
+              "exampleEn": "The drop in the dollar surprised everyone."
+            },
+            {
+              "pt": "a pesquisa",
+              "en": "survey / research",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A pesquisa ouviu duas mil pessoas.",
+              "exampleEn": "The survey interviewed two thousand people."
+            },
+            {
+              "pt": "o dado",
+              "en": "data point",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Os dados mostram uma melhora.",
+              "exampleEn": "The data show an improvement."
+            },
+            {
+              "pt": "a fonte",
+              "en": "source",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A fonte não foi revelada.",
+              "exampleEn": "The source was not revealed."
+            },
+            {
+              "pt": "anunciar",
+              "en": "to announce",
+              "pos": "verb",
+              "example": "O banco anunciou novas taxas.",
+              "exampleEn": "The bank announced new fees."
+            },
+            {
+              "pt": "confirmar",
+              "en": "to confirm",
+              "pos": "verb",
+              "example": "A empresa confirmou a demissão.",
+              "exampleEn": "The company confirmed the dismissal."
+            },
+            {
+              "pt": "segundo",
+              "en": "according to",
+              "pos": "preposition",
+              "example": "Segundo o jornal, foi um acidente.",
+              "exampleEn": "According to the paper, it was an accident."
+            }
           ]
         },
         {
@@ -605,15 +1622,36 @@
           "pt": "A prefeitura anunciou nesta terça-feira que trinta ônibus elétricos serão colocados em circulação até o fim do ano. Segundo a secretaria de transportes, os veículos serão testados primeiro em duas linhas do centro. A medida foi aprovada pelo conselho municipal depois de meses de debate. Especialistas dizem que a frota atual é antiga e que a troca deve reduzir a poluição, embora o custo por veículo ainda seja alto.",
           "en": "The city council announced this Tuesday that thirty electric buses will be put into service by the end of the year. According to the transport department, the vehicles will first be tested on two downtown routes. The measure was approved by the municipal council after months of debate. Experts say the current fleet is old and that the change should reduce pollution, although the cost per vehicle is still high.",
           "glossary": [
-            { "pt": "a prefeitura", "en": "city council / city hall" },
-            { "pt": "em circulação", "en": "in service" },
-            { "pt": "a frota", "en": "fleet" },
-            { "pt": "embora", "en": "although" }
+            {
+              "pt": "a prefeitura",
+              "en": "city council / city hall"
+            },
+            {
+              "pt": "em circulação",
+              "en": "in service"
+            },
+            {
+              "pt": "a frota",
+              "en": "fleet"
+            },
+            {
+              "pt": "embora",
+              "en": "although"
+            }
           ],
           "questions": [
-            { "q": "Quantos ônibus serão colocados em circulação?", "a": "Trinta." },
-            { "q": "Onde eles serão testados primeiro?", "a": "Em duas linhas do centro." },
-            { "q": "Qual é a desvantagem mencionada?", "a": "O custo por veículo ainda é alto." }
+            {
+              "q": "Quantos ônibus serão colocados em circulação?",
+              "a": "Trinta."
+            },
+            {
+              "q": "Onde eles serão testados primeiro?",
+              "a": "Em duas linhas do centro."
+            },
+            {
+              "q": "Qual é a desvantagem mencionada?",
+              "a": "O custo por veículo ainda é alto."
+            }
           ]
         },
         {
@@ -622,31 +1660,56 @@
           "questions": [
             {
               "q": "Complete: 'As casas ___ construídas em 1990.'",
-              "choices": ["foi", "foram", "era", "é"],
+              "choices": [
+                "foi",
+                "foram",
+                "era",
+                "é"
+              ],
               "answer": 1,
               "why": "Plural subject → foram."
             },
             {
               "q": "Qual é a versão passiva de 'Venderam o carro'?",
-              "choices": ["O carro foi vendido.", "O carro vendeu.", "O carro está vender.", "Vendeu o carro."],
+              "choices": [
+                "O carro foi vendido.",
+                "O carro vendeu.",
+                "O carro está vender.",
+                "Vendeu o carro."
+              ],
               "answer": 0,
               "why": "ser + participle, agreeing."
             },
             {
               "q": "'Aqui se fala inglês' significa:",
-              "choices": ["Here I speak English", "English is spoken here", "Here we will speak English", "Here nobody speaks English"],
+              "choices": [
+                "Here I speak English",
+                "English is spoken here",
+                "Here we will speak English",
+                "Here nobody speaks English"
+              ],
               "answer": 1,
               "why": "Impersonal se."
             },
             {
               "q": "Qual frase tem erro de concordância?",
-              "choices": ["A ponte foi construída.", "Os prédios foram vendidos.", "A lei foi aprovado.", "As cartas foram enviadas."],
+              "choices": [
+                "A ponte foi construída.",
+                "Os prédios foram vendidos.",
+                "A lei foi aprovado.",
+                "As cartas foram enviadas."
+              ],
               "answer": 2,
               "why": "'A lei' is feminine → aprovada."
             },
             {
               "q": "'Segundo o jornal' significa:",
-              "choices": ["According to the paper", "After the paper", "Instead of the paper", "Without the paper"],
+              "choices": [
+                "According to the paper",
+                "After the paper",
+                "Instead of the paper",
+                "Without the paper"
+              ],
               "answer": 0,
               "why": "Segundo = according to."
             }
@@ -656,28 +1719,78 @@
           "type": "fill",
           "title": "Complete a voz passiva",
           "items": [
-            { "pt": "A ponte ___ construída em 1970.", "en": "The bridge was built in 1970.", "answer": "foi", "choices": ["foi", "foram", "era"] },
-            { "pt": "As casas ___ vendidas no ano passado.", "en": "The houses were sold last year.", "answer": "foram" },
-            { "pt": "Aqui ___ fala português.", "en": "Portuguese is spoken here.", "answer": "se", "note": "Impersonal se: fala-se / se fala." },
-            { "pt": "Dizem que a empresa ___ fechar.", "en": "They say the company is going to close.", "answer": "vai" }
+            {
+              "pt": "A ponte ___ construída em 1970.",
+              "en": "The bridge was built in 1970.",
+              "answer": "foi",
+              "choices": [
+                "foi",
+                "foram",
+                "era"
+              ],
+              "why": "A dated passive event uses ser in the past: foi construída. 'Era' would describe a habit."
+            },
+            {
+              "pt": "As casas ___ vendidas no ano passado.",
+              "en": "The houses were sold last year.",
+              "answer": "foram",
+              "why": "The plural subject 'as casas' takes foram and the feminine participle vendidas."
+            },
+            {
+              "pt": "Aqui ___ fala português.",
+              "en": "Portuguese is spoken here.",
+              "answer": "se",
+              "note": "Impersonal se: fala-se / se fala.",
+              "why": "Impersonal se gives a passive meaning without naming an agent: fala-se português."
+            },
+            {
+              "pt": "Dizem que a empresa ___ fechar.",
+              "en": "They say the company is going to close.",
+              "answer": "vai",
+              "why": "Ir + infinitive (vai fechar) matches English 'is going to close'."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza: notícia",
           "items": [
-            { "pt": "O projeto foi aprovado pelo congresso.", "en": "The project was approved by congress.", "direction": "en-pt" },
-            { "pt": "Venderam a casa do lado.", "en": "They sold the house next door.", "direction": "pt-en" },
-            { "pt": "Aqui se fala português.", "en": "Portuguese is spoken here.", "direction": "en-pt" }
+            {
+              "pt": "O projeto foi aprovado pelo congresso.",
+              "en": "The project was approved by congress.",
+              "direction": "en-pt",
+              "why": "The passive agent takes por plus the article, which contract to pelo congresso."
+            },
+            {
+              "pt": "Venderam a casa do lado.",
+              "en": "They sold the house next door.",
+              "direction": "pt-en",
+              "why": "For an unspecified 'they', Portuguese prefers the active third-person plural: venderam."
+            },
+            {
+              "pt": "Aqui se fala português.",
+              "en": "Portuguese is spoken here.",
+              "direction": "en-pt",
+              "why": "Impersonal se renders the English passive 'is spoken' without an agent."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Reporte a notícia",
           "items": [
-            { "pt": "O projeto foi aprovado pelo congresso.", "en": "The project was approved by congress." },
-            { "pt": "Aqui se fala português.", "en": "Portuguese is spoken here." },
-            { "pt": "Dizem que a empresa vai fechar.", "en": "They say the company is going to close." }
+            {
+              "pt": "O projeto foi aprovado pelo congresso.",
+              "en": "The project was approved by congress."
+            },
+            {
+              "pt": "Aqui se fala português.",
+              "en": "Portuguese is spoken here."
+            },
+            {
+              "pt": "Dizem que a empresa vai fechar.",
+              "en": "They say the company is going to close."
+            }
           ]
         }
       ]
@@ -699,24 +1812,68 @@
           "title": "Orações relativas com preposição",
           "explain": "When the relative clause needs a preposition, the preposition comes before que: 'o livro de que eu falei', 'a pessoa em quem confio', 'o assunto sobre o qual discutimos'. This is where formal and informal Portuguese diverge most: in speech people often restructure the sentence entirely ('o livro que eu falei dele') rather than produce the preposition-first form. Learn the standard pattern for writing, and recognise the spoken workaround.",
           "table": {
-            "head": ["pattern", "example", "register"],
+            "head": [
+              "pattern",
+              "example",
+              "register"
+            ],
             "rows": [
-              ["prep + que", "O filme de que eu gosto estreou.", "standard"],
-              ["prep + quem", "A amiga com quem eu moro é médica.", "standard, people"],
-              ["prep + o qual", "O tema sobre o qual falamos é complexo.", "formal"],
-              ["cujo / cuja", "O escritor cujo livro eu li morreu.", "formal"],
-              ["spoken workaround", "O filme que eu gosto dele estreou.", "colloquial"]
+              [
+                "prep + que",
+                "O filme de que eu gosto estreou.",
+                "standard"
+              ],
+              [
+                "prep + quem",
+                "A amiga com quem eu moro é médica.",
+                "standard, people"
+              ],
+              [
+                "prep + o qual",
+                "O tema sobre o qual falamos é complexo.",
+                "formal"
+              ],
+              [
+                "cujo / cuja",
+                "O escritor cujo livro eu li morreu.",
+                "formal"
+              ],
+              [
+                "spoken workaround",
+                "O filme que eu gosto dele estreou.",
+                "colloquial"
+              ]
             ]
           },
           "examples": [
-            { "pt": "O livro de que eu falei está na mesa.", "en": "The book I mentioned is on the table." },
-            { "pt": "A pessoa em quem eu confio é minha irmã.", "en": "The person I trust is my sister." },
-            { "pt": "É um problema com o qual a gente convive.", "en": "It's a problem we live with." },
-            { "pt": "O bairro em que eu cresci mudou muito.", "en": "The neighbourhood I grew up in has changed a lot." }
+            {
+              "pt": "O livro de que eu falei está na mesa.",
+              "en": "The book I mentioned is on the table."
+            },
+            {
+              "pt": "A pessoa em quem eu confio é minha irmã.",
+              "en": "The person I trust is my sister."
+            },
+            {
+              "pt": "É um problema com o qual a gente convive.",
+              "en": "It's a problem we live with."
+            },
+            {
+              "pt": "O bairro em que eu cresci mudou muito.",
+              "en": "The neighbourhood I grew up in has changed a lot."
+            }
           ],
           "mistakes": [
-            { "wrong": "O livro que eu falei sobre está na mesa.", "right": "O livro sobre o qual eu falei está na mesa.", "why": "Don't strand the preposition at the end as in English." },
-            { "wrong": "A pessoa que eu confio é minha irmã.", "right": "A pessoa em quem eu confio é minha irmã.", "why": "'Confiar em' keeps its preposition." }
+            {
+              "wrong": "O livro que eu falei sobre está na mesa.",
+              "right": "O livro sobre o qual eu falei está na mesa.",
+              "why": "Don't strand the preposition at the end as in English."
+            },
+            {
+              "wrong": "A pessoa que eu confio é minha irmã.",
+              "right": "A pessoa em quem eu confio é minha irmã.",
+              "why": "'Confiar em' keeps its preposition."
+            }
           ]
         },
         {
@@ -725,39 +1882,160 @@
           "title": "Colocação dos pronomes",
           "explain": "Brazilian speech overwhelmingly puts the pronoun before the verb (próclise): 'Me avisa', 'Te ligo depois'. Written formal Portuguese uses enclisis (avisa-me) unless a trigger word pulls the pronoun forward. The triggers are worth knowing because they also apply to writing: não, nunca, já, ainda, que, quem, quando, se, and any adverb/interrogative at the start of the clause.",
           "table": {
-            "head": ["context", "position", "example"],
+            "head": [
+              "context",
+              "position",
+              "example"
+            ],
             "rows": [
-              ["spoken, any verb", "before (próclise)", "Me passa o sal."],
-              ["after 'não' / 'nunca' / 'já'", "before", "Não me disse nada."],
-              ["after 'que' / 'quando' / 'se'", "before", "Quando me viu, sorriu."],
-              ["formal written", "after (ênclise)", "Disse-me a verdade."],
-              ["formal future / conditional", "middle (mesóclise)", "Dir-te-ei depois."],
-              ["infinitive after preposition", "after", "É difícil de se fazer."]
+              [
+                "spoken, any verb",
+                "before (próclise)",
+                "Me passa o sal."
+              ],
+              [
+                "after 'não' / 'nunca' / 'já'",
+                "before",
+                "Não me disse nada."
+              ],
+              [
+                "after 'que' / 'quando' / 'se'",
+                "before",
+                "Quando me viu, sorriu."
+              ],
+              [
+                "formal written",
+                "after (ênclise)",
+                "Disse-me a verdade."
+              ],
+              [
+                "formal future / conditional",
+                "middle (mesóclise)",
+                "Dir-te-ei depois."
+              ],
+              [
+                "infinitive after preposition",
+                "after",
+                "É difícil de se fazer."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Me avisa quando chegar.", "en": "Let me know when you arrive." },
-            { "pt": "Não me contaram nada.", "en": "They didn't tell me anything." },
-            { "pt": "Quando a vi, não acreditei.", "en": "When I saw her, I couldn't believe it." },
-            { "pt": "Ele se machucou jogando bola.", "en": "He hurt himself playing football." }
+            {
+              "pt": "Me avisa quando chegar.",
+              "en": "Let me know when you arrive."
+            },
+            {
+              "pt": "Não me contaram nada.",
+              "en": "They didn't tell me anything."
+            },
+            {
+              "pt": "Quando a vi, não acreditei.",
+              "en": "When I saw her, I couldn't believe it."
+            },
+            {
+              "pt": "Ele se machucou jogando bola.",
+              "en": "He hurt himself playing football."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Tecnologia",
           "items": [
-            { "pt": "a tela", "en": "screen", "pos": "noun", "gender": "f", "example": "A tela do celular rachou.", "exampleEn": "The phone screen cracked." },
-            { "pt": "a nuvem", "en": "the cloud", "pos": "noun", "gender": "f", "example": "Salvei tudo na nuvem.", "exampleEn": "I saved everything to the cloud." },
-            { "pt": "o backup", "en": "backup", "pos": "noun", "gender": "m", "example": "Faz backup toda semana.", "exampleEn": "Back up every week." },
-            { "pt": "a atualização", "en": "update", "pos": "noun", "gender": "f", "example": "A atualização demorou uma hora.", "exampleEn": "The update took an hour." },
-            { "pt": "a conta", "en": "account", "pos": "noun", "gender": "f", "example": "Criei uma conta nova.", "exampleEn": "I created a new account." },
-            { "pt": "a inteligência artificial", "en": "artificial intelligence", "pos": "noun", "gender": "f", "example": "A inteligência artificial mudou o trabalho.", "exampleEn": "AI has changed work." },
-            { "pt": "o algoritmo", "en": "algorithm", "pos": "noun", "gender": "m", "example": "O algoritmo decide o que você vê.", "exampleEn": "The algorithm decides what you see." },
-            { "pt": "baixar", "en": "to download", "pos": "verb", "example": "Baixei o arquivo.", "exampleEn": "I downloaded the file." },
-            { "pt": "instalar", "en": "to install", "pos": "verb", "example": "Instalei o app novo.", "exampleEn": "I installed the new app." },
-            { "pt": "carregar", "en": "to charge / load", "pos": "verb", "example": "Preciso carregar o celular.", "exampleEn": "I need to charge my phone." },
-            { "pt": "a bateria", "en": "battery", "pos": "noun", "gender": "f", "example": "A bateria acaba rápido.", "exampleEn": "The battery runs out fast." },
-            { "pt": "o arquivo", "en": "file", "pos": "noun", "gender": "m", "example": "Mandei o arquivo por e-mail.", "exampleEn": "I sent the file by email." }
+            {
+              "pt": "a tela",
+              "en": "screen",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A tela do celular rachou.",
+              "exampleEn": "The phone screen cracked."
+            },
+            {
+              "pt": "a nuvem",
+              "en": "the cloud",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Salvei tudo na nuvem.",
+              "exampleEn": "I saved everything to the cloud."
+            },
+            {
+              "pt": "o backup",
+              "en": "backup",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Faz backup toda semana.",
+              "exampleEn": "Back up every week."
+            },
+            {
+              "pt": "a atualização",
+              "en": "update",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A atualização demorou uma hora.",
+              "exampleEn": "The update took an hour."
+            },
+            {
+              "pt": "a conta",
+              "en": "account",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Criei uma conta nova.",
+              "exampleEn": "I created a new account."
+            },
+            {
+              "pt": "a inteligência artificial",
+              "en": "artificial intelligence",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A inteligência artificial mudou o trabalho.",
+              "exampleEn": "AI has changed work."
+            },
+            {
+              "pt": "o algoritmo",
+              "en": "algorithm",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O algoritmo decide o que você vê.",
+              "exampleEn": "The algorithm decides what you see."
+            },
+            {
+              "pt": "baixar",
+              "en": "to download",
+              "pos": "verb",
+              "example": "Baixei o arquivo.",
+              "exampleEn": "I downloaded the file."
+            },
+            {
+              "pt": "instalar",
+              "en": "to install",
+              "pos": "verb",
+              "example": "Instalei o app novo.",
+              "exampleEn": "I installed the new app."
+            },
+            {
+              "pt": "carregar",
+              "en": "to charge / load",
+              "pos": "verb",
+              "example": "Preciso carregar o celular.",
+              "exampleEn": "I need to charge my phone."
+            },
+            {
+              "pt": "a bateria",
+              "en": "battery",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A bateria acaba rápido.",
+              "exampleEn": "The battery runs out fast."
+            },
+            {
+              "pt": "o arquivo",
+              "en": "file",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Mandei o arquivo por e-mail.",
+              "exampleEn": "I sent the file by email."
+            }
           ]
         },
         {
@@ -766,31 +2044,56 @@
           "questions": [
             {
               "q": "Complete: 'O filme ___ eu gosto estreou.'",
-              "choices": ["que", "de que", "quem", "onde"],
+              "choices": [
+                "que",
+                "de que",
+                "quem",
+                "onde"
+              ],
               "answer": 1,
               "why": "gostar de → de que."
             },
             {
               "q": "Qual é a forma padrão?",
-              "choices": ["A pessoa que eu falei é minha chefe.", "A pessoa com quem eu falei é minha chefe.", "A pessoa quem eu falei é minha chefe.", "A pessoa onde eu falei é minha chefe."],
+              "choices": [
+                "A pessoa que eu falei é minha chefe.",
+                "A pessoa com quem eu falei é minha chefe.",
+                "A pessoa quem eu falei é minha chefe.",
+                "A pessoa onde eu falei é minha chefe."
+              ],
               "answer": 1,
               "why": "falar com → com quem."
             },
             {
               "q": "Complete: 'Não ___ contaram nada.'",
-              "choices": ["me", "contaram-me", "mim", "eu"],
+              "choices": [
+                "me",
+                "contaram-me",
+                "mim",
+                "eu"
+              ],
               "answer": 0,
               "why": "'Não' pulls the pronoun before the verb."
             },
             {
               "q": "Em que registro aparece 'Disse-me a verdade'?",
-              "choices": ["fala cotidiana", "escrita formal", "gíria", "regionalismo"],
+              "choices": [
+                "fala cotidiana",
+                "escrita formal",
+                "gíria",
+                "regionalismo"
+              ],
               "answer": 1,
               "why": "Enclisis belongs to formal writing."
             },
             {
               "q": "'Cujo' é usado para:",
-              "choices": ["lugares", "posse", "tempo", "dúvida"],
+              "choices": [
+                "lugares",
+                "posse",
+                "tempo",
+                "dúvida"
+              ],
               "answer": 1,
               "why": "cujo/cuja = whose."
             }
@@ -800,28 +2103,78 @@
           "type": "fill",
           "title": "Complete com preposição e pronome",
           "items": [
-            { "pt": "O filme ___ eu gosto estreou ontem.", "en": "The film I like opened yesterday.", "answer": "de que", "choices": ["que", "de que", "quem"], "note": "gostar de → de que." },
-            { "pt": "A pessoa ___ eu confio é minha irmã.", "en": "The person I trust is my sister.", "answer": "em quem" },
-            { "pt": "Não ___ contaram nada.", "en": "They didn't tell me anything.", "answer": "me" },
-            { "pt": "O bairro ___ eu cresci mudou muito.", "en": "The neighbourhood I grew up in has changed a lot.", "answer": "em que" }
+            {
+              "pt": "O filme ___ eu gosto estreou ontem.",
+              "en": "The film I like opened yesterday.",
+              "answer": "de que",
+              "choices": [
+                "que",
+                "de que",
+                "quem"
+              ],
+              "note": "gostar de → de que.",
+              "why": "Gostar takes de, so the relative pronoun keeps the preposition: de que."
+            },
+            {
+              "pt": "A pessoa ___ eu confio é minha irmã.",
+              "en": "The person I trust is my sister.",
+              "answer": "em quem",
+              "why": "Confiar em needs em plus quem when the referent is a person."
+            },
+            {
+              "pt": "Não ___ contaram nada.",
+              "en": "They didn't tell me anything.",
+              "answer": "me",
+              "why": "The indirect object pronoun me comes before the verb: não me contaram."
+            },
+            {
+              "pt": "O bairro ___ eu cresci mudou muito.",
+              "en": "The neighbourhood I grew up in has changed a lot.",
+              "answer": "em que",
+              "why": "Crescer em a place keeps the preposition in the relative: em que eu cresci."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza: relativas",
           "items": [
-            { "pt": "O livro de que eu falei está na mesa.", "en": "The book I mentioned is on the table.", "direction": "en-pt" },
-            { "pt": "A amiga com quem eu moro é médica.", "en": "The friend I live with is a doctor.", "direction": "pt-en" },
-            { "pt": "Me avisa quando chegar.", "en": "Let me know when you arrive.", "direction": "en-pt" }
+            {
+              "pt": "O livro de que eu falei está na mesa.",
+              "en": "The book I mentioned is on the table.",
+              "direction": "en-pt",
+              "why": "Falar de keeps de before the relative pronoun: o livro de que falei."
+            },
+            {
+              "pt": "A amiga com quem eu moro é médica.",
+              "en": "The friend I live with is a doctor.",
+              "direction": "pt-en",
+              "why": "The verb is morar com, so the relative is com quem, not que."
+            },
+            {
+              "pt": "Me avisa quando chegar.",
+              "en": "Let me know when you arrive.",
+              "direction": "en-pt",
+              "why": "A future 'when' takes the future subjunctive: quando chegar, not quando chega."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Descreva com precisão",
           "items": [
-            { "pt": "O livro de que eu falei está na mesa.", "en": "The book I mentioned is on the table." },
-            { "pt": "A amiga com quem eu moro é médica.", "en": "The friend I live with is a doctor." },
-            { "pt": "Me avisa quando você chegar.", "en": "Let me know when you arrive." }
+            {
+              "pt": "O livro de que eu falei está na mesa.",
+              "en": "The book I mentioned is on the table."
+            },
+            {
+              "pt": "A amiga com quem eu moro é médica.",
+              "en": "The friend I live with is a doctor."
+            },
+            {
+              "pt": "Me avisa quando você chegar.",
+              "en": "Let me know when you arrive."
+            }
           ]
         }
       ]
@@ -843,24 +2196,62 @@
           "title": "Discurso indireto",
           "explain": "When you report speech, verbs step back one tense: present → imperfect, perfect → pluperfect, future → conditional. Pronouns and time words also shift: 'eu' becomes 'ele', 'hoje' becomes 'naquele dia', 'amanhã' becomes 'no dia seguinte'. Brazilians frequently use 'a gente' and drop the 'que' in casual reporting: 'Ele falou que ia chegar tarde'.",
           "table": {
-            "head": ["direct", "reported"],
+            "head": [
+              "direct",
+              "reported"
+            ],
             "rows": [
-              ["\"Estou cansado.\"", "Ele disse que estava cansado."],
-              ["\"Cheguei tarde.\"", "Ele disse que tinha chegado tarde."],
-              ["\"Vou viajar amanhã.\"", "Ele disse que ia viajar no dia seguinte."],
-              ["\"Você pode me ajudar?\"", "Ele perguntou se eu podia ajudar ele."],
-              ["\"Venha aqui.\"", "Ele pediu que eu fosse lá."]
+              [
+                "\"Estou cansado.\"",
+                "Ele disse que estava cansado."
+              ],
+              [
+                "\"Cheguei tarde.\"",
+                "Ele disse que tinha chegado tarde."
+              ],
+              [
+                "\"Vou viajar amanhã.\"",
+                "Ele disse que ia viajar no dia seguinte."
+              ],
+              [
+                "\"Você pode me ajudar?\"",
+                "Ele perguntou se eu podia ajudar ele."
+              ],
+              [
+                "\"Venha aqui.\"",
+                "Ele pediu que eu fosse lá."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Ela falou que não sabia de nada.", "en": "She said she didn't know anything." },
-            { "pt": "Ele perguntou se eu já tinha terminado.", "en": "He asked whether I had already finished." },
-            { "pt": "Meu chefe pediu que eu entregasse até sexta.", "en": "My boss asked me to deliver by Friday." },
-            { "pt": "Disseram que o evento foi cancelado.", "en": "They said the event was cancelled." }
+            {
+              "pt": "Ela falou que não sabia de nada.",
+              "en": "She said she didn't know anything."
+            },
+            {
+              "pt": "Ele perguntou se eu já tinha terminado.",
+              "en": "He asked whether I had already finished."
+            },
+            {
+              "pt": "Meu chefe pediu que eu entregasse até sexta.",
+              "en": "My boss asked me to deliver by Friday."
+            },
+            {
+              "pt": "Disseram que o evento foi cancelado.",
+              "en": "They said the event was cancelled."
+            }
           ],
           "mistakes": [
-            { "wrong": "Ele disse que está cansado ontem.", "right": "Ele disse que estava cansado.", "why": "Reported speech shifts the tense back." },
-            { "wrong": "Ele perguntou que eu podia ajudar.", "right": "Ele perguntou se eu podia ajudar.", "why": "Yes/no questions are reported with 'se'." }
+            {
+              "wrong": "Ele disse que está cansado ontem.",
+              "right": "Ele disse que estava cansado.",
+              "why": "Reported speech shifts the tense back."
+            },
+            {
+              "wrong": "Ele perguntou que eu podia ajudar.",
+              "right": "Ele perguntou se eu podia ajudar.",
+              "why": "Yes/no questions are reported with 'se'."
+            }
           ]
         },
         {
@@ -869,49 +2260,181 @@
           "title": "Construções com gerúndio",
           "explain": "The gerund (-ndo) does more than the continuous: it expresses manner, simultaneity and cause. 'Chegou correndo' (arrived running), 'Vendo o filme, chorei' (watching the film, I cried). Brazilian Portuguese uses it heavily — sometimes so heavily that overuse is a style cliché in speech. In formal writing, a preposition + infinitive often replaces it: 'Ao ver o filme, chorei'.",
           "table": {
-            "head": ["use", "example", "meaning"],
+            "head": [
+              "use",
+              "example",
+              "meaning"
+            ],
             "rows": [
-              ["manner", "Ele saiu correndo.", "He left running."],
-              ["simultaneous", "Estudando, eu ouço música.", "While studying, I listen to music."],
-              ["cause", "Vendo a situação, resolvi ajudar.", "Seeing the situation, I decided to help."],
-              ["progressive", "Está melhorando aos poucos.", "It's improving gradually."],
-              ["formal alternative", "Ao chegar, avise.", "On arriving, let me know."]
+              [
+                "manner",
+                "Ele saiu correndo.",
+                "He left running."
+              ],
+              [
+                "simultaneous",
+                "Estudando, eu ouço música.",
+                "While studying, I listen to music."
+              ],
+              [
+                "cause",
+                "Vendo a situação, resolvi ajudar.",
+                "Seeing the situation, I decided to help."
+              ],
+              [
+                "progressive",
+                "Está melhorando aos poucos.",
+                "It's improving gradually."
+              ],
+              [
+                "formal alternative",
+                "Ao chegar, avise.",
+                "On arriving, let me know."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Ela entrou cantando.", "en": "She came in singing." },
-            { "pt": "Fiquei trabalhando até tarde.", "en": "I kept working until late." },
-            { "pt": "Ao sair, apague a luz.", "en": "When you leave, turn off the light." },
-            { "pt": "A gente vai conversando no caminho.", "en": "We'll talk on the way." }
+            {
+              "pt": "Ela entrou cantando.",
+              "en": "She came in singing."
+            },
+            {
+              "pt": "Fiquei trabalhando até tarde.",
+              "en": "I kept working until late."
+            },
+            {
+              "pt": "Ao sair, apague a luz.",
+              "en": "When you leave, turn off the light."
+            },
+            {
+              "pt": "A gente vai conversando no caminho.",
+              "en": "We'll talk on the way."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Meio ambiente",
           "items": [
-            { "pt": "o meio ambiente", "en": "the environment", "pos": "noun", "gender": "m", "example": "Precisamos cuidar do meio ambiente.", "exampleEn": "We need to take care of the environment." },
-            { "pt": "o desmatamento", "en": "deforestation", "pos": "noun", "gender": "m", "example": "O desmatamento caiu este ano.", "exampleEn": "Deforestation fell this year." },
-            { "pt": "a poluição", "en": "pollution", "pos": "noun", "gender": "f", "example": "A poluição do rio é grave.", "exampleEn": "The river's pollution is serious." },
-            { "pt": "o lixo", "en": "rubbish / waste", "pos": "noun", "gender": "m", "example": "Separamos o lixo em casa.", "exampleEn": "We separate waste at home." },
-            { "pt": "a reciclagem", "en": "recycling", "pos": "noun", "gender": "f", "example": "A reciclagem aqui é nova.", "exampleEn": "Recycling here is new." },
-            { "pt": "a energia solar", "en": "solar energy", "pos": "noun", "gender": "f", "example": "Instalamos energia solar.", "exampleEn": "We installed solar energy." },
-            { "pt": "o clima", "en": "climate", "pos": "noun", "gender": "m", "example": "O clima está mudando.", "exampleEn": "The climate is changing." },
-            { "pt": "a seca", "en": "drought", "pos": "noun", "gender": "f", "example": "A seca afetou a colheita.", "exampleEn": "The drought affected the harvest." },
-            { "pt": "a enchente", "en": "flood", "pos": "noun", "gender": "f", "example": "A enchente levou tudo.", "exampleEn": "The flood took everything." },
-            { "pt": "preservar", "en": "to preserve", "pos": "verb", "example": "Temos que preservar as nascentes.", "exampleEn": "We have to preserve the springs." },
-            { "pt": "reduzir", "en": "to reduce", "pos": "verb", "example": "A meta é reduzir o consumo.", "exampleEn": "The goal is to reduce consumption." },
-            { "pt": "sustentável", "en": "sustainable", "pos": "adjective", "example": "É um projeto sustentável.", "exampleEn": "It's a sustainable project." }
+            {
+              "pt": "o meio ambiente",
+              "en": "the environment",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Precisamos cuidar do meio ambiente.",
+              "exampleEn": "We need to take care of the environment."
+            },
+            {
+              "pt": "o desmatamento",
+              "en": "deforestation",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O desmatamento caiu este ano.",
+              "exampleEn": "Deforestation fell this year."
+            },
+            {
+              "pt": "a poluição",
+              "en": "pollution",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A poluição do rio é grave.",
+              "exampleEn": "The river's pollution is serious."
+            },
+            {
+              "pt": "o lixo",
+              "en": "rubbish / waste",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Separamos o lixo em casa.",
+              "exampleEn": "We separate waste at home."
+            },
+            {
+              "pt": "a reciclagem",
+              "en": "recycling",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A reciclagem aqui é nova.",
+              "exampleEn": "Recycling here is new."
+            },
+            {
+              "pt": "a energia solar",
+              "en": "solar energy",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Instalamos energia solar.",
+              "exampleEn": "We installed solar energy."
+            },
+            {
+              "pt": "o clima",
+              "en": "climate",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O clima está mudando.",
+              "exampleEn": "The climate is changing."
+            },
+            {
+              "pt": "a seca",
+              "en": "drought",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A seca afetou a colheita.",
+              "exampleEn": "The drought affected the harvest."
+            },
+            {
+              "pt": "a enchente",
+              "en": "flood",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A enchente levou tudo.",
+              "exampleEn": "The flood took everything."
+            },
+            {
+              "pt": "preservar",
+              "en": "to preserve",
+              "pos": "verb",
+              "example": "Temos que preservar as nascentes.",
+              "exampleEn": "We have to preserve the springs."
+            },
+            {
+              "pt": "reduzir",
+              "en": "to reduce",
+              "pos": "verb",
+              "example": "A meta é reduzir o consumo.",
+              "exampleEn": "The goal is to reduce consumption."
+            },
+            {
+              "pt": "sustentável",
+              "en": "sustainable",
+              "pos": "adjective",
+              "example": "É um projeto sustentável.",
+              "exampleEn": "It's a sustainable project."
+            }
           ]
         },
         {
           "type": "listen",
           "title": "Reportando uma conversa",
           "items": [
-            { "pt": "O que ele falou?", "en": "What did he say?" },
-            { "pt": "Ele falou que ia chegar tarde porque o ônibus atrasou.", "en": "He said he was going to arrive late because the bus was late." },
-            { "pt": "Ele pediu alguma coisa?", "en": "Did he ask for anything?" },
-            { "pt": "Pediu que a gente esperasse ele.", "en": "He asked us to wait for him." },
-            { "pt": "Entendi. Eu vou respondendo enquanto isso.", "en": "Got it. I'll be replying in the meantime." }
+            {
+              "pt": "O que ele falou?",
+              "en": "What did he say?"
+            },
+            {
+              "pt": "Ele falou que ia chegar tarde porque o ônibus atrasou.",
+              "en": "He said he was going to arrive late because the bus was late."
+            },
+            {
+              "pt": "Ele pediu alguma coisa?",
+              "en": "Did he ask for anything?"
+            },
+            {
+              "pt": "Pediu que a gente esperasse ele.",
+              "en": "He asked us to wait for him."
+            },
+            {
+              "pt": "Entendi. Eu vou respondendo enquanto isso.",
+              "en": "Got it. I'll be replying in the meantime."
+            }
           ]
         },
         {
@@ -920,31 +2443,56 @@
           "questions": [
             {
               "q": "\"Estou cansado\" → Ele disse que ___ cansado.",
-              "choices": ["está", "estava", "esteve", "estaria"],
+              "choices": [
+                "está",
+                "estava",
+                "esteve",
+                "estaria"
+              ],
               "answer": 1,
               "why": "Present shifts to imperfect."
             },
             {
               "q": "\"Cheguei\" → Ela disse que ___.",
-              "choices": ["chegou", "tinha chegado", "chegaria", "chega"],
+              "choices": [
+                "chegou",
+                "tinha chegado",
+                "chegaria",
+                "chega"
+              ],
               "answer": 1,
               "why": "Perfect shifts to pluperfect."
             },
             {
               "q": "Como reportar uma pergunta de sim/não?",
-              "choices": ["com 'que'", "com 'se'", "com 'quem'", "com 'onde'"],
+              "choices": [
+                "com 'que'",
+                "com 'se'",
+                "com 'quem'",
+                "com 'onde'"
+              ],
               "answer": 1,
               "why": "Ele perguntou se…"
             },
             {
               "q": "\"Vou viajar amanhã\" → Ele disse que ___ viajar no dia seguinte.",
-              "choices": ["vai", "ia", "foi", "iria a"],
+              "choices": [
+                "vai",
+                "ia",
+                "foi",
+                "iria a"
+              ],
               "answer": 1,
               "why": "Future with ir shifts to ia + infinitive."
             },
             {
               "q": "'Ele entrou cantando' expressa:",
-              "choices": ["causa", "modo", "futuro", "condição"],
+              "choices": [
+                "causa",
+                "modo",
+                "futuro",
+                "condição"
+              ],
               "answer": 1,
               "why": "Gerund of manner."
             }
@@ -954,28 +2502,78 @@
           "type": "fill",
           "title": "Complete o discurso indireto",
           "items": [
-            { "pt": "Ele disse que ___ cansado.", "en": "He said he was tired.", "answer": "estava", "choices": ["está", "estava", "esteve"], "note": "Present shifts back to the imperfect." },
-            { "pt": "Ela falou que não ___ de nada.", "en": "She said she didn't know anything.", "answer": "sabia" },
-            { "pt": "Ele perguntou ___ eu já tinha terminado.", "en": "He asked whether I had already finished.", "answer": "se" },
-            { "pt": "A gente vai ___ no caminho.", "en": "We'll talk on the way.", "answer": "conversando" }
+            {
+              "pt": "Ele disse que ___ cansado.",
+              "en": "He said he was tired.",
+              "answer": "estava",
+              "choices": [
+                "está",
+                "estava",
+                "esteve"
+              ],
+              "note": "Present shifts back to the imperfect.",
+              "why": "Reported speech shifts the present to the imperfect: está becomes estava."
+            },
+            {
+              "pt": "Ela falou que não ___ de nada.",
+              "en": "She said she didn't know anything.",
+              "answer": "sabia",
+              "why": "Disse que pushes 'não sei' back to the imperfect sabia."
+            },
+            {
+              "pt": "Ele perguntou ___ eu já tinha terminado.",
+              "en": "He asked whether I had already finished.",
+              "answer": "se",
+              "why": "A reported yes/no question is introduced by se."
+            },
+            {
+              "pt": "A gente vai ___ no caminho.",
+              "en": "We'll talk on the way.",
+              "answer": "conversando",
+              "why": "Ir + gerund (vai conversando) means the talking happens along the way."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza: relato",
           "items": [
-            { "pt": "Ele perguntou se eu já tinha terminado.", "en": "He asked whether I had already finished.", "direction": "en-pt" },
-            { "pt": "Ela entrou cantando.", "en": "She came in singing.", "direction": "pt-en" },
-            { "pt": "Disseram que o evento foi cancelado.", "en": "They said the event was cancelled.", "direction": "en-pt" }
+            {
+              "pt": "Ele perguntou se eu já tinha terminado.",
+              "en": "He asked whether I had already finished.",
+              "direction": "en-pt",
+              "why": "A reported question uses se plus the pluperfect tinha terminado."
+            },
+            {
+              "pt": "Ela entrou cantando.",
+              "en": "She came in singing.",
+              "direction": "pt-en",
+              "why": "The gerund cantando tells how she came in, not when."
+            },
+            {
+              "pt": "Disseram que o evento foi cancelado.",
+              "en": "They said the event was cancelled.",
+              "direction": "en-pt",
+              "why": "Disseram que reports the passive as it was: o evento foi cancelado."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Reconte o que ouviu",
           "items": [
-            { "pt": "Ele disse que estava cansado.", "en": "He said he was tired." },
-            { "pt": "Ela entrou cantando no escritório.", "en": "She came into the office singing." },
-            { "pt": "Disseram que o evento foi cancelado.", "en": "They said the event was cancelled." }
+            {
+              "pt": "Ele disse que estava cansado.",
+              "en": "He said he was tired."
+            },
+            {
+              "pt": "Ela entrou cantando no escritório.",
+              "en": "She came into the office singing."
+            },
+            {
+              "pt": "Disseram que o evento foi cancelado.",
+              "en": "They said the event was cancelled."
+            }
           ]
         }
       ]
@@ -997,15 +2595,36 @@
           "pt": "Um estudo divulgado na segunda-feira mostra que o número de pessoas que trabalham de casa triplicou na última década. Segundo os pesquisadores, a mudança foi acelerada pela pandemia e não deve ser revertida. Entre os entrevistados, sessenta por cento dizem que preferem o modelo híbrido, embora muitos relatem dificuldade em separar o trabalho da vida pessoal. Especialistas recomendam que as empresas criem regras claras sobre horários.",
           "en": "A study released on Monday shows that the number of people working from home has tripled in the last decade. According to the researchers, the change was accelerated by the pandemic and is unlikely to be reversed. Among those interviewed, sixty per cent say they prefer the hybrid model, although many report difficulty separating work from personal life. Experts recommend that companies create clear rules about working hours.",
           "glossary": [
-            { "pt": "divulgado", "en": "released / published" },
-            { "pt": "triplicou", "en": "tripled" },
-            { "pt": "revertida", "en": "reversed" },
-            { "pt": "híbrido", "en": "hybrid" }
+            {
+              "pt": "divulgado",
+              "en": "released / published"
+            },
+            {
+              "pt": "triplicou",
+              "en": "tripled"
+            },
+            {
+              "pt": "revertida",
+              "en": "reversed"
+            },
+            {
+              "pt": "híbrido",
+              "en": "hybrid"
+            }
           ],
           "questions": [
-            { "q": "O que o estudo mostra?", "a": "Que o número de pessoas que trabalham de casa triplicou na última década." },
-            { "q": "Qual é a preferência da maioria?", "a": "O modelo híbrido (sessenta por cento)." },
-            { "q": "O que os especialistas recomendam?", "a": "Que as empresas criem regras claras sobre horários." }
+            {
+              "q": "O que o estudo mostra?",
+              "a": "Que o número de pessoas que trabalham de casa triplicou na última década."
+            },
+            {
+              "q": "Qual é a preferência da maioria?",
+              "a": "O modelo híbrido (sessenta por cento)."
+            },
+            {
+              "q": "O que os especialistas recomendam?",
+              "a": "Que as empresas criem regras claras sobre horários."
+            }
           ]
         },
         {
@@ -1014,37 +2633,67 @@
           "questions": [
             {
               "q": "Futuro de 'ser' (nós):",
-              "choices": ["seremos", "somos", "seríamos", "serão"],
+              "choices": [
+                "seremos",
+                "somos",
+                "seríamos",
+                "serão"
+              ],
               "answer": 0,
               "why": "ser → seremos."
             },
             {
               "q": "Complete: 'Se eu ___ mais tempo, eu estudaria música.'",
-              "choices": ["tenho", "teria", "tivesse", "tinha"],
+              "choices": [
+                "tenho",
+                "teria",
+                "tivesse",
+                "tinha"
+              ],
               "answer": 2,
               "why": "Imperfect subjunctive in the if-clause."
             },
             {
               "q": "Complete: 'Espero que você ___ bem.'",
-              "choices": ["está", "esteja", "estava", "estará"],
+              "choices": [
+                "está",
+                "esteja",
+                "estava",
+                "estará"
+              ],
               "answer": 1,
               "why": "Subjunctive after esperar que."
             },
             {
               "q": "Passiva de 'A empresa demitiu os funcionários':",
-              "choices": ["Os funcionários foram demitidos pela empresa.", "Os funcionários demitiram a empresa.", "Os funcionários estavam demitir.", "A empresa foi demitida."],
+              "choices": [
+                "Os funcionários foram demitidos pela empresa.",
+                "Os funcionários demitiram a empresa.",
+                "Os funcionários estavam demitir.",
+                "A empresa foi demitida."
+              ],
               "answer": 0,
               "why": "ser + participle with agreement."
             },
             {
               "q": "Forma padrão com preposição:",
-              "choices": ["o assunto que falamos", "o assunto de que falamos", "o assunto quem falamos", "o assunto onde falamos"],
+              "choices": [
+                "o assunto que falamos",
+                "o assunto de que falamos",
+                "o assunto quem falamos",
+                "o assunto onde falamos"
+              ],
               "answer": 1,
               "why": "falar de → de que."
             },
             {
               "q": "\"Não sei\" → Ele disse que não ___.",
-              "choices": ["sei", "sabia", "soube", "saberá"],
+              "choices": [
+                "sei",
+                "sabia",
+                "soube",
+                "saberá"
+              ],
               "answer": 1,
               "why": "Present shifts back to imperfect."
             }
@@ -1059,10 +2708,22 @@
           "type": "speak",
           "title": "Discussão de 10 minutos",
           "items": [
-            { "pt": "Na minha opinião, o trabalho remoto tem mais vantagens do que desvantagens.", "en": "In my opinion, remote work has more advantages than disadvantages." },
-            { "pt": "Eu concordo em parte, mas acho que a gente perde contacto humano.", "en": "I partly agree, but I think we lose human contact." },
-            { "pt": "Se as empresas criassem regras claras, seria mais fácil.", "en": "If companies created clear rules, it would be easier." },
-            { "pt": "Segundo o estudo, a maioria prefere o modelo híbrido.", "en": "According to the study, most people prefer the hybrid model." }
+            {
+              "pt": "Na minha opinião, o trabalho remoto tem mais vantagens do que desvantagens.",
+              "en": "In my opinion, remote work has more advantages than disadvantages."
+            },
+            {
+              "pt": "Eu concordo em parte, mas acho que a gente perde contacto humano.",
+              "en": "I partly agree, but I think we lose human contact."
+            },
+            {
+              "pt": "Se as empresas criassem regras claras, seria mais fácil.",
+              "en": "If companies created clear rules, it would be easier."
+            },
+            {
+              "pt": "Segundo o estudo, a maioria prefere o modelo híbrido.",
+              "en": "According to the study, most people prefer the hybrid model."
+            }
           ]
         },
         {
@@ -1080,19 +2741,59 @@
           "type": "fill",
           "title": "Complete o checkpoint",
           "items": [
-            { "pt": "Se eu ___ mais tempo, eu estudaria música.", "en": "If I had more time, I'd study music.", "answer": "tivesse", "choices": ["tenho", "teria", "tivesse"] },
-            { "pt": "Espero que você ___ bem.", "en": "I hope you're well.", "answer": "esteja" },
-            { "pt": "Os funcionários ___ demitidos pela empresa.", "en": "The employees were dismissed by the company.", "answer": "foram" },
-            { "pt": "A gente ___ viajar em julho.", "en": "We're going to travel in July.", "answer": "vai" }
+            {
+              "pt": "Se eu ___ mais tempo, eu estudaria música.",
+              "en": "If I had more time, I'd study music.",
+              "answer": "tivesse",
+              "choices": [
+                "tenho",
+                "teria",
+                "tivesse"
+              ],
+              "why": "The hypothesis after 'se' takes the imperfect subjunctive tivesse."
+            },
+            {
+              "pt": "Espero que você ___ bem.",
+              "en": "I hope you're well.",
+              "answer": "esteja",
+              "why": "Espero que takes the subjunctive of estar: esteja."
+            },
+            {
+              "pt": "Os funcionários ___ demitidos pela empresa.",
+              "en": "The employees were dismissed by the company.",
+              "answer": "foram",
+              "why": "A plural passive subject takes foram plus the participle demitidos."
+            },
+            {
+              "pt": "A gente ___ viajar em julho.",
+              "en": "We're going to travel in July.",
+              "answer": "vai",
+              "why": "A gente always takes a third-person singular verb: a gente vai."
+            }
           ]
         },
         {
           "type": "translate",
           "title": "Traduza: opinião e hipótese",
           "items": [
-            { "pt": "Eu gostaria de fazer uma pergunta.", "en": "I'd like to ask a question.", "direction": "en-pt" },
-            { "pt": "Ele disse que ia chegar tarde.", "en": "He said he was going to arrive late.", "direction": "pt-en" },
-            { "pt": "O projeto foi aprovado.", "en": "The project was approved.", "direction": "en-pt" }
+            {
+              "pt": "Eu gostaria de fazer uma pergunta.",
+              "en": "I'd like to ask a question.",
+              "direction": "en-pt",
+              "why": "A polite request uses conditional gostaria followed by de and the infinitive."
+            },
+            {
+              "pt": "Ele disse que ia chegar tarde.",
+              "en": "He said he was going to arrive late.",
+              "direction": "pt-en",
+              "why": "Reported future: disse que ia chegar uses the imperfect of ir."
+            },
+            {
+              "pt": "O projeto foi aprovado.",
+              "en": "The project was approved.",
+              "direction": "en-pt",
+              "why": "A past passive is ser in the past plus participle: foi aprovado."
+            }
           ]
         }
       ]

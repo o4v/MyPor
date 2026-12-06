@@ -458,7 +458,11 @@ private fun QuizBlock(
                 }
             }
             if (answers[index] != null && question.why.isNotBlank()) {
-                Text(question.why, style = MaterialTheme.typography.labelSmall)
+                Text(
+                    "${Strings.s("lesson.whyLabel")}: ${question.why}",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
             }
             Spacer(Modifier.height(10.dp))
         }
@@ -548,6 +552,12 @@ private fun PracticeButton(target: String, onResult: (Boolean) -> Unit) {
                 " · " + Strings.s("lesson.heard", "text" to heard),
             style = MaterialTheme.typography.labelSmall,
         )
+        Text(
+            if (matches.all { it.ok }) Strings.s("lesson.speakAllHeard")
+            else Strings.s("lesson.speakMissing"),
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
     }
     recognizer.error?.let { Text(it, style = MaterialTheme.typography.labelSmall) }
     denied?.let { Text(it, style = MaterialTheme.typography.labelSmall) }
@@ -612,6 +622,13 @@ private fun FillBlock(
                         )
                     }
                 }
+                if (isChecked && item.why.isNotBlank()) {
+                    Text(
+                        "${Strings.s("lesson.whyLabel")}: ${item.why}",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
                 if (item.note.isNotBlank()) Text(item.note, style = MaterialTheme.typography.labelSmall)
             }
         }
@@ -626,6 +643,9 @@ private fun TranslateBlock(
 ) {
     val drafts = remember { mutableStateMapOf<Int, String>() }
     val checked = remember { mutableStateMapOf<Int, Boolean>() }
+    // Revealing the answer fills the box with the right text, so it must not
+    // then read as a correct attempt.
+    val revealed = remember { mutableStateMapOf<Int, Boolean>() }
     SectionCard(block.title.ifBlank { Strings.s("lesson.translateTitle") }) {
         block.items.forEachIndexed { index, item ->
             val toPortuguese = item.direction == "en-pt"
@@ -663,12 +683,21 @@ private fun TranslateBlock(
                     TextButton(onClick = {
                         drafts[index] = expected
                         checked[index] = true
+                        revealed[index] = true
                         // Revealing the answer is not an answer: it scores nothing.
                         onResult(blockIndex, index, false)
                     }) { Text(Strings.s("lesson.showAnswerBtn")) }
                 }
                 if (isChecked) {
                     val matches = SpeechMatch.compare(expected, draft)
+                    val ok = revealed[index] != true && matches.isNotEmpty() &&
+                        SpeechMatch.matched(matches).toFloat() / matches.size >= 0.6f
+                    Text(
+                        if (ok) Strings.s("lesson.correctShort") else Strings.s("lesson.notQuite"),
+                        style = MaterialTheme.typography.labelSmall,
+                        fontWeight = FontWeight.Bold,
+                        color = if (ok) Color(0xFF3DD68C) else MaterialTheme.colorScheme.error,
+                    )
                     val okColor = Color(0xFF3DD68C)
                     val missColor = MaterialTheme.colorScheme.error
                     Text(
@@ -691,6 +720,13 @@ private fun TranslateBlock(
                         ),
                         style = MaterialTheme.typography.labelSmall,
                     )
+                    if (item.why.isNotBlank()) {
+                        Text(
+                            "${Strings.s("lesson.whyLabel")}: ${item.why}",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
                 }
             }
         }
