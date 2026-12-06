@@ -19,8 +19,10 @@ export function keyFor(text: string): string {
 
 export function clipUrl(text: string): string | null {
   if (!text) return null;
-  const key = keyFor(text);
-  return clips[key] ? `/audio/${key}.wav` : null;
+  const clip = clips[keyFor(text)];
+  if (!clip) return null;
+  // The manifest owns the file name; clips may be .wav or .ogg.
+  return `/audio/${clip.file.split("/").pop()}`;
 }
 
 export function clipCount(): number {

@@ -59,6 +59,45 @@ python tools/voice/generate.py --speaker Ryan \
   --instruct "Speak slowly and clearly, like a patient teacher."
 ```
 
+## Where to run it
+
+Not on a low-power laptop. The full set is 3,219 clips; on a 4-core 1.6 GHz CPU
+that is days of compute, and the model alone is a 2.5 GB download. A GPU host
+does it in roughly an hour or two. A free Colab notebook is enough:
+
+```bash
+apt-get -y install sox                 # qwen-tts depends on the SoX binary
+git clone https://github.com/o4v/MyPor && cd MyPor
+pip install -q qwen-tts                # pinned transformers==4.57.3
+export HF_HOME=/content/hf
+
+python tools/voice/generate.py --model Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice \
+  --speaker Ryan --format ogg
+
+git add content/audio && git commit -m "Add generated pt-BR narration" && git push
+git push
+```
+
+The clips are then committed alongside the curriculum: the web app copies them
+into `public/audio` on the next `bun run dev`/`bun run build`, and the Android
+CI run rebuilds the APK with them in assets. Nothing else changes.
+
+### Format
+
+`--format wav` (default) is lossless and convenient to inspect;
+`--format ogg` is about a tenth the size and is what you want for the APK.
+Both apps read the file name from the manifest, so they follow whatever you
+choose.
+
+### Notes on the package
+
+- `qwen-tts` hard-pins `transformers==4.57.3` and `accelerate==1.12.0`, so give
+  it its own environment.
+- It needs the system SoX binary (`apt-get install sox`); without it the import
+  warns "SoX could not be found".
+- Its licence is Apache-2.0 and the weights are downloaded from Hugging Face on
+  first use.
+
 ## Where the audio goes
 
 - **Web**: `web/scripts/sync-audio.mjs` copies `content/audio/` into

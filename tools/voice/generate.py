@@ -40,6 +40,13 @@ LANGUAGE = "Portuguese"
 DEFAULT_MODEL = "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice"
 DEFAULT_SPEAKER = "Ryan"
 
+# WAV is lossless but ~40x larger; the whole course as WAV would add roughly
+# 130 MB to the APK, so ship OGG for the app and keep WAV for inspection.
+FORMATS = {
+    "wav": ("WAV", "PCM_16", "wav"),
+    "ogg": ("OGG", "VORBIS", "ogg"),
+}
+
 
 # --- stable keys -----------------------------------------------------------
 
@@ -174,12 +181,15 @@ def main() -> int:
     parser.add_argument("--limit", type=int, default=0, help="stop after N new clips")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--force", action="store_true", help="regenerate existing clips")
+    parser.add_argument("--format", choices=sorted(FORMATS), default="wav",
+                        help="wav for inspection, ogg to keep the APK small")
     parser.add_argument("--list", action="store_true", help="print the texts and exit")
     args = parser.parse_args()
 
     texts = collect()
     manifest = load_manifest()
     clips = manifest.setdefault("clips", {})
+    sf_format, sf_subtype, extension = FORMATS[args.format]
 
     pending = [t for t in texts if args.force or key_for(t) not in clips]
     print(f"{len(texts)} unique strings, {len(texts) - len(pending)} already generated, {len(pending)} to do")
@@ -205,16 +215,16 @@ def main() -> int:
     started = time.time()
     for index, text in enumerate(pending, start=1):
         key = key_for(text)
-        target = AUDIO_DIR / f"{key}.wav"
+        target = AUDIO_DIR / f"{key}.{extension}"
         t0 = time.time()
         try:
             wavs, sample_rate = synthesise(model, text, args.speaker, args.instruct)
-            sf.write(target, wavs[0], sample_rate)
+            sf.write(target, wavs[0], sample_rate, format=sf_format, subtype=sf_subtype)
         except Exception as error:                      # keep going on a bad line
             print(f"[{index}/{len(pending)}] FAILED {text[:60]!r}: {error}", flush=True)
             continue
 
-        clips[key] = {"file": f"audio/{key}.wav", "text": text}
+        clips[key] = {"file": f"audio/{key}.{extension}", "text": text}
         save_manifest(manifest)
         elapsed = time.time() - t0
         print(f"[{index}/{len(pending)}] {elapsed:5.1f}s  {text[:70]}", flush=True)
