@@ -135,6 +135,28 @@ reports which words were missing instead of pretending to be a score.
 }
 ```
 
+## audio/manifest.json
+
+Generated audio, shared by both apps. Keys are FNV-1a 64-bit hashes of the
+normalised text (`key_for()` in tools/voice/edge_generate.py, `keyFor()` in
+web/src/lib/audio.ts, `Content.keyFor` on Android — they must stay identical).
+
+```jsonc
+{
+  "version": 2,
+  "voice": "pt-BR-FranciscaNeural",
+  "clips": { "170d68b47383e6ca": { "file": "audio/170d68b47383e6ca.mp3", "text": "olá" } },
+  "slow":  { "170d68b47383e6ca": { "file": "audio/170d68b47383e6ca-slow.mp3", "text": "olá" } }
+}
+```
+
+`clips` is the normal pace; `slow` holds slower variants of single words for
+the Slow button. A slow request only uses a slow clip — playing a normal clip
+at the wrong pace is worse than letting the device voice slow down. Regenerate
+with `python tools/voice/edge_generate.py` (resumable) or the GPU path in
+tools/voice/generate.py. `web/scripts/sync-audio.mjs` copies the mp3s into
+web/public/audio on dev and build; Gradle's `copyContent` ships them in assets.
+
 ## music.json / films.json / reading.json
 
 Three flat lists plus small filter vocabularies. Every entry carries the rights note where relevant.

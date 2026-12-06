@@ -3,6 +3,8 @@ node_modules/
 dist/
 build/
 .gradle/
+# generated copy of content/audio (scripts/sync-audio.mjs rebuilds it)
+web/public/audio/
 *.apk
 *.aab
 *.iml

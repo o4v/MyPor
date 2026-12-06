@@ -58,8 +58,7 @@ class Speaker(private val context: Context) : TextToSpeech.OnInitListener {
 
     fun speak(text: String, slow: Boolean = false) {
         if (text.isBlank()) return
-        // Slow practice belongs to the engine: a clip cannot be time-stretched.
-        if (!slow && playClip(text)) return
+        if (playClip(text, slow)) return
 
         val tts = engine
         if (tts == null || !ready) {
@@ -71,9 +70,14 @@ class Speaker(private val context: Context) : TextToSpeech.OnInitListener {
         tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, UUID.randomUUID().toString())
     }
 
-    /** True when a generated clip exists and started playing. */
-    private fun playClip(text: String): Boolean {
-        val assetPath = Content.audioClips[Content.keyFor(text)] ?: return false
+    /**
+     * True when a generated clip exists and started playing. A slow request only
+     * uses a slow clip: playing the normal one would teach the wrong pace, so it
+     * falls through to the engine, which can actually slow down.
+     */
+    private fun playClip(text: String, slow: Boolean): Boolean {
+        val key = Content.keyFor(text)
+        val assetPath = (if (slow) Content.slowClips[key] else Content.audioClips[key]) ?: return false
         return try {
             // MediaPlayer cannot read a compressed asset, so cache it once.
             val file = File(context.cacheDir, assetPath.substringAfterLast('/'))

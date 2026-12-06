@@ -65,6 +65,7 @@ tasks.register<Copy>("copyContent") {
     from(contentSource) {
         include("**/*.json")
         include("**/*.wav")
+        include("**/*.mp3")
     }
     into(assetsContent)
 }

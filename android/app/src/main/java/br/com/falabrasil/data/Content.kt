@@ -269,8 +269,12 @@ object Content {
     var reading: ReadingLibrary? = null
         private set
 
-    /** Generated clips shipped in assets: text key -> "audio/<key>.wav". */
+    /** Generated clips shipped in assets: text key -> "content/audio/<key>.mp3". */
     var audioClips: Map<String, String> = emptyMap()
+        private set
+
+    /** Slower variants for the "Slow" button, same keys as [audioClips]. */
+    var slowClips: Map<String, String> = emptyMap()
         private set
 
     /** Every vocabulary row found anywhere in the course, tagged with its origin. */
@@ -295,7 +299,9 @@ object Content {
         reading = readJson(assets, "content/reading.json")?.let { parseReading(it) }
         assignments = readJson(assets, "content/assignments.json")?.let { parseAssignments(it) }
             ?: emptyList()
-        audioClips = readJson(assets, "content/audio/manifest.json")?.let { parseClips(it) } ?: emptyMap()
+        val audioManifest = readJson(assets, "content/audio/manifest.json")
+        audioClips = audioManifest?.let { parseClipMap(it, "clips") } ?: emptyMap()
+        slowClips = audioManifest?.let { parseClipMap(it, "slow") } ?: emptyMap()
         vocabulary = collectVocabulary()
         assignmentWords = collectAssignmentWords()
     }
@@ -507,8 +513,8 @@ object Content {
     )
 
     /** The audio manifest maps text key -> { file }, so it parses as a map, not an array. */
-    private fun parseClips(o: JsonObject): Map<String, String> {
-        val clips = try { o.getAsJsonObject("clips") } catch (e: Exception) { null } ?: return emptyMap()
+    private fun parseClipMap(o: JsonObject, name: String): Map<String, String> {
+        val clips = try { o.getAsJsonObject(name) } catch (e: Exception) { null } ?: return emptyMap()
         return buildMap {
             clips.entrySet().forEach { (key, value) ->
                 if (!value.isJsonObject) return@forEach
