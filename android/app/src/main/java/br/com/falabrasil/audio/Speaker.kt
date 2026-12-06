@@ -34,7 +34,8 @@ class Speaker(private val context: Context) : TextToSpeech.OnInitListener {
         private set
     var voiceCount by mutableStateOf(0)
         private set
-    var rate by mutableStateOf(1.0f)
+    /** Current speech rate; change it with [setRate]. */
+    var speechRate by mutableStateOf(1.0f)
         private set
 
     override fun onInit(status: Int) {
@@ -44,15 +45,15 @@ class Speaker(private val context: Context) : TextToSpeech.OnInitListener {
         hasBrazilian = result != TextToSpeech.LANG_MISSING_DATA &&
             result != TextToSpeech.LANG_NOT_SUPPORTED
         voiceCount = tts.voices?.count { it.locale.language == "pt" } ?: 0
-        tts.setSpeechRate(rate)
+        tts.setSpeechRate(speechRate)
         tts.setPitch(1.0f)
         ready = true
         pending?.let { speak(it); pending = null }
     }
 
     fun setRate(value: Float) {
-        rate = value.coerceIn(0.4f, 1.6f)
-        engine?.setSpeechRate(rate)
+        speechRate = value.coerceIn(0.4f, 1.6f)
+        engine?.setSpeechRate(speechRate)
     }
 
     fun speak(text: String, slow: Boolean = false) {
@@ -66,7 +67,7 @@ class Speaker(private val context: Context) : TextToSpeech.OnInitListener {
             return
         }
         if (!hasBrazilian) return
-        tts.setSpeechRate(if (slow) (rate * 0.6f).coerceAtLeast(0.3f) else rate)
+        tts.setSpeechRate(if (slow) (speechRate * 0.6f).coerceAtLeast(0.3f) else speechRate)
         tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, UUID.randomUUID().toString())
     }
 

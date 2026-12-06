@@ -535,7 +535,7 @@ fun ProgressScreen(
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SettingsScreen(modifier: Modifier = Modifier, progress: Progress, speaker: Speaker, onBack: () -> Unit) {
-    var rate by remember { mutableStateOf(speaker.rate) }
+    var rate by remember { mutableStateOf(speaker.speechRate) }
     var goal by remember { mutableStateOf(progress.goalMinutes()) }
 
     Column(modifier.fillMaxSize()) {
