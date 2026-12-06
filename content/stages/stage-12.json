@@ -64,6 +64,45 @@
           ]
         },
         {
+          "type": "fill",
+          "title": "O vocabulário da leitura longa",
+          "items": [
+            { "pt": "Perdi o ___ narrativo no meio do livro e voltei dois capítulos.", "en": "I lost the narrative thread halfway through and went back two chapters.", "answer": "fio" },
+            { "pt": "O capítulo inteiro é uma ___ de vinte anos.", "en": "The whole chapter is a twenty-year flashback.", "answer": "analepse", "choices": ["analepse", "analogia", "análise"] },
+            { "pt": "A ___ é o Rio dos anos 1950.", "en": "The setting is 1950s Rio.", "answer": "ambientação" },
+            { "pt": "Li três ___ ontem, sem consultar o dicionário.", "en": "I read three chapters yesterday without reaching for the dictionary.", "answer": "capítulos" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Narrar no passado",
+          "items": [
+            { "pt": "Chovia quando ele chegou.", "en": "It was raining when he arrived.", "direction": "pt-en" },
+            { "pt": "Ela já tinha lido o bilhete duas vezes antes de responder.", "en": "She had already read the note twice before answering.", "direction": "en-pt" },
+            { "pt": "Quando chegou, ela já tinha saído.", "en": "When he arrived, she had already left.", "direction": "pt-en" }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Método de leitura extensiva",
+          "questions": [
+            { "q": "Quantas palavras, no máximo, você deve consultar por página?", "choices": ["Nenhuma", "Até três", "Até dez", "Todas as desconhecidas"], "answer": 1, "why": "Consultar tudo quebra o fio narrativo." },
+            { "q": "O que fazer com uma palavra que reaparece na página seguinte?", "choices": ["Ignorar", "Consultar: ela é estrutural", "Traduzir o parágrafo", "Parar a leitura"], "answer": 1, "why": "Recorrência indica que a palavra sustenta o texto." },
+            { "q": "Qual tempo descreve o cenário e o hábito?", "choices": ["Pretérito perfeito", "Pretérito imperfeito", "Futuro do presente", "Presente do subjuntivo"], "answer": 1, "why": "O imperfeito pinta o fundo; o perfeito move a ação." },
+            { "q": "Qual tempo faz a ação avançar?", "choices": ["Pretérito perfeito", "Pretérito imperfeito", "Gerúndio", "Infinitivo"], "answer": 0, "why": "O perfeito marca eventos concluídos." },
+            { "q": "Se o plano atrasar, o que NÃO se corta?", "choices": ["O número de páginas", "A releitura dos trechos marcados", "As anotações de personagem", "O resumo"], "answer": 1, "why": "A releitura é onde a leitura vira aprendizagem." }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Conte o que você está lendo",
+          "items": [
+            { "pt": "Estou lendo um romance brasileiro de trezentas páginas e anoto só as palavras que se repetem.", "en": "I'm reading a three-hundred-page Brazilian novel and only note the words that recur." },
+            { "pt": "Chovia quando ele chegou, e a rua estava vazia: o imperfeito pinta o fundo.", "en": "It was raining when he arrived, and the street was empty: the imperfect paints the background." },
+            { "pt": "Perdi o fio narrativo no capítulo sete, então voltei e reli o trecho marcado.", "en": "I lost the narrative thread in chapter seven, so I went back and reread the marked passage." }
+          ]
+        },
+        {
           "type": "write",
           "prompt": "Escolha um romance brasileiro de 250 a 400 páginas e registre aqui o seu plano: obra, autor, número de páginas, divisão semanal. Depois de cada bloco de leitura, escreva três frases: o que aconteceu, o que mudou numa personagem, que pergunta ficou aberta.",
           "hint": "Sugestões por dificuldade: Capitães da Areia (Jorge Amado) → A Hora da Estrela (Clarice) → Grande Sertão: Veredas (Guimarães Rosa).",
@@ -154,6 +193,25 @@
           ]
         },
         {
+          "type": "fill",
+          "title": "Fala rápida do cinema",
+          "items": [
+            { "pt": "Tô ___ pra casa, tá? Depois cê me liga.", "en": "I'm going home, OK? Call me later.", "answer": "indo" },
+            { "pt": "___ lá que o filme já começou.", "en": "Let's go, the film has already started.", "answer": "Vamo", "choices": ["Vamo", "Vamos nós", "Vai"] },
+            { "pt": "Cê vai ___ à festa ou desistiu?", "en": "Are you really going to the party or did you give up?", "answer": "mesmo" },
+            { "pt": "Fiquei até tarde ontem; amanhã eu ___.", "en": "I stayed late yesterday; tomorrow I'll make up for it.", "answer": "compenso" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Do padrão para a fala do filme",
+          "items": [
+            { "pt": "Estou indo para casa, você sabe.", "en": "I'm going home, you know.", "direction": "pt-en" },
+            { "pt": "Não dá para ficar até mais tarde hoje.", "en": "I can't stay late today.", "direction": "en-pt" },
+            { "pt": "Você está ligado que o trabalho começa às seis?", "en": "You know the shift starts at six?", "direction": "pt-en" }
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Entendeu a cena?",
           "questions": [
@@ -187,6 +245,15 @@
               "answer": 1,
               "why": "Portuguese subtitles give you the mapping sound ↔ spelling."
             }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Repita a fala do filme",
+          "items": [
+            { "pt": "Tô indo pra casa, tá? Depois cê me liga.", "en": "I'm going home, OK? Call me later." },
+            { "pt": "Vamo lá que o filme já começou.", "en": "Let's go, the film has already started." },
+            { "pt": "Não dá pra ficar até mais tarde hoje, não. Minha mãe tá sozinha.", "en": "I can't stay late today, no. My mum's alone." }
           ]
         },
         {
@@ -261,6 +328,25 @@
           ]
         },
         {
+          "type": "fill",
+          "title": "Anatomia da canção",
+          "items": [
+            { "pt": "O ___ se repete quatro vezes e é o que fica na cabeça.", "en": "The chorus repeats four times and is what sticks.", "answer": "refrão" },
+            { "pt": "A ___ poética permite cortar uma sílaba para caber no compasso.", "en": "Poetic licence allows cutting a syllable to fit the bar.", "answer": "licença", "choices": ["licença", "licença linguística", "permissão"] },
+            { "pt": "O ___ lírico não é necessariamente o compositor.", "en": "The lyric speaker is not necessarily the songwriter.", "answer": "eu" },
+            { "pt": "A ___ alinha a sílaba tônica ao tempo forte.", "en": "Prosody aligns the stressed syllable with the strong beat.", "answer": "prosódia" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Descrever sem copiar a letra",
+          "items": [
+            { "pt": "A letra fala de saudade, mas não nomeia quem partiu.", "en": "The lyrics are about longing, but never name who left.", "direction": "pt-en" },
+            { "pt": "A inversão serve à rima, não à clareza.", "en": "Inversion serves rhyme, not clarity.", "direction": "en-pt" },
+            { "pt": "A melodia sobe na última sílaba de cada verso.", "en": "The melody rises on the last syllable of each line.", "direction": "pt-en" }
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Canção e gramática",
           "questions": [
@@ -294,6 +380,15 @@
               "answer": 1,
               "why": "Longing for something absent, affectionate."
             }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fale sobre a canção, não a cante",
+          "items": [
+            { "pt": "O eu lírico quer voltar a um lugar que talvez não exista mais.", "en": "The lyric speaker wants to return to a place that may no longer exist." },
+            { "pt": "A letra é coloquial: usa pra, tá e cê, e mesmo assim sustenta uma imagem.", "en": "The lyric is colloquial: it uses pra, tá and cê, and still sustains an image." },
+            { "pt": "A inversão serve à rima, não à clareza; na redação eu escreveria de outro jeito.", "en": "Inversion serves rhyme, not clarity; in an essay I'd write it differently." }
           ]
         },
         {
@@ -362,6 +457,45 @@
             { "q": "Qual é o período do relatório?", "a": "Janeiro a março de 2026." },
             { "q": "Que duas recomendações aparecem?", "a": "Manter o plantão noturno e revisar o roteiro de triagem até junho." },
             { "q": "Por que o texto usa \"recomenda-se\"?", "a": "Para impessoalizar a recomendação e manter o registro formal." }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Fórmulas do texto profissional",
+          "items": [
+            { "pt": "___: Solicitação de orçamento — reforma do 3º andar", "en": "Subject: Quote request — 3rd floor renovation", "answer": "Assunto" },
+            { "pt": "Venho por meio ___ solicitar o envio da proposta comercial.", "en": "I write to request the commercial proposal.", "answer": "deste", "choices": ["deste", "desse", "desta"] },
+            { "pt": "Os dados ___ para uma redução de 18% no tempo de atendimento.", "en": "The data point to an 18% reduction in service time.", "answer": "apontam" },
+            { "pt": "___ a execução do projeto em três etapas, com entrega em noventa dias.", "en": "We propose executing the project in three stages, delivery in ninety days.", "answer": "Propomos", "choices": ["Propomos", "Proponho", "Propõe"] }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Do relatório ao e-mail",
+          "items": [
+            { "pt": "Os dados apontam para uma redução de 18% no tempo de atendimento.", "en": "The data point to an 18% reduction in service time.", "direction": "pt-en" },
+            { "pt": "Venho por meio deste solicitar a proposta comercial até 12 de maio.", "en": "I write to request the commercial proposal by 12 May.", "direction": "en-pt" },
+            { "pt": "Recomenda-se manter o plantão noturno.", "en": "It is recommended to keep the night shift.", "direction": "pt-en" }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "Gênero certo, fórmula certa",
+          "questions": [
+            { "q": "Como deve ser o assunto de um e-mail profissional?", "choices": ["Uma saudação (\"Oi\")", "Específico, com tema e ação", "Vazio, para o leitor abrir", "Uma pergunta pessoal"], "answer": 1, "why": "O assunto decide se o e-mail será lido." },
+            { "q": "Qual é o esqueleto de uma proposta?", "choices": ["Saudação, despedida, assinatura", "Contexto, objetivo, escopo, prazo, valor, próximo passo", "Introdução, agradecimento, anexo", "Problema e opinião"], "answer": 1, "why": "Seis blocos previsíveis para o leitor brasileiro." },
+            { "q": "Por que o relatório usa \"recomenda-se\"?", "choices": ["Para parecer difícil", "Para impessoalizar a recomendação", "Porque é mais curto", "Porque é informal"], "answer": 1, "why": "O foco fica na recomendação, não em quem assina." },
+            { "q": "Qual é a ordem de um relatório?", "choices": ["Recomendação, método, período, resultados", "Período, método, resultados, recomendação", "Resultados, período, recomendação, método", "Método, recomendação, período, resultados"], "answer": 1, "why": "Do contexto ao dado, do dado à decisão." },
+            { "q": "Qual prática quebra o registro de um e-mail formal?", "choices": ["Assunto específico", "Prazo explícito", "Fechar com \"Atenciosamente\" e pedir resposta no WhatsApp", "Uma única finalidade por parágrafo"], "answer": 2, "why": "Canal e registro devem combinar." }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Diga em voz alta o que você escreveu",
+          "items": [
+            { "pt": "Venho por meio deste solicitar o envio da proposta comercial até sexta-feira.", "en": "I write to request the commercial proposal by Friday." },
+            { "pt": "Os dados apontam para uma redução de dezoito por cento no tempo médio de resposta.", "en": "The data point to an 18% reduction in average response time." },
+            { "pt": "Recomenda-se manter o plantão noturno e revisar o roteiro de triagem até junho.", "en": "It is recommended to keep the night shift and revise the triage script by June." }
           ]
         },
         {
@@ -448,6 +582,25 @@
           "mistakes": [
             { "wrong": "Traduzir \"chutar o balde\" como \"kick the bucket\".", "right": "\"lose it\" / \"throw in the towel\".", "why": "kick the bucket means to die — a false friend at idiom level." },
             { "wrong": "Traduzir \"atualmente\" como \"actually\".", "right": "\"currently\".", "why": "Actually = na verdade." }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Entrevista e falso amigo",
+          "items": [
+            { "pt": "Pedi ___ para gravar a conversa antes de começar.", "en": "I asked permission to record the conversation before starting.", "answer": "autorização" },
+            { "pt": "Ele puxa o ___ do chefe desde que chegou.", "en": "He's been sucking up to the boss since day one.", "answer": "saco" },
+            { "pt": "___, trabalho em casa; eventualmente, vou ao escritório.", "en": "Currently I work from home; occasionally I go to the office.", "answer": "Atualmente", "choices": ["Atualmente", "Atualizadamente", "Realmente"] },
+            { "pt": "A tradução busca ___ de efeito, não de palavra.", "en": "Translation aims for equivalence of effect, not of word.", "answer": "equivalência" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza pelo efeito",
+          "items": [
+            { "pt": "Ele puxa o saco do chefe desde que chegou.", "en": "He's been sucking up to the boss since day one.", "direction": "pt-en" },
+            { "pt": "Quebra esse galho pra mim hoje?", "en": "Can you bail me out today?", "direction": "en-pt" },
+            { "pt": "Atualmente, trabalho em casa.", "en": "Currently, I work from home.", "direction": "pt-en" }
           ]
         },
         {
@@ -548,6 +701,25 @@
           "minWords": 150
         },
         {
+          "type": "fill",
+          "title": "As fórmulas que dão mapa ao ouvinte",
+          "items": [
+            { "pt": "Neste trabalho, eu vou ___ que a memória da cidade ainda importa.", "en": "In this piece I'll show that the city's memory still matters.", "answer": "mostrar" },
+            { "pt": "Voltando à ___ inicial: é possível preservar sem congelar a cidade?", "en": "Returning to the opening question: can it be preserved without freezing the city?", "answer": "pergunta" },
+            { "pt": "Primeiro... em seguida... por ___.", "en": "First... then... finally.", "answer": "último", "choices": ["último", "fim", "finalmente"] },
+            { "pt": "É verdade que avançamos; ___ assim, falta o orçamento.", "en": "It's true we advanced; even so, the budget is missing.", "answer": "ainda", "choices": ["ainda", "mesmo", "mais"] }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Abrir e fechar um projeto",
+          "items": [
+            { "pt": "Voltando à pergunta inicial: é possível preservar a memória sem congelar a cidade?", "en": "Returning to the opening question: can memory be preserved without freezing the city?", "direction": "pt-en" },
+            { "pt": "As fontes estão listadas no final.", "en": "The sources are listed at the end.", "direction": "en-pt" },
+            { "pt": "Isso nos leva ao segundo ponto.", "en": "That takes us to the second point.", "direction": "pt-en" }
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Antes de entregar",
           "questions": [
@@ -581,6 +753,15 @@
               "answer": 1,
               "why": "Consent and editing permission."
             }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "A abertura do seu projeto",
+          "items": [
+            { "pt": "Neste episódio, eu vou mostrar como um rio desapareceu do mapa da cidade — e por que isso ainda importa.", "en": "In this episode I'll show how a river vanished from the city map — and why that still matters." },
+            { "pt": "Voltando à pergunta inicial: é possível preservar a memória sem congelar a cidade?", "en": "Returning to the opening question: can memory be preserved without freezing the city?" },
+            { "pt": "Agradeço a participação de todos; as fontes estão listadas no final.", "en": "Thank you all for taking part; the sources are listed at the end." }
           ]
         },
         {

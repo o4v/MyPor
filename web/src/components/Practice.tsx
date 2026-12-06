@@ -1,12 +1,6 @@
 import { useState } from "react";
-import {
-  compareWords,
-  listen,
-  recognitionSupported,
-  scoreOf,
-  SpeechError,
-  type WordMatch,
-} from "../lib/speech";
+import { listen, recognitionSupported, SpeechError } from "../lib/speech";
+import { compareWords, scoreOf, type WordMatch } from "../lib/match";
 import { SpeakButtons } from "./ui";
 
 type Phase = "idle" | "listening" | "done" | "error";

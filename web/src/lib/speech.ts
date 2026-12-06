@@ -1,9 +1,7 @@
 /* Brazilian Portuguese microphone practice through the Web Speech API.
  *
- * The recogniser returns a transcript, not a pronunciation score. We compare
- * the words it heard with the words of the target phrase and show which ones
- * matched — that is honest: it measures whether the recogniser understood you,
- * not how good your accent is.
+ * The recogniser returns a transcript, not a pronunciation score; the word
+ * comparison that turns it into feedback lives in ./match.
  */
 
 type RecognitionLike = {
@@ -101,52 +99,4 @@ export function listen(onInterim?: (text: string) => void): Promise<string> {
       finish(() => reject(new SpeechError("Não foi possível abrir o microfone.")));
     }
   });
-}
-
-export type WordMatch = { word: string; ok: boolean };
-
-/** Accent- and punctuation-insensitive word list, used only for comparison. */
-function tokens(text: string): string[] {
-  return text
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim()
-    .split(/\s+/)
-    .filter(Boolean);
-}
-
-/** The target words as written, without surrounding punctuation. */
-function displayWords(text: string): string[] {
-  return text
-    .split(/\s+/)
-    .map((word) => word.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ""))
-    .filter(Boolean);
-}
-
-/**
- * Pairs each word of the target with whether the transcript contained it.
- * A word counts once, so repeating it in the transcript cannot cover for
- * a missing one.
- */
-export function compareWords(target: string, heard: string): WordMatch[] {
-  const remaining = new Map<string, number>();
-  for (const token of tokens(heard)) {
-    remaining.set(token, (remaining.get(token) ?? 0) + 1);
-  }
-
-  const words = displayWords(target);
-  const tokensOfTarget = tokens(target);
-
-  return words.map((word, index) => {
-    const key = tokensOfTarget[index] ?? "";
-    const left = remaining.get(key) ?? 0;
-    if (left > 0) remaining.set(key, left - 1);
-    return { word, ok: left > 0 };
-  });
-}
-
-export function scoreOf(matches: WordMatch[]): { matched: number; total: number } {
-  return { matched: matches.filter((match) => match.ok).length, total: matches.length };
 }

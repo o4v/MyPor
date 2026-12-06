@@ -24,22 +24,119 @@
           "type": "vocab",
           "title": "Cumprimentos e cortesia",
           "items": [
-            { "pt": "olá", "en": "hello", "pos": "interjection", "example": "Olá, Maria!", "exampleEn": "Hello, Maria!" },
-            { "pt": "oi", "en": "hi", "pos": "interjection", "example": "Oi, tudo bem?", "exampleEn": "Hi, how are you?" },
-            { "pt": "e aí?", "en": "what's up? (very informal)", "pos": "expression", "example": "E aí, cara?", "exampleEn": "What's up, man?" },
-            { "pt": "tudo bem?", "en": "how are you? (literally: all well?)", "pos": "expression", "example": "Tudo bem? — Tudo, e você?", "exampleEn": "How are you? — Fine, and you?" },
-            { "pt": "bom dia", "en": "good morning", "pos": "expression", "example": "Bom dia, dona Ana.", "exampleEn": "Good morning, Mrs Ana." },
-            { "pt": "boa tarde", "en": "good afternoon", "pos": "expression", "example": "Boa tarde! Tudo bem?", "exampleEn": "Good afternoon! How are you?" },
-            { "pt": "boa noite", "en": "good evening / good night", "pos": "expression", "example": "Boa noite, até amanhã.", "exampleEn": "Good night, see you tomorrow." },
-            { "pt": "tchau", "en": "bye", "pos": "interjection", "example": "Tchau, gente!", "exampleEn": "Bye, everyone!" },
-            { "pt": "até logo", "en": "see you later", "pos": "expression", "example": "Até logo, Paulo.", "exampleEn": "See you later, Paulo." },
-            { "pt": "até amanhã", "en": "see you tomorrow", "pos": "expression", "example": "Até amanhã, professora.", "exampleEn": "See you tomorrow, teacher." },
-            { "pt": "obrigado", "en": "thank you (said by a man)", "pos": "interjection", "example": "Obrigado pela ajuda.", "exampleEn": "Thank you for the help." },
-            { "pt": "obrigada", "en": "thank you (said by a woman)", "pos": "interjection", "example": "Obrigada, viu?", "exampleEn": "Thanks, okay?" },
-            { "pt": "de nada", "en": "you're welcome", "pos": "expression", "example": "De nada, imagina.", "exampleEn": "You're welcome, no problem." },
-            { "pt": "com licença", "en": "excuse me (to pass, to interrupt)", "pos": "expression", "example": "Com licença, posso passar?", "exampleEn": "Excuse me, may I pass?" },
-            { "pt": "desculpe", "en": "sorry / excuse me", "pos": "verb form", "example": "Desculpe, eu não entendi.", "exampleEn": "Sorry, I didn't understand." },
-            { "pt": "prazer", "en": "pleasure (said when meeting someone)", "pos": "noun", "gender": "m", "example": "Prazer em conhecer você.", "exampleEn": "Pleasure to meet you." }
+            {
+              "pt": "olá",
+              "en": "hello",
+              "pos": "interjection",
+              "example": "Olá, Maria!",
+              "exampleEn": "Hello, Maria!"
+            },
+            {
+              "pt": "oi",
+              "en": "hi",
+              "pos": "interjection",
+              "example": "Oi, tudo bem?",
+              "exampleEn": "Hi, how are you?"
+            },
+            {
+              "pt": "e aí?",
+              "en": "what's up? (very informal)",
+              "pos": "expression",
+              "example": "E aí, cara?",
+              "exampleEn": "What's up, man?"
+            },
+            {
+              "pt": "tudo bem?",
+              "en": "how are you? (literally: all well?)",
+              "pos": "expression",
+              "example": "Tudo bem? — Tudo, e você?",
+              "exampleEn": "How are you? — Fine, and you?"
+            },
+            {
+              "pt": "bom dia",
+              "en": "good morning",
+              "pos": "expression",
+              "example": "Bom dia, dona Ana.",
+              "exampleEn": "Good morning, Mrs Ana."
+            },
+            {
+              "pt": "boa tarde",
+              "en": "good afternoon",
+              "pos": "expression",
+              "example": "Boa tarde! Tudo bem?",
+              "exampleEn": "Good afternoon! How are you?"
+            },
+            {
+              "pt": "boa noite",
+              "en": "good evening / good night",
+              "pos": "expression",
+              "example": "Boa noite, até amanhã.",
+              "exampleEn": "Good night, see you tomorrow."
+            },
+            {
+              "pt": "tchau",
+              "en": "bye",
+              "pos": "interjection",
+              "example": "Tchau, gente!",
+              "exampleEn": "Bye, everyone!"
+            },
+            {
+              "pt": "até logo",
+              "en": "see you later",
+              "pos": "expression",
+              "example": "Até logo, Paulo.",
+              "exampleEn": "See you later, Paulo."
+            },
+            {
+              "pt": "até amanhã",
+              "en": "see you tomorrow",
+              "pos": "expression",
+              "example": "Até amanhã, professora.",
+              "exampleEn": "See you tomorrow, teacher."
+            },
+            {
+              "pt": "obrigado",
+              "en": "thank you (said by a man)",
+              "pos": "interjection",
+              "example": "Obrigado pela ajuda.",
+              "exampleEn": "Thank you for the help."
+            },
+            {
+              "pt": "obrigada",
+              "en": "thank you (said by a woman)",
+              "pos": "interjection",
+              "example": "Obrigada, viu?",
+              "exampleEn": "Thanks, okay?"
+            },
+            {
+              "pt": "de nada",
+              "en": "you're welcome",
+              "pos": "expression",
+              "example": "De nada, imagina.",
+              "exampleEn": "You're welcome, no problem."
+            },
+            {
+              "pt": "com licença",
+              "en": "excuse me (to pass, to interrupt)",
+              "pos": "expression",
+              "example": "Com licença, posso passar?",
+              "exampleEn": "Excuse me, may I pass?"
+            },
+            {
+              "pt": "desculpe",
+              "en": "sorry / excuse me",
+              "pos": "verb form",
+              "example": "Desculpe, eu não entendi.",
+              "exampleEn": "Sorry, I didn't understand."
+            },
+            {
+              "pt": "prazer",
+              "en": "pleasure (said when meeting someone)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Prazer em conhecer você.",
+              "exampleEn": "Pleasure to meet you."
+            }
           ]
         },
         {
@@ -48,65 +145,282 @@
           "title": "Os pronomes pessoais",
           "explain": "Brazilian Portuguese uses você for you almost everywhere, and você takes the same verb form as ele and ela. Nós exists and is used in writing and formal speech, but in conversation Brazilians say a gente with a third-person singular verb: a gente fala, a gente vai. Tu survives in Rio Grande do Sul, Pará, Maranhão and in casual Rio speech, usually with third-person agreement (tu fala).",
           "table": {
-            "head": ["Person", "Pronoun", "English", "Verb example"],
+            "head": [
+              "Person",
+              "Pronoun",
+              "English",
+              "Verb example"
+            ],
             "rows": [
-              ["1st singular", "eu", "I", "eu falo"],
-              ["2nd singular", "você", "you (standard in Brazil)", "você fala"],
-              ["2nd singular", "tu", "you (regional / informal)", "tu fala (tu falas in writing)"],
-              ["3rd singular", "ele / ela", "he / she", "ele fala / ela fala"],
-              ["1st plural", "nós", "we (formal, written)", "nós falamos"],
-              ["1st plural", "a gente", "we (everyday speech)", "a gente fala"],
-              ["2nd plural", "vocês", "you all", "vocês falam"],
-              ["3rd plural", "eles / elas", "they", "eles falam / elas falam"]
+              [
+                "1st singular",
+                "eu",
+                "I",
+                "eu falo"
+              ],
+              [
+                "2nd singular",
+                "você",
+                "you (standard in Brazil)",
+                "você fala"
+              ],
+              [
+                "2nd singular",
+                "tu",
+                "you (regional / informal)",
+                "tu fala (tu falas in writing)"
+              ],
+              [
+                "3rd singular",
+                "ele / ela",
+                "he / she",
+                "ele fala / ela fala"
+              ],
+              [
+                "1st plural",
+                "nós",
+                "we (formal, written)",
+                "nós falamos"
+              ],
+              [
+                "1st plural",
+                "a gente",
+                "we (everyday speech)",
+                "a gente fala"
+              ],
+              [
+                "2nd plural",
+                "vocês",
+                "you all",
+                "vocês falam"
+              ],
+              [
+                "3rd plural",
+                "eles / elas",
+                "they",
+                "eles falam / elas falam"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Eu sou brasileiro.", "en": "I am Brazilian." },
-            { "pt": "Você é americano?", "en": "Are you American?" },
-            { "pt": "A gente vai ao cinema hoje.", "en": "We're going to the cinema today." },
-            { "pt": "Eles falam português muito bem.", "en": "They speak Portuguese very well." }
+            {
+              "pt": "Eu sou brasileiro.",
+              "en": "I am Brazilian."
+            },
+            {
+              "pt": "Você é americano?",
+              "en": "Are you American?"
+            },
+            {
+              "pt": "A gente vai ao cinema hoje.",
+              "en": "We're going to the cinema today."
+            },
+            {
+              "pt": "Eles falam português muito bem.",
+              "en": "They speak Portuguese very well."
+            }
           ],
           "mistakes": [
-            { "wrong": "Eu é americano.", "right": "Eu sou americano.", "why": "The verb agrees with the subject: eu sou, você é, nós somos." },
-            { "wrong": "A gente vamos sair.", "right": "A gente vai sair.", "why": "A gente is grammatically singular — it takes the ele/ela form." }
+            {
+              "wrong": "Eu é americano.",
+              "right": "Eu sou americano.",
+              "why": "The verb agrees with the subject: eu sou, você é, nós somos."
+            },
+            {
+              "wrong": "A gente vamos sair.",
+              "right": "A gente vai sair.",
+              "why": "A gente is grammatically singular — it takes the ele/ela form."
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Frases para começar",
           "items": [
-            { "pt": "Olá, tudo bem?", "en": "Hi, how are you?" },
-            { "pt": "Meu nome é Alex.", "en": "My name is Alex." },
-            { "pt": "Como você se chama?", "en": "What is your name? (literally: how do you call yourself?)" },
-            { "pt": "Eu sou dos Estados Unidos.", "en": "I'm from the United States." },
-            { "pt": "Eu moro em Chicago.", "en": "I live in Chicago." },
-            { "pt": "De onde você é?", "en": "Where are you from?" },
-            { "pt": "Eu estou aprendendo português.", "en": "I'm learning Portuguese." },
-            { "pt": "Eu falo um pouco de português.", "en": "I speak a little Portuguese." },
-            { "pt": "Prazer em conhecer você.", "en": "Nice to meet you." },
-            { "pt": "Eu não entendo.", "en": "I don't understand." },
-            { "pt": "Você pode repetir, por favor?", "en": "Can you repeat, please?" },
-            { "pt": "Mais devagar, por favor.", "en": "More slowly, please." }
+            {
+              "pt": "Olá, tudo bem?",
+              "en": "Hi, how are you?"
+            },
+            {
+              "pt": "Meu nome é Alex.",
+              "en": "My name is Alex."
+            },
+            {
+              "pt": "Como você se chama?",
+              "en": "What is your name? (literally: how do you call yourself?)"
+            },
+            {
+              "pt": "Eu sou dos Estados Unidos.",
+              "en": "I'm from the United States."
+            },
+            {
+              "pt": "Eu moro em Chicago.",
+              "en": "I live in Chicago."
+            },
+            {
+              "pt": "De onde você é?",
+              "en": "Where are you from?"
+            },
+            {
+              "pt": "Eu estou aprendendo português.",
+              "en": "I'm learning Portuguese."
+            },
+            {
+              "pt": "Eu falo um pouco de português.",
+              "en": "I speak a little Portuguese."
+            },
+            {
+              "pt": "Prazer em conhecer você.",
+              "en": "Nice to meet you."
+            },
+            {
+              "pt": "Eu não entendo.",
+              "en": "I don't understand."
+            },
+            {
+              "pt": "Você pode repetir, por favor?",
+              "en": "Can you repeat, please?"
+            },
+            {
+              "pt": "Mais devagar, por favor.",
+              "en": "More slowly, please."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "Bom ___! Tudo bem?",
+              "en": "Good morning! How are you?",
+              "answer": "dia",
+              "choices": [
+                "dia",
+                "tarde",
+                "noite"
+              ]
+            },
+            {
+              "pt": "Boa ___, até amanhã.",
+              "en": "Good night, see you tomorrow.",
+              "answer": "noite",
+              "choices": [
+                "tarde",
+                "noite",
+                "dia"
+              ]
+            },
+            {
+              "pt": "___ , tudo bem?",
+              "en": "Hi, how are you?",
+              "answer": "Oi",
+              "choices": [
+                "Oi",
+                "Obrigado",
+                "Tchau"
+              ]
+            },
+            {
+              "pt": "___ pela ajuda.",
+              "en": "Thank you for the help. (said by a man)",
+              "answer": "Obrigado"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Olá, tudo bem?",
+              "en": "Hello, how are you?",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Meu nome é Alex.",
+              "en": "My name is Alex.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
           "type": "quiz",
           "title": "Pratique",
           "questions": [
-            { "q": "It is 8 a.m. Which greeting fits?", "choices": ["Boa noite", "Bom dia", "Boa tarde", "Até logo"], "answer": 1, "why": "Bom dia is used from morning until roughly midday, boa tarde in the afternoon and boa noite from evening onwards." },
-            { "q": "A man says thank you. Which form does he use?", "choices": ["Obrigada", "Obrigado", "De nada", "Prazer"], "answer": 1, "why": "Obrigado agrees with the speaker, not the listener: a man says obrigado, a woman says obrigada." },
-            { "q": "Which is the most common way to say we in Brazilian speech?", "choices": ["nós", "a gente", "vocês", "eles"], "answer": 1, "why": "A gente is the everyday spoken form; nós is more formal and more common in writing." },
-            { "q": "How do you ask someone's name?", "choices": ["Onde você mora?", "Como você se chama?", "De onde você é?", "Quantos anos você tem?"], "answer": 1, "why": "Como você se chama? literally means how do you call yourself. Qual é o seu nome? also works." },
-            { "q": "Tudo bem? — what is the natural answer?", "choices": ["De nada.", "Tudo, e você?", "Com licença.", "Até amanhã."], "answer": 1, "why": "Tudo, e você? (all good, and you?) answers the question and returns it." }
+            {
+              "q": "It is 8 a.m. Which greeting fits?",
+              "choices": [
+                "Boa noite",
+                "Bom dia",
+                "Boa tarde",
+                "Até logo"
+              ],
+              "answer": 1,
+              "why": "Bom dia is used from morning until roughly midday, boa tarde in the afternoon and boa noite from evening onwards."
+            },
+            {
+              "q": "A man says thank you. Which form does he use?",
+              "choices": [
+                "Obrigada",
+                "Obrigado",
+                "De nada",
+                "Prazer"
+              ],
+              "answer": 1,
+              "why": "Obrigado agrees with the speaker, not the listener: a man says obrigado, a woman says obrigada."
+            },
+            {
+              "q": "Which is the most common way to say we in Brazilian speech?",
+              "choices": [
+                "nós",
+                "a gente",
+                "vocês",
+                "eles"
+              ],
+              "answer": 1,
+              "why": "A gente is the everyday spoken form; nós is more formal and more common in writing."
+            },
+            {
+              "q": "How do you ask someone's name?",
+              "choices": [
+                "Onde você mora?",
+                "Como você se chama?",
+                "De onde você é?",
+                "Quantos anos você tem?"
+              ],
+              "answer": 1,
+              "why": "Como você se chama? literally means how do you call yourself. Qual é o seu nome? also works."
+            },
+            {
+              "q": "Tudo bem? — what is the natural answer?",
+              "choices": [
+                "De nada.",
+                "Tudo, e você?",
+                "Com licença.",
+                "Até amanhã."
+              ],
+              "answer": 1,
+              "why": "Tudo, e você? (all good, and you?) answers the question and returns it."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Fale em voz alta",
           "items": [
-            { "pt": "Olá, tudo bem?", "en": "Hi, how are you?" },
-            { "pt": "Meu nome é Alex e eu sou dos Estados Unidos.", "en": "My name is Alex and I'm from the United States." },
-            { "pt": "Prazer em conhecer você.", "en": "Nice to meet you." }
+            {
+              "pt": "Olá, tudo bem?",
+              "en": "Hi, how are you?"
+            },
+            {
+              "pt": "Meu nome é Alex e eu sou dos Estados Unidos.",
+              "en": "My name is Alex and I'm from the United States."
+            },
+            {
+              "pt": "Prazer em conhecer você.",
+              "en": "Nice to meet you."
+            }
           ]
         }
       ]
@@ -132,32 +446,136 @@
           "title": "O alfabeto",
           "note": "Name of the letter first, then a word that starts with it.",
           "items": [
-            { "label": "A a", "word": "água", "tip": "name: á" },
-            { "label": "B b", "word": "bola", "tip": "name: bê" },
-            { "label": "C c", "word": "casa", "tip": "name: cê" },
-            { "label": "D d", "word": "dedo", "tip": "name: dê" },
-            { "label": "E e", "word": "escola", "tip": "name: é" },
-            { "label": "F f", "word": "faca", "tip": "name: efe" },
-            { "label": "G g", "word": "gato", "tip": "name: gê" },
-            { "label": "H h", "word": "hotel", "tip": "name: agá — the letter is never pronounced" },
-            { "label": "I i", "word": "ilha", "tip": "name: i" },
-            { "label": "J j", "word": "janela", "tip": "name: jota" },
-            { "label": "K k", "word": "quilo", "tip": "name: cá" },
-            { "label": "L l", "word": "lua", "tip": "name: ele" },
-            { "label": "M m", "word": "mão", "tip": "name: eme" },
-            { "label": "N n", "word": "nada", "tip": "name: ene" },
-            { "label": "O o", "word": "olho", "tip": "name: ó" },
-            { "label": "P p", "word": "pão", "tip": "name: pê" },
-            { "label": "Q q", "word": "queijo", "tip": "name: quê" },
-            { "label": "R r", "word": "rato", "tip": "name: erre" },
-            { "label": "S s", "word": "sol", "tip": "name: esse" },
-            { "label": "T t", "word": "teto", "tip": "name: tê" },
-            { "label": "U u", "word": "uva", "tip": "name: u" },
-            { "label": "V v", "word": "vaca", "tip": "name: vê" },
-            { "label": "W w", "word": "web", "tip": "name: dáblio" },
-            { "label": "X x", "word": "xícara", "tip": "name: xis" },
-            { "label": "Y y", "word": "yoga", "tip": "name: ípsilon" },
-            { "label": "Z z", "word": "zebra", "tip": "name: zê" }
+            {
+              "label": "A a",
+              "word": "água",
+              "tip": "name: á"
+            },
+            {
+              "label": "B b",
+              "word": "bola",
+              "tip": "name: bê"
+            },
+            {
+              "label": "C c",
+              "word": "casa",
+              "tip": "name: cê"
+            },
+            {
+              "label": "D d",
+              "word": "dedo",
+              "tip": "name: dê"
+            },
+            {
+              "label": "E e",
+              "word": "escola",
+              "tip": "name: é"
+            },
+            {
+              "label": "F f",
+              "word": "faca",
+              "tip": "name: efe"
+            },
+            {
+              "label": "G g",
+              "word": "gato",
+              "tip": "name: gê"
+            },
+            {
+              "label": "H h",
+              "word": "hotel",
+              "tip": "name: agá — the letter is never pronounced"
+            },
+            {
+              "label": "I i",
+              "word": "ilha",
+              "tip": "name: i"
+            },
+            {
+              "label": "J j",
+              "word": "janela",
+              "tip": "name: jota"
+            },
+            {
+              "label": "K k",
+              "word": "quilo",
+              "tip": "name: cá"
+            },
+            {
+              "label": "L l",
+              "word": "lua",
+              "tip": "name: ele"
+            },
+            {
+              "label": "M m",
+              "word": "mão",
+              "tip": "name: eme"
+            },
+            {
+              "label": "N n",
+              "word": "nada",
+              "tip": "name: ene"
+            },
+            {
+              "label": "O o",
+              "word": "olho",
+              "tip": "name: ó"
+            },
+            {
+              "label": "P p",
+              "word": "pão",
+              "tip": "name: pê"
+            },
+            {
+              "label": "Q q",
+              "word": "queijo",
+              "tip": "name: quê"
+            },
+            {
+              "label": "R r",
+              "word": "rato",
+              "tip": "name: erre"
+            },
+            {
+              "label": "S s",
+              "word": "sol",
+              "tip": "name: esse"
+            },
+            {
+              "label": "T t",
+              "word": "teto",
+              "tip": "name: tê"
+            },
+            {
+              "label": "U u",
+              "word": "uva",
+              "tip": "name: u"
+            },
+            {
+              "label": "V v",
+              "word": "vaca",
+              "tip": "name: vê"
+            },
+            {
+              "label": "W w",
+              "word": "web",
+              "tip": "name: dáblio"
+            },
+            {
+              "label": "X x",
+              "word": "xícara",
+              "tip": "name: xis"
+            },
+            {
+              "label": "Y y",
+              "word": "yoga",
+              "tip": "name: ípsilon"
+            },
+            {
+              "label": "Z z",
+              "word": "zebra",
+              "tip": "name: zê"
+            }
           ]
         },
         {
@@ -166,13 +584,114 @@
           "text": "C is k before a, o, u (casa, coisa, cume) but s before e, i (cedo, cidade). G is hard before a, o, u (gato) but soft like the s in measure before e, i (gente, ginásio). H at the start of a word is always silent: hotel sounds like otel."
         },
         {
+          "type": "speak",
+          "title": "Fale em voz alta",
+          "items": [
+            {
+              "pt": "Meu nome é Ana.",
+              "en": "My name is Ana."
+            },
+            {
+              "pt": "Como se escreve o seu nome?",
+              "en": "How do you spell your name?"
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "A letra H se chama ___.",
+              "en": "The letter H is called agá.",
+              "answer": "agá",
+              "choices": [
+                "agá",
+                "jota",
+                "erre"
+              ]
+            },
+            {
+              "pt": "A letra J se chama ___.",
+              "en": "The letter J is called jota.",
+              "answer": "jota"
+            },
+            {
+              "pt": "A letra ___ é muda no começo de hotel.",
+              "en": "The letter h is silent at the start of hotel.",
+              "answer": "h",
+              "choices": [
+                "h",
+                "j",
+                "r"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Meu nome é Ana.",
+              "en": "My name is Ana.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "How do you spell your name?",
+              "en": "Como se escreve o seu nome?",
+              "direction": "en-pt"
+            }
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Letras",
           "questions": [
-            { "q": "What is the name of the letter H?", "choices": ["agá", "hê", "efe", "jota"], "answer": 0, "why": "H is agá, and it is never pronounced at the start of a word: hotel → otel." },
-            { "q": "How do you read the letter J?", "choices": ["jê", "jota", "ge", "i"], "answer": 1, "why": "J is jota, pronounced with the French-style j sound, like the s in measure." },
-            { "q": "In which word does the letter C sound like s?", "choices": ["casa", "cidade", "colher", "copo"], "answer": 1, "why": "Before e or i, c is s: cidade, cedo, cinema. Before a, o, u it is k." },
-            { "q": "Which letter has no sound in hotel?", "choices": ["o", "h", "t", "e"], "answer": 1, "why": "Initial h is always silent in Portuguese." }
+            {
+              "q": "What is the name of the letter H?",
+              "choices": [
+                "agá",
+                "hê",
+                "efe",
+                "jota"
+              ],
+              "answer": 0,
+              "why": "H is agá, and it is never pronounced at the start of a word: hotel → otel."
+            },
+            {
+              "q": "How do you read the letter J?",
+              "choices": [
+                "jê",
+                "jota",
+                "ge",
+                "i"
+              ],
+              "answer": 1,
+              "why": "J is jota, pronounced with the French-style j sound, like the s in measure."
+            },
+            {
+              "q": "In which word does the letter C sound like s?",
+              "choices": [
+                "casa",
+                "cidade",
+                "colher",
+                "copo"
+              ],
+              "answer": 1,
+              "why": "Before e or i, c is s: cidade, cedo, cinema. Before a, o, u it is k."
+            },
+            {
+              "q": "Which letter has no sound in hotel?",
+              "choices": [
+                "o",
+                "h",
+                "t",
+                "e"
+              ],
+              "answer": 1,
+              "why": "Initial h is always silent in Portuguese."
+            }
           ]
         },
         {
@@ -203,13 +722,48 @@
           "type": "sounds",
           "title": "As cinco vogais",
           "items": [
-            { "label": "a", "word": "casa", "ipa": "ˈka.zɐ", "tip": "Like the a in father, but shorter. Final unstressed a is a relaxed uh." },
-            { "label": "e (open)", "word": "pé", "ipa": "pɛ", "tip": "Like the e in bed." },
-            { "label": "e (closed)", "word": "você", "ipa": "voˈse", "tip": "Like the first e in they, without the glide." },
-            { "label": "i", "word": "dia", "ipa": "ˈdʒi.ɐ", "tip": "Like the i in see, but short and tense." },
-            { "label": "o (open)", "word": "avó", "ipa": "aˈvɔ", "tip": "Like the o in door, British and short." },
-            { "label": "o (closed)", "word": "avô", "ipa": "aˈvo", "tip": "Like the o in go, without the glide." },
-            { "label": "u", "word": "uva", "ipa": "ˈu.vɐ", "tip": "Like the oo in food, short." }
+            {
+              "label": "a",
+              "word": "casa",
+              "ipa": "ˈka.zɐ",
+              "tip": "Like the a in father, but shorter. Final unstressed a is a relaxed uh."
+            },
+            {
+              "label": "e (open)",
+              "word": "pé",
+              "ipa": "pɛ",
+              "tip": "Like the e in bed."
+            },
+            {
+              "label": "e (closed)",
+              "word": "você",
+              "ipa": "voˈse",
+              "tip": "Like the first e in they, without the glide."
+            },
+            {
+              "label": "i",
+              "word": "dia",
+              "ipa": "ˈdʒi.ɐ",
+              "tip": "Like the i in see, but short and tense."
+            },
+            {
+              "label": "o (open)",
+              "word": "avó",
+              "ipa": "aˈvɔ",
+              "tip": "Like the o in door, British and short."
+            },
+            {
+              "label": "o (closed)",
+              "word": "avô",
+              "ipa": "aˈvo",
+              "tip": "Like the o in go, without the glide."
+            },
+            {
+              "label": "u",
+              "word": "uva",
+              "ipa": "ˈu.vɐ",
+              "tip": "Like the oo in food, short."
+            }
           ]
         },
         {
@@ -218,46 +772,188 @@
           "title": "Acento agudo e circunflexo nas vogais",
           "explain": "The acute accent (é, ó) marks an open vowel and the circumflex (ê, ô) marks a closed one. This is not decoration: avó is grandmother and avô is grandfather. When there is no accent you have to learn the quality with the word — that is why every vocabulary item in this course has audio.",
           "table": {
-            "head": ["Accent", "Vowel", "Sound", "Example", "Meaning"],
+            "head": [
+              "Accent",
+              "Vowel",
+              "Sound",
+              "Example",
+              "Meaning"
+            ],
             "rows": [
-              ["agudo (´)", "é", "open, like bed", "pé", "foot"],
-              ["agudo (´)", "ó", "open, like door", "avó", "grandmother"],
-              ["circunflexo (^)", "ê", "closed, like they", "você", "you"],
-              ["circunflexo (^)", "ô", "closed, like go", "avô", "grandfather"],
-              ["agudo (´)", "á / í / ú", "stressed, clear", "água, país, úmido", "water, country, humid"]
+              [
+                "agudo (´)",
+                "é",
+                "open, like bed",
+                "pé",
+                "foot"
+              ],
+              [
+                "agudo (´)",
+                "ó",
+                "open, like door",
+                "avó",
+                "grandmother"
+              ],
+              [
+                "circunflexo (^)",
+                "ê",
+                "closed, like they",
+                "você",
+                "you"
+              ],
+              [
+                "circunflexo (^)",
+                "ô",
+                "closed, like go",
+                "avô",
+                "grandfather"
+              ],
+              [
+                "agudo (´)",
+                "á / í / ú",
+                "stressed, clear",
+                "água, país, úmido",
+                "water, country, humid"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Minha avó faz bolo. Meu avô joga xadrez.", "en": "My grandmother makes cake. My grandfather plays chess." },
-            { "pt": "O café está quente.", "en": "The coffee is hot." }
+            {
+              "pt": "Minha avó faz bolo. Meu avô joga xadrez.",
+              "en": "My grandmother makes cake. My grandfather plays chess."
+            },
+            {
+              "pt": "O café está quente.",
+              "en": "The coffee is hot."
+            }
           ]
         },
         {
           "type": "minimalPairs",
           "title": "Pares mínimos",
           "pairs": [
-            { "a": "avó", "b": "avô", "hint": "grandmother / grandfather — open ó versus closed ô" },
-            { "a": "vovó", "b": "vovô", "hint": "granny / grandpa — the same contrast, informal words" },
-            { "a": "sede", "b": "sede", "hint": "thirst (open e) / headquarters (closed e) — same spelling, different sound" },
-            { "a": "corte", "b": "corte", "hint": "court (open o) / I cut (closed o)" }
+            {
+              "a": "avó",
+              "b": "avô",
+              "hint": "grandmother / grandfather — open ó versus closed ô"
+            },
+            {
+              "a": "vovó",
+              "b": "vovô",
+              "hint": "granny / grandpa — the same contrast, informal words"
+            },
+            {
+              "a": "sede",
+              "b": "sede",
+              "hint": "thirst (open e) / headquarters (closed e) — same spelling, different sound"
+            },
+            {
+              "a": "corte",
+              "b": "corte",
+              "hint": "court (open o) / I cut (closed o)"
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Ouça e repita",
           "items": [
-            { "pt": "A avó e o avô moram em São Paulo.", "en": "The grandmother and the grandfather live in São Paulo." },
-            { "pt": "Eu bebo café pela manhã.", "en": "I drink coffee in the morning." },
-            { "pt": "A bola é azul.", "en": "The ball is blue." }
+            {
+              "pt": "A avó e o avô moram em São Paulo.",
+              "en": "The grandmother and the grandfather live in São Paulo."
+            },
+            {
+              "pt": "Eu bebo café pela manhã.",
+              "en": "I drink coffee in the morning."
+            },
+            {
+              "pt": "A bola é azul.",
+              "en": "The ball is blue."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "Minha ___ faz bolo.",
+              "en": "My grandmother makes cake. (mother's mother)",
+              "answer": "avó",
+              "choices": [
+                "avó",
+                "avô"
+              ]
+            },
+            {
+              "pt": "Meu ___ joga xadrez.",
+              "en": "My grandfather plays chess.",
+              "answer": "avô",
+              "choices": [
+                "avó",
+                "avô"
+              ]
+            },
+            {
+              "pt": "O café está ___.",
+              "en": "The coffee is hot.",
+              "answer": "quente"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "O café está quente.",
+              "en": "The coffee is hot.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "My grandmother makes cake.",
+              "en": "Minha avó faz bolo.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
           "type": "quiz",
           "title": "Vogais",
           "questions": [
-            { "q": "Which word has an open o?", "choices": ["avô", "avó", "você", "uva"], "answer": 1, "why": "Avó (grandmother) has open ó; avô (grandfather) has closed ô." },
-            { "q": "What does the acute accent on é tell you?", "choices": ["The vowel is nasal", "The vowel is open and stressed", "The vowel is silent", "The word is plural"], "answer": 1, "why": "Acute = open and stressed; circumflex = closed and stressed." },
-            { "q": "The final a in casa sounds closest to…", "choices": ["the a in cat", "a relaxed uh", "the a in father, long", "the e in bed"], "answer": 1, "why": "Unstressed final a reduces to a short relaxed uh: casa → CA-za." }
+            {
+              "q": "Which word has an open o?",
+              "choices": [
+                "avô",
+                "avó",
+                "você",
+                "uva"
+              ],
+              "answer": 1,
+              "why": "Avó (grandmother) has open ó; avô (grandfather) has closed ô."
+            },
+            {
+              "q": "What does the acute accent on é tell you?",
+              "choices": [
+                "The vowel is nasal",
+                "The vowel is open and stressed",
+                "The vowel is silent",
+                "The word is plural"
+              ],
+              "answer": 1,
+              "why": "Acute = open and stressed; circumflex = closed and stressed."
+            },
+            {
+              "q": "The final a in casa sounds closest to…",
+              "choices": [
+                "the a in cat",
+                "a relaxed uh",
+                "the a in father, long",
+                "the e in bed"
+              ],
+              "answer": 1,
+              "why": "Unstressed final a reduces to a short relaxed uh: casa → CA-za."
+            }
           ]
         }
       ]
@@ -282,16 +978,66 @@
           "type": "sounds",
           "title": "Vogais nasais",
           "items": [
-            { "label": "ã", "word": "irmã", "ipa": "iʁˈmɐ̃", "tip": "sister — nasal a, mouth wide, air through the nose" },
-            { "label": "õ", "word": "põe", "ipa": "põj̃", "tip": "he/she puts — nasal o plus a nasal glide" },
-            { "label": "ão", "word": "pão", "ipa": "pɐ̃w̃", "tip": "bread — the most common ending in Portuguese" },
-            { "label": "ãe", "word": "mãe", "ipa": "mɐ̃j̃", "tip": "mother — nasal a gliding into a nasal i" },
-            { "label": "õe", "word": "limões", "ipa": "liˈmõj̃s", "tip": "lemons — nasal o glide, used in many plurals" },
-            { "label": "em", "word": "bem", "ipa": "bẽj̃", "tip": "well — final -em is a nasal diphthong, not em" },
-            { "label": "en", "word": "tempo", "ipa": "ˈtẽ.pu", "tip": "time / weather — e before m or n is nasal" },
-            { "label": "im", "word": "sim", "ipa": "sĩ", "tip": "yes — final -im is a pure nasal i" },
-            { "label": "om", "word": "bom", "ipa": "bõ", "tip": "good — final -om is a nasal o" },
-            { "label": "um", "word": "um", "ipa": "ũ", "tip": "one / a — a nasal u" }
+            {
+              "label": "ã",
+              "word": "irmã",
+              "ipa": "iʁˈmɐ̃",
+              "tip": "sister — nasal a, mouth wide, air through the nose"
+            },
+            {
+              "label": "õ",
+              "word": "põe",
+              "ipa": "põj̃",
+              "tip": "he/she puts — nasal o plus a nasal glide"
+            },
+            {
+              "label": "ão",
+              "word": "pão",
+              "ipa": "pɐ̃w̃",
+              "tip": "bread — the most common ending in Portuguese"
+            },
+            {
+              "label": "ãe",
+              "word": "mãe",
+              "ipa": "mɐ̃j̃",
+              "tip": "mother — nasal a gliding into a nasal i"
+            },
+            {
+              "label": "õe",
+              "word": "limões",
+              "ipa": "liˈmõj̃s",
+              "tip": "lemons — nasal o glide, used in many plurals"
+            },
+            {
+              "label": "em",
+              "word": "bem",
+              "ipa": "bẽj̃",
+              "tip": "well — final -em is a nasal diphthong, not em"
+            },
+            {
+              "label": "en",
+              "word": "tempo",
+              "ipa": "ˈtẽ.pu",
+              "tip": "time / weather — e before m or n is nasal"
+            },
+            {
+              "label": "im",
+              "word": "sim",
+              "ipa": "sĩ",
+              "tip": "yes — final -im is a pure nasal i"
+            },
+            {
+              "label": "om",
+              "word": "bom",
+              "ipa": "bõ",
+              "tip": "good — final -om is a nasal o"
+            },
+            {
+              "label": "um",
+              "word": "um",
+              "ipa": "ũ",
+              "tip": "one / a — a nasal u"
+            }
           ]
         },
         {
@@ -303,29 +1049,139 @@
           "type": "minimalPairs",
           "title": "Nasal ou oral?",
           "pairs": [
-            { "a": "pão", "b": "pau", "hint": "bread / stick — nasal ão versus oral au" },
-            { "a": "mãe", "b": "mais", "hint": "mother / more — nasal ãe versus oral ai + s" },
-            { "a": "são", "b": "sal", "hint": "they are / salt — nasal ão versus oral al" },
-            { "a": "bom", "b": "bota", "hint": "good / boot — final nasal o versus oral o" }
+            {
+              "a": "pão",
+              "b": "pau",
+              "hint": "bread / stick — nasal ão versus oral au"
+            },
+            {
+              "a": "mãe",
+              "b": "mais",
+              "hint": "mother / more — nasal ãe versus oral ai + s"
+            },
+            {
+              "a": "são",
+              "b": "sal",
+              "hint": "they are / salt — nasal ão versus oral al"
+            },
+            {
+              "a": "bom",
+              "b": "bota",
+              "hint": "good / boot — final nasal o versus oral o"
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Ouça e repita",
           "items": [
-            { "pt": "A mãe e a irmã estão em casa.", "en": "The mother and the sister are at home." },
-            { "pt": "Eu quero pão com manteiga.", "en": "I want bread with butter." },
-            { "pt": "Não, obrigado. Está bom.", "en": "No, thank you. It's fine." },
-            { "pt": "Ela tem vinte e cinco anos.", "en": "She is twenty-five years old." }
+            {
+              "pt": "A mãe e a irmã estão em casa.",
+              "en": "The mother and the sister are at home."
+            },
+            {
+              "pt": "Eu quero pão com manteiga.",
+              "en": "I want bread with butter."
+            },
+            {
+              "pt": "Não, obrigado. Está bom.",
+              "en": "No, thank you. It's fine."
+            },
+            {
+              "pt": "Ela tem vinte e cinco anos.",
+              "en": "She is twenty-five years old."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "Eu como ___ de manhã.",
+              "en": "I eat bread in the morning.",
+              "answer": "pão",
+              "choices": [
+                "pão",
+                "pau",
+                "pano"
+              ]
+            },
+            {
+              "pt": "Minha ___ é professora.",
+              "en": "My mother is a teacher.",
+              "answer": "mãe",
+              "choices": [
+                "mãe",
+                "mae",
+                "mão"
+              ]
+            },
+            {
+              "pt": "Eu ___ entendo.",
+              "en": "I don't understand.",
+              "answer": "não",
+              "choices": [
+                "não",
+                "nao",
+                "nau"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Eu não entendo.",
+              "en": "I don't understand.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "My mother eats bread.",
+              "en": "Minha mãe come pão.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
           "type": "quiz",
           "title": "Nasais",
           "questions": [
-            { "q": "Which word ends in a nasal diphthong?", "choices": ["pau", "pão", "sal", "pá"], "answer": 1, "why": "Pão ends in ão — a nasal vowel gliding into a nasal w. Pau has no nasality." },
-            { "q": "How is the final -em in bem pronounced?", "choices": ["like English em", "as a nasal diphthong, roughly bẽj̃", "as eng", "the m is fully pronounced"], "answer": 1, "why": "Final -em is nasal: bem rhymes with the -em in também, not with English them." },
-            { "q": "Which letters mark a nasal vowel directly?", "choices": ["the acute accent", "the tilde", "the cedilla", "the grave accent"], "answer": 1, "why": "Tilde (ã, õ) marks nasality. The cedilla only softens c to s." }
+            {
+              "q": "Which word ends in a nasal diphthong?",
+              "choices": [
+                "pau",
+                "pão",
+                "sal",
+                "pá"
+              ],
+              "answer": 1,
+              "why": "Pão ends in ão — a nasal vowel gliding into a nasal w. Pau has no nasality."
+            },
+            {
+              "q": "How is the final -em in bem pronounced?",
+              "choices": [
+                "like English em",
+                "as a nasal diphthong, roughly bẽj̃",
+                "as eng",
+                "the m is fully pronounced"
+              ],
+              "answer": 1,
+              "why": "Final -em is nasal: bem rhymes with the -em in também, not with English them."
+            },
+            {
+              "q": "Which letters mark a nasal vowel directly?",
+              "choices": [
+                "the acute accent",
+                "the tilde",
+                "the cedilla",
+                "the grave accent"
+              ],
+              "answer": 1,
+              "why": "Tilde (ã, õ) marks nasality. The cedilla only softens c to s."
+            }
           ]
         }
       ]
@@ -350,47 +1206,226 @@
           "type": "sounds",
           "title": "Os quatro dígrafos",
           "items": [
-            { "label": "ç", "word": "coração", "ipa": "ko.ɾaˈsɐ̃w̃", "tip": "always s; used before a, o, u and never at the start of a word" },
-            { "label": "ça", "word": "caça", "ipa": "ˈka.sɐ", "tip": "hunt" },
-            { "label": "ço", "word": "moço", "ipa": "ˈmo.su", "tip": "young man" },
-            { "label": "çu", "word": "açúcar", "ipa": "aˈsu.kaʁ", "tip": "sugar" },
-            { "label": "ch", "word": "chave", "ipa": "ˈʃa.vi", "tip": "key — like sh in shop" },
-            { "label": "ch", "word": "chocolate", "ipa": "ʃo.koˈla.tʃi", "tip": "chocolate" },
-            { "label": "lh", "word": "filho", "ipa": "ˈfi.ʎu", "tip": "son — like lli in million" },
-            { "label": "lh", "word": "mulher", "ipa": "muˈʎɛʁ", "tip": "woman" },
-            { "label": "nh", "word": "banho", "ipa": "ˈbɐ̃.ɲu", "tip": "bath — like ny in canyon" },
-            { "label": "nh", "word": "senhor", "ipa": "sẽˈɲoʁ", "tip": "sir / mister" }
+            {
+              "label": "ç",
+              "word": "coração",
+              "ipa": "ko.ɾaˈsɐ̃w̃",
+              "tip": "always s; used before a, o, u and never at the start of a word"
+            },
+            {
+              "label": "ça",
+              "word": "caça",
+              "ipa": "ˈka.sɐ",
+              "tip": "hunt"
+            },
+            {
+              "label": "ço",
+              "word": "moço",
+              "ipa": "ˈmo.su",
+              "tip": "young man"
+            },
+            {
+              "label": "çu",
+              "word": "açúcar",
+              "ipa": "aˈsu.kaʁ",
+              "tip": "sugar"
+            },
+            {
+              "label": "ch",
+              "word": "chave",
+              "ipa": "ˈʃa.vi",
+              "tip": "key — like sh in shop"
+            },
+            {
+              "label": "ch",
+              "word": "chocolate",
+              "ipa": "ʃo.koˈla.tʃi",
+              "tip": "chocolate"
+            },
+            {
+              "label": "lh",
+              "word": "filho",
+              "ipa": "ˈfi.ʎu",
+              "tip": "son — like lli in million"
+            },
+            {
+              "label": "lh",
+              "word": "mulher",
+              "ipa": "muˈʎɛʁ",
+              "tip": "woman"
+            },
+            {
+              "label": "nh",
+              "word": "banho",
+              "ipa": "ˈbɐ̃.ɲu",
+              "tip": "bath — like ny in canyon"
+            },
+            {
+              "label": "nh",
+              "word": "senhor",
+              "ipa": "sẽˈɲoʁ",
+              "tip": "sir / mister"
+            }
           ]
         },
         {
           "type": "minimalPairs",
           "title": "Um som ou dois?",
           "pairs": [
-            { "a": "molho", "b": "molo", "hint": "sauce / I soften — lh is one sound, l is another" },
-            { "a": "banho", "b": "bano", "hint": "bath / they ban — nh versus plain n" },
-            { "a": "malha", "b": "mala", "hint": "mesh / suitcase" },
-            { "a": "caça", "b": "casa", "hint": "hunt / house — ç and s sound the same here, the difference is spelling" }
+            {
+              "a": "molho",
+              "b": "molo",
+              "hint": "sauce / I soften — lh is one sound, l is another"
+            },
+            {
+              "a": "banho",
+              "b": "bano",
+              "hint": "bath / they ban — nh versus plain n"
+            },
+            {
+              "a": "malha",
+              "b": "mala",
+              "hint": "mesh / suitcase"
+            },
+            {
+              "a": "caça",
+              "b": "casa",
+              "hint": "hunt / house — ç and s sound the same here, the difference is spelling"
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Palavras em contexto",
           "items": [
-            { "pt": "Eu quero um chocolate quente.", "en": "I want a hot chocolate." },
-            { "pt": "A chave está na mesa.", "en": "The key is on the table." },
-            { "pt": "Meu filho toma banho à noite.", "en": "My son takes a bath at night." },
-            { "pt": "A mulher trabalha na cozinha.", "en": "The woman works in the kitchen." },
-            { "pt": "Com licença, senhor.", "en": "Excuse me, sir." },
-            { "pt": "Eu comecei a estudar português.", "en": "I started studying Portuguese." }
+            {
+              "pt": "Eu quero um chocolate quente.",
+              "en": "I want a hot chocolate."
+            },
+            {
+              "pt": "A chave está na mesa.",
+              "en": "The key is on the table."
+            },
+            {
+              "pt": "Meu filho toma banho à noite.",
+              "en": "My son takes a bath at night."
+            },
+            {
+              "pt": "A mulher trabalha na cozinha.",
+              "en": "The woman works in the kitchen."
+            },
+            {
+              "pt": "Com licença, senhor.",
+              "en": "Excuse me, sir."
+            },
+            {
+              "pt": "Eu comecei a estudar português.",
+              "en": "I started studying Portuguese."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fale em voz alta",
+          "items": [
+            {
+              "pt": "Eu trabalho no centro.",
+              "en": "I work downtown."
+            },
+            {
+              "pt": "Eu tomo banho de manhã.",
+              "en": "I take a shower in the morning."
+            },
+            {
+              "pt": "Hoje está chovendo.",
+              "en": "It is raining today."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "Eu ___ no centro.",
+              "en": "I work downtown.",
+              "answer": "trabalho",
+              "choices": [
+                "trabalho",
+                "trabaio",
+                "trabalo"
+              ]
+            },
+            {
+              "pt": "Eu tomo ___ de manhã.",
+              "en": "I take a shower in the morning.",
+              "answer": "banho",
+              "choices": [
+                "banho",
+                "bano",
+                "banjo"
+              ]
+            },
+            {
+              "pt": "Hoje está ___.",
+              "en": "It is raining today.",
+              "answer": "chovendo"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Eu trabalho no centro.",
+              "en": "I work downtown.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "It is raining today.",
+              "en": "Hoje está chovendo.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
           "type": "quiz",
           "title": "Dígrafos",
           "questions": [
-            { "q": "Which word contains the sound sh?", "choices": ["caça", "chave", "filho", "banho"], "answer": 1, "why": "ch = sh. caça has s, filho has lh, banho has nh." },
-            { "q": "Filho sounds closest to…", "choices": ["fill-oh", "fee-lyoo", "fee-oh", "fin-oh"], "answer": 1, "why": "lh is a single palatal l, close to the lli in million." },
-            { "q": "Before which letters does ç appear?", "choices": ["e, i", "a, o, u", "only at the start of a word", "any letter"], "answer": 1, "why": "ç is used before a, o, u; before e and i, plain c already sounds like s." }
+            {
+              "q": "Which word contains the sound sh?",
+              "choices": [
+                "caça",
+                "chave",
+                "filho",
+                "banho"
+              ],
+              "answer": 1,
+              "why": "ch = sh. caça has s, filho has lh, banho has nh."
+            },
+            {
+              "q": "Filho sounds closest to…",
+              "choices": [
+                "fill-oh",
+                "fee-lyoo",
+                "fee-oh",
+                "fin-oh"
+              ],
+              "answer": 1,
+              "why": "lh is a single palatal l, close to the lli in million."
+            },
+            {
+              "q": "Before which letters does ç appear?",
+              "choices": [
+                "e, i",
+                "a, o, u",
+                "only at the start of a word",
+                "any letter"
+              ],
+              "answer": 1,
+              "why": "ç is used before a, o, u; before e and i, plain c already sounds like s."
+            }
           ]
         }
       ]
@@ -415,47 +1450,228 @@
           "type": "sounds",
           "title": "A família do r",
           "items": [
-            { "label": "r inicial", "word": "rato", "ipa": "ˈʁa.tu", "tip": "throaty h, as in Rio de Janeiro" },
-            { "label": "rr", "word": "carro", "ipa": "ˈka.ʁu", "tip": "car — same throaty sound, held longer" },
-            { "label": "r entre vogais", "word": "caro", "ipa": "ˈka.ɾu", "tip": "expensive — one light tap, like the tt in butter" },
-            { "label": "r + consoante", "word": "prato", "ipa": "ˈpɾa.tu", "tip": "plate — light tap" },
-            { "label": "r final", "word": "falar", "ipa": "faˈlaʁ / faˈla", "tip": "to speak — throaty in Rio, light r in São Paulo, often dropped in the Northeast" },
-            { "label": "j", "word": "janela", "ipa": "ʒaˈnɛ.la", "tip": "window — like the s in measure" },
-            { "label": "g + e/i", "word": "gente", "ipa": "ˈʒẽ.tʃi", "tip": "people — soft g, same sound as j" },
-            { "label": "g + a/o/u", "word": "gato", "ipa": "ˈɡa.tu", "tip": "cat — hard g" },
-            { "label": "x = sh", "word": "xícara", "ipa": "ˈʃi.ka.ɾa", "tip": "cup — the most common x" },
-            { "label": "x = s", "word": "próximo", "ipa": "ˈpɾɔ.si.mu", "tip": "next" },
-            { "label": "x = ks", "word": "táxi", "ipa": "ˈtak.si", "tip": "taxi" },
-            { "label": "x = z", "word": "êxito", "ipa": "ˈe.zi.tu", "tip": "success" }
+            {
+              "label": "r inicial",
+              "word": "rato",
+              "ipa": "ˈʁa.tu",
+              "tip": "throaty h, as in Rio de Janeiro"
+            },
+            {
+              "label": "rr",
+              "word": "carro",
+              "ipa": "ˈka.ʁu",
+              "tip": "car — same throaty sound, held longer"
+            },
+            {
+              "label": "r entre vogais",
+              "word": "caro",
+              "ipa": "ˈka.ɾu",
+              "tip": "expensive — one light tap, like the tt in butter"
+            },
+            {
+              "label": "r + consoante",
+              "word": "prato",
+              "ipa": "ˈpɾa.tu",
+              "tip": "plate — light tap"
+            },
+            {
+              "label": "r final",
+              "word": "falar",
+              "ipa": "faˈlaʁ / faˈla",
+              "tip": "to speak — throaty in Rio, light r in São Paulo, often dropped in the Northeast"
+            },
+            {
+              "label": "j",
+              "word": "janela",
+              "ipa": "ʒaˈnɛ.la",
+              "tip": "window — like the s in measure"
+            },
+            {
+              "label": "g + e/i",
+              "word": "gente",
+              "ipa": "ˈʒẽ.tʃi",
+              "tip": "people — soft g, same sound as j"
+            },
+            {
+              "label": "g + a/o/u",
+              "word": "gato",
+              "ipa": "ˈɡa.tu",
+              "tip": "cat — hard g"
+            },
+            {
+              "label": "x = sh",
+              "word": "xícara",
+              "ipa": "ˈʃi.ka.ɾa",
+              "tip": "cup — the most common x"
+            },
+            {
+              "label": "x = s",
+              "word": "próximo",
+              "ipa": "ˈpɾɔ.si.mu",
+              "tip": "next"
+            },
+            {
+              "label": "x = ks",
+              "word": "táxi",
+              "ipa": "ˈtak.si",
+              "tip": "taxi"
+            },
+            {
+              "label": "x = z",
+              "word": "êxito",
+              "ipa": "ˈe.zi.tu",
+              "tip": "success"
+            }
           ]
         },
         {
           "type": "minimalPairs",
           "title": "Tap ou raspado?",
           "pairs": [
-            { "a": "caro", "b": "carro", "hint": "expensive / car — single tap versus long throaty r" },
-            { "a": "muro", "b": "murro", "hint": "wall / punch" },
-            { "a": "agora", "b": "agorro", "hint": "now / I take refuge" },
-            { "a": "careta", "b": "carreta", "hint": "grimace / lorry" }
+            {
+              "a": "caro",
+              "b": "carro",
+              "hint": "expensive / car — single tap versus long throaty r"
+            },
+            {
+              "a": "muro",
+              "b": "murro",
+              "hint": "wall / punch"
+            },
+            {
+              "a": "agora",
+              "b": "agorro",
+              "hint": "now / I take refuge"
+            },
+            {
+              "a": "careta",
+              "b": "carreta",
+              "hint": "grimace / lorry"
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Ouça a diferença",
           "items": [
-            { "pt": "O carro é caro.", "en": "The car is expensive." },
-            { "pt": "O rato roeu a roupa do rei de Roma.", "en": "The rat gnawed the king of Rome's clothes. (a classic tongue-twister)" },
-            { "pt": "A gente gosta de gente legal.", "en": "We like nice people." },
-            { "pt": "Eu preciso falar com o senhor.", "en": "I need to speak with you, sir." }
+            {
+              "pt": "O carro é caro.",
+              "en": "The car is expensive."
+            },
+            {
+              "pt": "O rato roeu a roupa do rei de Roma.",
+              "en": "The rat gnawed the king of Rome's clothes. (a classic tongue-twister)"
+            },
+            {
+              "pt": "A gente gosta de gente legal.",
+              "en": "We like nice people."
+            },
+            {
+              "pt": "Eu preciso falar com o senhor.",
+              "en": "I need to speak with you, sir."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fale em voz alta",
+          "items": [
+            {
+              "pt": "Meu carro é novo.",
+              "en": "My car is new."
+            },
+            {
+              "pt": "Eu bebo café na xícara.",
+              "en": "I drink coffee from a cup."
+            },
+            {
+              "pt": "A janela está aberta.",
+              "en": "The window is open."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "Meu ___ é novo.",
+              "en": "My car is new. (the one with the long r)",
+              "answer": "carro",
+              "choices": [
+                "caro",
+                "carro"
+              ]
+            },
+            {
+              "pt": "Eu bebo café na ___.",
+              "en": "I drink coffee from a cup.",
+              "answer": "xícara",
+              "choices": [
+                "xícara",
+                "chícara"
+              ]
+            },
+            {
+              "pt": "A ___ está aberta.",
+              "en": "The window is open.",
+              "answer": "janela"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Meu carro é novo.",
+              "en": "My car is new.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "The window is open.",
+              "en": "A janela está aberta.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
           "type": "quiz",
           "title": "r, j, g, x",
           "questions": [
-            { "q": "In caro the r sounds like…", "choices": ["the r in red", "a single light tap, like the tt in butter", "a long rolled trill", "nothing"], "answer": 1, "why": "Between vowels, single r is a tap. The throaty sound appears at the start of words and in rr." },
-            { "q": "Which word has the same sound as j in janela?", "choices": ["gato", "gente", "casa", "xícara"], "answer": 1, "why": "G before e or i is the same zh sound as j." },
-            { "q": "Xícara starts with…", "choices": ["ks", "sh", "s", "z"], "answer": 1, "why": "X is most often sh: xícara, xarope, caixa." }
+            {
+              "q": "In caro the r sounds like…",
+              "choices": [
+                "the r in red",
+                "a single light tap, like the tt in butter",
+                "a long rolled trill",
+                "nothing"
+              ],
+              "answer": 1,
+              "why": "Between vowels, single r is a tap. The throaty sound appears at the start of words and in rr."
+            },
+            {
+              "q": "Which word has the same sound as j in janela?",
+              "choices": [
+                "gato",
+                "gente",
+                "casa",
+                "xícara"
+              ],
+              "answer": 1,
+              "why": "G before e or i is the same zh sound as j."
+            },
+            {
+              "q": "Xícara starts with…",
+              "choices": [
+                "ks",
+                "sh",
+                "s",
+                "z"
+              ],
+              "answer": 1,
+              "why": "X is most often sh: xícara, xarope, caixa."
+            }
           ]
         }
       ]
@@ -477,18 +1693,54 @@
           "title": "Os acentos gráficos",
           "explain": "Portuguese marks stress and vowel quality in writing. The acute accent (´) marks an open, stressed vowel; the circumflex (^) marks a closed, stressed vowel; the tilde (~) marks nasality; the grave (`) only marks the contraction of a with a feminine article (crase). The cedilla is not an accent — it changes c to s.",
           "table": {
-            "head": ["Sign", "Name", "What it does", "Example"],
+            "head": [
+              "Sign",
+              "Name",
+              "What it does",
+              "Example"
+            ],
             "rows": [
-              ["´", "acento agudo", "open stressed vowel", "café, você, avó, país"],
-              ["^", "acento circunflexo", "closed stressed vowel", "avô, você? no — pôr, ônibus, lâmpada"],
-              ["~", "til", "nasal vowel", "mãe, pão, irmã, limões"],
-              ["`", "acento grave", "a + a contraction (crase)", "vou à praia, às vezes"],
-              ["¸", "cedilha", "c becomes s", "caça, moço, açúcar"]
+              [
+                "´",
+                "acento agudo",
+                "open stressed vowel",
+                "café, você, avó, país"
+              ],
+              [
+                "^",
+                "acento circunflexo",
+                "closed stressed vowel",
+                "avô, você? no — pôr, ônibus, lâmpada"
+              ],
+              [
+                "~",
+                "til",
+                "nasal vowel",
+                "mãe, pão, irmã, limões"
+              ],
+              [
+                "`",
+                "acento grave",
+                "a + a contraction (crase)",
+                "vou à praia, às vezes"
+              ],
+              [
+                "¸",
+                "cedilha",
+                "c becomes s",
+                "caça, moço, açúcar"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Eu vou à praia no domingo.", "en": "I'm going to the beach on Sunday." },
-            { "pt": "Ele chegou às oito.", "en": "He arrived at eight." }
+            {
+              "pt": "Eu vou à praia no domingo.",
+              "en": "I'm going to the beach on Sunday."
+            },
+            {
+              "pt": "Ele chegou às oito.",
+              "en": "He arrived at eight."
+            }
           ]
         },
         {
@@ -497,47 +1749,236 @@
           "title": "Onde fica a sílaba tônica?",
           "explain": "Three rules cover almost every word. (1) If the word ends in a, e, o, am or em — with or without a final s — the stress falls on the second-to-last syllable: casa, homem, jovens. (2) If the word ends in any other letter — i, u, l, r, z, x, ã, ão, im, um — the stress falls on the last syllable: Brasil, papel, falar, feliz. (3) Any word stressed earlier than that (third-to-last) must carry a written accent: médico, lâmpada, ônibus. And a written accent always wins over the rules.",
           "table": {
-            "head": ["Word ends in…", "Stress", "Examples", "Accent needed?"],
+            "head": [
+              "Word ends in…",
+              "Stress",
+              "Examples",
+              "Accent needed?"
+            ],
             "rows": [
-              ["a, e, o (+s), am, em", "second-to-last syllable", "ca-sa, ho-mem, jo-vens", "no"],
-              ["i, u, l, r, z, x, ã, ão, im, um", "last syllable", "Bra-sil, pa-pel, fa-lar, fe-liz", "no"],
-              ["anything, stressed third-to-last", "third-to-last syllable", "mé-di-co, lâm-pa-da, ô-ni-bus", "yes, always"],
-              ["any word with an accent", "the accented syllable", "ca-FÉ, vo-CÊ, FÁ-cil", "the accent decides"]
+              [
+                "a, e, o (+s), am, em",
+                "second-to-last syllable",
+                "ca-sa, ho-mem, jo-vens",
+                "no"
+              ],
+              [
+                "i, u, l, r, z, x, ã, ão, im, um",
+                "last syllable",
+                "Bra-sil, pa-pel, fa-lar, fe-liz",
+                "no"
+              ],
+              [
+                "anything, stressed third-to-last",
+                "third-to-last syllable",
+                "mé-di-co, lâm-pa-da, ô-ni-bus",
+                "yes, always"
+              ],
+              [
+                "any word with an accent",
+                "the accented syllable",
+                "ca-FÉ, vo-CÊ, FÁ-cil",
+                "the accent decides"
+              ]
             ]
           },
           "examples": [
-            { "pt": "casa (CA-sa) — paroxítona, no accent", "en": "house — stress on the second-to-last syllable, no accent needed" },
-            { "pt": "café (ca-FÉ) — oxítona ending in e, accent required", "en": "coffee" },
-            { "pt": "fácil (FÁ-cil) — stress on the first syllable, accent required", "en": "easy" },
-            { "pt": "papel (pa-PEL) — oxítona ending in l, no accent needed", "en": "paper" }
+            {
+              "pt": "casa (CA-sa) — paroxítona, no accent",
+              "en": "house — stress on the second-to-last syllable, no accent needed"
+            },
+            {
+              "pt": "café (ca-FÉ) — oxítona ending in e, accent required",
+              "en": "coffee"
+            },
+            {
+              "pt": "fácil (FÁ-cil) — stress on the first syllable, accent required",
+              "en": "easy"
+            },
+            {
+              "pt": "papel (pa-PEL) — oxítona ending in l, no accent needed",
+              "en": "paper"
+            }
           ]
         },
         {
           "type": "sounds",
           "title": "Quebre em sílabas",
           "items": [
-            { "label": "ca-sa", "word": "casa", "tip": "CA-sa — no accent, ends in a" },
-            { "label": "ca-fé", "word": "café", "tip": "ca-FÉ — accent on the last syllable" },
-            { "label": "vo-cê", "word": "você", "tip": "vo-CÊ" },
-            { "label": "fá-cil", "word": "fácil", "tip": "FÁ-cil — accent on the first syllable" },
-            { "label": "mé-di-co", "word": "médico", "tip": "MÉ-di-co — proparoxytone, always accented" },
-            { "label": "ô-ni-bus", "word": "ônibus", "tip": "Ô-ni-bus — bus" },
-            { "label": "lâm-pa-da", "word": "lâmpada", "tip": "LÂM-pa-da — lamp" },
-            { "label": "pa-pel", "word": "papel", "tip": "pa-PEL — paper" },
-            { "label": "bra-sil", "word": "Brasil", "tip": "bra-SIL" },
-            { "label": "ma-nhã", "word": "manhã", "tip": "ma-NHÃ — morning" },
-            { "label": "por-tu-guês", "word": "português", "tip": "por-tu-GUÊS" },
-            { "label": "ir-mã", "word": "irmã", "tip": "ir-MÃ — sister" }
+            {
+              "label": "ca-sa",
+              "word": "casa",
+              "tip": "CA-sa — no accent, ends in a"
+            },
+            {
+              "label": "ca-fé",
+              "word": "café",
+              "tip": "ca-FÉ — accent on the last syllable"
+            },
+            {
+              "label": "vo-cê",
+              "word": "você",
+              "tip": "vo-CÊ"
+            },
+            {
+              "label": "fá-cil",
+              "word": "fácil",
+              "tip": "FÁ-cil — accent on the first syllable"
+            },
+            {
+              "label": "mé-di-co",
+              "word": "médico",
+              "tip": "MÉ-di-co — proparoxytone, always accented"
+            },
+            {
+              "label": "ô-ni-bus",
+              "word": "ônibus",
+              "tip": "Ô-ni-bus — bus"
+            },
+            {
+              "label": "lâm-pa-da",
+              "word": "lâmpada",
+              "tip": "LÂM-pa-da — lamp"
+            },
+            {
+              "label": "pa-pel",
+              "word": "papel",
+              "tip": "pa-PEL — paper"
+            },
+            {
+              "label": "bra-sil",
+              "word": "Brasil",
+              "tip": "bra-SIL"
+            },
+            {
+              "label": "ma-nhã",
+              "word": "manhã",
+              "tip": "ma-NHÃ — morning"
+            },
+            {
+              "label": "por-tu-guês",
+              "word": "português",
+              "tip": "por-tu-GUÊS"
+            },
+            {
+              "label": "ir-mã",
+              "word": "irmã",
+              "tip": "ir-MÃ — sister"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fale em voz alta",
+          "items": [
+            {
+              "pt": "Eu vou de ônibus para o trabalho.",
+              "en": "I go to work by bus."
+            },
+            {
+              "pt": "A água está gelada.",
+              "en": "The water is ice cold."
+            },
+            {
+              "pt": "O café está atrasado.",
+              "en": "The coffee is late — I mean the bus."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "Eu vou de ___ para o trabalho.",
+              "en": "I go to work by bus.",
+              "answer": "ônibus",
+              "choices": [
+                "onibus",
+                "ônibus",
+                "onibos"
+              ]
+            },
+            {
+              "pt": "Eu bebo ___.",
+              "en": "I drink water.",
+              "answer": "água",
+              "choices": [
+                "agua",
+                "água"
+              ]
+            },
+            {
+              "pt": "Eu bebo ___ todo dia.",
+              "en": "I drink coffee every day.",
+              "answer": "café"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Eu bebo água.",
+              "en": "I drink water.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "I drink coffee every day.",
+              "en": "Eu bebo café todo dia.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
           "type": "quiz",
           "title": "Tonicidade",
           "questions": [
-            { "q": "Where is the stress in the word sapato?", "choices": ["SA-pa-to", "sa-PA-to", "sa-pa-TO", "no stress"], "answer": 1, "why": "It ends in o, so the stress falls on the second-to-last syllable: sa-PA-to." },
-            { "q": "Which word must carry an accent?", "choices": ["casa", "papel", "médico", "falar"], "answer": 2, "why": "Médico is stressed on the third-to-last syllable, and proparoxytones are always accented." },
-            { "q": "What does the grave accent mark in vou à praia?", "choices": ["nasality", "a contraction of a + a", "an open vowel", "a plural"], "answer": 1, "why": "Crase: the preposition a plus the article a becomes à." },
-            { "q": "Brasil is stressed on…", "choices": ["the first syllable", "the last syllable", "the middle syllable", "it has one syllable"], "answer": 1, "why": "Words ending in l are stressed on the last syllable: bra-SIL." }
+            {
+              "q": "Where is the stress in the word sapato?",
+              "choices": [
+                "SA-pa-to",
+                "sa-PA-to",
+                "sa-pa-TO",
+                "no stress"
+              ],
+              "answer": 1,
+              "why": "It ends in o, so the stress falls on the second-to-last syllable: sa-PA-to."
+            },
+            {
+              "q": "Which word must carry an accent?",
+              "choices": [
+                "casa",
+                "papel",
+                "médico",
+                "falar"
+              ],
+              "answer": 2,
+              "why": "Médico is stressed on the third-to-last syllable, and proparoxytones are always accented."
+            },
+            {
+              "q": "What does the grave accent mark in vou à praia?",
+              "choices": [
+                "nasality",
+                "a contraction of a + a",
+                "an open vowel",
+                "a plural"
+              ],
+              "answer": 1,
+              "why": "Crase: the preposition a plus the article a becomes à."
+            },
+            {
+              "q": "Brasil is stressed on…",
+              "choices": [
+                "the first syllable",
+                "the last syllable",
+                "the middle syllable",
+                "it has one syllable"
+              ],
+              "answer": 1,
+              "why": "Words ending in l are stressed on the last syllable: bra-SIL."
+            }
           ]
         }
       ]
@@ -562,44 +2003,192 @@
           "type": "sounds",
           "title": "Redução final",
           "items": [
-            { "label": "-o → u", "word": "gato", "ipa": "ˈɡa.tu", "tip": "cat" },
-            { "label": "-o → u", "word": "Rio", "ipa": "ˈʁi.u", "tip": "river / Rio" },
-            { "label": "-e → i", "word": "leite", "ipa": "ˈlej.tʃi", "tip": "milk — note both reductions at once" },
-            { "label": "-e → i", "word": "grande", "ipa": "ˈɡɾɐ̃.dʒi", "tip": "big" },
-            { "label": "di → dji", "word": "dia", "ipa": "ˈdʒi.ɐ", "tip": "day — d before i softens to j" },
-            { "label": "ti → tchi", "word": "tia", "ipa": "ˈtʃi.ɐ", "tip": "aunt — t before i softens to ch" },
-            { "label": "de → dji", "word": "cidade", "ipa": "siˈda.dʒi", "tip": "city" },
-            { "label": "noite", "word": "noite", "ipa": "ˈnoj.tʃi", "tip": "night" },
-            { "label": "-s final", "word": "dois", "ipa": "dojs / dojʃ", "tip": "two — s in Rio; the same s becomes sh in Rio speech" },
-            { "label": "-r final", "word": "falar", "ipa": "faˈlaʁ", "tip": "to speak — throaty in Rio, light r in São Paulo, often dropped in the Northeast" }
+            {
+              "label": "-o → u",
+              "word": "gato",
+              "ipa": "ˈɡa.tu",
+              "tip": "cat"
+            },
+            {
+              "label": "-o → u",
+              "word": "Rio",
+              "ipa": "ˈʁi.u",
+              "tip": "river / Rio"
+            },
+            {
+              "label": "-e → i",
+              "word": "leite",
+              "ipa": "ˈlej.tʃi",
+              "tip": "milk — note both reductions at once"
+            },
+            {
+              "label": "-e → i",
+              "word": "grande",
+              "ipa": "ˈɡɾɐ̃.dʒi",
+              "tip": "big"
+            },
+            {
+              "label": "di → dji",
+              "word": "dia",
+              "ipa": "ˈdʒi.ɐ",
+              "tip": "day — d before i softens to j"
+            },
+            {
+              "label": "ti → tchi",
+              "word": "tia",
+              "ipa": "ˈtʃi.ɐ",
+              "tip": "aunt — t before i softens to ch"
+            },
+            {
+              "label": "de → dji",
+              "word": "cidade",
+              "ipa": "siˈda.dʒi",
+              "tip": "city"
+            },
+            {
+              "label": "noite",
+              "word": "noite",
+              "ipa": "ˈnoj.tʃi",
+              "tip": "night"
+            },
+            {
+              "label": "-s final",
+              "word": "dois",
+              "ipa": "dojs / dojʃ",
+              "tip": "two — s in Rio; the same s becomes sh in Rio speech"
+            },
+            {
+              "label": "-r final",
+              "word": "falar",
+              "ipa": "faˈlaʁ",
+              "tip": "to speak — throaty in Rio, light r in São Paulo, often dropped in the Northeast"
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Ouça a redução",
           "items": [
-            { "pt": "O gato bebe leite.", "en": "The cat drinks milk." },
-            { "pt": "Eu vou à cidade hoje.", "en": "I'm going to the city today." },
-            { "pt": "Minha tia mora no Rio.", "en": "My aunt lives in Rio." },
-            { "pt": "Boa noite, durma bem.", "en": "Good night, sleep well." }
+            {
+              "pt": "O gato bebe leite.",
+              "en": "The cat drinks milk."
+            },
+            {
+              "pt": "Eu vou à cidade hoje.",
+              "en": "I'm going to the city today."
+            },
+            {
+              "pt": "Minha tia mora no Rio.",
+              "en": "My aunt lives in Rio."
+            },
+            {
+              "pt": "Boa noite, durma bem.",
+              "en": "Good night, sleep well."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "O plural de gato é ___.",
+              "en": "The plural of gato is gatos.",
+              "answer": "gatos",
+              "choices": [
+                "gatos",
+                "gatoes",
+                "gato"
+              ]
+            },
+            {
+              "pt": "O plural de mulher é ___.",
+              "en": "The plural of mulher is mulheres.",
+              "answer": "mulheres"
+            },
+            {
+              "pt": "No fim da palavra, o o soa como ___.",
+              "en": "At the end of a word, the o sounds like u.",
+              "answer": "u",
+              "choices": [
+                "u",
+                "o",
+                "a"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "O gato é preto.",
+              "en": "The cat is black.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "The cats are black.",
+              "en": "Os gatos são pretos.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
           "type": "quiz",
           "title": "Sons finais",
           "questions": [
-            { "q": "How does the final o in gato sound?", "choices": ["like the o in go", "like oo in food, short", "silent", "like the o in door"], "answer": 1, "why": "Unstressed final o reduces to a short u sound: gato → gatu." },
-            { "q": "In Brazilian Portuguese, the d in dia sounds like…", "choices": ["d as in day", "the j in jam", "th as in this", "silent"], "answer": 1, "why": "D before i palatalises to the j sound: dia → djia." },
-            { "q": "Leite is pronounced…", "choices": ["LAY-tay", "LEY-tchee", "LEE-tee", "leht"], "answer": 1, "why": "Final -te becomes tchi and final -e becomes i." }
+            {
+              "q": "How does the final o in gato sound?",
+              "choices": [
+                "like the o in go",
+                "like oo in food, short",
+                "silent",
+                "like the o in door"
+              ],
+              "answer": 1,
+              "why": "Unstressed final o reduces to a short u sound: gato → gatu."
+            },
+            {
+              "q": "In Brazilian Portuguese, the d in dia sounds like…",
+              "choices": [
+                "d as in day",
+                "the j in jam",
+                "th as in this",
+                "silent"
+              ],
+              "answer": 1,
+              "why": "D before i palatalises to the j sound: dia → djia."
+            },
+            {
+              "q": "Leite is pronounced…",
+              "choices": [
+                "LAY-tay",
+                "LEY-tchee",
+                "LEE-tee",
+                "leht"
+              ],
+              "answer": 1,
+              "why": "Final -te becomes tchi and final -e becomes i."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Fale naturalmente",
           "items": [
-            { "pt": "Eu gosto de leite com café.", "en": "I like milk with coffee." },
-            { "pt": "Ele mora na cidade grande.", "en": "He lives in the big city." },
-            { "pt": "Boa noite, até amanhã.", "en": "Good night, see you tomorrow." }
+            {
+              "pt": "Eu gosto de leite com café.",
+              "en": "I like milk with coffee."
+            },
+            {
+              "pt": "Ele mora na cidade grande.",
+              "en": "He lives in the big city."
+            },
+            {
+              "pt": "Boa noite, até amanhã.",
+              "en": "Good night, see you tomorrow."
+            }
           ]
         }
       ]
@@ -619,39 +2208,145 @@
           "type": "vocab",
           "title": "Os números",
           "items": [
-            { "pt": "zero", "en": "zero", "pos": "number" },
-            { "pt": "um / uma", "en": "one", "pos": "number", "note": "um before masculine nouns, uma before feminine" },
-            { "pt": "dois / duas", "en": "two", "pos": "number", "note": "dois anos, duas semanas" },
-            { "pt": "três", "en": "three", "pos": "number" },
-            { "pt": "quatro", "en": "four", "pos": "number" },
-            { "pt": "cinco", "en": "five", "pos": "number" },
-            { "pt": "seis", "en": "six", "pos": "number" },
-            { "pt": "sete", "en": "seven", "pos": "number" },
-            { "pt": "oito", "en": "eight", "pos": "number" },
-            { "pt": "nove", "en": "nine", "pos": "number" },
-            { "pt": "dez", "en": "ten", "pos": "number" },
-            { "pt": "onze", "en": "eleven", "pos": "number" },
-            { "pt": "doze", "en": "twelve", "pos": "number" },
-            { "pt": "treze", "en": "thirteen", "pos": "number" },
-            { "pt": "catorze / quatorze", "en": "fourteen", "pos": "number", "note": "both forms are correct; quatorze is more common in speech" },
-            { "pt": "quinze", "en": "fifteen", "pos": "number" },
-            { "pt": "dezesseis", "en": "sixteen", "pos": "number", "note": "Brazilian spelling; Portugal writes dezasseis" },
-            { "pt": "dezessete", "en": "seventeen", "pos": "number" },
-            { "pt": "dezoito", "en": "eighteen", "pos": "number" },
-            { "pt": "dezenove", "en": "nineteen", "pos": "number" },
-            { "pt": "vinte", "en": "twenty", "pos": "number" }
+            {
+              "pt": "zero",
+              "en": "zero",
+              "pos": "number"
+            },
+            {
+              "pt": "um / uma",
+              "en": "one",
+              "pos": "number",
+              "note": "um before masculine nouns, uma before feminine"
+            },
+            {
+              "pt": "dois / duas",
+              "en": "two",
+              "pos": "number",
+              "note": "dois anos, duas semanas"
+            },
+            {
+              "pt": "três",
+              "en": "three",
+              "pos": "number"
+            },
+            {
+              "pt": "quatro",
+              "en": "four",
+              "pos": "number"
+            },
+            {
+              "pt": "cinco",
+              "en": "five",
+              "pos": "number"
+            },
+            {
+              "pt": "seis",
+              "en": "six",
+              "pos": "number"
+            },
+            {
+              "pt": "sete",
+              "en": "seven",
+              "pos": "number"
+            },
+            {
+              "pt": "oito",
+              "en": "eight",
+              "pos": "number"
+            },
+            {
+              "pt": "nove",
+              "en": "nine",
+              "pos": "number"
+            },
+            {
+              "pt": "dez",
+              "en": "ten",
+              "pos": "number"
+            },
+            {
+              "pt": "onze",
+              "en": "eleven",
+              "pos": "number"
+            },
+            {
+              "pt": "doze",
+              "en": "twelve",
+              "pos": "number"
+            },
+            {
+              "pt": "treze",
+              "en": "thirteen",
+              "pos": "number"
+            },
+            {
+              "pt": "catorze / quatorze",
+              "en": "fourteen",
+              "pos": "number",
+              "note": "both forms are correct; quatorze is more common in speech"
+            },
+            {
+              "pt": "quinze",
+              "en": "fifteen",
+              "pos": "number"
+            },
+            {
+              "pt": "dezesseis",
+              "en": "sixteen",
+              "pos": "number",
+              "note": "Brazilian spelling; Portugal writes dezasseis"
+            },
+            {
+              "pt": "dezessete",
+              "en": "seventeen",
+              "pos": "number"
+            },
+            {
+              "pt": "dezoito",
+              "en": "eighteen",
+              "pos": "number"
+            },
+            {
+              "pt": "dezenove",
+              "en": "nineteen",
+              "pos": "number"
+            },
+            {
+              "pt": "vinte",
+              "en": "twenty",
+              "pos": "number"
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Idade e preço",
           "items": [
-            { "pt": "Quantos anos você tem?", "en": "How old are you?" },
-            { "pt": "Eu tenho vinte e cinco anos.", "en": "I'm twenty-five years old." },
-            { "pt": "Meu filho tem três anos.", "en": "My son is three years old." },
-            { "pt": "Quanto custa?", "en": "How much does it cost?" },
-            { "pt": "É dez reais.", "en": "It's ten reais." },
-            { "pt": "Eu quero dois pães, por favor.", "en": "I want two bread rolls, please." }
+            {
+              "pt": "Quantos anos você tem?",
+              "en": "How old are you?"
+            },
+            {
+              "pt": "Eu tenho vinte e cinco anos.",
+              "en": "I'm twenty-five years old."
+            },
+            {
+              "pt": "Meu filho tem três anos.",
+              "en": "My son is three years old."
+            },
+            {
+              "pt": "Quanto custa?",
+              "en": "How much does it cost?"
+            },
+            {
+              "pt": "É dez reais.",
+              "en": "It's ten reais."
+            },
+            {
+              "pt": "Eu quero dois pães, por favor.",
+              "en": "I want two bread rolls, please."
+            }
           ]
         },
         {
@@ -663,18 +2358,121 @@
           "type": "listen",
           "title": "Ouça e escreva",
           "items": [
-            { "pt": "Eu tenho dezenove anos.", "en": "I'm nineteen years old." },
-            { "pt": "São quinze reais, por favor.", "en": "That's fifteen reais, please." },
-            { "pt": "Ela tem quatorze gatos.", "en": "She has fourteen cats." }
+            {
+              "pt": "Eu tenho dezenove anos.",
+              "en": "I'm nineteen years old."
+            },
+            {
+              "pt": "São quinze reais, por favor.",
+              "en": "That's fifteen reais, please."
+            },
+            {
+              "pt": "Ela tem quatorze gatos.",
+              "en": "She has fourteen cats."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fale em voz alta",
+          "items": [
+            {
+              "pt": "Eu tenho dez anos.",
+              "en": "I am ten years old."
+            },
+            {
+              "pt": "São duas horas.",
+              "en": "It is two o'clock."
+            },
+            {
+              "pt": "Eu moro no número onze.",
+              "en": "I live at number eleven."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "Eu tenho ___ anos.",
+              "en": "I am ten years old.",
+              "answer": "dez",
+              "choices": [
+                "dois",
+                "dez",
+                "doze"
+              ]
+            },
+            {
+              "pt": "São ___ horas.",
+              "en": "It is two o'clock.",
+              "answer": "duas"
+            },
+            {
+              "pt": "Um, dois, ___, quatro.",
+              "en": "One, two, three, four.",
+              "answer": "três",
+              "choices": [
+                "três",
+                "tres"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Eu tenho dois irmãos.",
+              "en": "I have two brothers.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "It is three o'clock.",
+              "en": "São três horas.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
           "type": "quiz",
           "title": "Números",
           "questions": [
-            { "q": "Which is sixteen in Brazilian spelling?", "choices": ["dezasseis", "dezesseis", "dezeseis", "deziseis"], "answer": 1, "why": "Brazil writes dezesseis and dezessete; Portugal uses dezasseis and dezassete." },
-            { "q": "How do you say I am thirty years old?", "choices": ["Eu sou trinta anos.", "Eu tenho trinta anos.", "Eu estou trinta anos.", "Eu faço trinta anos de idade."], "answer": 1, "why": "Age uses ter: eu tenho trinta anos." },
-            { "q": "Vinte e dois means…", "choices": ["12", "22", "32", "2"], "answer": 1, "why": "Vinte (20) + e + dois (2). The e joins the parts." }
+            {
+              "q": "Which is sixteen in Brazilian spelling?",
+              "choices": [
+                "dezasseis",
+                "dezesseis",
+                "dezeseis",
+                "deziseis"
+              ],
+              "answer": 1,
+              "why": "Brazil writes dezesseis and dezessete; Portugal uses dezasseis and dezassete."
+            },
+            {
+              "q": "How do you say I am thirty years old?",
+              "choices": [
+                "Eu sou trinta anos.",
+                "Eu tenho trinta anos.",
+                "Eu estou trinta anos.",
+                "Eu faço trinta anos de idade."
+              ],
+              "answer": 1,
+              "why": "Age uses ter: eu tenho trinta anos."
+            },
+            {
+              "q": "Vinte e dois means…",
+              "choices": [
+                "12",
+                "22",
+                "32",
+                "2"
+              ],
+              "answer": 1,
+              "why": "Vinte (20) + e + dois (2). The e joins the parts."
+            }
           ]
         }
       ]
@@ -694,60 +2492,221 @@
           "type": "vocab",
           "title": "Os dias da semana",
           "items": [
-            { "pt": "segunda-feira", "en": "Monday", "pos": "noun", "gender": "f", "note": "in speech usually just segunda" },
-            { "pt": "terça-feira", "en": "Tuesday", "pos": "noun", "gender": "f" },
-            { "pt": "quarta-feira", "en": "Wednesday", "pos": "noun", "gender": "f" },
-            { "pt": "quinta-feira", "en": "Thursday", "pos": "noun", "gender": "f" },
-            { "pt": "sexta-feira", "en": "Friday", "pos": "noun", "gender": "f" },
-            { "pt": "sábado", "en": "Saturday", "pos": "noun", "gender": "m" },
-            { "pt": "domingo", "en": "Sunday", "pos": "noun", "gender": "m" }
+            {
+              "pt": "segunda-feira",
+              "en": "Monday",
+              "pos": "noun",
+              "gender": "f",
+              "note": "in speech usually just segunda"
+            },
+            {
+              "pt": "terça-feira",
+              "en": "Tuesday",
+              "pos": "noun",
+              "gender": "f"
+            },
+            {
+              "pt": "quarta-feira",
+              "en": "Wednesday",
+              "pos": "noun",
+              "gender": "f"
+            },
+            {
+              "pt": "quinta-feira",
+              "en": "Thursday",
+              "pos": "noun",
+              "gender": "f"
+            },
+            {
+              "pt": "sexta-feira",
+              "en": "Friday",
+              "pos": "noun",
+              "gender": "f"
+            },
+            {
+              "pt": "sábado",
+              "en": "Saturday",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "domingo",
+              "en": "Sunday",
+              "pos": "noun",
+              "gender": "m"
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Os meses",
           "items": [
-            { "pt": "janeiro", "en": "January", "pos": "noun", "gender": "m" },
-            { "pt": "fevereiro", "en": "February", "pos": "noun", "gender": "m" },
-            { "pt": "março", "en": "March", "pos": "noun", "gender": "m" },
-            { "pt": "abril", "en": "April", "pos": "noun", "gender": "m" },
-            { "pt": "maio", "en": "May", "pos": "noun", "gender": "m" },
-            { "pt": "junho", "en": "June", "pos": "noun", "gender": "m" },
-            { "pt": "julho", "en": "July", "pos": "noun", "gender": "m" },
-            { "pt": "agosto", "en": "August", "pos": "noun", "gender": "m" },
-            { "pt": "setembro", "en": "September", "pos": "noun", "gender": "m" },
-            { "pt": "outubro", "en": "October", "pos": "noun", "gender": "m" },
-            { "pt": "novembro", "en": "November", "pos": "noun", "gender": "m" },
-            { "pt": "dezembro", "en": "December", "pos": "noun", "gender": "m" }
+            {
+              "pt": "janeiro",
+              "en": "January",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "fevereiro",
+              "en": "February",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "março",
+              "en": "March",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "abril",
+              "en": "April",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "maio",
+              "en": "May",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "junho",
+              "en": "June",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "julho",
+              "en": "July",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "agosto",
+              "en": "August",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "setembro",
+              "en": "September",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "outubro",
+              "en": "October",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "novembro",
+              "en": "November",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "dezembro",
+              "en": "December",
+              "pos": "noun",
+              "gender": "m"
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "As cores",
           "items": [
-            { "pt": "vermelho / vermelha", "en": "red", "pos": "adjective", "example": "O carro é vermelho.", "exampleEn": "The car is red." },
-            { "pt": "azul", "en": "blue", "pos": "adjective", "note": "same form for both genders: um carro azul, uma casa azul" },
-            { "pt": "verde", "en": "green", "pos": "adjective" },
-            { "pt": "amarelo / amarela", "en": "yellow", "pos": "adjective" },
-            { "pt": "preto / preta", "en": "black", "pos": "adjective" },
-            { "pt": "branco / branca", "en": "white", "pos": "adjective" },
-            { "pt": "cinza", "en": "grey", "pos": "adjective" },
-            { "pt": "roxo / roxa", "en": "purple", "pos": "adjective" },
-            { "pt": "rosa", "en": "pink", "pos": "adjective" },
-            { "pt": "laranja", "en": "orange", "pos": "adjective" },
-            { "pt": "marrom", "en": "brown", "pos": "adjective" }
+            {
+              "pt": "vermelho / vermelha",
+              "en": "red",
+              "pos": "adjective",
+              "example": "O carro é vermelho.",
+              "exampleEn": "The car is red."
+            },
+            {
+              "pt": "azul",
+              "en": "blue",
+              "pos": "adjective",
+              "note": "same form for both genders: um carro azul, uma casa azul"
+            },
+            {
+              "pt": "verde",
+              "en": "green",
+              "pos": "adjective"
+            },
+            {
+              "pt": "amarelo / amarela",
+              "en": "yellow",
+              "pos": "adjective"
+            },
+            {
+              "pt": "preto / preta",
+              "en": "black",
+              "pos": "adjective"
+            },
+            {
+              "pt": "branco / branca",
+              "en": "white",
+              "pos": "adjective"
+            },
+            {
+              "pt": "cinza",
+              "en": "grey",
+              "pos": "adjective"
+            },
+            {
+              "pt": "roxo / roxa",
+              "en": "purple",
+              "pos": "adjective"
+            },
+            {
+              "pt": "rosa",
+              "en": "pink",
+              "pos": "adjective"
+            },
+            {
+              "pt": "laranja",
+              "en": "orange",
+              "pos": "adjective"
+            },
+            {
+              "pt": "marrom",
+              "en": "brown",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Quando?",
           "items": [
-            { "pt": "Hoje é segunda-feira.", "en": "Today is Monday." },
-            { "pt": "Amanhã é terça.", "en": "Tomorrow is Tuesday." },
-            { "pt": "Meu aniversário é em março.", "en": "My birthday is in March." },
-            { "pt": "No sábado eu vou à praia.", "en": "On Saturday I'm going to the beach." },
-            { "pt": "A festa é na sexta à noite.", "en": "The party is on Friday night." },
-            { "pt": "O céu está azul hoje.", "en": "The sky is blue today." }
+            {
+              "pt": "Hoje é segunda-feira.",
+              "en": "Today is Monday."
+            },
+            {
+              "pt": "Amanhã é terça.",
+              "en": "Tomorrow is Tuesday."
+            },
+            {
+              "pt": "Meu aniversário é em março.",
+              "en": "My birthday is in March."
+            },
+            {
+              "pt": "No sábado eu vou à praia.",
+              "en": "On Saturday I'm going to the beach."
+            },
+            {
+              "pt": "A festa é na sexta à noite.",
+              "en": "The party is on Friday night."
+            },
+            {
+              "pt": "O céu está azul hoje.",
+              "en": "The sky is blue today."
+            }
           ]
         },
         {
@@ -756,12 +2715,106 @@
           "text": "Days of the week and months are written in lower case in Portuguese: segunda-feira, março, dezembro. The hyphen in -feira is obligatory. Use em + month (em março) and no / na + weekday (no sábado, na segunda)."
         },
         {
+          "type": "speak",
+          "title": "Fale em voz alta",
+          "items": [
+            {
+              "pt": "Hoje é segunda-feira.",
+              "en": "Today is Monday."
+            },
+            {
+              "pt": "O céu está azul.",
+              "en": "The sky is blue."
+            },
+            {
+              "pt": "Meu aniversário é em março.",
+              "en": "My birthday is in March."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "Hoje é ___.",
+              "en": "Today is Monday.",
+              "answer": "segunda-feira",
+              "choices": [
+                "segunda-feira",
+                "segunda feira",
+                "domingo"
+              ]
+            },
+            {
+              "pt": "Meu aniversário é em ___.",
+              "en": "My birthday is in March.",
+              "answer": "março",
+              "choices": [
+                "março",
+                "marco"
+              ]
+            },
+            {
+              "pt": "O céu está ___.",
+              "en": "The sky is blue.",
+              "answer": "azul"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Hoje é segunda-feira.",
+              "en": "Today is Monday.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "The sky is blue.",
+              "en": "O céu está azul.",
+              "direction": "en-pt"
+            }
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Dias, meses, cores",
           "questions": [
-            { "q": "Which day comes after quarta-feira?", "choices": ["terça-feira", "quinta-feira", "sexta-feira", "domingo"], "answer": 1, "why": "The week runs de segunda a domingo: quarta, quinta, sexta." },
-            { "q": "How do you say in July?", "choices": ["no julho", "em julho", "a julho", "de julho"], "answer": 1, "why": "Months take em: em julho, em dezembro." },
-            { "q": "Which colour has the same form for masculine and feminine?", "choices": ["vermelho", "amarelo", "azul", "branco"], "answer": 2, "why": "Azul, verde, cinza, rosa, laranja and marrom do not change: uma camisa azul, um carro azul." }
+            {
+              "q": "Which day comes after quarta-feira?",
+              "choices": [
+                "terça-feira",
+                "quinta-feira",
+                "sexta-feira",
+                "domingo"
+              ],
+              "answer": 1,
+              "why": "The week runs de segunda a domingo: quarta, quinta, sexta."
+            },
+            {
+              "q": "How do you say in July?",
+              "choices": [
+                "no julho",
+                "em julho",
+                "a julho",
+                "de julho"
+              ],
+              "answer": 1,
+              "why": "Months take em: em julho, em dezembro."
+            },
+            {
+              "q": "Which colour has the same form for masculine and feminine?",
+              "choices": [
+                "vermelho",
+                "amarelo",
+                "azul",
+                "branco"
+              ],
+              "answer": 2,
+              "why": "Azul, verde, cinza, rosa, laranja and marrom do not change: uma camisa azul, um carro azul."
+            }
           ]
         }
       ]
@@ -783,24 +2836,70 @@
           "title": "Masculino e feminino",
           "explain": "Every Portuguese noun has a gender, and articles and adjectives have to agree with it. Words ending in -o are usually masculine and words ending in -a usually feminine, but there are many exceptions you learn with the word: o dia, o mapa, o problema, o planeta, a mão, a foto, a moto. Words ending in -ção, -são, -dade and -gem are feminine. Learn each noun together with its article — that is why every noun in this course shows one.",
           "table": {
-            "head": ["Ending", "Usually", "Examples"],
+            "head": [
+              "Ending",
+              "Usually",
+              "Examples"
+            ],
             "rows": [
-              ["-o", "masculine", "o livro, o carro, o gato"],
-              ["-a", "feminine", "a casa, a mesa, a janela"],
-              ["-ção / -são", "feminine", "a nação, a decisão, a televisão"],
-              ["-dade", "feminine", "a cidade, a verdade, a idade"],
-              ["-gem", "feminine", "a viagem, a garagem, a imagem"],
-              ["-ma (Greek origin)", "masculine", "o problema, o sistema, o clima"],
-              ["exceptions", "—", "o dia, o mapa, a mão, a foto"]
+              [
+                "-o",
+                "masculine",
+                "o livro, o carro, o gato"
+              ],
+              [
+                "-a",
+                "feminine",
+                "a casa, a mesa, a janela"
+              ],
+              [
+                "-ção / -são",
+                "feminine",
+                "a nação, a decisão, a televisão"
+              ],
+              [
+                "-dade",
+                "feminine",
+                "a cidade, a verdade, a idade"
+              ],
+              [
+                "-gem",
+                "feminine",
+                "a viagem, a garagem, a imagem"
+              ],
+              [
+                "-ma (Greek origin)",
+                "masculine",
+                "o problema, o sistema, o clima"
+              ],
+              [
+                "exceptions",
+                "—",
+                "o dia, o mapa, a mão, a foto"
+              ]
             ]
           },
           "examples": [
-            { "pt": "O livro é novo, mas a mesa é velha.", "en": "The book is new, but the table is old." },
-            { "pt": "Eu moro na cidade de São Paulo.", "en": "I live in the city of São Paulo." }
+            {
+              "pt": "O livro é novo, mas a mesa é velha.",
+              "en": "The book is new, but the table is old."
+            },
+            {
+              "pt": "Eu moro na cidade de São Paulo.",
+              "en": "I live in the city of São Paulo."
+            }
           ],
           "mistakes": [
-            { "wrong": "A problema é difícil.", "right": "O problema é difícil.", "why": "Problema comes from Greek and is masculine, like o sistema and o clima." },
-            { "wrong": "Eu moro em a cidade.", "right": "Eu moro na cidade.", "why": "Preposition em contracts with the article: em + a = na, em + o = no." }
+            {
+              "wrong": "A problema é difícil.",
+              "right": "O problema é difícil.",
+              "why": "Problema comes from Greek and is masculine, like o sistema and o clima."
+            },
+            {
+              "wrong": "Eu moro em a cidade.",
+              "right": "Eu moro na cidade.",
+              "why": "Preposition em contracts with the article: em + a = na, em + o = no."
+            }
           ]
         },
         {
@@ -809,18 +2908,47 @@
           "title": "Artigos definidos e indefinidos",
           "explain": "Definite articles (o, a, os, as) mean the; indefinite articles (um, uma, uns, umas) mean a or some. Brazilian Portuguese uses definite articles far more than English does — with names (o João, a Maria), with possessive adjectives (o meu carro) and with countries in many cases (o Brasil, a Argentina).",
           "table": {
-            "head": ["", "Masculine", "Feminine"],
+            "head": [
+              "",
+              "Masculine",
+              "Feminine"
+            ],
             "rows": [
-              ["Singular definite", "o livro", "a casa"],
-              ["Plural definite", "os livros", "as casas"],
-              ["Singular indefinite", "um livro", "uma casa"],
-              ["Plural indefinite", "uns livros", "umas casas"]
+              [
+                "Singular definite",
+                "o livro",
+                "a casa"
+              ],
+              [
+                "Plural definite",
+                "os livros",
+                "as casas"
+              ],
+              [
+                "Singular indefinite",
+                "um livro",
+                "uma casa"
+              ],
+              [
+                "Plural indefinite",
+                "uns livros",
+                "umas casas"
+              ]
             ]
           },
           "examples": [
-            { "pt": "O João é meu amigo.", "en": "João is my friend." },
-            { "pt": "Eu preciso de um lápis e uma folha.", "en": "I need a pencil and a sheet of paper." },
-            { "pt": "As crianças estão na escola.", "en": "The children are at school." }
+            {
+              "pt": "O João é meu amigo.",
+              "en": "João is my friend."
+            },
+            {
+              "pt": "Eu preciso de um lápis e uma folha.",
+              "en": "I need a pencil and a sheet of paper."
+            },
+            {
+              "pt": "As crianças estão na escola.",
+              "en": "The children are at school."
+            }
           ]
         },
         {
@@ -829,69 +2957,354 @@
           "title": "O plural",
           "explain": "Most words just add -s. Words ending in a vowel, including nasal vowels, take -s. Words ending in -r, -z or -s take -es. Words ending in -l change to -is. Words ending in -m change to -ns. Words ending in -ão have three possible plurals and you learn them with the word: pão → pães, irmão → irmãos, nação → nações.",
           "table": {
-            "head": ["Singular ends in", "Plural", "Example"],
+            "head": [
+              "Singular ends in",
+              "Plural",
+              "Example"
+            ],
             "rows": [
-              ["vowel or nasal", "+ s", "casa → casas, irmã → irmãs, pão → pães (exception)"],
-              ["-r, -z, -s", "+ es", "mulher → mulheres, luz → luzes, país → países"],
-              ["-l", "-l → -is", "papel → papéis, Brasil → Brasis (rare), fácil → fáceis"],
-              ["-m", "-m → -ns", "homem → homens, jovem → jovens"],
-              ["-ão", "-ões / -ãos / -ães", "nação → nações, irmão → irmãos, pão → pães"],
-              ["-s (word already plural-looking)", "unchanged or -es", "o ônibus → os ônibus, o gás → os gases"]
+              [
+                "vowel or nasal",
+                "+ s",
+                "casa → casas, irmã → irmãs, pão → pães (exception)"
+              ],
+              [
+                "-r, -z, -s",
+                "+ es",
+                "mulher → mulheres, luz → luzes, país → países"
+              ],
+              [
+                "-l",
+                "-l → -is",
+                "papel → papéis, Brasil → Brasis (rare), fácil → fáceis"
+              ],
+              [
+                "-m",
+                "-m → -ns",
+                "homem → homens, jovem → jovens"
+              ],
+              [
+                "-ão",
+                "-ões / -ãos / -ães",
+                "nação → nações, irmão → irmãos, pão → pães"
+              ],
+              [
+                "-s (word already plural-looking)",
+                "unchanged or -es",
+                "o ônibus → os ônibus, o gás → os gases"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Os homens e as mulheres estão aqui.", "en": "The men and the women are here." },
-            { "pt": "Eu comprei dois pães e três pastéis.", "en": "I bought two bread rolls and three pastries." }
+            {
+              "pt": "Os homens e as mulheres estão aqui.",
+              "en": "The men and the women are here."
+            },
+            {
+              "pt": "Eu comprei dois pães e três pastéis.",
+              "en": "I bought two bread rolls and three pastries."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "A família",
           "items": [
-            { "pt": "a mãe", "en": "mother", "pos": "noun", "gender": "f", "example": "Minha mãe é professora.", "exampleEn": "My mother is a teacher." },
-            { "pt": "o pai", "en": "father", "pos": "noun", "gender": "m" },
-            { "pt": "o filho / a filha", "en": "son / daughter", "pos": "noun", "example": "Eu tenho um filho e uma filha.", "exampleEn": "I have a son and a daughter." },
-            { "pt": "o irmão / a irmã", "en": "brother / sister", "pos": "noun", "example": "Meus irmãos moram no Brasil.", "exampleEn": "My brothers live in Brazil." },
-            { "pt": "o avô / a avó", "en": "grandfather / grandmother", "pos": "noun" },
-            { "pt": "o tio / a tia", "en": "uncle / aunt", "pos": "noun" },
-            { "pt": "o primo / a prima", "en": "cousin", "pos": "noun" },
-            { "pt": "o marido", "en": "husband", "pos": "noun", "gender": "m" },
-            { "pt": "a esposa", "en": "wife", "pos": "noun", "gender": "f" },
-            { "pt": "o namorado / a namorada", "en": "boyfriend / girlfriend", "pos": "noun" },
-            { "pt": "o neto / a neta", "en": "grandson / granddaughter", "pos": "noun" },
-            { "pt": "o sogro / a sogra", "en": "father-in-law / mother-in-law", "pos": "noun" },
-            { "pt": "a família", "en": "family", "pos": "noun", "gender": "f", "example": "Minha família é grande.", "exampleEn": "My family is big." },
-            { "pt": "a criança", "en": "child", "pos": "noun", "gender": "f", "note": "used for children of either sex" }
+            {
+              "pt": "a mãe",
+              "en": "mother",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Minha mãe é professora.",
+              "exampleEn": "My mother is a teacher."
+            },
+            {
+              "pt": "o pai",
+              "en": "father",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "o filho / a filha",
+              "en": "son / daughter",
+              "pos": "noun",
+              "example": "Eu tenho um filho e uma filha.",
+              "exampleEn": "I have a son and a daughter."
+            },
+            {
+              "pt": "o irmão / a irmã",
+              "en": "brother / sister",
+              "pos": "noun",
+              "example": "Meus irmãos moram no Brasil.",
+              "exampleEn": "My brothers live in Brazil."
+            },
+            {
+              "pt": "o avô / a avó",
+              "en": "grandfather / grandmother",
+              "pos": "noun"
+            },
+            {
+              "pt": "o tio / a tia",
+              "en": "uncle / aunt",
+              "pos": "noun"
+            },
+            {
+              "pt": "o primo / a prima",
+              "en": "cousin",
+              "pos": "noun"
+            },
+            {
+              "pt": "o marido",
+              "en": "husband",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "a esposa",
+              "en": "wife",
+              "pos": "noun",
+              "gender": "f"
+            },
+            {
+              "pt": "o namorado / a namorada",
+              "en": "boyfriend / girlfriend",
+              "pos": "noun"
+            },
+            {
+              "pt": "o neto / a neta",
+              "en": "grandson / granddaughter",
+              "pos": "noun"
+            },
+            {
+              "pt": "o sogro / a sogra",
+              "en": "father-in-law / mother-in-law",
+              "pos": "noun"
+            },
+            {
+              "pt": "a família",
+              "en": "family",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Minha família é grande.",
+              "exampleEn": "My family is big."
+            },
+            {
+              "pt": "a criança",
+              "en": "child",
+              "pos": "noun",
+              "gender": "f",
+              "note": "used for children of either sex"
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Países e nacionalidades",
           "items": [
-            { "pt": "o Brasil", "en": "Brazil", "pos": "noun", "gender": "m" },
-            { "pt": "os Estados Unidos", "en": "the United States", "pos": "noun" },
-            { "pt": "Portugal", "en": "Portugal", "pos": "noun", "note": "no article in Brazilian usage" },
-            { "pt": "a Argentina", "en": "Argentina", "pos": "noun", "gender": "f" },
-            { "pt": "o México", "en": "Mexico", "pos": "noun", "gender": "m" },
-            { "pt": "a Espanha", "en": "Spain", "pos": "noun", "gender": "f" },
-            { "pt": "a França", "en": "France", "pos": "noun", "gender": "f" },
-            { "pt": "a Itália", "en": "Italy", "pos": "noun", "gender": "f" },
-            { "pt": "a Alemanha", "en": "Germany", "pos": "noun", "gender": "f" },
-            { "pt": "o Japão", "en": "Japan", "pos": "noun", "gender": "m" },
-            { "pt": "brasileiro / brasileira", "en": "Brazilian", "pos": "adjective" },
-            { "pt": "americano / americana", "en": "American", "pos": "adjective" },
-            { "pt": "português / portuguesa", "en": "Portuguese", "pos": "adjective" }
+            {
+              "pt": "o Brasil",
+              "en": "Brazil",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "os Estados Unidos",
+              "en": "the United States",
+              "pos": "noun"
+            },
+            {
+              "pt": "Portugal",
+              "en": "Portugal",
+              "pos": "noun",
+              "note": "no article in Brazilian usage"
+            },
+            {
+              "pt": "a Argentina",
+              "en": "Argentina",
+              "pos": "noun",
+              "gender": "f"
+            },
+            {
+              "pt": "o México",
+              "en": "Mexico",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "a Espanha",
+              "en": "Spain",
+              "pos": "noun",
+              "gender": "f"
+            },
+            {
+              "pt": "a França",
+              "en": "France",
+              "pos": "noun",
+              "gender": "f"
+            },
+            {
+              "pt": "a Itália",
+              "en": "Italy",
+              "pos": "noun",
+              "gender": "f"
+            },
+            {
+              "pt": "a Alemanha",
+              "en": "Germany",
+              "pos": "noun",
+              "gender": "f"
+            },
+            {
+              "pt": "o Japão",
+              "en": "Japan",
+              "pos": "noun",
+              "gender": "m"
+            },
+            {
+              "pt": "brasileiro / brasileira",
+              "en": "Brazilian",
+              "pos": "adjective"
+            },
+            {
+              "pt": "americano / americana",
+              "en": "American",
+              "pos": "adjective"
+            },
+            {
+              "pt": "português / portuguesa",
+              "en": "Portuguese",
+              "pos": "adjective"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fale em voz alta",
+          "items": [
+            {
+              "pt": "O problema é difícil.",
+              "en": "The problem is difficult."
+            },
+            {
+              "pt": "As crianças estão na escola.",
+              "en": "The children are at school."
+            },
+            {
+              "pt": "Eu moro na cidade de São Paulo.",
+              "en": "I live in the city of São Paulo."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "___ problema é difícil.",
+              "en": "The problem is difficult.",
+              "answer": "O",
+              "choices": [
+                "O",
+                "A",
+                "Um"
+              ]
+            },
+            {
+              "pt": "As ___ estão na escola.",
+              "en": "The children are at school.",
+              "answer": "crianças",
+              "choices": [
+                "crianças",
+                "criançãs"
+              ]
+            },
+            {
+              "pt": "Eu moro ___ cidade.",
+              "en": "I live in the city.",
+              "answer": "na",
+              "choices": [
+                "na",
+                "no",
+                "em a"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Os homens estão aqui.",
+              "en": "The men are here.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "I live in the city.",
+              "en": "Eu moro na cidade.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
           "type": "quiz",
           "title": "Gênero e plural",
           "questions": [
-            { "q": "Which article goes with problema?", "choices": ["a", "o", "as", "uma"], "answer": 1, "why": "Problema is masculine: o problema, os problemas." },
-            { "q": "What is the plural of mulher?", "choices": ["mulhers", "mulheres", "mulhere", "mulhers"], "answer": 1, "why": "Words ending in -r take -es: mulher → mulheres." },
-            { "q": "What is the plural of pão?", "choices": ["pãos", "pães", "pões", "pãens"], "answer": 1, "why": "Pão → pães. Irmão → irmãos and nação → nações show the other two patterns." },
-            { "q": "Which is correct?", "choices": ["Eu moro em a cidade.", "Eu moro na cidade.", "Eu moro no cidade.", "Eu moro a cidade."], "answer": 1, "why": "Em + a contracts to na, because cidade is feminine." },
-            { "q": "The plural of homem is…", "choices": ["homems", "homens", "homes", "homemes"], "answer": 1, "why": "Final -m becomes -ns: homem → homens, jovem → jovens." }
+            {
+              "q": "Which article goes with problema?",
+              "choices": [
+                "a",
+                "o",
+                "as",
+                "uma"
+              ],
+              "answer": 1,
+              "why": "Problema is masculine: o problema, os problemas."
+            },
+            {
+              "q": "What is the plural of mulher?",
+              "choices": [
+                "mulhers",
+                "mulheres",
+                "mulhere",
+                "mulher"
+              ],
+              "answer": 1,
+              "why": "Words ending in -r take -es: mulher → mulheres."
+            },
+            {
+              "q": "What is the plural of pão?",
+              "choices": [
+                "pãos",
+                "pães",
+                "pões",
+                "pãens"
+              ],
+              "answer": 1,
+              "why": "Pão → pães. Irmão → irmãos and nação → nações show the other two patterns."
+            },
+            {
+              "q": "Which is correct?",
+              "choices": [
+                "Eu moro em a cidade.",
+                "Eu moro na cidade.",
+                "Eu moro no cidade.",
+                "Eu moro a cidade."
+              ],
+              "answer": 1,
+              "why": "Em + a contracts to na, because cidade is feminine."
+            },
+            {
+              "q": "The plural of homem is…",
+              "choices": [
+                "homems",
+                "homens",
+                "homes",
+                "homemes"
+              ],
+              "answer": 1,
+              "why": "Final -m becomes -ns: homem → homens, jovem → jovens."
+            }
           ]
         }
       ]
@@ -913,26 +3326,176 @@
           "text": "This checkpoint covers everything in Stage 1. Do it out loud. If you stumble on a sound, go back to that lesson — the audio is still there. You are ready for Stage 2 when you can read a new word without guessing and speak about yourself for half a minute without stopping."
         },
         {
+          "type": "fill",
+          "title": "Complete as frases",
+          "items": [
+            {
+              "pt": "Eu ___ brasileiro.",
+              "en": "I am Brazilian.",
+              "answer": "sou",
+              "choices": [
+                "sou",
+                "estou",
+                "é"
+              ]
+            },
+            {
+              "pt": "Eu ___ vinte anos.",
+              "en": "I am twenty years old.",
+              "answer": "tenho",
+              "choices": [
+                "sou",
+                "tenho",
+                "estou"
+              ]
+            },
+            {
+              "pt": "Boa ___! Até amanhã.",
+              "en": "Good night! See you tomorrow.",
+              "answer": "noite"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Meu nome é Alex e eu sou dos Estados Unidos.",
+              "en": "My name is Alex and I am from the United States.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "I don't understand. Can you repeat, please?",
+              "en": "Eu não entendo. Você pode repetir, por favor?",
+              "direction": "en-pt"
+            }
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Revisão do Stage 1",
           "questions": [
-            { "q": "Which greeting do you use at 9 p.m.?", "choices": ["Bom dia", "Boa tarde", "Boa noite", "Até logo"], "answer": 2, "why": "Boa noite covers the evening and the night." },
-            { "q": "How is the letter R named?", "choices": ["erre", "erre duplo", "ar", "erre curto"], "answer": 0, "why": "The letter is erre. The sound is another matter entirely." },
-            { "q": "Which word contains a nasal vowel?", "choices": ["casa", "mãe", "bola", "uva"], "answer": 1, "why": "Mãe has the nasal diphthong ãe." },
-            { "q": "Carro and caro differ in…", "choices": ["the vowel", "the r sound", "the stress only", "nothing"], "answer": 1, "why": "Carro has the long throaty r; caro has a single tap." },
-            { "q": "Where is the stress in the word ônibus?", "choices": ["Ô-ni-bus", "o-NI-bus", "o-ni-BUS", "it varies"], "answer": 0, "why": "It is proparoxytone, so it must carry an accent." },
-            { "q": "How do you say I am twenty years old?", "choices": ["Eu sou vinte anos.", "Eu tenho vinte anos.", "Eu estou vinte anos.", "Eu fico vinte anos."], "answer": 1, "why": "Age uses ter." },
-            { "q": "Which day is domingo?", "choices": ["Saturday", "Sunday", "Monday", "Friday"], "answer": 1, "why": "The week ends on domingo." },
-            { "q": "The plural of país is…", "choices": ["países", "paiss", "paises", "paísses"], "answer": 0, "why": "País ends in -s and takes -es, with the accent kept: países." },
-            { "q": "Gato is heard as…", "choices": ["GA-to with a full o", "GA-tu", "ga-TO", "GAY-to"], "answer": 1, "why": "Final unstressed o reduces to u." },
-            { "q": "Which phrase means nice to meet you?", "choices": ["De nada.", "Prazer em conhecer você.", "Com licença.", "Até amanhã."], "answer": 1, "why": "Prazer em conhecer você, or simply muito prazer." }
+            {
+              "q": "Which greeting do you use at 9 p.m.?",
+              "choices": [
+                "Bom dia",
+                "Boa tarde",
+                "Boa noite",
+                "Até logo"
+              ],
+              "answer": 2,
+              "why": "Boa noite covers the evening and the night."
+            },
+            {
+              "q": "How is the letter R named?",
+              "choices": [
+                "erre",
+                "erre duplo",
+                "ar",
+                "erre curto"
+              ],
+              "answer": 0,
+              "why": "The letter is erre. The sound is another matter entirely."
+            },
+            {
+              "q": "Which word contains a nasal vowel?",
+              "choices": [
+                "casa",
+                "mãe",
+                "bola",
+                "uva"
+              ],
+              "answer": 1,
+              "why": "Mãe has the nasal diphthong ãe."
+            },
+            {
+              "q": "Carro and caro differ in…",
+              "choices": [
+                "the vowel",
+                "the r sound",
+                "the stress only",
+                "nothing"
+              ],
+              "answer": 1,
+              "why": "Carro has the long throaty r; caro has a single tap."
+            },
+            {
+              "q": "Where is the stress in the word ônibus?",
+              "choices": [
+                "Ô-ni-bus",
+                "o-NI-bus",
+                "o-ni-BUS",
+                "it varies"
+              ],
+              "answer": 0,
+              "why": "It is proparoxytone, so it must carry an accent."
+            },
+            {
+              "q": "How do you say I am twenty years old?",
+              "choices": [
+                "Eu sou vinte anos.",
+                "Eu tenho vinte anos.",
+                "Eu estou vinte anos.",
+                "Eu fico vinte anos."
+              ],
+              "answer": 1,
+              "why": "Age uses ter."
+            },
+            {
+              "q": "Which day is domingo?",
+              "choices": [
+                "Saturday",
+                "Sunday",
+                "Monday",
+                "Friday"
+              ],
+              "answer": 1,
+              "why": "The week ends on domingo."
+            },
+            {
+              "q": "The plural of país is…",
+              "choices": [
+                "países",
+                "paiss",
+                "paises",
+                "paísses"
+              ],
+              "answer": 0,
+              "why": "País ends in -s and takes -es, with the accent kept: países."
+            },
+            {
+              "q": "Gato is heard as…",
+              "choices": [
+                "GA-to with a full o",
+                "GA-tu",
+                "ga-TO",
+                "GAY-to"
+              ],
+              "answer": 1,
+              "why": "Final unstressed o reduces to u."
+            },
+            {
+              "q": "Which phrase means nice to meet you?",
+              "choices": [
+                "De nada.",
+                "Prazer em conhecer você.",
+                "Com licença.",
+                "Até amanhã."
+              ],
+              "answer": 1,
+              "why": "Prazer em conhecer você, or simply muito prazer."
+            }
           ]
         },
         {
           "type": "speak",
           "title": "Apresente-se",
           "items": [
-            { "pt": "Olá! Meu nome é Alex. Eu sou dos Estados Unidos e eu moro em Chicago. Eu tenho trinta anos. Eu estou aprendendo português e eu gosto muito. Prazer em conhecer você!", "en": "Hello! My name is Alex. I'm from the United States and I live in Chicago. I'm thirty years old. I'm learning Portuguese and I like it a lot. Nice to meet you!" }
+            {
+              "pt": "Olá! Meu nome é Alex. Eu sou dos Estados Unidos e eu moro em Chicago. Eu tenho trinta anos. Eu estou aprendendo português e eu gosto muito. Prazer em conhecer você!",
+              "en": "Hello! My name is Alex. I'm from the United States and I live in Chicago. I'm thirty years old. I'm learning Portuguese and I like it a lot. Nice to meet you!"
+            }
           ]
         },
         {

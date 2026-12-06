@@ -28,6 +28,12 @@ object SpeechMatch {
 
     fun matched(matches: List<WordMatch>): Int = matches.count { it.ok }
 
+    /** Whole-text equality ignoring case, accents, punctuation and spacing. */
+    fun sameText(a: String, b: String): Boolean {
+        val left = tokens(a).joinToString(" ")
+        return left.isNotEmpty() && left == tokens(b).joinToString(" ")
+    }
+
     private fun rawWords(text: String): List<String> =
         text.split(WHITESPACE).map { PUNCTUATION.replace(it, "") }.filter { it.isNotEmpty() }
 

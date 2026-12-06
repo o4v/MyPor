@@ -61,6 +61,34 @@
           ]
         },
         {
+          "type": "speak",
+          "title": "Leia o texto e o comentário",
+          "items": [
+            {"pt": "Ao verme que primeiro roeu as frias carnes do meu cadáver dedico estas memórias póstumas.", "en": "To the worm that first gnawed at the cold flesh of my corpse, I dedicate these posthumous memoirs."},
+            {"pt": "O narrador de Brás Cubas já está morto quando começa a contar a própria vida.", "en": "The narrator of Brás Cubas is already dead when he starts telling his own life."},
+            {"pt": "A ironia machadiana critica a sociedade de favores e de aparências.", "en": "Machadian irony criticises the society of favours and appearances."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Machado e o Realismo",
+          "items": [
+            {"pt": "Memórias Póstumas de Brás Cubas foi publicado em ___.", "en": "Memórias Póstumas de Brás Cubas was published in 1881.", "answer": "1881", "choices": ["1836", "1881", "1922"], "note": "Marco do Realismo brasileiro."},
+            {"pt": "O narrador de Brás Cubas se apresenta como um ___ autor.", "en": "The narrator presents himself as a dead author.", "answer": "defunto", "note": "Defunto autor é a fórmula dele."},
+            {"pt": "Em Dom Casmurro, Bento Santiago é um narrador não ___.", "en": "In Dom Casmurro, Bento Santiago is an unreliable narrator.", "answer": "confiável", "choices": ["confiável", "onisciente", "onipresente"], "note": "Tudo passa pelo ciúme dele."},
+            {"pt": "O Realismo brasileiro começa com a obra de ___ de Assis.", "en": "Brazilian Realism begins with the work of Machado de Assis.", "answer": "Machado"}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "O romance faz crítica social pelo riso.", "en": "The novel delivers social critique through laughter.", "direction": "pt-en"},
+            {"pt": "The narrator is unreliable.", "en": "O narrador não é confiável.", "direction": "en-pt"},
+            {"pt": "A sociedade de favores sustenta o personagem.", "en": "The favour economy sustains the character.", "direction": "pt-en"}
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Machado e o Realismo",
           "questions": [
@@ -177,6 +205,34 @@
           "examples": [
             { "pt": "Leia devagar e em voz alta; a pausa é parte do sentido.", "en": "Read slowly and aloud; the pause is part of the meaning." },
             { "pt": "Não procure rima; procure o ritmo da frase.", "en": "Don't look for rhyme; look for the rhythm of the sentence." }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Modernismo em voz alta",
+          "items": [
+            {"pt": "A Semana de Arte Moderna aconteceu em São Paulo, em fevereiro de 1922.", "en": "The Modern Art Week took place in São Paulo in February 1922."},
+            {"pt": "O Manifesto Antropófago propõe devorar a cultura europeia em vez de imitá-la.", "en": "The Anthropophagic Manifesto proposes devouring European culture instead of imitating it."},
+            {"pt": "O projeto modernista aproximou a escrita da fala brasileira.", "en": "The modernist project brought writing closer to Brazilian speech."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "1922 e a língua",
+          "items": [
+            {"pt": "A Semana de Arte Moderna ocorreu em ___.", "en": "The Modern Art Week took place in 1922.", "answer": "1922", "choices": ["1881", "1922", "1930"]},
+            {"pt": "O Manifesto ___ foi escrito por Oswald de Andrade.", "en": "The Anthropophagic Manifesto was written by Oswald de Andrade.", "answer": "Antropófago", "choices": ["Antropófago", "Realista", "Romântico"], "note": "Publicado em 1928."},
+            {"pt": "O modernismo valorizou o ___ livre.", "en": "Modernism valued free verse.", "answer": "verso", "choices": ["verso", "soneto", "acordo"], "note": "Verso livre, sem métrica fixa."},
+            {"pt": "A ___ nacional é um tema central do movimento.", "en": "National identity is a central theme of the movement.", "answer": "identidade"}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "Ler verso livre exige atenção ao ritmo da frase.", "en": "Reading free verse requires attention to the rhythm of the sentence.", "direction": "pt-en"},
+            {"pt": "The Modernists wanted to break with academicism.", "en": "Os modernistas queriam romper com o academicismo.", "direction": "en-pt"},
+            {"pt": "O Brasil devora a cultura europeia em vez de imitá-la.", "en": "Brazil devours European culture instead of imitating it.", "direction": "pt-en"}
           ]
         },
         {
@@ -300,6 +356,34 @@
           ]
         },
         {
+          "type": "speak",
+          "title": "A sintaxe de Clarice em voz alta",
+          "items": [
+            {"pt": "Não era tristeza, era uma espécie de cansaço lúcido.", "en": "It wasn't sadness, it was a kind of lucid tiredness."},
+            {"pt": "Ela olhou o relógio e pensou que talvez estivesse atrasada por dentro.", "en": "She looked at the clock and thought that perhaps she was late inside."},
+            {"pt": "A narrativa de Clarice acontece por dentro das personagens.", "en": "Clarice's narrative happens inside the characters."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Interioridade",
+          "items": [
+            {"pt": "O momento de revelação súbita na narrativa chama-se ___.", "en": "The moment of sudden revelation in narrative is called an epiphany.", "answer": "epifania", "choices": ["epifania", "metáfora", "paráfrase"]},
+            {"pt": "Clarice usa o ___ interior para mostrar o pensamento.", "en": "Clarice uses interior monologue to show thought.", "answer": "monólogo"},
+            {"pt": "A personagem faz uma tarefa ___ quando algo se revela.", "en": "The character is doing an everyday task when something is revealed.", "answer": "cotidiana", "choices": ["cotidiana", "heroica", "jurídica"]},
+            {"pt": "Não era tristeza, era uma espécie de cansaço ___.", "en": "It wasn't sadness, it was a kind of lucid tiredness.", "answer": "lúcido", "choices": ["lúcido", "escuro", "antigo"]}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "Não era tristeza, era uma espécie de cansaço lúcido.", "en": "It wasn't sadness, it was a kind of lucid tiredness.", "direction": "pt-en"},
+            {"pt": "The story happens inside the character.", "en": "A história acontece dentro da personagem.", "direction": "en-pt"},
+            {"pt": "O detalhe insignificante transforma o dia.", "en": "The insignificant detail transforms the day.", "direction": "pt-en"}
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Ler Clarice",
           "questions": [
@@ -418,6 +502,34 @@
           "examples": [
             { "pt": "Graciliano: sujeito, verbo, objeto. Nada mais. A frase parece pedra.", "en": "Graciliano: subject, verb, object. Nothing more. The sentence looks like stone." },
             { "pt": "Rosa: a frase se dobra, retoma, inventa uma palavra e segue adiante.", "en": "Rosa: the sentence folds, doubles back, invents a word and moves on." }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Dois sertões em voz alta",
+          "items": [
+            {"pt": "A prosa de Vidas Secas imita a seca: frases curtas e quase nenhum adjetivo.", "en": "The prose of Vidas Secas imitates the drought: short sentences and almost no adjectives."},
+            {"pt": "Guimarães Rosa inventa palavras e dobra a sintaxe.", "en": "Guimarães Rosa invents words and bends syntax."},
+            {"pt": "O retirante atravessa o sertão em busca de água e de trabalho.", "en": "The migrant crosses the backlands in search of water and work."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Regionalismo",
+          "items": [
+            {"pt": "Vidas Secas foi escrito por Graciliano ___.", "en": "Vidas Secas was written by Graciliano Ramos.", "answer": "Ramos"},
+            {"pt": "Guimarães Rosa é conhecido pelos ___ — palavras inventadas.", "en": "Guimarães Rosa is known for his coinages — invented words.", "answer": "neologismos", "choices": ["neologismos", "arcaísmos", "empréstimos"]},
+            {"pt": "A prosa de Graciliano usa frases ___.", "en": "Graciliano's prose uses short sentences.", "answer": "curtas", "choices": ["curtas", "longas", "rimadas"], "note": "A frase imita a paisagem seca."},
+            {"pt": "A pessoa que migra por causa da seca é o ___.", "en": "The person who migrates because of the drought is the retirante.", "answer": "retirante", "choices": ["retirante", "jagunço", "coronel"]}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "A frase parece pedra.", "en": "\"The sentence looks like stone.\"", "direction": "pt-en"},
+            {"pt": "Rosa's sentence folds back on itself.", "en": "A frase de Rosa se dobra sobre si mesma.", "direction": "en-pt"},
+            {"pt": "O sertão é um espaço interior antes de ser geografia.", "en": "The sertão is an inner space before it is geography.", "direction": "pt-en"}
           ]
         },
         {
@@ -546,6 +658,34 @@
           ]
         },
         {
+          "type": "speak",
+          "title": "Vozes e citações",
+          "items": [
+            {"pt": "Segundo Conceição Evaristo, a escrevivência parte da experiência da comunidade.", "en": "According to Conceição Evaristo, escrevivência starts from the community's experience."},
+            {"pt": "Como argumenta Ailton Krenak, é preciso adiar o fim do mundo.", "en": "As Ailton Krenak argues, we must postpone the end of the world."},
+            {"pt": "Do tupi vêm palavras do cotidiano brasileiro.", "en": "Words of Brazilian everyday life come from Tupi."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Cultura afro-brasileira e indígena",
+          "items": [
+            {"pt": "O conceito de ___ foi proposto por Conceição Evaristo.", "en": "The concept of escrevivência was proposed by Conceição Evaristo.", "answer": "escrevivência"},
+            {"pt": "Segundo ___ Evaristo, a escrita parte da comunidade.", "en": "According to Conceição Evaristo, writing starts from the community.", "answer": "Conceição"},
+            {"pt": "Krenak escreve sobre adiar o ___ do mundo.", "en": "Krenak writes about postponing the end of the world.", "answer": "fim", "choices": ["fim", "meio", "começo"]},
+            {"pt": "Do ___ vêm palavras como mingau e pipoca.", "en": "Words such as mingau and pipoca come from Tupi.", "answer": "tupi", "choices": ["tupi", "latim", "grego"]}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "A literatura afro-brasileira não é um apêndice recente.", "en": "Afro-Brazilian literature is not a recent appendage.", "direction": "pt-en"},
+            {"pt": "According to the author, language carries history.", "en": "Segundo o autor, a língua carrega história.", "direction": "en-pt"},
+            {"pt": "O racismo estrutural aparece na linguagem.", "en": "Structural racism shows up in language.", "direction": "pt-en"}
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Autoria e contexto",
           "questions": [
@@ -646,6 +786,34 @@
           "mistakes": [
             { "wrong": "Dizer que o português de Portugal é \"mais correto\".", "right": "São duas normas nacionais, cada uma com sua gramática.", "why": "Standard written Portuguese is shared; spoken norms differ legitimately." },
             { "wrong": "Misturar \"tu\" com verbo de 3ª pessoa em texto formal brasileiro.", "right": "Em registro formal, use você ou o senhor.", "why": "Tu + 3rd person is regional speech, not formal writing." }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Português brasileiro e europeu",
+          "items": [
+            {"pt": "No Brasil, dizemos a gente está falando; em Portugal, estamos a falar.", "en": "In Brazil we say a gente está falando; in Portugal, estamos a falar."},
+            {"pt": "O acordo ortográfico unificou a grafia nos países de língua portuguesa.", "en": "The orthographic agreement unified spelling across Portuguese-speaking countries."},
+            {"pt": "O contato com línguas africanas e indígenas transformou o português brasileiro.", "en": "Contact with African and Indigenous languages transformed Brazilian Portuguese."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "História da língua",
+          "items": [
+            {"pt": "Em Portugal, diz-se estamos ___ falar.", "en": "In Portugal they say estamos a falar.", "answer": "a", "choices": ["a", "para", "de"], "note": "Gerúndio no Brasil, a + infinitivo em Portugal."},
+            {"pt": "A língua geral era baseada no ___.", "en": "The general language was based on Tupi.", "answer": "tupi", "choices": ["tupi", "espanhol", "francês"]},
+            {"pt": "O ___ ortográfico de 1990 unificou a grafia.", "en": "The 1990 orthographic agreement unified spelling.", "answer": "acordo"},
+            {"pt": "Chamar uma variedade linguística de errada é ___ linguístico.", "en": "Calling a language variety wrong is linguistic prejudice.", "answer": "preconceito"}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "Ele me ligou ontem.", "en": "He called me yesterday.", "direction": "pt-en"},
+            {"pt": "We are talking about that now.", "en": "A gente está falando disso agora.", "direction": "en-pt"},
+            {"pt": "A norma culta é uma variedade entre outras.", "en": "The standard norm is one variety among others.", "direction": "pt-en"}
           ]
         },
         {

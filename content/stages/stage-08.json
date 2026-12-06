@@ -46,18 +46,99 @@
           "type": "vocab",
           "title": "Vocabulário de telejornal",
           "items": [
-            { "pt": "a manchete", "en": "the headline", "pos": "noun", "gender": "f", "example": "A manchete do jornal de hoje é a greve dos caminhoneiros.", "exampleEn": "Today's newspaper headline is the truckers' strike." },
-            { "pt": "o plantão", "en": "the breaking-news desk / on-call shift", "pos": "noun", "gender": "m", "example": "O plantão interrompeu a programação para dar a notícia.", "exampleEn": "The breaking-news desk interrupted the schedule to report it." },
-            { "pt": "ao vivo", "en": "live (on air)", "pos": "adverb", "example": "A repórter está ao vivo no local do acidente.", "exampleEn": "The reporter is live at the scene of the accident." },
-            { "pt": "a cobertura", "en": "the coverage", "pos": "noun", "gender": "f", "example": "A cobertura das eleições durou a noite inteira.", "exampleEn": "The election coverage lasted all night." },
-            { "pt": "o repórter / a repórter", "en": "the reporter", "pos": "noun", "example": "O repórter entrevistou três moradores.", "exampleEn": "The reporter interviewed three residents." },
-            { "pt": "o âncora", "en": "the news anchor", "pos": "noun", "gender": "m", "example": "A âncora conduziu o debate com calma.", "exampleEn": "The anchor led the debate calmly." },
-            { "pt": "a vítima", "en": "the victim", "pos": "noun", "gender": "f", "example": "As vítimas foram atendidas no local.", "exampleEn": "The victims were treated on the spot." },
-            { "pt": "o prejuízo", "en": "the damage, financial loss", "pos": "noun", "gender": "m", "example": "O prejuízo com a enchente foi enorme.", "exampleEn": "The loss caused by the flood was enormous." },
-            { "pt": "o alerta", "en": "the warning, alert", "pos": "noun", "gender": "m", "example": "A cidade recebeu um alerta de tempestade.", "exampleEn": "The city received a storm warning." },
-            { "pt": "o temporal", "en": "the storm, downpour", "pos": "noun", "gender": "m", "example": "Um temporal derrubou árvores na avenida.", "exampleEn": "A storm brought down trees on the avenue." },
-            { "pt": "o morador / a moradora", "en": "the resident", "pos": "noun", "example": "Os moradores reclamaram da falta de energia.", "exampleEn": "The residents complained about the power cut." },
-            { "pt": "a Defesa Civil", "en": "the Civil Defence agency", "pos": "proper noun", "gender": "f", "example": "A Defesa Civil pediu que as pessoas evitassem a região.", "exampleEn": "Civil Defence asked people to avoid the area." }
+            {
+              "pt": "a manchete",
+              "en": "the headline",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A manchete do jornal de hoje é a greve dos caminhoneiros.",
+              "exampleEn": "Today's newspaper headline is the truckers' strike."
+            },
+            {
+              "pt": "o plantão",
+              "en": "the breaking-news desk / on-call shift",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O plantão interrompeu a programação para dar a notícia.",
+              "exampleEn": "The breaking-news desk interrupted the schedule to report it."
+            },
+            {
+              "pt": "ao vivo",
+              "en": "live (on air)",
+              "pos": "adverb",
+              "example": "A repórter está ao vivo no local do acidente.",
+              "exampleEn": "The reporter is live at the scene of the accident."
+            },
+            {
+              "pt": "a cobertura",
+              "en": "the coverage",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A cobertura das eleições durou a noite inteira.",
+              "exampleEn": "The election coverage lasted all night."
+            },
+            {
+              "pt": "o repórter / a repórter",
+              "en": "the reporter",
+              "pos": "noun",
+              "example": "O repórter entrevistou três moradores.",
+              "exampleEn": "The reporter interviewed three residents."
+            },
+            {
+              "pt": "o âncora",
+              "en": "the news anchor",
+              "pos": "noun",
+              "gender": "m",
+              "example": "A âncora conduziu o debate com calma.",
+              "exampleEn": "The anchor led the debate calmly."
+            },
+            {
+              "pt": "a vítima",
+              "en": "the victim",
+              "pos": "noun",
+              "gender": "f",
+              "example": "As vítimas foram atendidas no local.",
+              "exampleEn": "The victims were treated on the spot."
+            },
+            {
+              "pt": "o prejuízo",
+              "en": "the damage, financial loss",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O prejuízo com a enchente foi enorme.",
+              "exampleEn": "The loss caused by the flood was enormous."
+            },
+            {
+              "pt": "o alerta",
+              "en": "the warning, alert",
+              "pos": "noun",
+              "gender": "m",
+              "example": "A cidade recebeu um alerta de tempestade.",
+              "exampleEn": "The city received a storm warning."
+            },
+            {
+              "pt": "o temporal",
+              "en": "the storm, downpour",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Um temporal derrubou árvores na avenida.",
+              "exampleEn": "A storm brought down trees on the avenue."
+            },
+            {
+              "pt": "o morador / a moradora",
+              "en": "the resident",
+              "pos": "noun",
+              "example": "Os moradores reclamaram da falta de energia.",
+              "exampleEn": "The residents complained about the power cut."
+            },
+            {
+              "pt": "a Defesa Civil",
+              "en": "the Civil Defence agency",
+              "pos": "proper noun",
+              "gender": "f",
+              "example": "A Defesa Civil pediu que as pessoas evitassem a região.",
+              "exampleEn": "Civil Defence asked people to avoid the area."
+            }
           ]
         },
         {
@@ -66,25 +147,159 @@
           "title": "Impersonal reporting: quem fez, ninguém diz",
           "explain": "News Portuguese hides the agent. Instead of \"a chuva alagou três ruas\", the bulletin says \"três ruas foram alagadas\" (passive) or \"registraram-se três alagamentos\" (impersonal se). The verb goes to the third person plural with no subject, and the source is named with segundo / de acordo com / conforme. Learn these frames and you stop translating word by word and start hearing structure.",
           "table": {
-            "head": ["Structure", "Example", "Effect"],
+            "head": [
+              "Structure",
+              "Example",
+              "Effect"
+            ],
             "rows": [
-              ["Passive: ser + participle", "Duas pessoas foram levadas ao hospital.", "Focus on what happened, not who did it"],
-              ["Impersonal se", "Registraram-se quarenta ocorrências.", "Sounds official and neutral"],
-              ["Active with plural verb", "Levaram os feridos ao hospital.", "Colloquial, agent deliberately vague"],
-              ["Source frame", "Segundo a Defesa Civil, ...", "Attributes the claim"],
-              ["Source frame", "De acordo com o Corpo de Bombeiros, ...", "Same, slightly more formal"],
-              ["Hearsay", "A previsão é de mais chuva.", "Forecast without a speaker"]
+              [
+                "Passive: ser + participle",
+                "Duas pessoas foram levadas ao hospital.",
+                "Focus on what happened, not who did it"
+              ],
+              [
+                "Impersonal se",
+                "Registraram-se quarenta ocorrências.",
+                "Sounds official and neutral"
+              ],
+              [
+                "Active with plural verb",
+                "Levaram os feridos ao hospital.",
+                "Colloquial, agent deliberately vague"
+              ],
+              [
+                "Source frame",
+                "Segundo a Defesa Civil, ...",
+                "Attributes the claim"
+              ],
+              [
+                "Source frame",
+                "De acordo com o Corpo de Bombeiros, ...",
+                "Same, slightly more formal"
+              ],
+              [
+                "Hearsay",
+                "A previsão é de mais chuva.",
+                "Forecast without a speaker"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Foram registradas quarenta e duas ocorrências de alagamento.", "en": "Forty-two flooding incidents were recorded." },
-            { "pt": "Segundo o Corpo de Bombeiros, ninguém ficou ferido.", "en": "According to the Fire Brigade, nobody was injured." },
-            { "pt": "De acordo com a prefeitura, as aulas estão suspensas.", "en": "According to the city government, classes are suspended." },
-            { "pt": "Espera-se que a chuva diminua à noite.", "en": "The rain is expected to ease at night." }
+            {
+              "pt": "Foram registradas quarenta e duas ocorrências de alagamento.",
+              "en": "Forty-two flooding incidents were recorded."
+            },
+            {
+              "pt": "Segundo o Corpo de Bombeiros, ninguém ficou ferido.",
+              "en": "According to the Fire Brigade, nobody was injured."
+            },
+            {
+              "pt": "De acordo com a prefeitura, as aulas estão suspensas.",
+              "en": "According to the city government, classes are suspended."
+            },
+            {
+              "pt": "Espera-se que a chuva diminua à noite.",
+              "en": "The rain is expected to ease at night."
+            }
           ],
           "mistakes": [
-            { "wrong": "Segundo a Defesa Civil disse que foram registradas...", "right": "Segundo a Defesa Civil, foram registradas...", "why": "Segundo already introduces the source; don't add another verb of saying after it." },
-            { "wrong": "Foram registrado quarenta ocorrências.", "right": "Foram registradas quarenta ocorrências.", "why": "The participle agrees with the subject: ocorrências is feminine plural." }
+            {
+              "wrong": "Segundo a Defesa Civil disse que foram registradas...",
+              "right": "Segundo a Defesa Civil, foram registradas...",
+              "why": "Segundo already introduces the source; don't add another verb of saying after it."
+            },
+            {
+              "wrong": "Foram registrado quarenta ocorrências.",
+              "right": "Foram registradas quarenta ocorrências.",
+              "why": "The participle agrees with the subject: ocorrências is feminine plural."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Leia a manchete em voz alta",
+          "items": [
+            {
+              "pt": "Uma forte chuva atingiu a zona leste de São Paulo.",
+              "en": "Heavy rain hit the east side of São Paulo."
+            },
+            {
+              "pt": "Segundo a Defesa Civil, foram registradas quarenta e duas ocorrências.",
+              "en": "According to Civil Defence, forty-two incidents were recorded."
+            },
+            {
+              "pt": "A recomendação é evitar sair de casa.",
+              "en": "The recommendation is to avoid leaving home."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete a notícia",
+          "items": [
+            {
+              "pt": "Segundo a Defesa Civil, foram ___ quarenta e duas ocorrências.",
+              "en": "According to Civil Defence, forty-two incidents were recorded.",
+              "answer": "registradas",
+              "note": "o particípio concorda com 'ocorrências'"
+            },
+            {
+              "pt": "Duas pessoas ___ feridas e levadas ao hospital.",
+              "en": "Two people were injured and taken to hospital.",
+              "answer": "ficaram",
+              "choices": [
+                "ficou",
+                "ficaram",
+                "ficavam"
+              ]
+            },
+            {
+              "pt": "A ___ é de mais chuva durante a madrugada.",
+              "en": "More rain is forecast overnight.",
+              "answer": "previsão"
+            },
+            {
+              "pt": "___ acordo com a prefeitura, as aulas estão suspensas.",
+              "en": "According to the city government, classes are suspended.",
+              "answer": "De"
+            },
+            {
+              "pt": "Espera-se que a chuva ___ à noite.",
+              "en": "The rain is expected to ease at night.",
+              "answer": "diminua",
+              "choices": [
+                "diminui",
+                "diminua",
+                "diminuiu"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza como no telejornal",
+          "items": [
+            {
+              "pt": "Foram registradas quarenta e duas ocorrências de alagamento.",
+              "en": "Forty-two flooding incidents were recorded.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "According to Civil Defence, nobody was injured.",
+              "en": "Segundo a Defesa Civil, ninguém ficou ferido.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "A previsão é de mais chuva durante a madrugada.",
+              "en": "More rain is forecast overnight.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Two people were taken to hospital.",
+              "en": "Duas pessoas foram levadas ao hospital.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -93,31 +308,56 @@
           "questions": [
             {
               "q": "O que aconteceu, segundo a primeira frase da reportagem?",
-              "choices": ["Um acidente na zona oeste", "Uma chuva forte na zona leste", "Uma greve de ônibus", "Um incêndio no Tatuapé"],
+              "choices": [
+                "Um acidente na zona oeste",
+                "Uma chuva forte na zona leste",
+                "Uma greve de ônibus",
+                "Um incêndio no Tatuapé"
+              ],
               "answer": 1,
               "why": "The lead says a heavy rain hit the east side of São Paulo."
             },
             {
               "q": "Quantas ocorrências de alagamento foram registradas?",
-              "choices": ["Doze", "Vinte e duas", "Quarenta e duas", "Cento e duas"],
+              "choices": [
+                "Doze",
+                "Vinte e duas",
+                "Quarenta e duas",
+                "Cento e duas"
+              ],
               "answer": 2,
               "why": "quarenta e duas = forty-two."
             },
             {
               "q": "Como estão as duas pessoas feridas?",
-              "choices": ["Correm risco de morte", "Não correm risco de morte", "Não foram encontradas", "Já receberam alta"],
+              "choices": [
+                "Correm risco de morte",
+                "Não correm risco de morte",
+                "Não foram encontradas",
+                "Já receberam alta"
+              ],
               "answer": 1,
               "why": "sem risco de morte — no risk to their lives. Not the same as being discharged (alta)."
             },
             {
               "q": "Qual é a recomendação final?",
-              "choices": ["Procurar um abrigo público", "Evitar sair de casa", "Não usar o carro na Marginal", "Fechar as escolas amanhã"],
+              "choices": [
+                "Procurar um abrigo público",
+                "Evitar sair de casa",
+                "Não usar o carro na Marginal",
+                "Fechar as escolas amanhã"
+              ],
               "answer": 1,
               "why": "A recomendação é evitar sair de casa."
             },
             {
               "q": "Qual expressão introduz a fonte da informação?",
-              "choices": ["Ainda assim", "Segundo a Defesa Civil", "Por outro lado", "Ou seja"],
+              "choices": [
+                "Ainda assim",
+                "Segundo a Defesa Civil",
+                "Por outro lado",
+                "Ou seja"
+              ],
               "answer": 1,
               "why": "Segundo + institution is the standard attribution frame."
             }
@@ -177,18 +417,91 @@
           "type": "vocab",
           "title": "Marcadores e expressões de conversa",
           "items": [
-            { "pt": "tipo (assim)", "en": "like, sort of", "pos": "marker", "example": "Foi, tipo assim, um susto.", "exampleEn": "It was, like, a scare." },
-            { "pt": "né?", "en": "right?, isn't it?", "pos": "marker", "example": "Você vem amanhã, né?", "exampleEn": "You're coming tomorrow, right?" },
-            { "pt": "então", "en": "so, then", "pos": "marker", "example": "Então, vamos começar.", "exampleEn": "So, let's start." },
-            { "pt": "aí", "en": "then, so (narrative)", "pos": "marker", "example": "Aí eu falei com ele.", "exampleEn": "Then I talked to him." },
-            { "pt": "sei lá", "en": "I don't know, whatever", "pos": "expression", "example": "Sei lá, acho que não vale a pena.", "exampleEn": "I don't know, I don't think it's worth it." },
-            { "pt": "enfim", "en": "anyway, in short", "pos": "marker", "example": "Enfim, foi um dia longo.", "exampleEn": "Anyway, it was a long day." },
-            { "pt": "aliás", "en": "by the way", "pos": "marker", "example": "Aliás, você viu o e-mail?", "exampleEn": "By the way, did you see the email?" },
-            { "pt": "pois é", "en": "exactly, tell me about it", "pos": "expression", "example": "Pois é, a vida é assim.", "exampleEn": "Tell me about it, that's life." },
-            { "pt": "cara", "en": "man, dude (friendly)", "pos": "noun", "gender": "m", "example": "Cara, isso foi incrível.", "exampleEn": "Man, that was amazing." },
-            { "pt": "sério?", "en": "really?", "pos": "expression", "example": "Sério? Você não sabia?", "exampleEn": "Really? You didn't know?" },
-            { "pt": "aguentar", "en": "to put up with, to endure", "pos": "verb", "example": "Não aguento mais esse calor.", "exampleEn": "I can't stand this heat anymore." },
-            { "pt": "acostumar-se", "en": "to get used to", "pos": "verb", "example": "A gente acostuma com tudo.", "exampleEn": "You get used to everything." }
+            {
+              "pt": "tipo (assim)",
+              "en": "like, sort of",
+              "pos": "marker",
+              "example": "Foi, tipo assim, um susto.",
+              "exampleEn": "It was, like, a scare."
+            },
+            {
+              "pt": "né?",
+              "en": "right?, isn't it?",
+              "pos": "marker",
+              "example": "Você vem amanhã, né?",
+              "exampleEn": "You're coming tomorrow, right?"
+            },
+            {
+              "pt": "então",
+              "en": "so, then",
+              "pos": "marker",
+              "example": "Então, vamos começar.",
+              "exampleEn": "So, let's start."
+            },
+            {
+              "pt": "aí",
+              "en": "then, so (narrative)",
+              "pos": "marker",
+              "example": "Aí eu falei com ele.",
+              "exampleEn": "Then I talked to him."
+            },
+            {
+              "pt": "sei lá",
+              "en": "I don't know, whatever",
+              "pos": "expression",
+              "example": "Sei lá, acho que não vale a pena.",
+              "exampleEn": "I don't know, I don't think it's worth it."
+            },
+            {
+              "pt": "enfim",
+              "en": "anyway, in short",
+              "pos": "marker",
+              "example": "Enfim, foi um dia longo.",
+              "exampleEn": "Anyway, it was a long day."
+            },
+            {
+              "pt": "aliás",
+              "en": "by the way",
+              "pos": "marker",
+              "example": "Aliás, você viu o e-mail?",
+              "exampleEn": "By the way, did you see the email?"
+            },
+            {
+              "pt": "pois é",
+              "en": "exactly, tell me about it",
+              "pos": "expression",
+              "example": "Pois é, a vida é assim.",
+              "exampleEn": "Tell me about it, that's life."
+            },
+            {
+              "pt": "cara",
+              "en": "man, dude (friendly)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Cara, isso foi incrível.",
+              "exampleEn": "Man, that was amazing."
+            },
+            {
+              "pt": "sério?",
+              "en": "really?",
+              "pos": "expression",
+              "example": "Sério? Você não sabia?",
+              "exampleEn": "Really? You didn't know?"
+            },
+            {
+              "pt": "aguentar",
+              "en": "to put up with, to endure",
+              "pos": "verb",
+              "example": "Não aguento mais esse calor.",
+              "exampleEn": "I can't stand this heat anymore."
+            },
+            {
+              "pt": "acostumar-se",
+              "en": "to get used to",
+              "pos": "verb",
+              "example": "A gente acostuma com tudo.",
+              "exampleEn": "You get used to everything."
+            }
           ]
         },
         {
@@ -197,27 +510,169 @@
           "title": "Discourse markers: o cimento da fala",
           "explain": "Written Portuguese links ideas with portanto, todavia, além disso. Spoken Brazilian Portuguese links them with então, aí, tipo, né, pois é, enfim, aliás. They occupy the start of a turn, they can be repeated, and they carry attitude: pois é signals agreement plus resignation, sei lá signals uncertainty, tipo signals approximation. Do not translate them one-to-one — learn what job each one does in the conversation.",
           "table": {
-            "head": ["Marker", "Job", "Typical use"],
+            "head": [
+              "Marker",
+              "Job",
+              "Typical use"
+            ],
             "rows": [
-              ["então", "opens a turn, sums up", "Então, o que a gente faz agora?"],
-              ["aí", "moves a story forward", "Aí ele chegou e falou..."],
-              ["tipo (assim)", "approximates, gives an example", "Era tipo uma casa antiga."],
-              ["né?", "asks for agreement", "É difícil, né?"],
-              ["pois é", "agrees with a hint of resignation", "Pois é, não tem jeito."],
-              ["aliás", "adds a related aside", "Aliás, ela ligou ontem."],
-              ["enfim", "closes a topic", "Enfim, resolvemos."],
-              ["sei lá", "marks uncertainty", "Sei lá se ele vem."],
-              ["sabe?", "checks the listener is with you", "É estranho, sabe?"]
+              [
+                "então",
+                "opens a turn, sums up",
+                "Então, o que a gente faz agora?"
+              ],
+              [
+                "aí",
+                "moves a story forward",
+                "Aí ele chegou e falou..."
+              ],
+              [
+                "tipo (assim)",
+                "approximates, gives an example",
+                "Era tipo uma casa antiga."
+              ],
+              [
+                "né?",
+                "asks for agreement",
+                "É difícil, né?"
+              ],
+              [
+                "pois é",
+                "agrees with a hint of resignation",
+                "Pois é, não tem jeito."
+              ],
+              [
+                "aliás",
+                "adds a related aside",
+                "Aliás, ela ligou ontem."
+              ],
+              [
+                "enfim",
+                "closes a topic",
+                "Enfim, resolvemos."
+              ],
+              [
+                "sei lá",
+                "marks uncertainty",
+                "Sei lá se ele vem."
+              ],
+              [
+                "sabe?",
+                "checks the listener is with you",
+                "É estranho, sabe?"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Então, a gente ia sair, aí começou a chover, e enfim, ficamos em casa.", "en": "So, we were going to go out, then it started raining, and anyway, we stayed home." },
-            { "pt": "Pois é, eu também acho que é difícil, sabe?", "en": "Exactly, I also think it's hard, you know?" },
-            { "pt": "Aliás, você já respondeu o e-mail? Sério que não?", "en": "By the way, have you answered the email? Seriously, you haven't?" }
+            {
+              "pt": "Então, a gente ia sair, aí começou a chover, e enfim, ficamos em casa.",
+              "en": "So, we were going to go out, then it started raining, and anyway, we stayed home."
+            },
+            {
+              "pt": "Pois é, eu também acho que é difícil, sabe?",
+              "en": "Exactly, I also think it's hard, you know?"
+            },
+            {
+              "pt": "Aliás, você já respondeu o e-mail? Sério que não?",
+              "en": "By the way, have you answered the email? Seriously, you haven't?"
+            }
           ],
           "mistakes": [
-            { "wrong": "Tipo, eu acho tipo que tipo assim é melhor.", "right": "Tipo assim, eu acho que é melhor.", "why": "One approximation marker is enough; stacking tipo sounds like a parody of a teenager." },
-            { "wrong": "Pois é, mas eu discordo completamente.", "right": "Olha, eu discordo.", "why": "Pois é signals agreement — using it before a strong disagreement confuses the listener." }
+            {
+              "wrong": "Tipo, eu acho tipo que tipo assim é melhor.",
+              "right": "Tipo assim, eu acho que é melhor.",
+              "why": "One approximation marker is enough; stacking tipo sounds like a parody of a teenager."
+            },
+            {
+              "wrong": "Pois é, mas eu discordo completamente.",
+              "right": "Olha, eu discordo.",
+              "why": "Pois é signals agreement — using it before a strong disagreement confuses the listener."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fale com marcadores",
+          "items": [
+            {
+              "pt": "Eu morei em Curitiba uns dois anos e foi bem diferente do que eu esperava.",
+              "en": "I lived in Curitiba for about two years and it was quite different from what I expected."
+            },
+            {
+              "pt": "Pois é, eu também acho que é difícil, sabe?",
+              "en": "Exactly, I also think it's hard, you know?"
+            },
+            {
+              "pt": "Hoje não, mas talvez daqui a uns anos, nunca se sabe.",
+              "en": "Not today, but maybe in a few years, you never know."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete a conversa",
+          "items": [
+            {
+              "pt": "___ , tipo assim, eu morei em Curitiba dois anos.",
+              "en": "So, like, I lived in Curitiba for two years.",
+              "answer": "Então"
+            },
+            {
+              "pt": "___ ele chegou e falou que ia embora.",
+              "en": "Then he arrived and said he was leaving.",
+              "answer": "Aí"
+            },
+            {
+              "pt": "É difícil, ___?",
+              "en": "It's hard, isn't it?",
+              "answer": "né",
+              "choices": [
+                "né",
+                "tipo",
+                "enfim"
+              ]
+            },
+            {
+              "pt": "___ é, a vida é assim.",
+              "en": "Tell me about it, that's life.",
+              "answer": "Pois"
+            },
+            {
+              "pt": "Não ___ mais esse calor.",
+              "en": "I can't stand this heat anymore.",
+              "answer": "aguento",
+              "choices": [
+                "aguento",
+                "aguenta",
+                "aguentei"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Eu não sei como você aguentou o frio.",
+              "en": "I don't know how you put up with the cold.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "By the way, did you see the email?",
+              "en": "Aliás, você viu o e-mail?",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "Enfim, foi um dia longo.",
+              "en": "Anyway, it was a long day.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "I don't know, maybe in a few years.",
+              "en": "Sei lá, talvez daqui a uns anos.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -226,31 +681,56 @@
           "questions": [
             {
               "q": "Quem morou em Curitiba?",
-              "choices": ["A segunda pessoa", "A primeira pessoa", "Os dois", "Nenhum dos dois"],
+              "choices": [
+                "A segunda pessoa",
+                "A primeira pessoa",
+                "Os dois",
+                "Nenhum dos dois"
+              ],
               "answer": 1,
               "why": "\"Eu morei em Curitiba uns dois anos\" — first speaker."
             },
             {
               "q": "O que a segunda pessoa achou mais difícil de acreditar?",
-              "choices": ["O preço do aluguel", "O frio", "A comida", "O transporte"],
+              "choices": [
+                "O preço do aluguel",
+                "O frio",
+                "A comida",
+                "O transporte"
+              ],
               "answer": 1,
               "why": "\"o frio lá, cara... eu não sei como você aguentou\"."
             },
             {
               "q": "Segundo a primeira pessoa, o mais difícil foi...",
-              "choices": ["o clima", "o jeito reservado das pessoas", "o trabalho", "a distância da família"],
+              "choices": [
+                "o clima",
+                "o jeito reservado das pessoas",
+                "o trabalho",
+                "a distância da família"
+              ],
               "answer": 1,
               "why": "\"O difícil mesmo foi o jeito das pessoas... mais reservado\"."
             },
             {
               "q": "Ela voltaria a morar em Curitiba?",
-              "choices": ["Sim, amanhã mesmo", "Não, hoje não; talvez no futuro", "Nunca, em nenhuma hipótese", "Não respondeu"],
+              "choices": [
+                "Sim, amanhã mesmo",
+                "Não, hoje não; talvez no futuro",
+                "Nunca, em nenhuma hipótese",
+                "Não respondeu"
+              ],
               "answer": 1,
               "why": "\"hoje não. Talvez daqui a uns anos... nunca se sabe\"."
             },
             {
               "q": "Qual expressão mostra que a segunda pessoa concorda com resignação?",
-              "choices": ["Sério?", "Pois é", "Tipo assim", "Aliás"],
+              "choices": [
+                "Sério?",
+                "Pois é",
+                "Tipo assim",
+                "Aliás"
+              ],
               "answer": 1,
               "why": "Pois é = agreement with a shrug."
             }
@@ -314,18 +794,94 @@
           "type": "vocab",
           "title": "Vocabulário de entrevista",
           "items": [
-            { "pt": "o entrevistador / a entrevistadora", "en": "the interviewer", "pos": "noun", "example": "A entrevistadora fez seis perguntas.", "exampleEn": "The interviewer asked six questions." },
-            { "pt": "o entrevistado / a entrevistada", "en": "the interviewee", "pos": "noun", "example": "O entrevistado evitou falar do passado.", "exampleEn": "The interviewee avoided talking about the past." },
-            { "pt": "a senhora / o senhor", "en": "you (polite, to an older person)", "pos": "pronoun", "example": "A senhora mora aqui há muito tempo?", "exampleEn": "Have you lived here long?" },
-            { "pt": "há quanto tempo", "en": "for how long", "pos": "phrase", "example": "Há quanto tempo você trabalha aqui?", "exampleEn": "How long have you worked here?" },
-            { "pt": "o tempero", "en": "seasoning", "pos": "noun", "gender": "m", "example": "O tempero da minha avó era simples.", "exampleEn": "My grandmother's seasoning was simple." },
-            { "pt": "a receita", "en": "recipe", "pos": "noun", "gender": "f", "example": "Ela guarda a receita num caderno.", "exampleEn": "She keeps the recipe in a notebook." },
-            { "pt": "a memória", "en": "memory", "pos": "noun", "gender": "f", "example": "O cheiro traz uma memória antiga.", "exampleEn": "The smell brings back an old memory." },
-            { "pt": "desviar (da pergunta)", "en": "to dodge (the question)", "pos": "verb", "example": "Ele desviou da pergunta duas vezes.", "exampleEn": "He dodged the question twice." },
-            { "pt": "insistir", "en": "to insist, to press", "pos": "verb", "example": "A repórter insistiu na pergunta.", "exampleEn": "The reporter pressed the question." },
-            { "pt": "revelar", "en": "to reveal", "pos": "verb", "example": "Ela revelou o segredo no final.", "exampleEn": "She revealed the secret at the end." },
-            { "pt": "admitir", "en": "to admit", "pos": "verb", "example": "Ele admitiu que errou.", "exampleEn": "He admitted he was wrong." },
-            { "pt": "o acarajé", "en": "acarajé (Bahian bean-fritter dish)", "pos": "noun", "gender": "m", "example": "O acarajé é vendido nas ruas de Salvador.", "exampleEn": "Acarajé is sold in the streets of Salvador." }
+            {
+              "pt": "o entrevistador / a entrevistadora",
+              "en": "the interviewer",
+              "pos": "noun",
+              "example": "A entrevistadora fez seis perguntas.",
+              "exampleEn": "The interviewer asked six questions."
+            },
+            {
+              "pt": "o entrevistado / a entrevistada",
+              "en": "the interviewee",
+              "pos": "noun",
+              "example": "O entrevistado evitou falar do passado.",
+              "exampleEn": "The interviewee avoided talking about the past."
+            },
+            {
+              "pt": "a senhora / o senhor",
+              "en": "you (polite, to an older person)",
+              "pos": "pronoun",
+              "example": "A senhora mora aqui há muito tempo?",
+              "exampleEn": "Have you lived here long?"
+            },
+            {
+              "pt": "há quanto tempo",
+              "en": "for how long",
+              "pos": "phrase",
+              "example": "Há quanto tempo você trabalha aqui?",
+              "exampleEn": "How long have you worked here?"
+            },
+            {
+              "pt": "o tempero",
+              "en": "seasoning",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O tempero da minha avó era simples.",
+              "exampleEn": "My grandmother's seasoning was simple."
+            },
+            {
+              "pt": "a receita",
+              "en": "recipe",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Ela guarda a receita num caderno.",
+              "exampleEn": "She keeps the recipe in a notebook."
+            },
+            {
+              "pt": "a memória",
+              "en": "memory",
+              "pos": "noun",
+              "gender": "f",
+              "example": "O cheiro traz uma memória antiga.",
+              "exampleEn": "The smell brings back an old memory."
+            },
+            {
+              "pt": "desviar (da pergunta)",
+              "en": "to dodge (the question)",
+              "pos": "verb",
+              "example": "Ele desviou da pergunta duas vezes.",
+              "exampleEn": "He dodged the question twice."
+            },
+            {
+              "pt": "insistir",
+              "en": "to insist, to press",
+              "pos": "verb",
+              "example": "A repórter insistiu na pergunta.",
+              "exampleEn": "The reporter pressed the question."
+            },
+            {
+              "pt": "revelar",
+              "en": "to reveal",
+              "pos": "verb",
+              "example": "Ela revelou o segredo no final.",
+              "exampleEn": "She revealed the secret at the end."
+            },
+            {
+              "pt": "admitir",
+              "en": "to admit",
+              "pos": "verb",
+              "example": "Ele admitiu que errou.",
+              "exampleEn": "He admitted he was wrong."
+            },
+            {
+              "pt": "o acarajé",
+              "en": "acarajé (Bahian bean-fritter dish)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O acarajé é vendido nas ruas de Salvador.",
+              "exampleEn": "Acarajé is sold in the streets of Salvador."
+            }
           ]
         },
         {
@@ -334,23 +890,126 @@
           "title": "Discurso indireto: contar o que alguém disse",
           "explain": "To report speech, Portuguese uses dizer que / contar que / falar que and usually keeps the original tense, especially in speech: \"Ela disse que começou aos dezessete\" — the past stays past. In formal writing the tense can shift back (disse que tinha começado). Note the pronoun changes: eu → ela, minha mãe → a mãe dela.",
           "table": {
-            "head": ["Direct", "Reported"],
+            "head": [
+              "Direct",
+              "Reported"
+            ],
             "rows": [
-              ["\"Comecei aos dezessete.\"", "Ela disse que começou aos dezessete."],
-              ["\"Vou contar tudo.\"", "Ele falou que vai contar tudo."],
-              ["\"Não sei o segredo.\"", "Ela contou que não sabia o segredo. (formal: não sabia)"],
-              ["\"Meu filho, senta aqui.\"", "Ela pediu ao filho que sentasse ali."],
-              ["\"Você vem amanhã?\"", "Ele perguntou se ela vinha no dia seguinte."]
+              [
+                "\"Comecei aos dezessete.\"",
+                "Ela disse que começou aos dezessete."
+              ],
+              [
+                "\"Vou contar tudo.\"",
+                "Ele falou que vai contar tudo."
+              ],
+              [
+                "\"Não sei o segredo.\"",
+                "Ela contou que não sabia o segredo. (formal: não sabia)"
+              ],
+              [
+                "\"Meu filho, senta aqui.\"",
+                "Ela pediu ao filho que sentasse ali."
+              ],
+              [
+                "\"Você vem amanhã?\"",
+                "Ele perguntou se ela vinha no dia seguinte."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Dona Nilda contou que começou a cozinhar com dezessete anos.", "en": "Dona Nilda said she started cooking at seventeen." },
-            { "pt": "Ela disse que tempero é memória, não receita.", "en": "She said seasoning is memory, not a recipe." },
-            { "pt": "Quando perguntaram o segredo, ela respondeu que não ia contar.", "en": "When they asked for the secret, she answered that she wasn't going to tell." }
+            {
+              "pt": "Dona Nilda contou que começou a cozinhar com dezessete anos.",
+              "en": "Dona Nilda said she started cooking at seventeen."
+            },
+            {
+              "pt": "Ela disse que tempero é memória, não receita.",
+              "en": "She said seasoning is memory, not a recipe."
+            },
+            {
+              "pt": "Quando perguntaram o segredo, ela respondeu que não ia contar.",
+              "en": "When they asked for the secret, she answered that she wasn't going to tell."
+            }
           ],
           "mistakes": [
-            { "wrong": "Ela disse que eu comecei aos dezessete.", "right": "Ela disse que começou aos dezessete.", "why": "Report the speaker's own words — eu becomes ela, not the person repeating it." },
-            { "wrong": "Ela perguntou que eu vinha.", "right": "Ela perguntou se eu vinha.", "why": "Yes/no questions become se, not que." }
+            {
+              "wrong": "Ela disse que eu comecei aos dezessete.",
+              "right": "Ela disse que começou aos dezessete.",
+              "why": "Report the speaker's own words — eu becomes ela, not the person repeating it."
+            },
+            {
+              "wrong": "Ela perguntou que eu vinha.",
+              "right": "Ela perguntou se eu vinha.",
+              "why": "Yes/no questions become se, not que."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete a entrevista",
+          "items": [
+            {
+              "pt": "Há ___ tempo a senhora cozinha aqui?",
+              "en": "How long have you cooked here?",
+              "answer": "quanto"
+            },
+            {
+              "pt": "Eu comecei ___ dezessete anos.",
+              "en": "I started at seventeen.",
+              "answer": "com",
+              "choices": [
+                "com",
+                "em",
+                "aos"
+              ]
+            },
+            {
+              "pt": "Ela disse que o tempero ___ memória.",
+              "en": "She said seasoning is memory.",
+              "answer": "é",
+              "note": "o discurso indireto mantém o presente"
+            },
+            {
+              "pt": "Quando perguntaram, ela respondeu que não ___ contar.",
+              "en": "When they asked, she answered that she wasn't going to tell.",
+              "answer": "ia"
+            },
+            {
+              "pt": "O entrevistado ___ da pergunta duas vezes.",
+              "en": "The interviewee dodged the question twice.",
+              "answer": "desviou",
+              "choices": [
+                "desviou",
+                "desvia",
+                "desviar"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Dona Nilda contou que começou a cozinhar aos dezessete anos.",
+              "en": "Dona Nilda said she started cooking at seventeen.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "She said seasoning is memory, not a recipe.",
+              "en": "Ela disse que tempero é memória, não receita.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "Ela pediu ao filho que sentasse ali.",
+              "en": "She asked her son to sit there.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "The reporter pressed the question twice.",
+              "en": "A repórter insistiu na pergunta duas vezes.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -359,31 +1018,56 @@
           "questions": [
             {
               "q": "Com que idade Dona Nilda começou a cozinhar?",
-              "choices": ["Aos quinze anos", "Aos dezessete anos", "Aos vinte anos", "Aos quarenta anos"],
+              "choices": [
+                "Aos quinze anos",
+                "Aos dezessete anos",
+                "Aos vinte anos",
+                "Aos quarenta anos"
+              ],
               "answer": 1,
               "why": "\"eu comecei com dezessete anos\"."
             },
             {
               "q": "Há quanto tempo ela cozinha?",
-              "choices": ["Dezessete anos", "Vinte anos", "Quarenta anos", "Cinquenta anos"],
+              "choices": [
+                "Dezessete anos",
+                "Vinte anos",
+                "Quarenta anos",
+                "Cinquenta anos"
+              ],
               "answer": 2,
               "why": "\"Já são quarenta anos\"."
             },
             {
               "q": "O que ela aprendeu sobre tempero?",
-              "choices": ["Que depende da receita escrita", "Que é memória, não receita", "Que precisa de medidas exatas", "Que só se aprende na escola"],
+              "choices": [
+                "Que depende da receita escrita",
+                "Que é memória, não receita",
+                "Que precisa de medidas exatas",
+                "Que só se aprende na escola"
+              ],
               "answer": 1,
               "why": "\"tempero não é receita, é memória\"."
             },
             {
               "q": "Como ela responde à pergunta sobre o segredo do acarajé?",
-              "choices": ["Conta tudo em detalhes", "Diz que não sabe", "Desvia com humor", "Fica ofendida"],
+              "choices": [
+                "Conta tudo em detalhes",
+                "Diz que não sabe",
+                "Desvia com humor",
+                "Fica ofendida"
+              ],
               "answer": 2,
               "why": "\"Se eu contar, perco o cliente\" — a joke instead of an answer."
             },
             {
               "q": "Que tratamento o entrevistador usa com Dona Nilda?",
-              "choices": ["você", "tu", "a senhora", "o senhor"],
+              "choices": [
+                "você",
+                "tu",
+                "a senhora",
+                "o senhor"
+              ],
               "answer": 2,
               "why": "a senhora — polite feminine form, standard with older women in Brazil."
             }
@@ -393,9 +1077,18 @@
           "type": "speak",
           "title": "Reconte a entrevista",
           "items": [
-            { "pt": "Dona Nilda contou que começou a cozinhar aos dezessete anos, ajudando a mãe.", "en": "Dona Nilda said she started cooking at seventeen, helping her mother." },
-            { "pt": "Ela disse que o tempero é memória, não receita.", "en": "She said seasoning is memory, not a recipe." },
-            { "pt": "Quando perguntaram o segredo, ela respondeu que não ia contar.", "en": "When they asked for the secret, she said she wasn't going to tell." }
+            {
+              "pt": "Dona Nilda contou que começou a cozinhar aos dezessete anos, ajudando a mãe.",
+              "en": "Dona Nilda said she started cooking at seventeen, helping her mother."
+            },
+            {
+              "pt": "Ela disse que o tempero é memória, não receita.",
+              "en": "She said seasoning is memory, not a recipe."
+            },
+            {
+              "pt": "Quando perguntaram o segredo, ela respondeu que não ia contar.",
+              "en": "When they asked for the secret, she said she wasn't going to tell."
+            }
           ]
         }
       ]
@@ -460,18 +1153,99 @@
           "type": "vocab",
           "title": "Vocabulário de documentário",
           "items": [
-            { "pt": "a narração em off", "en": "voice-over narration", "pos": "noun", "gender": "f", "example": "A narração em off conduz o espectador.", "exampleEn": "The voice-over guides the viewer." },
-            { "pt": "o depoimento", "en": "testimony, first-hand account", "pos": "noun", "gender": "m", "example": "O filme abre com o depoimento de uma moradora.", "exampleEn": "The film opens with a resident's account." },
-            { "pt": "o acervo", "en": "archive, collection", "pos": "noun", "gender": "m", "example": "As imagens vêm do acervo da cinemateca.", "exampleEn": "The images come from the film archive." },
-            { "pt": "a imagem de arquivo", "en": "archival footage", "pos": "noun", "gender": "f", "example": "As imagens de arquivo mostram a enchente de 1929.", "exampleEn": "The archival footage shows the 1929 flood." },
-            { "pt": "retratar", "en": "to portray, to depict", "pos": "verb", "example": "O documentário retrata a vida no campo.", "exampleEn": "The documentary portrays life in the countryside." },
-            { "pt": "abordar", "en": "to address, to tackle (a theme)", "pos": "verb", "example": "O filme aborda a desigualdade urbana.", "exampleEn": "The film addresses urban inequality." },
-            { "pt": "a trilha sonora", "en": "soundtrack", "pos": "noun", "gender": "f", "example": "A trilha sonora é quase toda de percussão.", "exampleEn": "The soundtrack is almost entirely percussion." },
-            { "pt": "a várzea", "en": "flood plain, low-lying land", "pos": "noun", "gender": "f", "example": "A várzea ficava alagada no verão.", "exampleEn": "The flood plain was under water in summer." },
-            { "pt": "retificar (um rio)", "en": "to straighten (a river)", "pos": "verb", "example": "Retificaram o rio nos anos 1930.", "exampleEn": "They straightened the river in the 1930s." },
-            { "pt": "a enchente", "en": "flood (of a river)", "pos": "noun", "gender": "f", "example": "A enchente levou as casas de madeira.", "exampleEn": "The flood took the wooden houses." },
-            { "pt": "o asfalto", "en": "asphalt, tarmac", "pos": "noun", "gender": "m", "example": "Cobriram tudo com asfalto.", "exampleEn": "They covered everything with asphalt." },
-            { "pt": "a paisagem", "en": "landscape", "pos": "noun", "gender": "f", "example": "A paisagem mudou em vinte anos.", "exampleEn": "The landscape changed in twenty years." }
+            {
+              "pt": "a narração em off",
+              "en": "voice-over narration",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A narração em off conduz o espectador.",
+              "exampleEn": "The voice-over guides the viewer."
+            },
+            {
+              "pt": "o depoimento",
+              "en": "testimony, first-hand account",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O filme abre com o depoimento de uma moradora.",
+              "exampleEn": "The film opens with a resident's account."
+            },
+            {
+              "pt": "o acervo",
+              "en": "archive, collection",
+              "pos": "noun",
+              "gender": "m",
+              "example": "As imagens vêm do acervo da cinemateca.",
+              "exampleEn": "The images come from the film archive."
+            },
+            {
+              "pt": "a imagem de arquivo",
+              "en": "archival footage",
+              "pos": "noun",
+              "gender": "f",
+              "example": "As imagens de arquivo mostram a enchente de 1929.",
+              "exampleEn": "The archival footage shows the 1929 flood."
+            },
+            {
+              "pt": "retratar",
+              "en": "to portray, to depict",
+              "pos": "verb",
+              "example": "O documentário retrata a vida no campo.",
+              "exampleEn": "The documentary portrays life in the countryside."
+            },
+            {
+              "pt": "abordar",
+              "en": "to address, to tackle (a theme)",
+              "pos": "verb",
+              "example": "O filme aborda a desigualdade urbana.",
+              "exampleEn": "The film addresses urban inequality."
+            },
+            {
+              "pt": "a trilha sonora",
+              "en": "soundtrack",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A trilha sonora é quase toda de percussão.",
+              "exampleEn": "The soundtrack is almost entirely percussion."
+            },
+            {
+              "pt": "a várzea",
+              "en": "flood plain, low-lying land",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A várzea ficava alagada no verão.",
+              "exampleEn": "The flood plain was under water in summer."
+            },
+            {
+              "pt": "retificar (um rio)",
+              "en": "to straighten (a river)",
+              "pos": "verb",
+              "example": "Retificaram o rio nos anos 1930.",
+              "exampleEn": "They straightened the river in the 1930s."
+            },
+            {
+              "pt": "a enchente",
+              "en": "flood (of a river)",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A enchente levou as casas de madeira.",
+              "exampleEn": "The flood took the wooden houses."
+            },
+            {
+              "pt": "o asfalto",
+              "en": "asphalt, tarmac",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Cobriram tudo com asfalto.",
+              "exampleEn": "They covered everything with asphalt."
+            },
+            {
+              "pt": "a paisagem",
+              "en": "landscape",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A paisagem mudou em vinte anos.",
+              "exampleEn": "The landscape changed in twenty years."
+            }
           ]
         },
         {
@@ -480,22 +1254,139 @@
           "title": "Cadeias de particípio e gerúndio na narração",
           "explain": "Narration compresses time by stacking participles and gerunds instead of full clauses: \"Retificado, canalizado e coberto, o rio desapareceu\" = \"Depois que foi retificado, canalizado e coberto, o rio desapareceu\". This is a written register: you will hear it constantly in documentaries and read it in essays, but you will not say it at a boteco. Recognise it; use it sparingly.",
           "table": {
-            "head": ["Compressed", "Full clause"],
+            "head": [
+              "Compressed",
+              "Full clause"
+            ],
             "rows": [
-              ["Retificado e coberto, o rio desapareceu.", "Depois que foi retificado e coberto, o rio desapareceu."],
-              ["Crescendo naquelas margens, ela viu a cidade mudar.", "Como cresceu naquelas margens, ela viu a cidade mudar."],
-              ["Terminada a obra, a avenida foi inaugurada.", "Quando a obra terminou, a avenida foi inaugurada."],
-              ["Mesmo cansados, continuaram a gravar.", "Embora estivessem cansados, continuaram a gravar."]
+              [
+                "Retificado e coberto, o rio desapareceu.",
+                "Depois que foi retificado e coberto, o rio desapareceu."
+              ],
+              [
+                "Crescendo naquelas margens, ela viu a cidade mudar.",
+                "Como cresceu naquelas margens, ela viu a cidade mudar."
+              ],
+              [
+                "Terminada a obra, a avenida foi inaugurada.",
+                "Quando a obra terminou, a avenida foi inaugurada."
+              ],
+              [
+                "Mesmo cansados, continuaram a gravar.",
+                "Embora estivessem cansados, continuaram a gravar."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Construída em 1940, a avenida segue o leito do antigo rio.", "en": "Built in 1940, the avenue follows the bed of the old river." },
-            { "pt": "Ouvindo os moradores, o diretor mudou o roteiro.", "en": "Listening to the residents, the director changed the script." },
-            { "pt": "Concluído o documentário, a equipe voltou ao bairro.", "en": "Once the documentary was finished, the crew went back to the neighbourhood." }
+            {
+              "pt": "Construída em 1940, a avenida segue o leito do antigo rio.",
+              "en": "Built in 1940, the avenue follows the bed of the old river."
+            },
+            {
+              "pt": "Ouvindo os moradores, o diretor mudou o roteiro.",
+              "en": "Listening to the residents, the director changed the script."
+            },
+            {
+              "pt": "Concluído o documentário, a equipe voltou ao bairro.",
+              "en": "Once the documentary was finished, the crew went back to the neighbourhood."
+            }
           ],
           "mistakes": [
-            { "wrong": "Retificado o rio, as casas foi construída.", "right": "Retificado o rio, as casas foram construídas.", "why": "Agreement survives compression: casas is feminine plural." },
-            { "wrong": "Mesmo cansado, as pessoas continuaram.", "right": "Mesmo cansadas, as pessoas continuaram.", "why": "Adjectives and participles agree with the subject they describe." }
+            {
+              "wrong": "Retificado o rio, as casas foi construída.",
+              "right": "Retificado o rio, as casas foram construídas.",
+              "why": "Agreement survives compression: casas is feminine plural."
+            },
+            {
+              "wrong": "Mesmo cansado, as pessoas continuaram.",
+              "right": "Mesmo cansadas, as pessoas continuaram.",
+              "why": "Adjectives and participles agree with the subject they describe."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Narre o documentário",
+          "items": [
+            {
+              "pt": "Ao longo de mais de um século, o rio foi mudando de forma e de função.",
+              "en": "Over more than a century, the river kept changing shape and purpose."
+            },
+            {
+              "pt": "Retificado e coberto, o rio desapareceu da paisagem.",
+              "en": "Straightened and covered over, the river vanished from the landscape."
+            },
+            {
+              "pt": "Dona Ivone cresceu brincando naquelas margens.",
+              "en": "Dona Ivone grew up playing on those banks."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete a narração",
+          "items": [
+            {
+              "pt": "Retificado, canalizado e ___, o rio desapareceu.",
+              "en": "Straightened, channelled and covered over, the river vanished.",
+              "answer": "coberto"
+            },
+            {
+              "pt": "As casas ___ construídas depois da obra.",
+              "en": "The houses were built after the works.",
+              "answer": "foram",
+              "choices": [
+                "foi",
+                "foram",
+                "era"
+              ]
+            },
+            {
+              "pt": "Onde hoje passa uma avenida, ___ uma várzea.",
+              "en": "Where an avenue now runs, there was a flood plain.",
+              "answer": "havia"
+            },
+            {
+              "pt": "A enchente ___ as casas de madeira.",
+              "en": "The flood took the wooden houses.",
+              "answer": "levou"
+            },
+            {
+              "pt": "O documentário ___ a desigualdade urbana.",
+              "en": "The documentary addresses urban inequality.",
+              "answer": "aborda",
+              "choices": [
+                "aborda",
+                "aborde",
+                "abordou"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Construída em 1940, a avenida segue o leito do antigo rio.",
+              "en": "Built in 1940, the avenue follows the bed of the old river.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Today it's cars, it's noise, it's all asphalt.",
+              "en": "Hoje é carro, é barulho, é tudo asfalto.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "Concluído o documentário, a equipe voltou ao bairro.",
+              "en": "Once the documentary was finished, the crew went back to the neighbourhood.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "The river changed shape and purpose.",
+              "en": "O rio mudou de forma e de função.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -504,31 +1395,56 @@
           "questions": [
             {
               "q": "Qual trecho é narração em off?",
-              "choices": ["\"Ah, era tudo diferente, meu filho.\"", "\"Ao longo de mais de um século, o rio foi mudando de forma.\"", "\"A gente tomava banho ali.\"", "\"Hoje é carro, é barulho.\""],
+              "choices": [
+                "\"Ah, era tudo diferente, meu filho.\"",
+                "\"Ao longo de mais de um século, o rio foi mudando de forma.\"",
+                "\"A gente tomava banho ali.\"",
+                "\"Hoje é carro, é barulho.\""
+              ],
               "answer": 1,
               "why": "Formal connectors, long subordinate clause, no hesitation — that's the written narration."
             },
             {
               "q": "Qual trecho é depoimento espontâneo?",
-              "choices": ["\"Retificado, canalizado e coberto...\"", "\"Onde hoje passa uma avenida...\"", "\"Ah, era tudo diferente... como é que fala?\"", "\"Dona Ivone, 82 anos, cresceu...\""],
+              "choices": [
+                "\"Retificado, canalizado e coberto...\"",
+                "\"Onde hoje passa uma avenida...\"",
+                "\"Ah, era tudo diferente... como é que fala?\"",
+                "\"Dona Ivone, 82 anos, cresceu...\""
+              ],
               "answer": 2,
               "why": "The self-correction \"como é que fala?\" is a hallmark of unscripted speech."
             },
             {
               "q": "O que existia onde hoje é a avenida?",
-              "choices": ["Uma fábrica", "Uma várzea sujeita a enchentes", "Um parque", "Uma estação de trem"],
+              "choices": [
+                "Uma fábrica",
+                "Uma várzea sujeita a enchentes",
+                "Um parque",
+                "Uma estação de trem"
+              ],
               "answer": 1,
               "why": "\"havia até os anos 1940 uma várzea sujeita a enchentes\"."
             },
             {
               "q": "Segundo Dona Ivone, o que as crianças faziam no rio?",
-              "choices": ["Pescavam para vender", "Tomavam banho", "Lavavam roupa", "Nadavam competindo"],
+              "choices": [
+                "Pescavam para vender",
+                "Tomavam banho",
+                "Lavavam roupa",
+                "Nadavam competindo"
+              ],
               "answer": 1,
               "why": "\"A gente tomava banho ali\"."
             },
             {
               "q": "Qual é o tom do depoimento?",
-              "choices": ["Irônico", "Nostálgico", "Indiferente", "Agressivo"],
+              "choices": [
+                "Irônico",
+                "Nostálgico",
+                "Indiferente",
+                "Agressivo"
+              ],
               "answer": 1,
               "why": "Repetition of \"mudou demais\" and childhood memories signal nostalgia."
             }
@@ -580,18 +1496,100 @@
           "type": "vocab",
           "title": "Vocabulário de humor",
           "items": [
-            { "pt": "a piada", "en": "joke", "pos": "noun", "gender": "f", "example": "Ele contou uma piada sem graça.", "exampleEn": "He told a lame joke." },
-            { "pt": "a graça", "en": "the funny part, the humour", "pos": "noun", "gender": "f", "example": "A graça está no final.", "exampleEn": "The funny part is at the end." },
-            { "pt": "a plateia", "en": "audience", "pos": "noun", "gender": "f", "example": "A plateia riu na hora.", "exampleEn": "The audience laughed right away." },
-            { "pt": "o duplo sentido", "en": "double meaning", "pos": "noun", "gender": "m", "example": "A piada depende de um duplo sentido.", "exampleEn": "The joke depends on a double meaning." },
-            { "pt": "o trocadilho", "en": "pun, wordplay", "pos": "noun", "gender": "m", "example": "Ele adora trocadilhos com nomes de cidade.", "exampleEn": "He loves puns with city names." },
-            { "pt": "a ironia", "en": "irony", "pos": "noun", "gender": "f", "example": "Disse \"que ótimo\" com ironia.", "exampleEn": "She said \"great\" with irony." },
-            { "pt": "o sarcasmo", "en": "sarcasm", "pos": "noun", "gender": "m", "example": "O sarcasmo dele incomoda algumas pessoas.", "exampleEn": "His sarcasm bothers some people." },
-            { "pt": "o bordão", "en": "catchphrase", "pos": "noun", "gender": "m", "example": "\"Tô pagando\" virou bordão nacional.", "exampleEn": "\"I'm paying\" became a national catchphrase." },
-            { "pt": "rir de si mesmo", "en": "to laugh at yourself", "pos": "phrase", "example": "Ele sabe rir de si mesmo.", "exampleEn": "He can laugh at himself." },
-            { "pt": "sem graça", "en": "unfunny; also embarrassed", "pos": "adjective", "example": "Ficou sem graça com a pergunta.", "exampleEn": "She was embarrassed by the question." },
-            { "pt": "o improviso", "en": "improvisation", "pos": "noun", "gender": "m", "example": "O show é todo de improviso.", "exampleEn": "The show is entirely improvised." },
-            { "pt": "a autoironia", "en": "self-deprecating humour", "pos": "noun", "gender": "f", "example": "A autoironia é marca do humor brasileiro.", "exampleEn": "Self-mockery is a mark of Brazilian humour." }
+            {
+              "pt": "a piada",
+              "en": "joke",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Ele contou uma piada sem graça.",
+              "exampleEn": "He told a lame joke."
+            },
+            {
+              "pt": "a graça",
+              "en": "the funny part, the humour",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A graça está no final.",
+              "exampleEn": "The funny part is at the end."
+            },
+            {
+              "pt": "a plateia",
+              "en": "audience",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A plateia riu na hora.",
+              "exampleEn": "The audience laughed right away."
+            },
+            {
+              "pt": "o duplo sentido",
+              "en": "double meaning",
+              "pos": "noun",
+              "gender": "m",
+              "example": "A piada depende de um duplo sentido.",
+              "exampleEn": "The joke depends on a double meaning."
+            },
+            {
+              "pt": "o trocadilho",
+              "en": "pun, wordplay",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Ele adora trocadilhos com nomes de cidade.",
+              "exampleEn": "He loves puns with city names."
+            },
+            {
+              "pt": "a ironia",
+              "en": "irony",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Disse \"que ótimo\" com ironia.",
+              "exampleEn": "She said \"great\" with irony."
+            },
+            {
+              "pt": "o sarcasmo",
+              "en": "sarcasm",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O sarcasmo dele incomoda algumas pessoas.",
+              "exampleEn": "His sarcasm bothers some people."
+            },
+            {
+              "pt": "o bordão",
+              "en": "catchphrase",
+              "pos": "noun",
+              "gender": "m",
+              "example": "\"Tô pagando\" virou bordão nacional.",
+              "exampleEn": "\"I'm paying\" became a national catchphrase."
+            },
+            {
+              "pt": "rir de si mesmo",
+              "en": "to laugh at yourself",
+              "pos": "phrase",
+              "example": "Ele sabe rir de si mesmo.",
+              "exampleEn": "He can laugh at himself."
+            },
+            {
+              "pt": "sem graça",
+              "en": "unfunny; also embarrassed",
+              "pos": "adjective",
+              "example": "Ficou sem graça com a pergunta.",
+              "exampleEn": "She was embarrassed by the question."
+            },
+            {
+              "pt": "o improviso",
+              "en": "improvisation",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O show é todo de improviso.",
+              "exampleEn": "The show is entirely improvised."
+            },
+            {
+              "pt": "a autoironia",
+              "en": "self-deprecating humour",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A autoironia é marca do humor brasileiro.",
+              "exampleEn": "Self-mockery is a mark of Brazilian humour."
+            }
           ]
         },
         {
@@ -600,20 +1598,119 @@
           "title": "Duplo sentido: a gramática escondida da piada",
           "explain": "Brazilian jokes often turn on a word with two readings — problema (maths problem / life problem), graça (funny / grace), pé (foot / the base of something). Others turn on a change of subject: the answer fits grammatically but not socially. When a joke fails, ask which word is doing double duty; that is usually the whole mechanism.",
           "table": {
-            "head": ["Expression", "Reading 1", "Reading 2"],
+            "head": [
+              "Expression",
+              "Reading 1",
+              "Reading 2"
+            ],
             "rows": [
-              ["problema", "a maths exercise", "a difficulty in life"],
-              ["pé", "body part", "the base of a glass, a tree"],
-              ["conta", "a bill", "a mathematical account"],
-              ["pagar", "to pay", "to pay for it, to cop it"],
-              ["cair a ficha", "the coin drops", "you finally understand"],
-              ["dar um jeito", "to sort it out", "to improvise a solution"]
+              [
+                "problema",
+                "a maths exercise",
+                "a difficulty in life"
+              ],
+              [
+                "pé",
+                "body part",
+                "the base of a glass, a tree"
+              ],
+              [
+                "conta",
+                "a bill",
+                "a mathematical account"
+              ],
+              [
+                "pagar",
+                "to pay",
+                "to pay for it, to cop it"
+              ],
+              [
+                "cair a ficha",
+                "the coin drops",
+                "you finally understand"
+              ],
+              [
+                "dar um jeito",
+                "to sort it out",
+                "to improvise a solution"
+              ]
             ]
           },
           "examples": [
-            { "pt": "— E aí, como vai o trabalho? — Vai indo; pelo menos o café é de graça.", "en": "\"How's work?\" \"Getting by; at least the coffee is free.\"" },
-            { "pt": "Ele é tão organizado que até a bagunça dele tem ordem.", "en": "He's so organised that even his mess has an order." },
-            { "pt": "— Você é otimista? — Sou; dizem que é falta de informação.", "en": "\"Are you an optimist?\" \"I am; they say it's a lack of information.\"" }
+            {
+              "pt": "— E aí, como vai o trabalho? — Vai indo; pelo menos o café é de graça.",
+              "en": "\"How's work?\" \"Getting by; at least the coffee is free.\""
+            },
+            {
+              "pt": "Ele é tão organizado que até a bagunça dele tem ordem.",
+              "en": "He's so organised that even his mess has an order."
+            },
+            {
+              "pt": "— Você é otimista? — Sou; dizem que é falta de informação.",
+              "en": "\"Are you an optimist?\" \"I am; they say it's a lack of information.\""
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete as piadas",
+          "items": [
+            {
+              "pt": "A graça está no ___ da piada.",
+              "en": "The funny part is at the end of the joke.",
+              "answer": "final"
+            },
+            {
+              "pt": "Ele contou uma piada sem ___.",
+              "en": "He told a lame joke.",
+              "answer": "graça"
+            },
+            {
+              "pt": "A plateia ___ na hora.",
+              "en": "The audience laughed right away.",
+              "answer": "riu",
+              "choices": [
+                "riu",
+                "ria",
+                "ri"
+              ]
+            },
+            {
+              "pt": "A piada depende de um duplo ___.",
+              "en": "The joke depends on a double meaning.",
+              "answer": "sentido"
+            },
+            {
+              "pt": "O show é todo de ___.",
+              "en": "The show is entirely improvised.",
+              "answer": "improviso"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "A graça está no final.",
+              "en": "The funny part is at the end.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "He told a joke and the audience laughed.",
+              "en": "Ele contou uma piada e a plateia riu.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "A autoironia é marca do humor brasileiro.",
+              "en": "Self-mockery is a mark of Brazilian humour.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Sabe por que o livro de matemática se matou? Porque tinha muitos problemas.",
+              "en": "Know why the maths book killed itself? Because it had too many problems.",
+              "direction": "pt-en"
+            }
           ]
         },
         {
@@ -622,31 +1719,56 @@
           "questions": [
             {
               "q": "Na piada do médico, por que o paciente não quer parar de falar sozinho?",
-              "choices": ["Porque tem insônia", "Porque quer conversar com alguém inteligente", "Porque é médico também", "Porque não tem telefone"],
+              "choices": [
+                "Porque tem insônia",
+                "Porque quer conversar com alguém inteligente",
+                "Porque é médico também",
+                "Porque não tem telefone"
+              ],
               "answer": 1,
               "why": "The punchline implies he considers himself the intelligent one."
             },
             {
               "q": "Qual é o duplo sentido da piada do livro de matemática?",
-              "choices": ["Livro / caderno", "Problemas matemáticos / problemas da vida", "Estudar / ensinar", "Matemática / português"],
+              "choices": [
+                "Livro / caderno",
+                "Problemas matemáticos / problemas da vida",
+                "Estudar / ensinar",
+                "Matemática / português"
+              ],
               "answer": 1,
               "why": "problemas = exercises, but also personal troubles."
             },
             {
               "q": "Na piada da professora, o que a resposta revela?",
-              "choices": ["Que o aluno sabe a definição", "Que o aluno é exatamente o exemplo de ignorância", "Que a professora errou a pergunta", "Que a turma riu da professora"],
+              "choices": [
+                "Que o aluno sabe a definição",
+                "Que o aluno é exatamente o exemplo de ignorância",
+                "Que a professora errou a pergunta",
+                "Que a turma riu da professora"
+              ],
               "answer": 1,
               "why": "By refusing to learn, the student demonstrates ignorance."
             },
             {
               "q": "Segundo o texto, qual é a estrutura típica de uma piada?",
-              "choices": ["Pergunta, resposta, moral", "Preparação, virada, frase final curta", "Introdução, desenvolvimento, conclusão", "Exagero, correção, desculpa"],
+              "choices": [
+                "Pergunta, resposta, moral",
+                "Preparação, virada, frase final curta",
+                "Introdução, desenvolvimento, conclusão",
+                "Exagero, correção, desculpa"
+              ],
               "answer": 1,
               "why": "Setup, turn, punchline — the note spells this out."
             },
             {
               "q": "O que \"sem graça\" pode significar?",
-              "choices": ["Apenas \"sem humor\"", "Sem humor ou com vergonha", "Muito engraçado", "Com raiva"],
+              "choices": [
+                "Apenas \"sem humor\"",
+                "Sem humor ou com vergonha",
+                "Muito engraçado",
+                "Com raiva"
+              ],
               "answer": 1,
               "why": "Ficou sem graça = she felt embarrassed; uma piada sem graça = a lame joke."
             }
@@ -656,8 +1778,14 @@
           "type": "speak",
           "title": "Conte a piada",
           "items": [
-            { "pt": "O médico falou para o paciente que ele precisava parar de falar sozinho.", "en": "The doctor told the patient he needed to stop talking to himself." },
-            { "pt": "— Sabe por que o livro de matemática se matou? — Porque tinha muitos problemas.", "en": "\"Know why the maths book killed itself?\" \"Because it had too many problems.\"" }
+            {
+              "pt": "O médico falou para o paciente que ele precisava parar de falar sozinho.",
+              "en": "The doctor told the patient he needed to stop talking to himself."
+            },
+            {
+              "pt": "— Sabe por que o livro de matemática se matou? — Porque tinha muitos problemas.",
+              "en": "\"Know why the maths book killed itself?\" \"Because it had too many problems.\""
+            }
           ]
         }
       ]
@@ -704,18 +1832,96 @@
           "type": "vocab",
           "title": "Marcas regionais",
           "items": [
-            { "pt": "tá ligado?", "en": "you know? / you following? (Rio, youth)", "pos": "expression", "example": "É difícil, tá ligado?", "exampleEn": "It's hard, you know?" },
-            { "pt": "ocê", "en": "reduced \"você\" (Minas, interior)", "pos": "pronoun", "example": "Ocê vai lá hoje?", "exampleEn": "Are you going there today?" },
-            { "pt": "trem", "en": "thing, stuff (Minas Gerais)", "pos": "noun", "gender": "m", "example": "Esse trem é bom demais.", "exampleEn": "That stuff is really good." },
-            { "pt": "uai", "en": "well / huh? (Minas Gerais)", "pos": "interjection", "example": "Uai, ninguém me avisou.", "exampleEn": "Well, nobody told me." },
-            { "pt": "tchê", "en": "mate, buddy (Rio Grande do Sul)", "pos": "noun", "gender": "m", "example": "Bah, tchê, que calor.", "exampleEn": "Wow, mate, what heat." },
-            { "pt": "bah", "en": "wow, gee (Rio Grande do Sul)", "pos": "interjection", "example": "Bah, não acredito nisso.", "exampleEn": "Wow, I don't believe that." },
-            { "pt": "oxe / oxente", "en": "wow, hey (Northeast)", "pos": "interjection", "example": "Oxe, e agora?", "exampleEn": "Well, now what?" },
-            { "pt": "massa", "en": "cool, great (widely used, SP/younger)", "pos": "adjective", "example": "Que filme massa.", "exampleEn": "What a cool film." },
-            { "pt": "o sotaque", "en": "accent", "pos": "noun", "gender": "m", "example": "O sotaque dela é carioca.", "exampleEn": "Her accent is from Rio." },
-            { "pt": "a fala sobreposta", "en": "overlapping speech", "pos": "noun", "gender": "f", "example": "A fala sobreposta dificulta a escuta.", "exampleEn": "Overlapping speech makes listening harder." },
-            { "pt": "o ritmo", "en": "rhythm", "pos": "noun", "gender": "m", "example": "O ritmo do nordestino é mais cantado.", "exampleEn": "The Northeastern rhythm is more sing-song." },
-            { "pt": "a vogal átona", "en": "unstressed vowel", "pos": "noun", "gender": "f", "example": "Em São Paulo, a vogal átona quase some.", "exampleEn": "In São Paulo the unstressed vowel almost disappears." }
+            {
+              "pt": "tá ligado?",
+              "en": "you know? / you following? (Rio, youth)",
+              "pos": "expression",
+              "example": "É difícil, tá ligado?",
+              "exampleEn": "It's hard, you know?"
+            },
+            {
+              "pt": "ocê",
+              "en": "reduced \"você\" (Minas, interior)",
+              "pos": "pronoun",
+              "example": "Ocê vai lá hoje?",
+              "exampleEn": "Are you going there today?"
+            },
+            {
+              "pt": "trem",
+              "en": "thing, stuff (Minas Gerais)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Esse trem é bom demais.",
+              "exampleEn": "That stuff is really good."
+            },
+            {
+              "pt": "uai",
+              "en": "well / huh? (Minas Gerais)",
+              "pos": "interjection",
+              "example": "Uai, ninguém me avisou.",
+              "exampleEn": "Well, nobody told me."
+            },
+            {
+              "pt": "tchê",
+              "en": "mate, buddy (Rio Grande do Sul)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Bah, tchê, que calor.",
+              "exampleEn": "Wow, mate, what heat."
+            },
+            {
+              "pt": "bah",
+              "en": "wow, gee (Rio Grande do Sul)",
+              "pos": "interjection",
+              "example": "Bah, não acredito nisso.",
+              "exampleEn": "Wow, I don't believe that."
+            },
+            {
+              "pt": "oxe / oxente",
+              "en": "wow, hey (Northeast)",
+              "pos": "interjection",
+              "example": "Oxe, e agora?",
+              "exampleEn": "Well, now what?"
+            },
+            {
+              "pt": "massa",
+              "en": "cool, great (widely used, SP/younger)",
+              "pos": "adjective",
+              "example": "Que filme massa.",
+              "exampleEn": "What a cool film."
+            },
+            {
+              "pt": "o sotaque",
+              "en": "accent",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O sotaque dela é carioca.",
+              "exampleEn": "Her accent is from Rio."
+            },
+            {
+              "pt": "a fala sobreposta",
+              "en": "overlapping speech",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A fala sobreposta dificulta a escuta.",
+              "exampleEn": "Overlapping speech makes listening harder."
+            },
+            {
+              "pt": "o ritmo",
+              "en": "rhythm",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O ritmo do nordestino é mais cantado.",
+              "exampleEn": "The Northeastern rhythm is more sing-song."
+            },
+            {
+              "pt": "a vogal átona",
+              "en": "unstressed vowel",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Em São Paulo, a vogal átona quase some.",
+              "exampleEn": "In São Paulo the unstressed vowel almost disappears."
+            }
           ]
         },
         {
@@ -724,24 +1930,154 @@
           "title": "Variação regional não é erro",
           "explain": "Brazilian Portuguese has enormous regional variation in pronunciation, vocabulary and even pronoun use. \"Tu\" with third-person conjugation is normal in Rio Grande do Sul, Santa Catarina, Pará and parts of the Northeast (tu vai); \"você\" dominates elsewhere; \"a gente\" replaces nós almost everywhere in speech. None of this is wrong — it marks where a speaker is from and how formal they are being. Learn to understand all of it, and choose the register you need.",
           "table": {
-            "head": ["Region", "Feature", "Example"],
+            "head": [
+              "Region",
+              "Feature",
+              "Example"
+            ],
             "rows": [
-              ["Rio de Janeiro", "final s → [ʃ]", "dois [dojʃ], mas [majʃ]"],
-              ["São Paulo (city)", "final r → [ɾ], reduced unstressed vowels", "falar [faˈlaɾ], menino [miˈninu]"],
-              ["South / interior SP", "retroflex final r", "porta [ˈpoɹta]"],
-              ["Minas Gerais", "final vowels dropped, ocê, trem", "ocê sabe, esse trem"],
-              ["Northeast", "open unstressed vowels, oxe, cantado rhythm", "menino [mɛˈninu]"],
-              ["Rio Grande do Sul", "tu + 3rd person, tchê, bah", "tu vai, bah tchê"]
+              [
+                "Rio de Janeiro",
+                "final s → [ʃ]",
+                "dois [dojʃ], mas [majʃ]"
+              ],
+              [
+                "São Paulo (city)",
+                "final r → [ɾ], reduced unstressed vowels",
+                "falar [faˈlaɾ], menino [miˈninu]"
+              ],
+              [
+                "South / interior SP",
+                "retroflex final r",
+                "porta [ˈpoɹta]"
+              ],
+              [
+                "Minas Gerais",
+                "final vowels dropped, ocê, trem",
+                "ocê sabe, esse trem"
+              ],
+              [
+                "Northeast",
+                "open unstressed vowels, oxe, cantado rhythm",
+                "menino [mɛˈninu]"
+              ],
+              [
+                "Rio Grande do Sul",
+                "tu + 3rd person, tchê, bah",
+                "tu vai, bah tchê"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Tu vai lá amanhã? (RS) / Você vai lá amanhã? (SP)", "en": "Are you going there tomorrow?" },
-            { "pt": "A gente vai junto. (fala, todo o Brasil)", "en": "We'll go together." },
-            { "pt": "Nós vamos junto. (escrita e fala formal)", "en": "We are going together." }
+            {
+              "pt": "Tu vai lá amanhã? (RS) / Você vai lá amanhã? (SP)",
+              "en": "Are you going there tomorrow?"
+            },
+            {
+              "pt": "A gente vai junto. (fala, todo o Brasil)",
+              "en": "We'll go together."
+            },
+            {
+              "pt": "Nós vamos junto. (escrita e fala formal)",
+              "en": "We are going together."
+            }
           ],
           "mistakes": [
-            { "wrong": "Tu vai and você vai are incorrect forms of each other.", "right": "Both are correct in their own region and register.", "why": "Regional grammar is grammar. Judge register, not correctness." },
-            { "wrong": "A gente vamos.", "right": "A gente vai.", "why": "A gente takes the third-person singular verb, like ele." }
+            {
+              "wrong": "Tu vai and você vai are incorrect forms of each other.",
+              "right": "Both are correct in their own region and register.",
+              "why": "Regional grammar is grammar. Judge register, not correctness."
+            },
+            {
+              "wrong": "A gente vamos.",
+              "right": "A gente vai.",
+              "why": "A gente takes the third-person singular verb, like ele."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Quatro sotaques",
+          "items": [
+            {
+              "pt": "Não existe um sotaque brasileiro único.",
+              "en": "There is no single Brazilian accent."
+            },
+            {
+              "pt": "Bah, tchê, esse frio aqui no Sul não é brincadeira.",
+              "en": "Wow, mate, this cold down here in the South is no joke."
+            },
+            {
+              "pt": "Oxe, aqui em Recife a gente almoça cedo.",
+              "en": "Hey, here in Recife we have lunch early."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete sobre sotaques",
+          "items": [
+            {
+              "pt": "Não existe um \"sotaque brasileiro\" ___.",
+              "en": "There is no single Brazilian accent.",
+              "answer": "único"
+            },
+            {
+              "pt": "No Rio de Janeiro, o s final soa como ___.",
+              "en": "In Rio, the final s sounds like 'sh'.",
+              "answer": "ch"
+            },
+            {
+              "pt": "Em Minas Gerais, \"ocê\" é a redução de ___.",
+              "en": "In Minas Gerais, 'ocê' is a reduction of 'você'.",
+              "answer": "você",
+              "choices": [
+                "você",
+                "tu",
+                "senhor"
+              ]
+            },
+            {
+              "pt": "No Sul, dizem \"bah, ___\" para mostrar espanto.",
+              "en": "In the South they say 'bah, tchê' to show surprise.",
+              "answer": "tchê"
+            },
+            {
+              "pt": "No Nordeste, o ___ é mais cantado.",
+              "en": "In the Northeast the rhythm is more sing-song.",
+              "answer": "ritmo",
+              "choices": [
+                "ritmo",
+                "sotaque",
+                "tempo"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {
+              "pt": "Variação regional não é erro.",
+              "en": "Regional variation is not a mistake.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "In São Paulo the unstressed vowel almost disappears.",
+              "en": "Em São Paulo, a vogal átona quase some.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "O sotaque dela é carioca.",
+              "en": "Her accent is from Rio.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Train your ear for features, not stereotypes.",
+              "en": "Treine o ouvido para traços, não para estereótipos.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -750,31 +2086,56 @@
           "questions": [
             {
               "q": "Quem diz \"trem\" para falar de coisas do dia a dia?",
-              "choices": ["Um carioca", "Um mineiro", "Um gaúcho", "Um baiano"],
+              "choices": [
+                "Um carioca",
+                "Um mineiro",
+                "Um gaúcho",
+                "Um baiano"
+              ],
               "answer": 1,
               "why": "trem is a Minas Gerais marker."
             },
             {
               "q": "Qual expressão é típica do Rio Grande do Sul?",
-              "choices": ["Oxe", "Tá ligado?", "Bah, tchê", "Uai"],
+              "choices": [
+                "Oxe",
+                "Tá ligado?",
+                "Bah, tchê",
+                "Uai"
+              ],
               "answer": 2,
               "why": "bah and tchê are the classic gaúcho interjections."
             },
             {
               "q": "O que \"oxe\" costuma marcar?",
-              "choices": ["Surpresa ou chamada de atenção no Nordeste", "Concordância formal em Brasília", "Discordância em Minas", "Saudação no Sul"],
+              "choices": [
+                "Surpresa ou chamada de atenção no Nordeste",
+                "Concordância formal em Brasília",
+                "Discordância em Minas",
+                "Saudação no Sul"
+              ],
               "answer": 0,
               "why": "oxe/oxente = surprise or mild protest, Northeastern."
             },
             {
               "q": "No Rio, como soa o s final de \"dois\"?",
-              "choices": ["Como [s]", "Como [ʃ], parecido com \"ch\"", "Não se pronuncia", "Como [z]"],
+              "choices": [
+                "Como [s]",
+                "Como [ʃ], parecido com \"ch\"",
+                "Não se pronuncia",
+                "Como [z]"
+              ],
               "answer": 1,
               "why": "Carioca palatalises final s."
             },
             {
               "q": "Qual frase está gramaticalmente correta na fala brasileira?",
-              "choices": ["A gente vamos ao mercado.", "A gente vai ao mercado.", "A gente vão ao mercado.", "A gente ir ao mercado."],
+              "choices": [
+                "A gente vamos ao mercado.",
+                "A gente vai ao mercado.",
+                "A gente vão ao mercado.",
+                "A gente ir ao mercado."
+              ],
               "answer": 1,
               "why": "a gente + third-person singular: vai."
             }

@@ -4,6 +4,7 @@ import { getDraft, isComplete, markComplete, saveDraft } from "../lib/progress";
 import { say } from "../lib/audio";
 import { Section, SpeakButtons } from "../components/ui";
 import { PracticeRow } from "../components/Practice";
+import { Fill, Translate } from "../components/Exercises";
 import { recognitionSupported } from "../lib/speech";
 import type { Block, Item, Lesson, Question } from "../lib/types";
 
@@ -375,6 +376,10 @@ function BlockView({ block, lessonId }: { block: Block; lessonId: string }) {
       return <Write block={block} lessonId={lessonId} />;
     case "quiz":
       return <Quiz block={block} />;
+    case "fill":
+      return <Fill block={block} />;
+    case "translate":
+      return <Translate block={block} />;
     case "checkpoint":
       return <Checkpoint block={block} />;
     default:

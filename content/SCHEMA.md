@@ -81,7 +81,41 @@ All blocks are `{ "type": "...", ... }`. Rendered top to bottom.
 | `read` | `title`, `pt`, `en`, `glossary?: {pt,en}[]`, `questions?: {q,a}[]` | reading passage |
 | `write` | `prompt`, `hint?`, `minWords?` | free-writing task saved locally |
 | `quiz` | `title?`, `questions: {q, choices[], answer, why?}[]` | multiple choice, `answer` is an index |
+| `fill` | `title?`, `items: {pt (with ___), en?, answer, answers?, choices?, note?}[]` | fill in the blank; with `choices` it becomes a cloze MCQ |
+| `translate` | `title?`, `items: {pt, en, direction?}` where direction is `pt-en` (default) or `en-pt` | typed translation, checked word by word |
 | `checkpoint` | `items: string[]` | what the learner must demonstrate |
+
+### Exercise blocks
+
+`fill` and `translate` are the hands-on drills. Both store their rows in
+`items`, so they reuse the same item parser as vocab and phrases.
+
+```jsonc
+{
+  "type": "fill",
+  "title": "Complete com ser ou estar",
+  "items": [
+    { "pt": "Eu ___ americano, mas hoje eu ___ no Brasil.", "en": "I am American, but today I am in Brazil.",
+      "answer": "sou", "note": "Nationality takes ser." },
+    { "pt": "Ela ___ cansada hoje.", "en": "She is tired today.",
+      "answer": "está", "choices": ["é", "está", "tem"] }
+  ]
+}
+
+{
+  "type": "translate",
+  "title": "Traduza",
+  "items": [
+    { "pt": "Eu tenho dois irmãos.", "en": "I have two brothers.", "direction": "en-pt" },
+    { "pt": "A gente mora perto do centro.", "en": "We live near the centre.", "direction": "pt-en" }
+  ]
+}
+```
+
+One blank per item, written as three underscores. `answer` is required;
+`answers` lists acceptable alternatives. Checking ignores case, accents and
+punctuation, and translation is graded by how many expected words appear — it
+reports which words were missing instead of pretending to be a score.
 
 ## pronunciation.json
 

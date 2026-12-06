@@ -90,6 +90,25 @@
           ]
         },
         {
+          "type": "fill",
+          "title": "Complete a ironia",
+          "items": [
+            { "pt": "Que organização impecável, ___? A pasta nem tem etiqueta.", "en": "What impeccable organisation, huh? The folder doesn't even have a label.", "answer": "hein", "note": "O marcador que desafia a afirmação anterior." },
+            { "pt": "— Ele vai pagar mesmo? — ___ sim, pode esperar sentado.", "en": "\"Is he really going to pay?\" \"Yeah right, take a seat and wait.\"", "answer": "Pois", "choices": ["Pois", "Claro", "Imagina"], "note": "Pois sim é sarcasmo puro." },
+            { "pt": "Serviço impecável, duas horas de espera: isso é ___, não elogio.", "en": "Impeccable service, a two-hour wait: that's irony, not praise.", "answer": "ironia" },
+            { "pt": "— Você leu o contrato? — ___. Eu confio em todo mundo.", "en": "\"Did you read the contract?\" \"As if. I trust everyone.\"", "answer": "Imagina", "choices": ["Imagina", "Obrigado", "Desculpe"] }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza a intenção, não a palavra",
+          "items": [
+            { "pt": "Pois sim, ele é super pontual.", "en": "Yeah right, he's super punctual.", "direction": "pt-en" },
+            { "pt": "Não foi exatamente o meu melhor dia.", "en": "It wasn't exactly my best day.", "direction": "en-pt" },
+            { "pt": "Que maravilha: choveu no dia da mudança.", "en": "How wonderful: it rained on moving day.", "direction": "en-pt" }
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Elogio ou ataque?",
           "questions": [
@@ -224,6 +243,25 @@
           "mistakes": [
             { "wrong": "Responder só ao literal: \"Não, não estou com frio.\"", "right": "Perceber o pedido e agir ou perguntar: \"Quer que eu feche a janela?\"", "why": "The literal answer ignores the request and sounds obtuse." },
             { "wrong": "Tratar \"vamos marcar\" como compromisso.", "right": "Confirmar data e hora se realmente quiser.", "why": "Without a date it is a polite closing, not a plan." }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "O pedido escondido na frase",
+          "items": [
+            { "pt": "Nossa, tá frio aqui, ___?", "en": "Wow, it's cold in here, isn't it?", "answer": "né", "note": "O né convida o outro a agir." },
+            { "pt": "— Já é bem tarde... — É, vou ___ então.", "en": "\"It's quite late already...\" \"Yeah, I'll get going then.\"", "answer": "indo" },
+            { "pt": "Me manda o arquivo, se não for ___.", "en": "Send me the file, if it's not a bother.", "answer": "incômodo", "choices": ["incômodo", "obséquio", "sacrifício"] },
+            { "pt": "\"Vamos marcar qualquer dia\", sem data, costuma ser um ___ educado.", "en": "\"Let's get together one of these days\", with no date, is usually a polite no.", "answer": "não", "choices": ["não", "sim", "talvez"] }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Do implícito ao explícito",
+          "items": [
+            { "pt": "Você consegue revisar isso até amanhã, se não for incômodo?", "en": "Can you review this by tomorrow, if it's not a bother?", "direction": "pt-en" },
+            { "pt": "Será que dá para adiantar a reunião?", "en": "I wonder if the meeting could be brought forward?", "direction": "pt-en" },
+            { "pt": "Já é tarde, vou indo. A gente se fala!", "en": "It's late, I'm heading off. Talk soon!", "direction": "en-pt" }
           ]
         },
         {
@@ -366,6 +404,26 @@
           ]
         },
         {
+          "type": "fill",
+          "title": "Complete o provérbio e o homófono",
+          "items": [
+            { "pt": "Água mole em pedra dura tanto bate até que ___.", "en": "Soft water on hard stone beats until it makes a hole.", "answer": "fura" },
+            { "pt": "Quem não arrisca não ___.", "en": "Nothing ventured, nothing gained.", "answer": "petisca", "choices": ["petisca", "arrisca", "desiste"] },
+            { "pt": "Em casa de ferreiro, espeto de ___.", "en": "In the blacksmith's house, a wooden spit.", "answer": "pau" },
+            { "pt": "Ele agiu ___ ontem à noite, mas não é um homem mau.", "en": "He acted badly last night, but he isn't a bad man.", "answer": "mal", "choices": ["mal", "mau", "mais"], "note": "Advérbio mal; adjetivo mau." },
+            { "pt": "Eu quero ___ café, por favor.", "en": "I want more coffee, please.", "answer": "mais", "choices": ["mais", "mas", "mau"] }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Provérbios não se traduzem ao pé da letra",
+          "items": [
+            { "pt": "Filho de peixe, peixinho é.", "en": "Like father, like son.", "direction": "pt-en" },
+            { "pt": "Não adianta chorar sobre o leite derramado.", "en": "Don't cry over spilt milk.", "direction": "en-pt" },
+            { "pt": "Cada macaco no seu galho.", "en": "Everyone should mind their own business.", "direction": "pt-en" }
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Provérbio certo, palavra certa",
           "questions": [
@@ -399,6 +457,15 @@
               "answer": 0,
               "why": "Stay in your own lane."
             }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Diga o provérbio sem tropeçar",
+          "items": [
+            { "pt": "Água mole em pedra dura tanto bate até que fura.", "en": "Persistence wears down resistance." },
+            { "pt": "O concerto foi bom, mas o conserto do carro foi caro.", "en": "The concert was good, but fixing the car was expensive." },
+            { "pt": "Quem não arrisca não petisca, e eu resolvi arriscar.", "en": "Nothing ventured, nothing gained, and I decided to risk it." }
           ]
         },
         {
@@ -485,6 +552,25 @@
           "mistakes": [
             { "wrong": "Repetir o rótulo do adversário sem aspas.", "right": "Marcar a autoria: \"o que a oposição chama de desmonte\".", "why": "Attribution separates your voice from the label." },
             { "wrong": "Debater com \"todo mundo sabe\".", "right": "Trazer dado, fonte e data.", "why": "Generalisation loses any debate that requires evidence." }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Desmonte o rótulo",
+          "items": [
+            { "pt": "Ficou ___ que o corte começa em janeiro — sem dizer quem assinou.", "en": "It was decided that the cut starts in January — without saying who signed.", "answer": "definido" },
+            { "pt": "O governo chama de otimização o que a oposição chama de ___.", "en": "The government calls optimisation what the opposition calls dismantling.", "answer": "desmonte", "choices": ["desmonte", "otimização", "reforma"] },
+            { "pt": "Em alguma ___, houve avanço — mas sem número nem prazo.", "en": "To some extent there was progress — but with no number and no deadline.", "answer": "medida" },
+            { "pt": "A pergunta que desmonta o slogan: quem ganha, quem paga e a partir de ___?", "en": "The question that dismantles the slogan: who gains, who pays, and from when?", "answer": "quando" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza o discurso público",
+          "items": [
+            { "pt": "O ajuste fiscal cortou investimentos.", "en": "The fiscal adjustment cut investment.", "direction": "pt-en" },
+            { "pt": "Ficou definido que os cortes começam em janeiro.", "en": "It was decided that the cuts begin in January.", "direction": "en-pt" },
+            { "pt": "Não há prazo para a transição nem estimativa de impacto.", "en": "There is no deadline for the transition and no estimate of impact.", "direction": "pt-en" }
           ]
         },
         {
@@ -624,6 +710,25 @@
           ]
         },
         {
+          "type": "fill",
+          "title": "A voz e o corpo da frase",
+          "items": [
+            { "pt": "Para transformar uma afirmação em pergunta, o português falado usa principalmente a ___.", "en": "To turn a statement into a question, spoken Portuguese mainly uses intonation.", "answer": "entonação" },
+            { "pt": "A pergunta \"Será que você vai?\" acrescenta ___ à pergunta.", "en": "The question \"I wonder whether you're going\" adds doubt.", "answer": "dúvida", "choices": ["dúvida", "certeza", "ordem"] },
+            { "pt": "Ele baixou o ___ ao falar do assunto delicado.", "en": "He lowered his volume when mentioning the delicate subject.", "answer": "volume" },
+            { "pt": "___ é a interjeição típica de nojo ou desaprovação.", "en": "Credo is the typical interjection of disgust or disapproval.", "answer": "Credo", "choices": ["Credo", "Nossa", "Eita"] }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Entonação que não aparece na tradução",
+          "items": [
+            { "pt": "Você terminou o relatório?", "en": "Did you finish the report?", "direction": "pt-en" },
+            { "pt": "Será que ele vem mesmo?", "en": "I wonder whether he's really coming.", "direction": "en-pt" },
+            { "pt": "Nossa, que surpresa boa!", "en": "Wow, what a nice surprise!", "direction": "pt-en" }
+          ]
+        },
+        {
           "type": "quiz",
           "title": "O que a voz está dizendo?",
           "questions": [
@@ -749,6 +854,25 @@
               "pt": "— Verdade. Então vamos separar: o que é decisão de hoje e o que pode esperar uma semana?",
               "en": "\"True. So let's separate: what's today's decision and what can wait a week?\""
             }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Frases que seguram o turno",
+          "items": [
+            { "pt": "Deixa eu só ___ uma coisa antes de você concluir.", "en": "Let me just add one thing before you conclude.", "answer": "acrescentar" },
+            { "pt": "Posso ___ o seu ponto com um dado?", "en": "May I add a data point to yours?", "answer": "complementar" },
+            { "pt": "Voltando ao que você falou ___, eu discordo em parte.", "en": "Going back to what you said earlier, I partly disagree.", "answer": "antes" },
+            { "pt": "Ele ___ no meio da minha frase, sem pedir licença.", "en": "He interrupted in the middle of my sentence without asking.", "answer": "interrompeu", "choices": ["interrompeu", "interrompi", "interromper"] }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Discordar em inglês e em português",
+          "items": [
+            { "pt": "Entendi o seu ponto, mas eu vejo de outro jeito.", "en": "I take your point, but I see it differently.", "direction": "pt-en" },
+            { "pt": "Deixa eu ver se entendi: você está dizendo que o risco vale a pena?", "en": "Let me check I understood: you're saying the risk is worth it?", "direction": "en-pt" },
+            { "pt": "Isso é justo, mas não responde à pergunta.", "en": "That's fair, but it doesn't answer the question.", "direction": "pt-en" }
           ]
         },
         {

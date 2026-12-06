@@ -104,6 +104,34 @@
               "why": "Don't mix ir + synthetic future."
             }
           ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com o futuro",
+          "items": [
+            { "pt": "A reunião ___ na sexta-feira.", "en": "The meeting will be on Friday.", "answer": "será", "choices": ["é", "será", "foi"], "note": "ser → será." },
+            { "pt": "Eu ___ o possível para ajudar.", "en": "I'll do what I can to help.", "answer": "farei" },
+            { "pt": "Nós ___ notícias em breve.", "en": "We'll have news soon.", "answer": "teremos" },
+            { "pt": "Eles ___ uma nova ponte em 2030.", "en": "They will build a new bridge in 2030.", "answer": "construirão", "choices": ["construíram", "construirão", "constroem"] }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: futuro e promessas",
+          "items": [
+            { "pt": "Eu farei o jantar hoje.", "en": "I'll make dinner today.", "direction": "en-pt" },
+            { "pt": "A reunião será na sexta-feira.", "en": "The meeting will be on Friday.", "direction": "pt-en" },
+            { "pt": "Nós teremos notícias em breve.", "en": "We'll have news soon.", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Prometa em voz alta",
+          "items": [
+            { "pt": "Eu farei o possível para ajudar.", "en": "I'll do what I can to help." },
+            { "pt": "A reunião será na sexta-feira às dez.", "en": "The meeting will be on Friday at ten." },
+            { "pt": "Será que vai chover amanhã?", "en": "I wonder if it's going to rain tomorrow." }
+          ]
         }
       ]
     },
@@ -216,6 +244,24 @@
             { "pt": "Você poderia falar mais devagar, por favor?", "en": "Could you speak more slowly, please?" },
             { "pt": "Eu gostaria de remarcar a consulta para sexta.", "en": "I'd like to reschedule the appointment for Friday." },
             { "pt": "Seria possível me mandar por e-mail?", "en": "Would it be possible to send it to me by email?" }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com o condicional",
+          "items": [
+            { "pt": "Eu ___ de uma água, por favor.", "en": "I'd like a water, please.", "answer": "gostaria", "choices": ["quero", "gostaria", "gostei"], "note": "gostaria is the polite form of quero." },
+            { "pt": "Você ___ me ajudar?", "en": "Could you help me?", "answer": "poderia" },
+            { "pt": "No seu lugar, eu ___ com ele.", "en": "In your place, I'd talk to him.", "answer": "conversaria" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: pedidos educados",
+          "items": [
+            { "pt": "Você poderia repetir, por favor?", "en": "Could you repeat, please?", "direction": "en-pt" },
+            { "pt": "Eu preferiria ficar em casa hoje.", "en": "I'd rather stay home today.", "direction": "pt-en" },
+            { "pt": "Eu preferiria não opinar.", "en": "I'd rather not comment.", "direction": "en-pt" }
           ]
         }
       ]
@@ -333,6 +379,34 @@
               "why": "ir → vá."
             }
           ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete no subjuntivo",
+          "items": [
+            { "pt": "Espero que você ___ feliz.", "en": "I hope you're happy.", "answer": "seja", "choices": ["é", "seja", "era"], "note": "Esperar que takes the subjunctive." },
+            { "pt": "É importante que a gente ___ todos os dias.", "en": "It's important that we practise every day.", "answer": "pratique" },
+            { "pt": "Talvez ele ___ em casa.", "en": "Maybe he's at home.", "answer": "esteja", "choices": ["está", "esteja", "estava"] },
+            { "pt": "Tomara que não ___ amanhã.", "en": "I hope it doesn't rain tomorrow.", "answer": "chova" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: desejos e dúvidas",
+          "items": [
+            { "pt": "Espero que dê tudo certo.", "en": "I hope everything works out.", "direction": "en-pt" },
+            { "pt": "Não acho que seja uma boa ideia.", "en": "I don't think it's a good idea.", "direction": "pt-en" },
+            { "pt": "É possível que ele não venha.", "en": "It's possible he won't come.", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Deseje em voz alta",
+          "items": [
+            { "pt": "Espero que você goste da comida.", "en": "I hope you like the food." },
+            { "pt": "É importante que a gente pratique todos os dias.", "en": "It's important that we practise every day." },
+            { "pt": "Não acho que seja uma boa ideia.", "en": "I don't think it's a good idea." }
+          ]
         }
       ]
     },
@@ -439,6 +513,34 @@
           "type": "write",
           "prompt": "Responda: 'Se você pudesse mudar uma coisa na sua cidade, o que você mudaria e por quê?' Use pelo menos duas condicionais com 'se'.",
           "minWords": 80
+        },
+        {
+          "type": "fill",
+          "title": "Complete as condicionais",
+          "items": [
+            { "pt": "Se eu ___ tempo, eu viajaria.", "en": "If I had time, I'd travel.", "answer": "tivesse", "choices": ["tenho", "teria", "tivesse"], "note": "Se never takes the conditional." },
+            { "pt": "Se você tivesse estudado, você ___ passado.", "en": "If you had studied, you would have passed.", "answer": "teria" },
+            { "pt": "Se eu ___ você, eu falaria com ela.", "en": "If I were you, I'd talk to her.", "answer": "fosse" },
+            { "pt": "Se der, eu ___ aí amanhã.", "en": "If I can, I'll drop by tomorrow.", "answer": "passo" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: hipóteses",
+          "items": [
+            { "pt": "Se eu pudesse, eu moraria na praia.", "en": "If I could, I'd live at the beach.", "direction": "en-pt" },
+            { "pt": "Se você me avisasse antes, eu teria esperado.", "en": "If you had warned me earlier, I would have waited.", "direction": "pt-en" },
+            { "pt": "Eu vou, a não ser que chova.", "en": "I'll go unless it rains.", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Diga a hipótese",
+          "items": [
+            { "pt": "Se eu pudesse, eu moraria na praia.", "en": "If I could, I'd live at the beach." },
+            { "pt": "Se você tivesse me contado, eu teria ajudado.", "en": "If you had told me, I would have helped." },
+            { "pt": "Caso você mude de ideia, me avisa.", "en": "If you change your mind, let me know." }
+          ]
         }
       ]
     },
@@ -548,6 +650,34 @@
               "answer": 0,
               "why": "Segundo = according to."
             }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete a voz passiva",
+          "items": [
+            { "pt": "A ponte ___ construída em 1970.", "en": "The bridge was built in 1970.", "answer": "foi", "choices": ["foi", "foram", "era"] },
+            { "pt": "As casas ___ vendidas no ano passado.", "en": "The houses were sold last year.", "answer": "foram" },
+            { "pt": "Aqui ___ fala português.", "en": "Portuguese is spoken here.", "answer": "se", "note": "Impersonal se: fala-se / se fala." },
+            { "pt": "Dizem que a empresa ___ fechar.", "en": "They say the company is going to close.", "answer": "vai" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: notícia",
+          "items": [
+            { "pt": "O projeto foi aprovado pelo congresso.", "en": "The project was approved by congress.", "direction": "en-pt" },
+            { "pt": "Venderam a casa do lado.", "en": "They sold the house next door.", "direction": "pt-en" },
+            { "pt": "Aqui se fala português.", "en": "Portuguese is spoken here.", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Reporte a notícia",
+          "items": [
+            { "pt": "O projeto foi aprovado pelo congresso.", "en": "The project was approved by congress." },
+            { "pt": "Aqui se fala português.", "en": "Portuguese is spoken here." },
+            { "pt": "Dizem que a empresa vai fechar.", "en": "They say the company is going to close." }
           ]
         }
       ]
@@ -664,6 +794,34 @@
               "answer": 1,
               "why": "cujo/cuja = whose."
             }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com preposição e pronome",
+          "items": [
+            { "pt": "O filme ___ eu gosto estreou ontem.", "en": "The film I like opened yesterday.", "answer": "de que", "choices": ["que", "de que", "quem"], "note": "gostar de → de que." },
+            { "pt": "A pessoa ___ eu confio é minha irmã.", "en": "The person I trust is my sister.", "answer": "em quem" },
+            { "pt": "Não ___ contaram nada.", "en": "They didn't tell me anything.", "answer": "me" },
+            { "pt": "O bairro ___ eu cresci mudou muito.", "en": "The neighbourhood I grew up in has changed a lot.", "answer": "em que" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: relativas",
+          "items": [
+            { "pt": "O livro de que eu falei está na mesa.", "en": "The book I mentioned is on the table.", "direction": "en-pt" },
+            { "pt": "A amiga com quem eu moro é médica.", "en": "The friend I live with is a doctor.", "direction": "pt-en" },
+            { "pt": "Me avisa quando chegar.", "en": "Let me know when you arrive.", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Descreva com precisão",
+          "items": [
+            { "pt": "O livro de que eu falei está na mesa.", "en": "The book I mentioned is on the table." },
+            { "pt": "A amiga com quem eu moro é médica.", "en": "The friend I live with is a doctor." },
+            { "pt": "Me avisa quando você chegar.", "en": "Let me know when you arrive." }
           ]
         }
       ]
@@ -791,6 +949,34 @@
               "why": "Gerund of manner."
             }
           ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete o discurso indireto",
+          "items": [
+            { "pt": "Ele disse que ___ cansado.", "en": "He said he was tired.", "answer": "estava", "choices": ["está", "estava", "esteve"], "note": "Present shifts back to the imperfect." },
+            { "pt": "Ela falou que não ___ de nada.", "en": "She said she didn't know anything.", "answer": "sabia" },
+            { "pt": "Ele perguntou ___ eu já tinha terminado.", "en": "He asked whether I had already finished.", "answer": "se" },
+            { "pt": "A gente vai ___ no caminho.", "en": "We'll talk on the way.", "answer": "conversando" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: relato",
+          "items": [
+            { "pt": "Ele perguntou se eu já tinha terminado.", "en": "He asked whether I had already finished.", "direction": "en-pt" },
+            { "pt": "Ela entrou cantando.", "en": "She came in singing.", "direction": "pt-en" },
+            { "pt": "Disseram que o evento foi cancelado.", "en": "They said the event was cancelled.", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Reconte o que ouviu",
+          "items": [
+            { "pt": "Ele disse que estava cansado.", "en": "He said he was tired." },
+            { "pt": "Ela entrou cantando no escritório.", "en": "She came into the office singing." },
+            { "pt": "Disseram que o evento foi cancelado.", "en": "They said the event was cancelled." }
+          ]
         }
       ]
     },
@@ -888,6 +1074,25 @@
             "Produce three correct 'se + imperfect subjunctive + conditional' sentences",
             "Use the passive voice to report something that was decided or built",
             "Explain a hypothetical situation and give advice using 'se eu fosse você'"
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete o checkpoint",
+          "items": [
+            { "pt": "Se eu ___ mais tempo, eu estudaria música.", "en": "If I had more time, I'd study music.", "answer": "tivesse", "choices": ["tenho", "teria", "tivesse"] },
+            { "pt": "Espero que você ___ bem.", "en": "I hope you're well.", "answer": "esteja" },
+            { "pt": "Os funcionários ___ demitidos pela empresa.", "en": "The employees were dismissed by the company.", "answer": "foram" },
+            { "pt": "A gente ___ viajar em julho.", "en": "We're going to travel in July.", "answer": "vai" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: opinião e hipótese",
+          "items": [
+            { "pt": "Eu gostaria de fazer uma pergunta.", "en": "I'd like to ask a question.", "direction": "en-pt" },
+            { "pt": "Ele disse que ia chegar tarde.", "en": "He said he was going to arrive late.", "direction": "pt-en" },
+            { "pt": "O projeto foi aprovado.", "en": "The project was approved.", "direction": "en-pt" }
           ]
         }
       ]

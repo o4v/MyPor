@@ -232,6 +232,10 @@ private fun BlockCard(block: Block, speaker: Speaker, progress: Progress, lesson
 
         "quiz" -> QuizBlock(block)
 
+        "fill" -> FillBlock(block)
+
+        "translate" -> TranslateBlock(block)
+
         "checkpoint" -> SectionCard(block.title ?: "Checkpoint") {
             block.checklist.forEach { Text("• $it", style = MaterialTheme.typography.bodyMedium) }
         }
@@ -416,6 +420,122 @@ private fun PracticeButton(target: String) {
     }
     recognizer.error?.let { Text(it, style = MaterialTheme.typography.labelSmall) }
     denied?.let { Text(it, style = MaterialTheme.typography.labelSmall) }
+}
+
+@Composable
+private fun FillBlock(block: Block) {
+    val values = remember { mutableStateMapOf<Int, String>() }
+    val checked = remember { mutableStateMapOf<Int, Boolean>() }
+    SectionCard(block.title.ifBlank { "Complete as frases" }) {
+        block.items.forEachIndexed { index, item ->
+            val value = values[index].orEmpty()
+            val isChecked = checked[index] == true
+            val accepted = (listOf(item.answer) + item.answers).filter { it.isNotBlank() }
+            val correct = isChecked && accepted.any { SpeechMatch.sameText(it, value) }
+            val (before, after) = splitBlank(item.pt)
+
+            Column(Modifier.padding(vertical = 8.dp)) {
+                Text(before, fontWeight = FontWeight.Bold)
+                if (item.choices.isNotEmpty()) {
+                    Column(Modifier.padding(top = 4.dp)) {
+                        item.choices.forEach { choice ->
+                            OutlinedButton(
+                                onClick = { values[index] = choice },
+                                enabled = !isChecked,
+                                modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp),
+                            ) { Text(choice, style = MaterialTheme.typography.bodySmall) }
+                        }
+                    }
+                } else {
+                    OutlinedTextField(
+                        value = value,
+                        onValueChange = { values[index] = it },
+                        singleLine = true,
+                        enabled = !isChecked,
+                        placeholder = { Text("___") },
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                }
+                if (after.isNotBlank()) Text(after, fontWeight = FontWeight.Bold)
+                if (item.en.isNotBlank()) Text(item.en, style = MaterialTheme.typography.labelSmall)
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    OutlinedButton(onClick = { checked[index] = true }, enabled = !isChecked && value.isNotBlank()) {
+                        Text("Conferir")
+                    }
+                    if (isChecked) {
+                        Text(
+                            if (correct) "Certo!" else "Resposta: ${item.answer}",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = if (correct) Color(0xFF3DD68C) else MaterialTheme.colorScheme.error,
+                        )
+                    }
+                }
+                if (item.note.isNotBlank()) Text(item.note, style = MaterialTheme.typography.labelSmall)
+            }
+        }
+    }
+}
+
+@Composable
+private fun TranslateBlock(block: Block) {
+    val drafts = remember { mutableStateMapOf<Int, String>() }
+    val checked = remember { mutableStateMapOf<Int, Boolean>() }
+    SectionCard(block.title.ifBlank { "Traduza" }) {
+        block.items.forEachIndexed { index, item ->
+            val toPortuguese = item.direction == "en-pt"
+            val prompt = if (toPortuguese) item.en else item.pt
+            val expected = if (toPortuguese) item.pt else item.en
+            val isChecked = checked[index] == true
+            val draft = drafts[index].orEmpty()
+
+            Column(Modifier.padding(vertical = 8.dp)) {
+                Text(
+                    if (toPortuguese) "Traduza para o português" else "Traduza para o inglês",
+                    style = MaterialTheme.typography.labelSmall,
+                )
+                Text(prompt, fontWeight = FontWeight.Bold)
+                OutlinedTextField(
+                    value = draft,
+                    onValueChange = { drafts[index] = it },
+                    minLines = 2,
+                    enabled = !isChecked,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    OutlinedButton(onClick = { checked[index] = true }, enabled = !isChecked && draft.isNotBlank()) {
+                        Text("Conferir")
+                    }
+                    TextButton(onClick = { drafts[index] = expected; checked[index] = true }) { Text("Ver resposta") }
+                }
+                if (isChecked) {
+                    val matches = SpeechMatch.compare(expected, draft)
+                    val okColor = Color(0xFF3DD68C)
+                    val missColor = MaterialTheme.colorScheme.error
+                    Text(
+                        buildAnnotatedString {
+                            matches.forEachIndexed { position, match ->
+                                if (position > 0) append(" ")
+                                withStyle(SpanStyle(color = if (match.ok) okColor else missColor)) {
+                                    append(match.word)
+                                }
+                            }
+                        },
+                        style = MaterialTheme.typography.bodyMedium,
+                    )
+                    Text(
+                        "${SpeechMatch.matched(matches)} de ${matches.size} palavras esperadas · resposta: “$expected”",
+                        style = MaterialTheme.typography.labelSmall,
+                    )
+                }
+            }
+        }
+    }
+}
+
+private fun splitBlank(text: String): Pair<String, String> {
+    val index = text.indexOf("___")
+    if (index < 0) return text to ""
+    return text.substring(0, index).trimEnd() to text.substring(index + 3).trimStart()
 }
 
 private val WHITESPACE = Regex("\\s+")

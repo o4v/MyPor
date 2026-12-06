@@ -110,6 +110,34 @@
               "why": "Collective slang for 'the crowd'."
             }
           ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com a forma falada",
+          "items": [
+            { "pt": "___ vai na festa hoje? (São Paulo)", "en": "Are you going to the party today?", "answer": "Cê", "choices": ["Cê", "Tu", "Ele"], "note": "Cê is the spoken reduction of você." },
+            { "pt": "Tu ___ mesmo? (Rio, informal)", "en": "Are you really going?", "answer": "vai", "choices": ["vais", "vai", "vai?"], "note": "Tu takes the third-person form in most of Brazil." },
+            { "pt": "Você quer vir ___?", "en": "Do you want to come with me?", "answer": "comigo", "choices": ["com eu", "comigo", "com mim"] },
+            { "pt": "O ___ gostaria de sentar? (formal)", "en": "Would you like to sit down?", "answer": "senhor" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: você e tu",
+          "items": [
+            { "pt": "Cê vai na festa hoje?", "en": "Are you going to the party today?", "direction": "en-pt" },
+            { "pt": "Tu vai mesmo?", "en": "Are you really going?", "direction": "pt-en" },
+            { "pt": "O senhor gostaria de sentar?", "en": "Would you like to sit down? (formal)", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Diga como um brasileiro",
+          "items": [
+            { "pt": "Cê vai na festa hoje?", "en": "Are you going to the party today?" },
+            { "pt": "Tu vai mesmo?", "en": "Are you really going?" },
+            { "pt": "O senhor gostaria de sentar?", "en": "Would you like to sit down?" }
+          ]
         }
       ]
     },
@@ -219,6 +247,34 @@
               "why": "Formal register keeps nós."
             }
           ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com a gente",
+          "items": [
+            { "pt": "A gente ___ sair agora.", "en": "We're going to leave now.", "answer": "vai", "choices": ["vamos", "vai", "vão"], "note": "A gente is singular." },
+            { "pt": "A gente se ___ amanhã.", "en": "We'll see each other tomorrow.", "answer": "vê" },
+            { "pt": "Nós ___ resolver isso hoje. (formal)", "en": "We need to sort this out today.", "answer": "precisamos" },
+            { "pt": "A gente ___ qualquer programa.", "en": "We're up for anything.", "answer": "topa" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: nós e a gente",
+          "items": [
+            { "pt": "A gente precisa resolver isso hoje.", "en": "We need to sort this out today.", "direction": "en-pt" },
+            { "pt": "A gente se vê amanhã.", "en": "See you tomorrow.", "direction": "pt-en" },
+            { "pt": "A gente combina depois.", "en": "We'll sort it out later.", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Planeje em voz alta",
+          "items": [
+            { "pt": "A gente se vê amanhã.", "en": "See you tomorrow." },
+            { "pt": "A gente precisa resolver isso hoje.", "en": "We need to sort this out today." },
+            { "pt": "A gente combina depois.", "en": "We'll sort it out later." }
+          ]
         }
       ]
     },
@@ -322,6 +378,25 @@
             { "pt": "Tô indo pra casa agora.", "en": "I'm going home now." },
             { "pt": "Cê tá livre amanhã?", "en": "Are you free tomorrow?" },
             { "pt": "A gente tava num bar quando você ligou.", "en": "We were in a bar when you called." }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com a contração",
+          "items": [
+            { "pt": "___ indo pra casa. (estou)", "en": "I'm going home.", "answer": "Tô", "choices": ["Tô", "Tá", "Tava"], "note": "estou → tô." },
+            { "pt": "___ livre amanhã? (você está)", "en": "Are you free tomorrow?", "answer": "Cê tá", "choices": ["Cê tá", "Cê é", "Tu é"] },
+            { "pt": "Vou ___ trabalho. (para o)", "en": "I'm going to work.", "answer": "pro", "choices": ["pra", "pro", "pelo"] },
+            { "pt": "Tô ___ bar com os amigos. (em um)", "en": "I'm in a bar with friends.", "answer": "num" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza para a fala real",
+          "items": [
+            { "pt": "Cê tá em casa? Tô indo praí.", "en": "Are you home? I'm heading over there.", "direction": "en-pt" },
+            { "pt": "A gente tava falando de você agora.", "en": "We were just talking about you.", "direction": "pt-en" },
+            { "pt": "Vou pro mercado, quer alguma coisa?", "en": "I'm going to the shop, do you want anything?", "direction": "en-pt" }
           ]
         }
       ]
@@ -439,6 +514,25 @@
             { "pt": "Então, tipo assim, eu tava indo trabalhar e aí começou a chover.", "en": "So, like, I was going to work and then it started to rain." },
             { "pt": "Pois é, cara. Foi um dia complicado, né?", "en": "Yeah, man. It was a complicated day, right?" },
             { "pt": "Sei lá, talvez amanhã seja melhor.", "en": "I don't know, maybe tomorrow will be better." }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com o marcador",
+          "items": [
+            { "pt": "Tá calor hoje, ___?", "en": "It's hot today, right?", "answer": "né", "choices": ["né", "tipo", "aí"], "note": "Né seeks agreement." },
+            { "pt": "___ , o que a gente faz agora?", "en": "So, what do we do now?", "answer": "Então" },
+            { "pt": "É ___ um bolo, mas salgado.", "en": "It's like a cake, but savoury.", "answer": "tipo" },
+            { "pt": "___ eu cheguei e ele tinha saído.", "en": "Then I arrived and he had left.", "answer": "Aí" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza com pausas naturais",
+          "items": [
+            { "pt": "Você vai, né?", "en": "You're going, right?", "direction": "en-pt" },
+            { "pt": "Então, eu tava pensando nisso.", "en": "So, I was thinking about that.", "direction": "pt-en" },
+            { "pt": "Aí ele falou umas coisas estranhas.", "en": "Then he said some strange things.", "direction": "en-pt" }
           ]
         }
       ]
@@ -558,6 +652,34 @@
               "why": "Teasing between friends."
             }
           ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com o marcador discursivo",
+          "items": [
+            { "pt": "___ , você já pagou o aluguel?", "en": "By the way, have you paid the rent?", "answer": "Aliás", "choices": ["Aliás", "Enfim", "Né"] },
+            { "pt": "Ele não respondeu, ___ , não está interessado.", "en": "He didn't reply, in other words, he's not interested.", "answer": "ou seja" },
+            { "pt": "___ , foi uma semana longa.", "en": "Anyway, it was a long week.", "answer": "Enfim" },
+            { "pt": "___ , cadê a Ana?", "en": "Speaking of which, where's Ana?", "answer": "Por falar nisso" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza: organizar a conversa",
+          "items": [
+            { "pt": "Aliás, você já pagou o aluguel?", "en": "By the way, have you paid the rent?", "direction": "en-pt" },
+            { "pt": "Ele não respondeu, ou seja, não está interessado.", "en": "He didn't reply, meaning he's not interested.", "direction": "pt-en" },
+            { "pt": "Como é que funciona?", "en": "How does it work?", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Converse como um nativo",
+          "items": [
+            { "pt": "Aliás, você já pagou o aluguel?", "en": "By the way, have you paid the rent?" },
+            { "pt": "Enfim, foi uma semana longa.", "en": "Anyway, it was a long week." },
+            { "pt": "Como é que funciona?", "en": "How does it work?" }
+          ]
         }
       ]
     },
@@ -659,6 +781,34 @@
             { "pt": "Papo reto, você perdeu um bagulho bom.", "en": "Straight up, you missed something good." },
             { "pt": "Na próxima eu vou, tá de boa.", "en": "Next time I'll go, no worries." }
           ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com a gíria",
+          "items": [
+            { "pt": "Tô sem ___ este mês.", "en": "I'm broke this month.", "answer": "grana", "choices": ["grana", "papo", "rolê"], "note": "grana = money." },
+            { "pt": "___ frio hoje. (muito)", "en": "It's really cold today.", "answer": "Mó" },
+            { "pt": "Meu ___ é longe. (trabalho)", "en": "My job is far away.", "answer": "trampo" },
+            { "pt": "Relaxa, tá tudo ___ .", "en": "Relax, everything's fine.", "answer": "de boa" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza a gíria",
+          "items": [
+            { "pt": "Tô sem grana este mês.", "en": "I have no money this month.", "direction": "en-pt" },
+            { "pt": "Na moral, eu não curti muito.", "en": "Honestly, I didn't really like it.", "direction": "pt-en" },
+            { "pt": "Relaxa, tá tudo de boa.", "en": "Relax, everything's fine.", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fale com naturalidade",
+          "items": [
+            { "pt": "E aí, mano, tudo certo?", "en": "Hey bro, all good?" },
+            { "pt": "Tô sem grana este mês, mó correria.", "en": "I'm broke this month, super busy." },
+            { "pt": "Papo reto, você precisa descansar.", "en": "Straight up, you need to rest." }
+          ]
         }
       ]
     },
@@ -753,6 +903,34 @@
               "answer": 0,
               "why": "Same plant, three regional names."
             }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com o vocabulário regional",
+          "items": [
+            { "pt": "No Rio Grande do Sul, as pessoas dizem ___ para chamar alguém.", "en": "In Rio Grande do Sul people say ___ to address someone.", "answer": "tchê", "choices": ["tchê", "oxe", "uai"] },
+            { "pt": "Na Bahia, a interjeição de surpresa é ___ .", "en": "In Bahia the interjection of surprise is ___.", "answer": "oxe" },
+            { "pt": "Em Minas Gerais, '___' quer dizer 'coisa'.", "en": "In Minas Gerais, ___ means 'thing'.", "answer": "trem" },
+            { "pt": "Na fala rápida, 'estou' vira ___ .", "en": "In fast speech, 'estou' becomes ___.", "answer": "tô" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza os regionalismos",
+          "items": [
+            { "pt": "Bah, tchê, que frio!", "en": "Wow, mate, it's cold!", "direction": "en-pt" },
+            { "pt": "Eita, menino, tu vai pra onde?", "en": "Wow, boy, where are you going?", "direction": "pt-en" },
+            { "pt": "No Nordeste é macaxeira.", "en": "In the Northeast it's macaxeira.", "direction": "en-pt" }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Imite os sotaques",
+          "items": [
+            { "pt": "Bah, tchê, que frio!", "en": "Wow, mate, it's cold! (RS)" },
+            { "pt": "Eita, menino, tu vai pra onde?", "en": "Wow, boy, where are you going? (Northeast)" },
+            { "pt": "Ô, trem bom demais da conta, sô!", "en": "Oh, that's really good, sir! (Minas Gerais)" }
           ]
         }
       ]
@@ -853,6 +1031,25 @@
             "Identify which region a speaker is from by accent clues",
             "Rewrite a casual exchange in formal Portuguese without losing the meaning",
             "Choose the right register for a bar, a job interview and a phone call to a clinic"
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete o checkpoint",
+          "items": [
+            { "pt": "Ele disse que ___ muito ocupado.", "en": "He said he was very busy.", "answer": "estava", "choices": ["está", "estava", "esteve"] },
+            { "pt": "Cê ___ a fim de sair?", "en": "Do you feel like going out?", "answer": "tá" },
+            { "pt": "A gente ___ um jeito. (dar)", "en": "We'll sort something out.", "answer": "dá" },
+            { "pt": "Aliás, você ___ no rolê de sábado?", "en": "By the way, are you going to Saturday's hangout?", "answer": "vai" }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza a conversa",
+          "items": [
+            { "pt": "Ele disse que estava muito ocupado.", "en": "He said he was very busy.", "direction": "en-pt" },
+            { "pt": "A gente dá um jeito.", "en": "We'll sort something out.", "direction": "pt-en" },
+            { "pt": "Papo reto: se você for, eu te busco em casa.", "en": "Straight talk: if you go, I'll pick you up at home.", "direction": "en-pt" }
           ]
         }
       ]

@@ -59,6 +59,11 @@ data class Item(
     val word: String = "",
     val ipa: String = "",
     val tip: String = "",
+    /* fill and translate */
+    val answer: String = "",
+    val answers: List<String> = emptyList(),
+    val choices: List<String> = emptyList(),
+    val direction: String = "",
 )
 
 data class Question(
@@ -340,6 +345,10 @@ object Content {
         word = o.optString("word"),
         ipa = o.optString("ipa"),
         tip = o.optString("tip"),
+        answer = o.optString("answer"),
+        answers = o.strings("answers"),
+        choices = o.strings("choices"),
+        direction = o.optString("direction"),
     )
 
     /** The audio manifest maps text key -> { file }, so it parses as a map, not an array. */

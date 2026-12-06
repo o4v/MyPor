@@ -67,6 +67,34 @@
           ]
         },
         {
+          "type": "speak",
+          "title": "Diga em voz alta",
+          "items": [
+            {"pt": "Embora o prazo fosse curto, a equipe entregou tudo.", "en": "Although the deadline was short, the team delivered everything."},
+            {"pt": "Uma vez que os dados são públicos, qualquer cidadão pode consultá-los.", "en": "Since the data is public, any citizen can consult it."},
+            {"pt": "Falei devagar para que todos entendessem o argumento.", "en": "I spoke slowly so that everyone would understand the argument."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete com o conector e o modo certos",
+          "items": [
+            {"pt": "Embora o preço ___ subido, as vendas continuam boas.", "en": "Although the price has gone up, sales remain good.", "answer": "tenha", "choices": ["tem", "tenha", "tinha"], "note": "Embora exige subjuntivo."},
+            {"pt": "___ você já terminou, pode ir embora.", "en": "Since you have already finished, you may leave.", "answer": "Já que", "note": "Causa com fato: indicativo."},
+            {"pt": "Caso ___, o evento será cancelado.", "en": "If it rains, the event will be cancelled.", "answer": "chova", "choices": ["chove", "chova", "chovia"], "note": "Caso pede subjuntivo."},
+            {"pt": "O projeto cresceu de tal modo ___ a equipe precisou ser ampliada.", "en": "The project grew to such an extent that the team had to be expanded.", "answer": "que", "note": "Consecutiva: de tal modo que."}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "Ainda que ninguém concordasse, ele manteve a decisão.", "en": "Even though nobody agreed, he kept the decision.", "direction": "pt-en"},
+            {"pt": "Já que o prazo era curto, priorizamos o essencial.", "en": "Since the deadline was short, we prioritised the essentials.", "direction": "en-pt"},
+            {"pt": "O projeto cresceu tanto que a equipe precisou ser ampliada.", "en": "The project grew so much that the team had to be expanded.", "direction": "pt-en"}
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Qual conector, qual modo?",
           "questions": [
@@ -169,6 +197,34 @@
             { "pt": "significativo", "en": "significant", "pos": "adjective", "example": "Houve um aumento significativo.", "exampleEn": "There was a significant increase." },
             { "pt": "a demanda", "en": "demand", "pos": "noun", "gender": "f", "example": "A demanda por energia cresceu.", "exampleEn": "Demand for energy grew." },
             { "pt": "a eficácia", "en": "effectiveness", "pos": "noun", "gender": "f", "example": "A eficácia da medida é discutível.", "exampleEn": "The measure's effectiveness is debatable." }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Leia como um texto acadêmico",
+          "items": [
+            {"pt": "A implementação da política dependeu da aprovação do Congresso.", "en": "The implementation of the policy depended on Congress's approval."},
+            {"pt": "Verificou-se um aumento significativo da demanda.", "en": "A significant increase in demand was observed."},
+            {"pt": "Procederemos à análise dos dados na próxima semana.", "en": "We will carry out the analysis of the data next week."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Nominalize",
+          "items": [
+            {"pt": "A ___ do projeto pela prefeitura demorou meses.", "en": "The project's approval by the city government took months.", "answer": "aprovação", "choices": ["aprovação", "aprovar", "aprovado"], "note": "aprovar → a aprovação."},
+            {"pt": "É imprescindível a ___ dos critérios adotados.", "en": "A review of the criteria adopted is indispensable.", "answer": "revisão", "note": "revisar → a revisão."},
+            {"pt": "O não ___ do prazo implica sanções.", "en": "Failure to meet the deadline entails penalties.", "answer": "cumprimento", "choices": ["cumprimento", "cumprir", "cumprido"], "note": "O não + substantivo é típico do registro formal."},
+            {"pt": "Houve um ___ significativo da demanda.", "en": "There was a significant increase in demand.", "answer": "aumento", "note": "aumentar → o aumento."}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "A avaliação dos riscos foi feita pela empresa.", "en": "The risk assessment was carried out by the company.", "direction": "pt-en"},
+            {"pt": "The implementation of the law took two years.", "en": "A implementação da lei levou dois anos.", "direction": "en-pt"},
+            {"pt": "É necessária a resolução do problema.", "en": "Solving the problem is necessary.", "direction": "pt-en"}
           ]
         },
         {
@@ -277,6 +333,34 @@
             { "q": "Que expressões retomam \"plano\" e \"medida\"?", "a": "Esse plano, tal medida — demonstratives keep the chain alive." },
             { "q": "Qual é a função de \"Diante disso\"?", "a": "Mark consequence: because of the reaction, the administration acted." },
             { "q": "Por que o parágrafo termina com \"contudo\"?", "a": "To contrast the promise with the fact that no date exists." }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Conectores em voz alta",
+          "items": [
+            {"pt": "Os dados são insuficientes; além disso, a metodologia é frágil.", "en": "The data is insufficient; moreover, the methodology is weak."},
+            {"pt": "A medida foi aprovada; contudo, seus efeitos ainda são incertos.", "en": "The measure was approved; however, its effects are still uncertain."},
+            {"pt": "Em suma, o projeto é viável, mas exige financiamento estável.", "en": "In short, the project is viable but requires stable funding."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Escolha o conector formal",
+          "items": [
+            {"pt": "A pesquisa foi concluída; ___, os resultados não foram publicados.", "en": "The research was completed; however, the results were not published.", "answer": "contudo", "choices": ["contudo", "portanto", "isto é"], "note": "Contraste, não conclusão."},
+            {"pt": "O prazo era curto; ___, priorizamos o essencial.", "en": "The deadline was short; consequently, we prioritised the essentials.", "answer": "por conseguinte", "choices": ["por conseguinte", "no entanto", "além disso"], "note": "Conclusão/consequência."},
+            {"pt": "Os dados são frágeis; ___, a amostra é pequena.", "en": "The data is fragile; moreover, the sample is small.", "answer": "ademais", "note": "Adição em registro escrito."},
+            {"pt": "___ do exposto, a política precisa de financiamento.", "en": "Given the above, the policy needs funding.", "answer": "Diante", "choices": ["Diante", "Além", "Apesar"], "note": "Diante do exposto = given the above."}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "Contudo, os efeitos da medida ainda são incertos.", "en": "However, the effects of the measure are still uncertain.", "direction": "pt-en"},
+            {"pt": "Moreover, the sample is too small.", "en": "Além disso, a amostra é pequena demais.", "direction": "en-pt"},
+            {"pt": "Em suma, o projeto é viável.", "en": "In short, the project is viable.", "direction": "pt-en"}
           ]
         },
         {
@@ -402,6 +486,34 @@
           ]
         },
         {
+          "type": "speak",
+          "title": "Diga as imagens em voz alta",
+          "items": [
+            {"pt": "Nem toda água quer ser mar.", "en": "Not all water wants to be sea."},
+            {"pt": "A rua era uma boca aberta esperando os meninos.", "en": "The street was an open mouth waiting for the boys."},
+            {"pt": "Ele tinha um coração de pedra e uma paciência de monge.", "en": "He had a heart of stone and the patience of a monk."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Comparação ou metáfora?",
+          "items": [
+            {"pt": "O silêncio ___ uma pedra.", "en": "The silence is a stone.", "answer": "é", "choices": ["é", "como", "parece"], "note": "Sem marcador, é metáfora."},
+            {"pt": "O silêncio era ___ uma pedra.", "en": "The silence was like a stone.", "answer": "como", "choices": ["como", "é", "nada"], "note": "Com como, é comparação."},
+            {"pt": "No trabalho, ela ___ sapos todo dia.", "en": "At work she puts up with humiliations every day.", "answer": "engole", "choices": ["engole", "come", "chuta"], "note": "Engolir sapos = aceitar humilhações."},
+            {"pt": "A empresa está com a corda no ___.", "en": "The company is in dire straits.", "answer": "pescoço", "note": "Estar com a corda no pescoço = estar em situação difícil."}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "A cidade acordou cedo.", "en": "The city woke up early.", "direction": "pt-en"},
+            {"pt": "He lost his temper and quit.", "en": "Ele chutou o balde e pediu demissão.", "direction": "en-pt"},
+            {"pt": "O plano deu com os burros n'água.", "en": "The plan failed completely.", "direction": "pt-en"}
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Figuras e sentidos",
           "questions": [
@@ -507,6 +619,34 @@
           ]
         },
         {
+          "type": "speak",
+          "title": "O mesmo conteúdo, três registros",
+          "items": [
+            {"pt": "Prezados senhores, solicito o envio da documentação complementar.", "en": "Dear Sirs, I request the sending of the complementary documentation."},
+            {"pt": "Olá, Mariana, tudo bem? Consegue revisar o texto até sexta?", "en": "Hi Mariana, how are you? Can you review the text by Friday?"},
+            {"pt": "E aí, cara, deu ruim no servidor, mas já resolvi.", "en": "Hey man, the server broke, but I've already fixed it."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Registro formal",
+          "items": [
+            {"pt": "Prezado senhor, ___ o envio do arquivo.", "en": "Dear Sir, I request the sending of the file.", "answer": "solicito", "choices": ["solicito", "me manda", "manda"], "note": "Solicito pertence ao registro formal."},
+            {"pt": "Ocorreu um ___ no sistema.", "en": "There was a problem with the system.", "answer": "contratempo", "choices": ["contratempo", "deu ruim", "bug"], "note": "Ocorreu um contratempo é a versão neutra/formal."},
+            {"pt": "___ senhores, informamos a nova data.", "en": "Dear Sirs, we inform you of the new date.", "answer": "Prezados", "choices": ["Prezados", "Oi", "Fala"], "note": "Abertura formal."},
+            {"pt": "Coloco-me à ___ para esclarecimentos.", "en": "I remain available for clarification.", "answer": "disposição", "note": "Fórmula fixa de fecho."}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "Solicito a verificação do ocorrido.", "en": "I request that the matter be checked.", "direction": "pt-en"},
+            {"pt": "Could you send the file by Friday?", "en": "Você pode enviar o arquivo até sexta?", "direction": "en-pt"},
+            {"pt": "O pagamento foi efetuado ontem.", "en": "The payment was made yesterday.", "direction": "pt-en"}
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Registro certo",
           "questions": [
@@ -587,6 +727,34 @@
             { "pt": "É consenso que o transporte público determina a qualidade de vida urbana.", "en": "It is widely agreed that public transport determines urban quality of life." },
             { "pt": "É verdade que a medida reduz custos; no entanto, transfere o problema para o usuário.", "en": "It is true that the measure cuts costs; however, it shifts the problem onto the user." },
             { "pt": "Diante do exposto, conclui-se que a política precisa de prazo e financiamento.", "en": "Given the above, the policy needs both a deadline and funding." }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fórmulas do ensaio em voz alta",
+          "items": [
+            {"pt": "É consenso que o transporte público determina a qualidade de vida urbana.", "en": "It is widely agreed that public transport determines urban quality of life."},
+            {"pt": "É verdade que a medida reduz custos; no entanto, transfere o problema para o usuário.", "en": "It is true that the measure cuts costs; however, it shifts the problem onto the user."},
+            {"pt": "Diante do exposto, conclui-se que a política precisa de prazo e financiamento.", "en": "Given the above, the policy needs both a deadline and funding."}
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete o esqueleto do ensaio",
+          "items": [
+            {"pt": "Este texto ___ que a leitura literária continua necessária.", "en": "This text argues that literary reading is still necessary.", "answer": "defende", "choices": ["defende", "defendeu", "defender"], "note": "Tese no presente."},
+            {"pt": "___ primeiro lugar, convém destacar o acesso.", "en": "First of all, it is worth highlighting access.", "answer": "Em", "choices": ["Em", "No", "A"], "note": "Em primeiro lugar."},
+            {"pt": "Tal objeção, porém, não se ___, pois há dados.", "en": "Such an objection, however, does not hold, since there is data.", "answer": "sustenta", "note": "Refutação: não se sustenta."},
+            {"pt": "___ do exposto, a política precisa de prazo.", "en": "Given the above, the policy needs a deadline.", "answer": "Diante", "choices": ["Diante", "Além", "Apesar"], "note": "Fórmula de conclusão."}
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza",
+          "items": [
+            {"pt": "É verdade que a medida reduz custos; no entanto, transfere o problema.", "en": "It is true that the measure cuts costs; however, it shifts the problem.", "direction": "pt-en"},
+            {"pt": "In short, the project is viable but requires stable funding.", "en": "Em suma, o projeto é viável, mas exige financiamento estável.", "direction": "en-pt"},
+            {"pt": "Segundo dados do IBGE, o desemprego caiu.", "en": "According to IBGE data, unemployment fell.", "direction": "pt-en"}
           ]
         },
         {

@@ -26,52 +26,252 @@
           "title": "Reflexive verbs — verbos reflexivos",
           "explain": "A reflexive verb describes an action you do to yourself, so it carries a pronoun that matches the subject: eu me levanto, você se levanta. In spoken Brazilian Portuguese the pronoun goes before the verb; the written formal order (levanto-me) sounds literary and belongs to stage 9. Only a small set of everyday verbs is truly reflexive — levantar-se, vestir-se, deitar-se, sentar-se, lembrar-se de, esquecer-se de, sentir-se, machucar-se.",
           "table": {
-            "head": ["", "levantar-se", "vestir-se", "sentir-se"],
+            "head": [
+              "",
+              "levantar-se",
+              "vestir-se",
+              "sentir-se"
+            ],
             "rows": [
-              ["eu", "me levanto", "me visto", "me sinto"],
-              ["você / ele / ela", "se levanta", "se veste", "se sente"],
-              ["nós", "nos levantamos", "nos vestimos", "nos sentimos"],
-              ["vocês / eles / elas", "se levantam", "se vestem", "se sentem"]
+              [
+                "eu",
+                "me levanto",
+                "me visto",
+                "me sinto"
+              ],
+              [
+                "você / ele / ela",
+                "se levanta",
+                "se veste",
+                "se sente"
+              ],
+              [
+                "nós",
+                "nos levantamos",
+                "nos vestimos",
+                "nos sentimos"
+              ],
+              [
+                "vocês / eles / elas",
+                "se levantam",
+                "se vestem",
+                "se sentem"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Eu me levanto às seis e me visto rápido.", "en": "I get up at six and get dressed quickly." },
-            { "pt": "Você se lembra do nome dela?", "en": "Do you remember her name?" },
-            { "pt": "A gente se senta perto da janela.", "en": "We sit near the window." }
+            {
+              "pt": "Eu me levanto às seis e me visto rápido.",
+              "en": "I get up at six and get dressed quickly."
+            },
+            {
+              "pt": "Você se lembra do nome dela?",
+              "en": "Do you remember her name?"
+            },
+            {
+              "pt": "A gente se senta perto da janela.",
+              "en": "We sit near the window."
+            }
           ],
           "mistakes": [
-            { "wrong": "Eu me acordo às sete.", "right": "Eu acordo às sete.", "why": "'Acordar' is not reflexive in Portuguese — adding 'me' is a very common English-speaker mistake." },
-            { "wrong": "Eu levanto-me às seis.", "right": "Eu me levanto às seis.", "why": "Correct grammar, but nobody says it like that in conversation. Save enclisis for formal writing." }
+            {
+              "wrong": "Eu me acordo às sete.",
+              "right": "Eu acordo às sete.",
+              "why": "'Acordar' is not reflexive in Portuguese — adding 'me' is a very common English-speaker mistake."
+            },
+            {
+              "wrong": "Eu levanto-me às seis.",
+              "right": "Eu me levanto às seis.",
+              "why": "Correct grammar, but nobody says it like that in conversation. Save enclisis for formal writing."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "A rotina",
           "items": [
-            { "pt": "acordar", "en": "to wake up", "pos": "verb", "example": "Eu acordo às seis e meia.", "exampleEn": "I wake up at six thirty." },
-            { "pt": "levantar-se", "en": "to get up", "pos": "verb", "example": "Ele se levanta na hora.", "exampleEn": "He gets up right away." },
-            { "pt": "tomar café da manhã", "en": "to have breakfast", "pos": "expression", "example": "Tomo café antes do trabalho.", "exampleEn": "I have breakfast before work." },
-            { "pt": "almoçar", "en": "to have lunch", "pos": "verb", "example": "A gente almoça ao meio-dia.", "exampleEn": "We have lunch at noon." },
-            { "pt": "jantar", "en": "to have dinner", "pos": "verb", "example": "Janto com a minha família.", "exampleEn": "I have dinner with my family." },
-            { "pt": "deitar-se", "en": "to lie down / go to bed", "pos": "verb", "example": "Me deito às onze.", "exampleEn": "I go to bed at eleven." },
-            { "pt": "escovar os dentes", "en": "to brush one's teeth", "pos": "expression", "example": "Escovo os dentes depois do almoço.", "exampleEn": "I brush my teeth after lunch." },
-            { "pt": "se arrumar", "en": "to get ready", "pos": "verb", "example": "Ela se arruma em vinte minutos.", "exampleEn": "She gets ready in twenty minutes." },
-            { "pt": "chegar em casa", "en": "to get home", "pos": "expression", "example": "Chego em casa às sete.", "exampleEn": "I get home at seven." },
-            { "pt": "cansado / cansada", "en": "tired", "pos": "adjective", "example": "Hoje eu estou muito cansado.", "exampleEn": "I'm very tired today." },
-            { "pt": "cedo", "en": "early", "pos": "adverb", "example": "Acordo cedo todos os dias.", "exampleEn": "I wake up early every day." },
-            { "pt": "tarde", "en": "late", "pos": "adverb", "example": "Ontem eu dormi tarde.", "exampleEn": "Yesterday I went to bed late." }
+            {
+              "pt": "acordar",
+              "en": "to wake up",
+              "pos": "verb",
+              "example": "Eu acordo às seis e meia.",
+              "exampleEn": "I wake up at six thirty."
+            },
+            {
+              "pt": "levantar-se",
+              "en": "to get up",
+              "pos": "verb",
+              "example": "Ele se levanta na hora.",
+              "exampleEn": "He gets up right away."
+            },
+            {
+              "pt": "tomar café da manhã",
+              "en": "to have breakfast",
+              "pos": "expression",
+              "example": "Tomo café antes do trabalho.",
+              "exampleEn": "I have breakfast before work."
+            },
+            {
+              "pt": "almoçar",
+              "en": "to have lunch",
+              "pos": "verb",
+              "example": "A gente almoça ao meio-dia.",
+              "exampleEn": "We have lunch at noon."
+            },
+            {
+              "pt": "jantar",
+              "en": "to have dinner",
+              "pos": "verb",
+              "example": "Janto com a minha família.",
+              "exampleEn": "I have dinner with my family."
+            },
+            {
+              "pt": "deitar-se",
+              "en": "to lie down / go to bed",
+              "pos": "verb",
+              "example": "Me deito às onze.",
+              "exampleEn": "I go to bed at eleven."
+            },
+            {
+              "pt": "escovar os dentes",
+              "en": "to brush one's teeth",
+              "pos": "expression",
+              "example": "Escovo os dentes depois do almoço.",
+              "exampleEn": "I brush my teeth after lunch."
+            },
+            {
+              "pt": "se arrumar",
+              "en": "to get ready",
+              "pos": "verb",
+              "example": "Ela se arruma em vinte minutos.",
+              "exampleEn": "She gets ready in twenty minutes."
+            },
+            {
+              "pt": "chegar em casa",
+              "en": "to get home",
+              "pos": "expression",
+              "example": "Chego em casa às sete.",
+              "exampleEn": "I get home at seven."
+            },
+            {
+              "pt": "cansado / cansada",
+              "en": "tired",
+              "pos": "adjective",
+              "example": "Hoje eu estou muito cansado.",
+              "exampleEn": "I'm very tired today."
+            },
+            {
+              "pt": "cedo",
+              "en": "early",
+              "pos": "adverb",
+              "example": "Acordo cedo todos os dias.",
+              "exampleEn": "I wake up early every day."
+            },
+            {
+              "pt": "tarde",
+              "en": "late",
+              "pos": "adverb",
+              "example": "Ontem eu dormi tarde.",
+              "exampleEn": "Yesterday I went to bed late."
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Falando do dia",
           "items": [
-            { "pt": "Como é o seu dia?", "en": "What's your day like?" },
-            { "pt": "Depois do trabalho, eu vou para a academia.", "en": "After work, I go to the gym." },
-            { "pt": "Antes de dormir, eu leio um pouco.", "en": "Before sleeping, I read a little." },
-            { "pt": "Eu me lembro de tomar o remédio todos os dias.", "en": "I remember to take my medicine every day." },
-            { "pt": "A gente se encontra às oito no shopping.", "en": "We meet at eight at the mall." },
-            { "pt": "Você já se arrumou? O táxi está aí.", "en": "Are you ready? The taxi is here." }
+            {
+              "pt": "Como é o seu dia?",
+              "en": "What's your day like?"
+            },
+            {
+              "pt": "Depois do trabalho, eu vou para a academia.",
+              "en": "After work, I go to the gym."
+            },
+            {
+              "pt": "Antes de dormir, eu leio um pouco.",
+              "en": "Before sleeping, I read a little."
+            },
+            {
+              "pt": "Eu me lembro de tomar o remédio todos os dias.",
+              "en": "I remember to take my medicine every day."
+            },
+            {
+              "pt": "A gente se encontra às oito no shopping.",
+              "en": "We meet at eight at the mall."
+            },
+            {
+              "pt": "Você já se arrumou? O táxi está aí.",
+              "en": "Are you ready? The taxi is here."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete a rotina",
+          "items": [
+            {
+              "pt": "Eu ___ às sete da manhã.",
+              "en": "I wake up at seven in the morning.",
+              "answer": "acordo",
+              "choices": [
+                "me acordo",
+                "acordo",
+                "acordo-me"
+              ],
+              "note": "Acordar não é reflexivo: eu acordo."
+            },
+            {
+              "pt": "Ela ___ em vinte minutos e sai para o trabalho.",
+              "en": "She gets ready in twenty minutes and leaves for work.",
+              "answer": "se arruma",
+              "answers": [
+                "se arruma",
+                "arruma-se"
+              ]
+            },
+            {
+              "pt": "De manhã eu ___ os dentes antes do café.",
+              "en": "In the morning I brush my teeth before breakfast.",
+              "answer": "escovo",
+              "note": "Escovar não leva pronome: eu escovo."
+            },
+            {
+              "pt": "Nós ___ às seis para pegar o ônibus.",
+              "en": "We get up at six to catch the bus.",
+              "answer": "nos levantamos"
+            },
+            {
+              "pt": "A gente ___ cedo no domingo.",
+              "en": "We get up early on Sunday.",
+              "answer": "se levanta",
+              "choices": [
+                "se levanta",
+                "nos levantamos",
+                "se levantam"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza a rotina",
+          "items": [
+            {
+              "pt": "Eu me levanto às seis e me visto rápido.",
+              "en": "I get up at six and get dressed quickly.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "Depois do almoço eu me sinto com sono.",
+              "en": "After lunch I feel sleepy.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Antes de dormir, eu leio um pouco.",
+              "en": "Before sleeping, I read a little.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -80,31 +280,56 @@
           "questions": [
             {
               "q": "Complete: 'Eu ___ às sete da manhã.'",
-              "choices": ["me acordo", "acordo", "acordo-me", "vou acordar"],
+              "choices": [
+                "me acordo",
+                "acordo",
+                "acordo-me",
+                "vou acordar"
+              ],
               "answer": 1,
               "why": "'Acordar' is not reflexive — no pronoun."
             },
             {
               "q": "Qual frase está no registro falado correto?",
-              "choices": ["Ela veste-se rapidinho.", "Ela se veste rapidinho.", "Ela veste-se rápido-se.", "Ela se veste-se rápido."],
+              "choices": [
+                "Ela veste-se rapidinho.",
+                "Ela se veste rapidinho.",
+                "Ela veste-se rápido-se.",
+                "Ela se veste-se rápido."
+              ],
               "answer": 1,
               "why": "Spoken Brazilian puts the pronoun before the verb; enclisis is formal written style."
             },
             {
               "q": "'I remember her name' em português:",
-              "choices": ["Eu lembro o nome dela.", "Eu me lembro do nome dela.", "Eu me lembro o nome dela.", "Eu lembro de o nome dela."],
+              "choices": [
+                "Eu lembro o nome dela.",
+                "Eu me lembro do nome dela.",
+                "Eu me lembro o nome dela.",
+                "Eu lembro de o nome dela."
+              ],
               "answer": 1,
               "why": "'Lembrar-se' takes 'de': lembrar-se do/de algo."
             },
             {
               "q": "Qual verbo NÃO é reflexivo?",
-              "choices": ["sentar-se", "deitar-se", "acordar", "machucar-se"],
+              "choices": [
+                "sentar-se",
+                "deitar-se",
+                "acordar",
+                "machucar-se"
+              ],
               "answer": 2,
               "why": "'Acordar' works without a pronoun: eu acordo."
             },
             {
               "q": "'Before sleeping I read' = ?",
-              "choices": ["Antes dormir, eu leio.", "Antes de dormir, eu leio.", "Depois dormir, eu leio.", "Antes que dormir, eu leio."],
+              "choices": [
+                "Antes dormir, eu leio.",
+                "Antes de dormir, eu leio.",
+                "Depois dormir, eu leio.",
+                "Antes que dormir, eu leio."
+              ],
               "answer": 1,
               "why": "'Before' + verb is 'antes de' + infinitive."
             }
@@ -114,9 +339,18 @@
           "type": "speak",
           "title": "Sua rotina",
           "items": [
-            { "pt": "Eu acordo às sete, tomo café e vou trabalhar de ônibus.", "en": "I wake up at seven, have breakfast and take the bus to work." },
-            { "pt": "Depois do almoço eu me sinto com sono.", "en": "After lunch I feel sleepy." },
-            { "pt": "Eu me deito às onze da noite, mas nem sempre durmo.", "en": "I go to bed at eleven at night, but I don't always sleep." }
+            {
+              "pt": "Eu acordo às sete, tomo café e vou trabalhar de ônibus.",
+              "en": "I wake up at seven, have breakfast and take the bus to work."
+            },
+            {
+              "pt": "Depois do almoço eu me sinto com sono.",
+              "en": "After lunch I feel sleepy."
+            },
+            {
+              "pt": "Eu me deito às onze da noite, mas nem sempre durmo.",
+              "en": "I go to bed at eleven at night, but I don't always sleep."
+            }
           ]
         }
       ]
@@ -138,35 +372,103 @@
           "title": "Present continuous — estar + gerúndio",
           "explain": "Use estar + gerúndio for something happening right now or around now: 'Eu estou estudando português'. The simple present describes habits and facts: 'Eu estudo todos os dias'. English-speakers overuse the continuous; in Portuguese the simple present covers much of what English does with 'I'm doing' too, especially with stative verbs and with future plans. Brazilian Portuguese always uses the gerund — 'estou a falar' is European Portuguese.",
           "table": {
-            "head": ["", "estar", "falar", "comer", "dormir"],
+            "head": [
+              "",
+              "estar",
+              "falar",
+              "comer",
+              "dormir"
+            ],
             "rows": [
-              ["eu", "estou / tô", "estou falando", "estou comendo", "estou dormindo"],
-              ["você / ele / ela", "está / tá", "está falando", "está comendo", "está dormindo"],
-              ["nós", "estamos", "estamos falando", "estamos comendo", "estamos dormindo"],
-              ["vocês / eles / elas", "estão / tão", "estão falando", "estão comendo", "estão dormindo"]
+              [
+                "eu",
+                "estou / tô",
+                "estou falando",
+                "estou comendo",
+                "estou dormindo"
+              ],
+              [
+                "você / ele / ela",
+                "está / tá",
+                "está falando",
+                "está comendo",
+                "está dormindo"
+              ],
+              [
+                "nós",
+                "estamos",
+                "estamos falando",
+                "estamos comendo",
+                "estamos dormindo"
+              ],
+              [
+                "vocês / eles / elas",
+                "estão / tão",
+                "estão falando",
+                "estão comendo",
+                "estão dormindo"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Tô esperando o ônibus.", "en": "I'm waiting for the bus." },
-            { "pt": "Ela está estudando para a prova.", "en": "She's studying for the exam." },
-            { "pt": "Estamos morando em Curitiba este ano.", "en": "We're living in Curitiba this year." },
-            { "pt": "Eu trabalho das oito às cinco.", "en": "I work from eight to five. (habit — simple present, not continuous)" }
+            {
+              "pt": "Tô esperando o ônibus.",
+              "en": "I'm waiting for the bus."
+            },
+            {
+              "pt": "Ela está estudando para a prova.",
+              "en": "She's studying for the exam."
+            },
+            {
+              "pt": "Estamos morando em Curitiba este ano.",
+              "en": "We're living in Curitiba this year."
+            },
+            {
+              "pt": "Eu trabalho das oito às cinco.",
+              "en": "I work from eight to five. (habit — simple present, not continuous)"
+            }
           ],
           "mistakes": [
-            { "wrong": "Eu estou sabendo a resposta.", "right": "Eu sei a resposta.", "why": "Stative verbs like saber, querer, conhecer normally stay in the simple present." },
-            { "wrong": "Estou falar com você depois.", "right": "Estou falando / vou falar com você depois.", "why": "Continuous needs the gerund (-ndo), never the bare infinitive." }
+            {
+              "wrong": "Eu estou sabendo a resposta.",
+              "right": "Eu sei a resposta.",
+              "why": "Stative verbs like saber, querer, conhecer normally stay in the simple present."
+            },
+            {
+              "wrong": "Estou falar com você depois.",
+              "right": "Estou falando / vou falar com você depois.",
+              "why": "Continuous needs the gerund (-ndo), never the bare infinitive."
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Agora mesmo",
           "items": [
-            { "pt": "O que você está fazendo?", "en": "What are you doing?" },
-            { "pt": "Tô limpando a casa.", "en": "I'm cleaning the house." },
-            { "pt": "Ele tá trabalhando home office hoje.", "en": "He's working from home today." },
-            { "pt": "A gente tá esperando a resposta deles.", "en": "We're waiting for their answer." },
-            { "pt": "Você está me ouvindo?", "en": "Are you listening to me?" },
-            { "pt": "Estou aprendendo português brasileiro há seis meses.", "en": "I've been learning Brazilian Portuguese for six months." }
+            {
+              "pt": "O que você está fazendo?",
+              "en": "What are you doing?"
+            },
+            {
+              "pt": "Tô limpando a casa.",
+              "en": "I'm cleaning the house."
+            },
+            {
+              "pt": "Ele tá trabalhando home office hoje.",
+              "en": "He's working from home today."
+            },
+            {
+              "pt": "A gente tá esperando a resposta deles.",
+              "en": "We're waiting for their answer."
+            },
+            {
+              "pt": "Você está me ouvindo?",
+              "en": "Are you listening to me?"
+            },
+            {
+              "pt": "Estou aprendendo português brasileiro há seis meses.",
+              "en": "I've been learning Brazilian Portuguese for six months."
+            }
           ]
         },
         {
@@ -178,18 +480,156 @@
           "type": "vocab",
           "title": "Ações do dia a dia",
           "items": [
-            { "pt": "esperar", "en": "to wait for", "pos": "verb", "example": "Tô esperando você.", "exampleEn": "I'm waiting for you." },
-            { "pt": "limpar", "en": "to clean", "pos": "verb", "example": "Ele está limpando o quarto.", "exampleEn": "He's cleaning the room." },
-            { "pt": "arrumar", "en": "to tidy up / fix", "pos": "verb", "example": "Vou arrumar o cabelo.", "exampleEn": "I'm going to do my hair." },
-            { "pt": "cozinhar", "en": "to cook", "pos": "verb", "example": "Estou cozinhando feijão.", "exampleEn": "I'm cooking beans." },
-            { "pt": "lavar", "en": "to wash", "pos": "verb", "example": "Tô lavando a louça.", "exampleEn": "I'm washing the dishes." },
-            { "pt": "estudar", "en": "to study", "pos": "verb", "example": "Estou estudando para a prova.", "exampleEn": "I'm studying for the test." },
-            { "pt": "trabalhar", "en": "to work", "pos": "verb", "example": "Ela trabalha no centro.", "exampleEn": "She works downtown." },
-            { "pt": "descansar", "en": "to rest", "pos": "verb", "example": "Hoje eu tô descansando.", "exampleEn": "Today I'm resting." },
-            { "pt": "procurar", "en": "to look for", "pos": "verb", "example": "Estou procurando meu celular.", "exampleEn": "I'm looking for my phone." },
-            { "pt": "acabar de", "en": "to have just", "pos": "expression", "example": "Acabei de chegar.", "exampleEn": "I've just arrived." },
-            { "pt": "dar uma olhada", "en": "to take a look", "pos": "expression", "example": "Tô dando uma olhada no cardápio.", "exampleEn": "I'm taking a look at the menu." },
-            { "pt": "aos poucos", "en": "little by little", "pos": "adverb", "example": "Estou entendendo aos poucos.", "exampleEn": "I'm understanding little by little." }
+            {
+              "pt": "esperar",
+              "en": "to wait for",
+              "pos": "verb",
+              "example": "Tô esperando você.",
+              "exampleEn": "I'm waiting for you."
+            },
+            {
+              "pt": "limpar",
+              "en": "to clean",
+              "pos": "verb",
+              "example": "Ele está limpando o quarto.",
+              "exampleEn": "He's cleaning the room."
+            },
+            {
+              "pt": "arrumar",
+              "en": "to tidy up / fix",
+              "pos": "verb",
+              "example": "Vou arrumar o cabelo.",
+              "exampleEn": "I'm going to do my hair."
+            },
+            {
+              "pt": "cozinhar",
+              "en": "to cook",
+              "pos": "verb",
+              "example": "Estou cozinhando feijão.",
+              "exampleEn": "I'm cooking beans."
+            },
+            {
+              "pt": "lavar",
+              "en": "to wash",
+              "pos": "verb",
+              "example": "Tô lavando a louça.",
+              "exampleEn": "I'm washing the dishes."
+            },
+            {
+              "pt": "estudar",
+              "en": "to study",
+              "pos": "verb",
+              "example": "Estou estudando para a prova.",
+              "exampleEn": "I'm studying for the test."
+            },
+            {
+              "pt": "trabalhar",
+              "en": "to work",
+              "pos": "verb",
+              "example": "Ela trabalha no centro.",
+              "exampleEn": "She works downtown."
+            },
+            {
+              "pt": "descansar",
+              "en": "to rest",
+              "pos": "verb",
+              "example": "Hoje eu tô descansando.",
+              "exampleEn": "Today I'm resting."
+            },
+            {
+              "pt": "procurar",
+              "en": "to look for",
+              "pos": "verb",
+              "example": "Estou procurando meu celular.",
+              "exampleEn": "I'm looking for my phone."
+            },
+            {
+              "pt": "acabar de",
+              "en": "to have just",
+              "pos": "expression",
+              "example": "Acabei de chegar.",
+              "exampleEn": "I've just arrived."
+            },
+            {
+              "pt": "dar uma olhada",
+              "en": "to take a look",
+              "pos": "expression",
+              "example": "Tô dando uma olhada no cardápio.",
+              "exampleEn": "I'm taking a look at the menu."
+            },
+            {
+              "pt": "aos poucos",
+              "en": "little by little",
+              "pos": "adverb",
+              "example": "Estou entendendo aos poucos.",
+              "exampleEn": "I'm understanding little by little."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Estar + gerúndio",
+          "items": [
+            {
+              "pt": "Eu ___ esperando o ônibus.",
+              "en": "I'm waiting for the bus.",
+              "answer": "estou",
+              "answers": [
+                "estou",
+                "tô"
+              ]
+            },
+            {
+              "pt": "Ela ___ estudando para a prova.",
+              "en": "She's studying for the exam.",
+              "answer": "está",
+              "answers": [
+                "está",
+                "tá"
+              ]
+            },
+            {
+              "pt": "Nós ___ morando em Curitiba este ano.",
+              "en": "We're living in Curitiba this year.",
+              "answer": "estamos"
+            },
+            {
+              "pt": "Eles ___ almoçando agora.",
+              "en": "They're having lunch now.",
+              "answer": "estão"
+            },
+            {
+              "pt": "Eu ___ a resposta.",
+              "en": "I know the answer.",
+              "answer": "sei",
+              "choices": [
+                "estou sabendo",
+                "sei",
+                "sabendo"
+              ],
+              "note": "Verbos de estado ficam no presente simples."
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza o que está acontecendo",
+          "items": [
+            {
+              "pt": "Estou esperando você.",
+              "en": "I'm waiting for you.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "Estou aprendendo português há seis meses.",
+              "en": "I've been learning Portuguese for six months.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "O que você está fazendo agora?",
+              "en": "What are you doing now?",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -198,33 +638,76 @@
           "questions": [
             {
               "q": "Escolha a forma natural: '___ português há dois anos.'",
-              "choices": ["Estou estudando", "Estudo", "Estudo-me", "Vou estudando"],
+              "choices": [
+                "Estou estudando",
+                "Estudo",
+                "Estudo-me",
+                "Vou estudando"
+              ],
               "answer": 1,
               "why": "With 'há + duration', Brazilians use the simple present."
             },
             {
               "q": "'They are eating lunch now' = ?",
-              "choices": ["Eles almoçam agora.", "Eles estão almoçando agora.", "Eles estão almoçar agora.", "Eles a almoçar agora."],
+              "choices": [
+                "Eles almoçam agora.",
+                "Eles estão almoçando agora.",
+                "Eles estão almoçar agora.",
+                "Eles a almoçar agora."
+              ],
               "answer": 1,
               "why": "Action in progress = estar + gerund."
             },
             {
               "q": "Qual é a contração falada de 'estou'?",
-              "choices": ["tô", "tá", "tão", "tava"],
+              "choices": [
+                "tô",
+                "tá",
+                "tão",
+                "tava"
+              ],
               "answer": 0,
               "why": "'tô' = estou; 'tá' = está; 'tava' = estava."
             },
             {
               "q": "Qual frase está errada?",
-              "choices": ["Estou comendo.", "Ele está dormindo.", "Estou saber a verdade.", "Estamos saindo."],
+              "choices": [
+                "Estou comendo.",
+                "Ele está dormindo.",
+                "Estou saber a verdade.",
+                "Estamos saindo."
+              ],
               "answer": 2,
               "why": "'Saber' is stative: 'eu sei a verdade'."
             },
             {
               "q": "'I've just arrived' = ?",
-              "choices": ["Acabo de chegar.", "Acabei de chegar.", "Estou acabar de chegar.", "Já chego."],
+              "choices": [
+                "Acabo de chegar.",
+                "Acabei de chegar.",
+                "Estou acabar de chegar.",
+                "Já chego."
+              ],
               "answer": 1,
               "why": "'Acabar de' in the past: acabei de chegar."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Fale do que está fazendo",
+          "items": [
+            {
+              "pt": "Estou estudando português há seis meses e já entendo bastante.",
+              "en": "I've been studying Portuguese for six months and I already understand a lot."
+            },
+            {
+              "pt": "Tô esperando o ônibus e ele está atrasado.",
+              "en": "I'm waiting for the bus and it's late."
+            },
+            {
+              "pt": "Ela está trabalhando em casa hoje.",
+              "en": "She's working from home today."
             }
           ]
         }
@@ -247,36 +730,102 @@
           "title": "Future with ir + infinitive",
           "explain": "The everyday future in Brazilian Portuguese is ir + infinitive: 'vou estudar', 'você vai gostar'. It is far more common in speech than the synthetic future (estudarei), which you will meet in stage 5 for written and formal contexts. For scheduled or habitual events, plain present + a time expression also works: 'Amanhã eu trabalho', 'Semana que vem eu viajo'.",
           "table": {
-            "head": ["", "ir", "example", "meaning"],
+            "head": [
+              "",
+              "ir",
+              "example",
+              "meaning"
+            ],
             "rows": [
-              ["eu", "vou", "Vou sair agora.", "I'm going out now."],
-              ["você / ele / ela", "vai", "Ela vai chegar tarde.", "She's going to arrive late."],
-              ["nós", "vamos", "Vamos comer fora.", "We're going to eat out."],
-              ["vocês / eles / elas", "vão", "Eles vão viajar.", "They're going to travel."]
+              [
+                "eu",
+                "vou",
+                "Vou sair agora.",
+                "I'm going out now."
+              ],
+              [
+                "você / ele / ela",
+                "vai",
+                "Ela vai chegar tarde.",
+                "She's going to arrive late."
+              ],
+              [
+                "nós",
+                "vamos",
+                "Vamos comer fora.",
+                "We're going to eat out."
+              ],
+              [
+                "vocês / eles / elas",
+                "vão",
+                "Eles vão viajar.",
+                "They're going to travel."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Vou te ligar mais tarde.", "en": "I'll call you later." },
-            { "pt": "Amanhã eu tenho aula às oito.", "en": "Tomorrow I have class at eight." },
-            { "pt": "No sábado a gente vai na praia.", "en": "On Saturday we're going to the beach." },
-            { "pt": "Você vai almoçar com a gente?", "en": "Are you going to have lunch with us?" }
+            {
+              "pt": "Vou te ligar mais tarde.",
+              "en": "I'll call you later."
+            },
+            {
+              "pt": "Amanhã eu tenho aula às oito.",
+              "en": "Tomorrow I have class at eight."
+            },
+            {
+              "pt": "No sábado a gente vai na praia.",
+              "en": "On Saturday we're going to the beach."
+            },
+            {
+              "pt": "Você vai almoçar com a gente?",
+              "en": "Are you going to have lunch with us?"
+            }
           ],
           "mistakes": [
-            { "wrong": "Eu vou estudar brasileiro.", "right": "Eu vou estudar português.", "why": "'Brasileiro' is a nationality, not a language; the language is 'português'." },
-            { "wrong": "Vou a praia amanhã.", "right": "Vou à praia amanhã.", "why": "Movement to a feminine place contracts a + a = à. With masculine: Vou ao mercado." }
+            {
+              "wrong": "Eu vou estudar brasileiro.",
+              "right": "Eu vou estudar português.",
+              "why": "'Brasileiro' is a nationality, not a language; the language is 'português'."
+            },
+            {
+              "wrong": "Vou a praia amanhã.",
+              "right": "Vou à praia amanhã.",
+              "why": "Movement to a feminine place contracts a + a = à. With masculine: Vou ao mercado."
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Fazendo planos",
           "items": [
-            { "pt": "O que você vai fazer no fim de semana?", "en": "What are you going to do at the weekend?" },
-            { "pt": "Vou ficar em casa, acho que vou descansar.", "en": "I'm going to stay home, I think I'll rest." },
-            { "pt": "Bora tomar uma cerveja hoje?", "en": "Shall we grab a beer today?" },
-            { "pt": "Podemos marcar para sexta?", "en": "Can we set it for Friday?" },
-            { "pt": "Sexta eu não posso, mas sábado eu tô livre.", "en": "Friday I can't, but Saturday I'm free." },
-            { "pt": "Vou te mandar a localização.", "en": "I'll send you the location." },
-            { "pt": "Combinado! Até sábado.", "en": "Deal! See you Saturday." }
+            {
+              "pt": "O que você vai fazer no fim de semana?",
+              "en": "What are you going to do at the weekend?"
+            },
+            {
+              "pt": "Vou ficar em casa, acho que vou descansar.",
+              "en": "I'm going to stay home, I think I'll rest."
+            },
+            {
+              "pt": "Bora tomar uma cerveja hoje?",
+              "en": "Shall we grab a beer today?"
+            },
+            {
+              "pt": "Podemos marcar para sexta?",
+              "en": "Can we set it for Friday?"
+            },
+            {
+              "pt": "Sexta eu não posso, mas sábado eu tô livre.",
+              "en": "Friday I can't, but Saturday I'm free."
+            },
+            {
+              "pt": "Vou te mandar a localização.",
+              "en": "I'll send you the location."
+            },
+            {
+              "pt": "Combinado! Até sábado.",
+              "en": "Deal! See you Saturday."
+            }
           ]
         },
         {
@@ -288,29 +837,170 @@
           "type": "vocab",
           "title": "Planos e compromissos",
           "items": [
-            { "pt": "o fim de semana", "en": "the weekend", "pos": "noun", "gender": "m", "example": "No fim de semana eu descanso.", "exampleEn": "At the weekend I rest." },
-            { "pt": "a semana que vem", "en": "next week", "pos": "expression", "example": "Semana que vem eu viajo.", "exampleEn": "Next week I'm travelling." },
-            { "pt": "marcar", "en": "to schedule / set up", "pos": "verb", "example": "Vamos marcar uma reunião.", "exampleEn": "Let's schedule a meeting." },
-            { "pt": "desmarcar", "en": "to cancel (an appointment)", "pos": "verb", "example": "Tive que desmarcar o dentista.", "exampleEn": "I had to cancel the dentist." },
-            { "pt": "o compromisso", "en": "commitment / appointment", "pos": "noun", "gender": "m", "example": "Tenho um compromisso às três.", "exampleEn": "I have an appointment at three." },
-            { "pt": "livre", "en": "free (available)", "pos": "adjective", "example": "Você está livre amanhã?", "exampleEn": "Are you free tomorrow?" },
-            { "pt": "ocupado / ocupada", "en": "busy", "pos": "adjective", "example": "Ela está ocupada agora.", "exampleEn": "She's busy now." },
-            { "pt": "encontrar", "en": "to meet", "pos": "verb", "example": "Vamos nos encontrar às oito.", "exampleEn": "Let's meet at eight." },
-            { "pt": "convidar", "en": "to invite", "pos": "verb", "example": "Ele me convidou para o aniversário.", "exampleEn": "He invited me to the birthday party." },
-            { "pt": "topar", "en": "to be up for it", "pos": "verb", "example": "Eu topo!", "exampleEn": "I'm up for it!" },
-            { "pt": "dar certo", "en": "to work out", "pos": "expression", "example": "Se der certo, eu te aviso.", "exampleEn": "If it works out, I'll let you know." },
-            { "pt": "avisa", "en": "let me know (imperative)", "pos": "verb", "example": "Me avisa quando chegar.", "exampleEn": "Let me know when you arrive." }
+            {
+              "pt": "o fim de semana",
+              "en": "the weekend",
+              "pos": "noun",
+              "gender": "m",
+              "example": "No fim de semana eu descanso.",
+              "exampleEn": "At the weekend I rest."
+            },
+            {
+              "pt": "a semana que vem",
+              "en": "next week",
+              "pos": "expression",
+              "example": "Semana que vem eu viajo.",
+              "exampleEn": "Next week I'm travelling."
+            },
+            {
+              "pt": "marcar",
+              "en": "to schedule / set up",
+              "pos": "verb",
+              "example": "Vamos marcar uma reunião.",
+              "exampleEn": "Let's schedule a meeting."
+            },
+            {
+              "pt": "desmarcar",
+              "en": "to cancel (an appointment)",
+              "pos": "verb",
+              "example": "Tive que desmarcar o dentista.",
+              "exampleEn": "I had to cancel the dentist."
+            },
+            {
+              "pt": "o compromisso",
+              "en": "commitment / appointment",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Tenho um compromisso às três.",
+              "exampleEn": "I have an appointment at three."
+            },
+            {
+              "pt": "livre",
+              "en": "free (available)",
+              "pos": "adjective",
+              "example": "Você está livre amanhã?",
+              "exampleEn": "Are you free tomorrow?"
+            },
+            {
+              "pt": "ocupado / ocupada",
+              "en": "busy",
+              "pos": "adjective",
+              "example": "Ela está ocupada agora.",
+              "exampleEn": "She's busy now."
+            },
+            {
+              "pt": "encontrar",
+              "en": "to meet",
+              "pos": "verb",
+              "example": "Vamos nos encontrar às oito.",
+              "exampleEn": "Let's meet at eight."
+            },
+            {
+              "pt": "convidar",
+              "en": "to invite",
+              "pos": "verb",
+              "example": "Ele me convidou para o aniversário.",
+              "exampleEn": "He invited me to the birthday party."
+            },
+            {
+              "pt": "topar",
+              "en": "to be up for it",
+              "pos": "verb",
+              "example": "Eu topo!",
+              "exampleEn": "I'm up for it!"
+            },
+            {
+              "pt": "dar certo",
+              "en": "to work out",
+              "pos": "expression",
+              "example": "Se der certo, eu te aviso.",
+              "exampleEn": "If it works out, I'll let you know."
+            },
+            {
+              "pt": "avisa",
+              "en": "let me know (imperative)",
+              "pos": "verb",
+              "example": "Me avisa quando chegar.",
+              "exampleEn": "Let me know when you arrive."
+            }
           ]
         },
         {
           "type": "listen",
           "title": "Escute o diálogo",
           "items": [
-            { "pt": "Oi, Ana! O que você vai fazer sábado?", "en": "Hi Ana! What are you doing Saturday?" },
-            { "pt": "Nada demais. Acho que vou ficar em casa.", "en": "Nothing much. I think I'll stay home." },
-            { "pt": "Bora no cinema? Tem um filme brasileiro novo.", "en": "Shall we go to the cinema? There's a new Brazilian film." },
-            { "pt": "Bora! Que horas?", "en": "Let's! What time?" },
-            { "pt": "Sete da noite. Eu te busco em casa.", "en": "Seven at night. I'll pick you up at home." }
+            {
+              "pt": "Oi, Ana! O que você vai fazer sábado?",
+              "en": "Hi Ana! What are you doing Saturday?"
+            },
+            {
+              "pt": "Nada demais. Acho que vou ficar em casa.",
+              "en": "Nothing much. I think I'll stay home."
+            },
+            {
+              "pt": "Bora no cinema? Tem um filme brasileiro novo.",
+              "en": "Shall we go to the cinema? There's a new Brazilian film."
+            },
+            {
+              "pt": "Bora! Que horas?",
+              "en": "Let's! What time?"
+            },
+            {
+              "pt": "Sete da noite. Eu te busco em casa.",
+              "en": "Seven at night. I'll pick you up at home."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete os planos",
+          "items": [
+            {
+              "pt": "Amanhã eu ___ viajar para o Rio.",
+              "en": "Tomorrow I'm going to travel to Rio.",
+              "answer": "vou"
+            },
+            {
+              "pt": "Nós ___ à praia no domingo.",
+              "en": "We're going to the beach on Sunday.",
+              "answer": "vamos"
+            },
+            {
+              "pt": "Eles ___ chegar tarde.",
+              "en": "They're going to arrive late.",
+              "answer": "vão"
+            },
+            {
+              "pt": "Você ___ almoçar com a gente?",
+              "en": "Are you going to have lunch with us?",
+              "answer": "vai",
+              "choices": [
+                "vai",
+                "vou",
+                "vão"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza os planos",
+          "items": [
+            {
+              "pt": "Vou estudar amanhã.",
+              "en": "I'm going to study tomorrow.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "Bora tomar uma cerveja hoje?",
+              "en": "Shall we grab a beer today?",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "A gente vai à praia no sábado.",
+              "en": "We're going to the beach on Saturday.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -319,33 +1009,76 @@
           "questions": [
             {
               "q": "Como se diz 'I'm going to study tomorrow'?",
-              "choices": ["Vou estudar amanhã.", "Vou estudando amanhã.", "Estudo amanhã vou.", "Vou a estudar amanhã."],
+              "choices": [
+                "Vou estudar amanhã.",
+                "Vou estudando amanhã.",
+                "Estudo amanhã vou.",
+                "Vou a estudar amanhã."
+              ],
               "answer": 0,
               "why": "ir + infinitive is the spoken future."
             },
             {
               "q": "Complete: 'No domingo nós ___ à praia.'",
-              "choices": ["vamos", "vou", "vão", "vai"],
+              "choices": [
+                "vamos",
+                "vou",
+                "vão",
+                "vai"
+              ],
               "answer": 0,
               "why": "nós → vamos."
             },
             {
               "q": "Qual frase soa mais natural para um plano imediato?",
-              "choices": ["Estudarei amanhã.", "Vou estudar amanhã.", "Estudar-vos-ei amanhã.", "Estudaria amanhã."],
+              "choices": [
+                "Estudarei amanhã.",
+                "Vou estudar amanhã.",
+                "Estudar-vos-ei amanhã.",
+                "Estudaria amanhã."
+              ],
               "answer": 1,
               "why": "The synthetic future is formal/written; speech uses ir + infinitive."
             },
             {
               "q": "'Combinado!' significa:",
-              "choices": ["Talvez", "Deal / agreed", "Cancelado", "Mais tarde"],
+              "choices": [
+                "Talvez",
+                "Deal / agreed",
+                "Cancelado",
+                "Mais tarde"
+              ],
               "answer": 1,
               "why": "It confirms a plan."
             },
             {
               "q": "Qual está correto?",
-              "choices": ["Vou no praia.", "Vou à praia.", "Vou a praia.", "Vou na praia amanhã."],
+              "choices": [
+                "Vou no praia.",
+                "Vou à praia.",
+                "Vou a praia.",
+                "Vou na praia amanhã."
+              ],
               "answer": 1,
               "why": "a + a = à before feminine nouns of motion."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Faça planos em voz alta",
+          "items": [
+            {
+              "pt": "No fim de semana eu vou descansar e vou sair com os amigos.",
+              "en": "At the weekend I'm going to rest and go out with friends."
+            },
+            {
+              "pt": "Vou te ligar mais tarde, combinado?",
+              "en": "I'll call you later, deal?"
+            },
+            {
+              "pt": "A gente vai viajar em julho e já comprou as passagens.",
+              "en": "We're going to travel in July and already bought the tickets."
             }
           ]
         }
@@ -368,52 +1101,193 @@
           "title": "Comparatives and superlatives",
           "explain": "Compare with mais … (do) que, menos … (do) que, and equality with tão … quanto (or como). Four adjectives are irregular and Brazilians use them constantly: bom → melhor, mau/ruim → pior, grande → maior, pequeno → menor. The superlative is o/a mais … de, and the emphatic -íssimo suffix is common in speech: caríssimo, boníssimo, facílimo.",
           "table": {
-            "head": ["type", "form", "example"],
+            "head": [
+              "type",
+              "form",
+              "example"
+            ],
             "rows": [
-              ["superiority", "mais … (do) que", "Esse é mais caro do que aquele."],
-              ["inferiority", "menos … (do) que", "Esse é menos caro que o outro."],
-              ["equality", "tão … quanto / como", "É tão bom quanto o outro."],
-              ["irregular", "melhor / pior / maior / menor", "Esse celular é melhor."],
-              ["superlative", "o / a mais … de", "É o mais barato da loja."],
-              ["absolute", "-íssimo", "Está caríssimo!"]
+              [
+                "superiority",
+                "mais … (do) que",
+                "Esse é mais caro do que aquele."
+              ],
+              [
+                "inferiority",
+                "menos … (do) que",
+                "Esse é menos caro que o outro."
+              ],
+              [
+                "equality",
+                "tão … quanto / como",
+                "É tão bom quanto o outro."
+              ],
+              [
+                "irregular",
+                "melhor / pior / maior / menor",
+                "Esse celular é melhor."
+              ],
+              [
+                "superlative",
+                "o / a mais … de",
+                "É o mais barato da loja."
+              ],
+              [
+                "absolute",
+                "-íssimo",
+                "Está caríssimo!"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Essa camiseta é mais barata que aquela.", "en": "This T-shirt is cheaper than that one." },
-            { "pt": "O mercado aqui é mais caro do que o do centro.", "en": "The market here is more expensive than the one downtown." },
-            { "pt": "Qual é o mais barato que você tem?", "en": "Which is the cheapest one you have?" },
-            { "pt": "É melhor levar dois, sai mais em conta.", "en": "It's better to take two, it works out cheaper." }
+            {
+              "pt": "Essa camiseta é mais barata que aquela.",
+              "en": "This T-shirt is cheaper than that one."
+            },
+            {
+              "pt": "O mercado aqui é mais caro do que o do centro.",
+              "en": "The market here is more expensive than the one downtown."
+            },
+            {
+              "pt": "Qual é o mais barato que você tem?",
+              "en": "Which is the cheapest one you have?"
+            },
+            {
+              "pt": "É melhor levar dois, sai mais em conta.",
+              "en": "It's better to take two, it works out cheaper."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Compras e dinheiro",
           "items": [
-            { "pt": "quanto custa / quanto é", "en": "how much does it cost", "pos": "expression", "example": "Quanto custa essa camisa?", "exampleEn": "How much is this shirt?" },
-            { "pt": "o preço", "en": "the price", "pos": "noun", "gender": "m", "example": "O preço está bom.", "exampleEn": "The price is good." },
-            { "pt": "o desconto", "en": "the discount", "pos": "noun", "gender": "m", "example": "Tem desconto à vista?", "exampleEn": "Is there a discount for cash?" },
-            { "pt": "o cartão de crédito", "en": "credit card", "pos": "noun", "gender": "m", "example": "Posso pagar no cartão de crédito?", "exampleEn": "Can I pay by credit card?" },
-            { "pt": "o Pix", "en": "Pix (instant bank transfer)", "pos": "noun", "gender": "m", "example": "Aceita Pix?", "exampleEn": "Do you take Pix?" },
-            { "pt": "o troco", "en": "the change", "pos": "noun", "gender": "m", "example": "Pode ficar com o troco.", "exampleEn": "Keep the change." },
-            { "pt": "parcelar", "en": "to pay in instalments", "pos": "verb", "example": "Dá para parcelar em três vezes?", "exampleEn": "Can I pay in three instalments?" },
-            { "pt": "a nota fiscal", "en": "the receipt / invoice", "pos": "noun", "gender": "f", "example": "Você pode emitir a nota?", "exampleEn": "Can you issue the receipt?" },
-            { "pt": "barato / barata", "en": "cheap", "pos": "adjective", "example": "Aqui é mais barato.", "exampleEn": "Here it's cheaper." },
-            { "pt": "caro / cara", "en": "expensive", "pos": "adjective", "example": "Nossa, que caro!", "exampleEn": "Wow, that's expensive!" },
-            { "pt": "a feira", "en": "street market", "pos": "noun", "gender": "f", "example": "Compro frutas na feira.", "exampleEn": "I buy fruit at the market." },
-            { "pt": "a sacola", "en": "bag", "pos": "noun", "gender": "f", "example": "Quer sacola?", "exampleEn": "Do you want a bag?" }
+            {
+              "pt": "quanto custa / quanto é",
+              "en": "how much does it cost",
+              "pos": "expression",
+              "example": "Quanto custa essa camisa?",
+              "exampleEn": "How much is this shirt?"
+            },
+            {
+              "pt": "o preço",
+              "en": "the price",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O preço está bom.",
+              "exampleEn": "The price is good."
+            },
+            {
+              "pt": "o desconto",
+              "en": "the discount",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Tem desconto à vista?",
+              "exampleEn": "Is there a discount for cash?"
+            },
+            {
+              "pt": "o cartão de crédito",
+              "en": "credit card",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Posso pagar no cartão de crédito?",
+              "exampleEn": "Can I pay by credit card?"
+            },
+            {
+              "pt": "o Pix",
+              "en": "Pix (instant bank transfer)",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Aceita Pix?",
+              "exampleEn": "Do you take Pix?"
+            },
+            {
+              "pt": "o troco",
+              "en": "the change",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Pode ficar com o troco.",
+              "exampleEn": "Keep the change."
+            },
+            {
+              "pt": "parcelar",
+              "en": "to pay in instalments",
+              "pos": "verb",
+              "example": "Dá para parcelar em três vezes?",
+              "exampleEn": "Can I pay in three instalments?"
+            },
+            {
+              "pt": "a nota fiscal",
+              "en": "the receipt / invoice",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Você pode emitir a nota?",
+              "exampleEn": "Can you issue the receipt?"
+            },
+            {
+              "pt": "barato / barata",
+              "en": "cheap",
+              "pos": "adjective",
+              "example": "Aqui é mais barato.",
+              "exampleEn": "Here it's cheaper."
+            },
+            {
+              "pt": "caro / cara",
+              "en": "expensive",
+              "pos": "adjective",
+              "example": "Nossa, que caro!",
+              "exampleEn": "Wow, that's expensive!"
+            },
+            {
+              "pt": "a feira",
+              "en": "street market",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Compro frutas na feira.",
+              "exampleEn": "I buy fruit at the market."
+            },
+            {
+              "pt": "a sacola",
+              "en": "bag",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Quer sacola?",
+              "exampleEn": "Do you want a bag?"
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Na loja",
           "items": [
-            { "pt": "Bom dia, posso ajudar?", "en": "Good morning, can I help you?" },
-            { "pt": "Só estou olhando, obrigado.", "en": "I'm just looking, thanks." },
-            { "pt": "Tem em outro tamanho?", "en": "Do you have it in another size?" },
-            { "pt": "Quanto fica tudo?", "en": "How much is it all together?" },
-            { "pt": "Aceita cartão? / Aceita Pix?", "en": "Do you take card? / Do you take Pix?" },
-            { "pt": "Tá caro, faz um desconto?", "en": "That's pricey, can you do a discount?" },
-            { "pt": "Vou levar. Pode passar.", "en": "I'll take it. You can ring it up." }
+            {
+              "pt": "Bom dia, posso ajudar?",
+              "en": "Good morning, can I help you?"
+            },
+            {
+              "pt": "Só estou olhando, obrigado.",
+              "en": "I'm just looking, thanks."
+            },
+            {
+              "pt": "Tem em outro tamanho?",
+              "en": "Do you have it in another size?"
+            },
+            {
+              "pt": "Quanto fica tudo?",
+              "en": "How much is it all together?"
+            },
+            {
+              "pt": "Aceita cartão? / Aceita Pix?",
+              "en": "Do you take card? / Do you take Pix?"
+            },
+            {
+              "pt": "Tá caro, faz um desconto?",
+              "en": "That's pricey, can you do a discount?"
+            },
+            {
+              "pt": "Vou levar. Pode passar.",
+              "en": "I'll take it. You can ring it up."
+            }
           ]
         },
         {
@@ -422,36 +1296,119 @@
           "text": "Since 2020 Pix has become the default way to pay in Brazil — street vendors, taxis, even a coconut on the beach. 'Aceita Pix?' is one of the most useful sentences in the country."
         },
         {
+          "type": "fill",
+          "title": "Comparações na loja",
+          "items": [
+            {
+              "pt": "Essa camisa é ___ barata que aquela.",
+              "en": "This shirt is cheaper than that one.",
+              "answer": "mais"
+            },
+            {
+              "pt": "Esse celular é ___ que o meu.",
+              "en": "This phone is better than mine.",
+              "answer": "melhor",
+              "choices": [
+                "mais bom",
+                "melhor",
+                "boníssimo"
+              ]
+            },
+            {
+              "pt": "Qual é o ___ barato da loja?",
+              "en": "Which is the cheapest one in the shop?",
+              "answer": "mais",
+              "note": "Superlativo: o mais + adjetivo."
+            },
+            {
+              "pt": "Aqui é ___ caro do que no centro.",
+              "en": "Here it's more expensive than downtown.",
+              "answer": "mais"
+            },
+            {
+              "pt": "É ___ levar dois, sai mais em conta.",
+              "en": "It's better to take two, it works out cheaper.",
+              "answer": "melhor"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza a compra",
+          "items": [
+            {
+              "pt": "Quanto custa essa camiseta?",
+              "en": "How much is this T-shirt?",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "Aceita Pix?",
+              "en": "Do you take Pix?",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Tem uma opção mais barata?",
+              "en": "Do you have a cheaper option?",
+              "direction": "en-pt"
+            }
+          ]
+        },
+        {
           "type": "quiz",
           "title": "Comparações",
           "questions": [
             {
               "q": "Qual é o comparativo de 'bom'?",
-              "choices": ["mais bom", "melhor", "boníssimo", "tão bom"],
+              "choices": [
+                "mais bom",
+                "melhor",
+                "boníssimo",
+                "tão bom"
+              ],
               "answer": 1,
               "why": "'Bom' has the irregular comparative 'melhor'."
             },
             {
               "q": "Complete: 'Esse é o ___ barato da loja.'",
-              "choices": ["mais", "menos", "muito", "tão"],
+              "choices": [
+                "mais",
+                "menos",
+                "muito",
+                "tão"
+              ],
               "answer": 0,
               "why": "Superlative = o mais + adjective."
             },
             {
               "q": "'Do you take Pix?' = ?",
-              "choices": ["Aceita Pix?", "Tem Pix?", "Faz Pix?", "Vai de Pix?"],
+              "choices": [
+                "Aceita Pix?",
+                "Tem Pix?",
+                "Faz Pix?",
+                "Vai de Pix?"
+              ],
               "answer": 0,
               "why": "'Aceitar' is the verb shops use."
             },
             {
               "q": "O que significa 'parcelar em três vezes'?",
-              "choices": ["Pay in three instalments", "Buy three items", "Return in three days", "Pay three times the price"],
+              "choices": [
+                "Pay in three instalments",
+                "Buy three items",
+                "Return in three days",
+                "Pay three times the price"
+              ],
               "answer": 0,
               "why": "'Vezes' here means instalments."
             },
             {
               "q": "Qual frase compara corretamente?",
-              "choices": ["É mais caro que o outro.", "É mais caro de o outro.", "É mais caro do que o outro.", "É caro mais que o outro."],
+              "choices": [
+                "É mais caro que o outro.",
+                "É mais caro de o outro.",
+                "É mais caro do que o outro.",
+                "É caro mais que o outro."
+              ],
               "answer": 2,
               "why": "Both 'que' and 'do que' work; 'do que' is the fuller form."
             }
@@ -461,9 +1418,18 @@
           "type": "speak",
           "title": "Peça um desconto",
           "items": [
-            { "pt": "Quanto custa essa camiseta azul?", "en": "How much is this blue T-shirt?" },
-            { "pt": "Está um pouco caro. Tem uma opção mais barata?", "en": "It's a bit expensive. Do you have a cheaper option?" },
-            { "pt": "Vou levar. Posso pagar no Pix?", "en": "I'll take it. Can I pay with Pix?" }
+            {
+              "pt": "Quanto custa essa camiseta azul?",
+              "en": "How much is this blue T-shirt?"
+            },
+            {
+              "pt": "Está um pouco caro. Tem uma opção mais barata?",
+              "en": "It's a bit expensive. Do you have a cheaper option?"
+            },
+            {
+              "pt": "Vou levar. Posso pagar no Pix?",
+              "en": "I'll take it. Can I pay with Pix?"
+            }
           ]
         }
       ]
@@ -485,70 +1451,307 @@
           "title": "Imperatives — informal and formal",
           "explain": "Brazilian Portuguese has two imperative systems. The informal one (used with você, friends, family, waiters you know) is simply the third-person present form: fala, olha, pega, come, vem, faz. The formal one (also você, but polite/neutral) uses the present subjunctive: fale, olhe, pegue, coma, venha, faça. 'Faça' belongs to the formal register; in a bar you will hear 'faz' and 'fala' far more often.",
           "table": {
-            "head": ["verb", "informal", "formal", "meaning"],
+            "head": [
+              "verb",
+              "informal",
+              "formal",
+              "meaning"
+            ],
             "rows": [
-              ["falar", "fala", "fale", "speak"],
-              ["fazer", "faz", "faça", "do / make"],
-              ["vir", "vem", "venha", "come"],
-              ["olhar", "olha", "olhe", "look"],
-              ["pegar", "pega", "pegue", "take / get"],
-              ["comer", "come", "coma", "eat"],
-              ["esperar", "espera", "espere", "wait"],
-              ["trazer", "traz", "traga", "bring"]
+              [
+                "falar",
+                "fala",
+                "fale",
+                "speak"
+              ],
+              [
+                "fazer",
+                "faz",
+                "faça",
+                "do / make"
+              ],
+              [
+                "vir",
+                "vem",
+                "venha",
+                "come"
+              ],
+              [
+                "olhar",
+                "olha",
+                "olhe",
+                "look"
+              ],
+              [
+                "pegar",
+                "pega",
+                "pegue",
+                "take / get"
+              ],
+              [
+                "comer",
+                "come",
+                "coma",
+                "eat"
+              ],
+              [
+                "esperar",
+                "espera",
+                "espere",
+                "wait"
+              ],
+              [
+                "trazer",
+                "traz",
+                "traga",
+                "bring"
+              ]
             ]
           },
           "examples": [
-            { "pt": "Me vê uma água, por favor.", "en": "Can I get a water, please." },
-            { "pt": "Olha, eu pedi sem cebola.", "en": "Look, I asked for it without onion." },
-            { "pt": "Faça o favor de chamar o garçom.", "en": "Please call the waiter. (formal)" },
-            { "pt": "Vem cá, senta com a gente.", "en": "Come here, sit with us." }
+            {
+              "pt": "Me vê uma água, por favor.",
+              "en": "Can I get a water, please."
+            },
+            {
+              "pt": "Olha, eu pedi sem cebola.",
+              "en": "Look, I asked for it without onion."
+            },
+            {
+              "pt": "Faça o favor de chamar o garçom.",
+              "en": "Please call the waiter. (formal)"
+            },
+            {
+              "pt": "Vem cá, senta com a gente.",
+              "en": "Come here, sit with us."
+            }
           ],
           "mistakes": [
-            { "wrong": "Me dá uma cerveja!", "right": "Me vê uma cerveja, por favor.", "why": "'Me dá' is grammatical but blunt; 'me vê' is the normal bar phrasing." },
-            { "wrong": "Você faça isso.", "right": "Faça isso. / Você faz isso.", "why": "Don't combine 'você' with a subjunctive imperative in the same clause." }
+            {
+              "wrong": "Me dá uma cerveja!",
+              "right": "Me vê uma cerveja, por favor.",
+              "why": "'Me dá' is grammatical but blunt; 'me vê' is the normal bar phrasing."
+            },
+            {
+              "wrong": "Você faça isso.",
+              "right": "Faça isso. / Você faz isso.",
+              "why": "Don't combine 'você' with a subjunctive imperative in the same clause."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "No restaurante",
           "items": [
-            { "pt": "o cardápio", "en": "the menu", "pos": "noun", "gender": "m", "example": "Pode trazer o cardápio?", "exampleEn": "Could you bring the menu?" },
-            { "pt": "o garçom / a garçonete", "en": "waiter / waitress", "pos": "noun", "gender": "m", "example": "O garçom já vem.", "exampleEn": "The waiter is coming." },
-            { "pt": "o prato", "en": "the dish / plate", "pos": "noun", "gender": "m", "example": "Qual é o prato do dia?", "exampleEn": "What's the dish of the day?" },
-            { "pt": "a bebida", "en": "the drink", "pos": "noun", "gender": "f", "example": "Para beber, uma limonada.", "exampleEn": "To drink, a lemonade." },
-            { "pt": "a sobremesa", "en": "dessert", "pos": "noun", "gender": "f", "example": "Vamos pedir sobremesa?", "exampleEn": "Shall we order dessert?" },
-            { "pt": "a conta", "en": "the bill", "pos": "noun", "gender": "f", "example": "A conta, por favor.", "exampleEn": "The bill, please." },
-            { "pt": "a gorjeta", "en": "the tip", "pos": "noun", "gender": "f", "example": "A gorjeta já está incluída.", "exampleEn": "The tip is already included." },
-            { "pt": "o rodízio", "en": "all-you-can-eat rotation", "pos": "noun", "gender": "m", "example": "Aqui é rodízio de pizza.", "exampleEn": "Here it's all-you-can-eat pizza." },
-            { "pt": "por quilo", "en": "by weight (buffet)", "pos": "expression", "example": "O almoço é por quilo.", "exampleEn": "Lunch is sold by weight." },
-            { "pt": "bem passado", "en": "well done (meat)", "pos": "expression", "example": "Quero bem passado, por favor.", "exampleEn": "I want it well done, please." },
-            { "pt": "sem gelo", "en": "no ice", "pos": "expression", "example": "Uma água sem gelo.", "exampleEn": "A water with no ice." },
-            { "pt": "a conta separada", "en": "separate bills", "pos": "expression", "example": "Pode trazer a conta separada?", "exampleEn": "Could you bring separate bills?" }
+            {
+              "pt": "o cardápio",
+              "en": "the menu",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Pode trazer o cardápio?",
+              "exampleEn": "Could you bring the menu?"
+            },
+            {
+              "pt": "o garçom / a garçonete",
+              "en": "waiter / waitress",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O garçom já vem.",
+              "exampleEn": "The waiter is coming."
+            },
+            {
+              "pt": "o prato",
+              "en": "the dish / plate",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Qual é o prato do dia?",
+              "exampleEn": "What's the dish of the day?"
+            },
+            {
+              "pt": "a bebida",
+              "en": "the drink",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Para beber, uma limonada.",
+              "exampleEn": "To drink, a lemonade."
+            },
+            {
+              "pt": "a sobremesa",
+              "en": "dessert",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Vamos pedir sobremesa?",
+              "exampleEn": "Shall we order dessert?"
+            },
+            {
+              "pt": "a conta",
+              "en": "the bill",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A conta, por favor.",
+              "exampleEn": "The bill, please."
+            },
+            {
+              "pt": "a gorjeta",
+              "en": "the tip",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A gorjeta já está incluída.",
+              "exampleEn": "The tip is already included."
+            },
+            {
+              "pt": "o rodízio",
+              "en": "all-you-can-eat rotation",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Aqui é rodízio de pizza.",
+              "exampleEn": "Here it's all-you-can-eat pizza."
+            },
+            {
+              "pt": "por quilo",
+              "en": "by weight (buffet)",
+              "pos": "expression",
+              "example": "O almoço é por quilo.",
+              "exampleEn": "Lunch is sold by weight."
+            },
+            {
+              "pt": "bem passado",
+              "en": "well done (meat)",
+              "pos": "expression",
+              "example": "Quero bem passado, por favor.",
+              "exampleEn": "I want it well done, please."
+            },
+            {
+              "pt": "sem gelo",
+              "en": "no ice",
+              "pos": "expression",
+              "example": "Uma água sem gelo.",
+              "exampleEn": "A water with no ice."
+            },
+            {
+              "pt": "a conta separada",
+              "en": "separate bills",
+              "pos": "expression",
+              "example": "Pode trazer a conta separada?",
+              "exampleEn": "Could you bring separate bills?"
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Pedindo",
           "items": [
-            { "pt": "Boa noite, tem mesa para dois?", "en": "Good evening, do you have a table for two?" },
-            { "pt": "Qual é a sugestão da casa?", "en": "What does the house recommend?" },
-            { "pt": "Eu queria uma feijoada e uma caipirinha.", "en": "I'd like a feijoada and a caipirinha." },
-            { "pt": "Tem opção vegetariana?", "en": "Do you have a vegetarian option?" },
-            { "pt": "Desculpa, mas eu pedi sem cebola.", "en": "Sorry, but I asked for it without onion." },
-            { "pt": "Está ótimo, obrigado!", "en": "It's great, thanks!" },
-            { "pt": "A conta, por favor. Pode passar no cartão?", "en": "The bill, please. Can I pay by card?" }
+            {
+              "pt": "Boa noite, tem mesa para dois?",
+              "en": "Good evening, do you have a table for two?"
+            },
+            {
+              "pt": "Qual é a sugestão da casa?",
+              "en": "What does the house recommend?"
+            },
+            {
+              "pt": "Eu queria uma feijoada e uma caipirinha.",
+              "en": "I'd like a feijoada and a caipirinha."
+            },
+            {
+              "pt": "Tem opção vegetariana?",
+              "en": "Do you have a vegetarian option?"
+            },
+            {
+              "pt": "Desculpa, mas eu pedi sem cebola.",
+              "en": "Sorry, but I asked for it without onion."
+            },
+            {
+              "pt": "Está ótimo, obrigado!",
+              "en": "It's great, thanks!"
+            },
+            {
+              "pt": "A conta, por favor. Pode passar no cartão?",
+              "en": "The bill, please. Can I pay by card?"
+            }
           ]
         },
         {
           "type": "listen",
           "title": "No bar",
           "items": [
-            { "pt": "Boa noite! Quantas pessoas?", "en": "Good evening! How many people?" },
-            { "pt": "Duas. Pode ser na varanda?", "en": "Two. Could we sit on the terrace?" },
-            { "pt": "Claro. Aqui está o cardápio.", "en": "Of course. Here's the menu." },
-            { "pt": "O que você recomenda?", "en": "What do you recommend?" },
-            { "pt": "O bolinho de bacalhau é muito bom.", "en": "The codfish croquettes are very good." },
-            { "pt": "Então traz dois, por favor.", "en": "Then bring two, please." }
+            {
+              "pt": "Boa noite! Quantas pessoas?",
+              "en": "Good evening! How many people?"
+            },
+            {
+              "pt": "Duas. Pode ser na varanda?",
+              "en": "Two. Could we sit on the terrace?"
+            },
+            {
+              "pt": "Claro. Aqui está o cardápio.",
+              "en": "Of course. Here's the menu."
+            },
+            {
+              "pt": "O que você recomenda?",
+              "en": "What do you recommend?"
+            },
+            {
+              "pt": "O bolinho de bacalhau é muito bom.",
+              "en": "The codfish croquettes are very good."
+            },
+            {
+              "pt": "Então traz dois, por favor.",
+              "en": "Then bring two, please."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Pedidos no restaurante",
+          "items": [
+            {
+              "pt": "Me ___ uma água, por favor.",
+              "en": "Can I get a water, please.",
+              "answer": "vê",
+              "note": "No bar, 'me vê' é o pedido natural."
+            },
+            {
+              "pt": "___ o cardápio, por favor.",
+              "en": "Bring the menu, please. (formal)",
+              "answer": "traga",
+              "choices": [
+                "traz",
+                "traga",
+                "trazer"
+              ]
+            },
+            {
+              "pt": "___ cá, senta com a gente.",
+              "en": "Come here, sit with us. (informal)",
+              "answer": "vem"
+            },
+            {
+              "pt": "A ___, por favor.",
+              "en": "The bill, please.",
+              "answer": "conta"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza o pedido",
+          "items": [
+            {
+              "pt": "A conta, por favor.",
+              "en": "The bill, please.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "Tem mesa para dois?",
+              "en": "Do you have a table for two?",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Eu queria o prato do dia.",
+              "en": "I'd like the dish of the day.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -557,31 +1760,56 @@
           "questions": [
             {
               "q": "Qual é o imperativo informal de 'fazer'?",
-              "choices": ["faça", "faz", "faze", "fazia"],
+              "choices": [
+                "faça",
+                "faz",
+                "faze",
+                "fazia"
+              ],
               "answer": 1,
               "why": "Informal imperative = third-person present: faz. 'Faça' is formal."
             },
             {
               "q": "Como pedir a conta?",
-              "choices": ["A conta, por favor.", "O dinheiro, por favor.", "A nota do garçom.", "O prato, por favor."],
+              "choices": [
+                "A conta, por favor.",
+                "O dinheiro, por favor.",
+                "A nota do garçom.",
+                "O prato, por favor."
+              ],
               "answer": 0,
               "why": "'A conta' is the bill."
             },
             {
               "q": "'All-you-can-eat' em português:",
-              "choices": ["por quilo", "rodízio", "self-service", "à la carte"],
+              "choices": [
+                "por quilo",
+                "rodízio",
+                "self-service",
+                "à la carte"
+              ],
               "answer": 1,
               "why": "Rodízio = waiters bring rounds of food."
             },
             {
               "q": "Forma educada de chamar o garçom:",
-              "choices": ["Psst!", "Ei, você!", "Por favor, o senhor pode vir aqui?", "Garçom, vem logo!"],
+              "choices": [
+                "Psst!",
+                "Ei, você!",
+                "Por favor, o senhor pode vir aqui?",
+                "Garçom, vem logo!"
+              ],
               "answer": 2,
               "why": "Polite requests use 'por favor' and formal imperative."
             },
             {
               "q": "'Bem passado' descreve:",
-              "choices": ["a drink temperature", "meat doneness", "the bill", "the tip"],
+              "choices": [
+                "a drink temperature",
+                "meat doneness",
+                "the bill",
+                "the tip"
+              ],
               "answer": 1,
               "why": "It's how you order steak well done."
             }
@@ -591,10 +1819,22 @@
           "type": "speak",
           "title": "Roleplay: no restaurante",
           "items": [
-            { "pt": "Boa noite, tem mesa para duas pessoas?", "en": "Good evening, do you have a table for two?" },
-            { "pt": "Eu queria o prato do dia e uma água sem gás.", "en": "I'd like the dish of the day and a still water." },
-            { "pt": "Desculpa, eu pedi sem cebola. Pode trocar, por favor?", "en": "Sorry, I asked without onion. Could you change it, please?" },
-            { "pt": "Estava tudo ótimo. A conta, por favor.", "en": "Everything was great. The bill, please." }
+            {
+              "pt": "Boa noite, tem mesa para duas pessoas?",
+              "en": "Good evening, do you have a table for two?"
+            },
+            {
+              "pt": "Eu queria o prato do dia e uma água sem gás.",
+              "en": "I'd like the dish of the day and a still water."
+            },
+            {
+              "pt": "Desculpa, eu pedi sem cebola. Pode trocar, por favor?",
+              "en": "Sorry, I asked without onion. Could you change it, please?"
+            },
+            {
+              "pt": "Estava tudo ótimo. A conta, por favor.",
+              "en": "Everything was great. The bill, please."
+            }
           ]
         }
       ]
@@ -616,24 +1856,74 @@
           "title": "Direct and indirect object pronouns",
           "explain": "Direct objects take me, te, o/a/os/as; indirect objects take me, te, lhe/lhes. In everyday Brazilian speech the third-person direct pronoun o/a is rare: people say 'Eu vi ela' and 'Chama ele' instead — correct in speech, avoided in formal writing. The pronoun normally comes before the verb: 'Me ajuda', 'Te ligo depois'.",
           "table": {
-            "head": ["person", "direct", "indirect", "spoken example"],
+            "head": [
+              "person",
+              "direct",
+              "indirect",
+              "spoken example"
+            ],
             "rows": [
-              ["eu", "me", "me", "Ele me chamou."],
-              ["você", "te", "te", "Eu te ligo amanhã."],
-              ["ele / ela", "o / a (written) → ele / ela (spoken)", "lhe", "Eu vi ele no mercado."],
-              ["nós", "nos", "nos", "Ela nos ajudou."],
-              ["vocês / eles", "os / as (written) → eles / elas (spoken)", "lhes", "Vou chamar eles."]
+              [
+                "eu",
+                "me",
+                "me",
+                "Ele me chamou."
+              ],
+              [
+                "você",
+                "te",
+                "te",
+                "Eu te ligo amanhã."
+              ],
+              [
+                "ele / ela",
+                "o / a (written) → ele / ela (spoken)",
+                "lhe",
+                "Eu vi ele no mercado."
+              ],
+              [
+                "nós",
+                "nos",
+                "nos",
+                "Ela nos ajudou."
+              ],
+              [
+                "vocês / eles",
+                "os / as (written) → eles / elas (spoken)",
+                "lhes",
+                "Vou chamar eles."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Me passa o sal, por favor.", "en": "Pass me the salt, please." },
-            { "pt": "Eu te mando a foto depois.", "en": "I'll send you the photo later." },
-            { "pt": "A gente encontra ela na estação.", "en": "We'll meet her at the station." },
-            { "pt": "Ele me explicou o caminho.", "en": "He explained the way to me." }
+            {
+              "pt": "Me passa o sal, por favor.",
+              "en": "Pass me the salt, please."
+            },
+            {
+              "pt": "Eu te mando a foto depois.",
+              "en": "I'll send you the photo later."
+            },
+            {
+              "pt": "A gente encontra ela na estação.",
+              "en": "We'll meet her at the station."
+            },
+            {
+              "pt": "Ele me explicou o caminho.",
+              "en": "He explained the way to me."
+            }
           ],
           "mistakes": [
-            { "wrong": "Eu vi-a no shopping.", "right": "Eu vi ela no shopping.", "why": "Grammatically correct but nobody speaks like that; the clitic 'a' belongs to formal writing." },
-            { "wrong": "Eu te amo ele.", "right": "Eu amo ele. / Eu te amo.", "why": "One object pronoun per verb — don't stack 'te' and 'ele'." }
+            {
+              "wrong": "Eu vi-a no shopping.",
+              "right": "Eu vi ela no shopping.",
+              "why": "Grammatically correct but nobody speaks like that; the clitic 'a' belongs to formal writing."
+            },
+            {
+              "wrong": "Eu te amo ele.",
+              "right": "Eu amo ele. / Eu te amo.",
+              "why": "One object pronoun per verb — don't stack 'te' and 'ele'."
+            }
           ]
         },
         {
@@ -642,52 +1932,261 @@
           "title": "Saber vs. conhecer",
           "explain": "Saber is knowing facts and knowing how to do something (saber + infinitive). Conhecer is being familiar with a person, place or thing — having met it. You saber that the bus leaves at six, but you conhecer the bus driver. Both are irregular in the first person: eu sei, eu conheço.",
           "table": {
-            "head": ["", "saber", "conhecer"],
+            "head": [
+              "",
+              "saber",
+              "conhecer"
+            ],
             "rows": [
-              ["eu", "sei", "conheço"],
-              ["você / ele / ela", "sabe", "conhece"],
-              ["nós", "sabemos", "conhecemos"],
-              ["use for", "facts, information, skills (+ infinitive)", "people, places, works of art"],
-              ["example", "Eu sei falar português.", "Eu conheço o Rio de Janeiro."]
+              [
+                "eu",
+                "sei",
+                "conheço"
+              ],
+              [
+                "você / ele / ela",
+                "sabe",
+                "conhece"
+              ],
+              [
+                "nós",
+                "sabemos",
+                "conhecemos"
+              ],
+              [
+                "use for",
+                "facts, information, skills (+ infinitive)",
+                "people, places, works of art"
+              ],
+              [
+                "example",
+                "Eu sei falar português.",
+                "Eu conheço o Rio de Janeiro."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Você sabe onde fica a estação?", "en": "Do you know where the station is?" },
-            { "pt": "Eu não conheço essa parte da cidade.", "en": "I don't know this part of the city." },
-            { "pt": "Ela sabe cozinhar muito bem.", "en": "She knows how to cook very well." },
-            { "pt": "A gente se conhece desde a escola.", "en": "We've known each other since school." }
+            {
+              "pt": "Você sabe onde fica a estação?",
+              "en": "Do you know where the station is?"
+            },
+            {
+              "pt": "Eu não conheço essa parte da cidade.",
+              "en": "I don't know this part of the city."
+            },
+            {
+              "pt": "Ela sabe cozinhar muito bem.",
+              "en": "She knows how to cook very well."
+            },
+            {
+              "pt": "A gente se conhece desde a escola.",
+              "en": "We've known each other since school."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Transporte",
           "items": [
-            { "pt": "o ônibus", "en": "bus", "pos": "noun", "gender": "m", "example": "Pego o ônibus às sete.", "exampleEn": "I take the bus at seven." },
-            { "pt": "o metrô", "en": "metro / subway", "pos": "noun", "gender": "m", "example": "O metrô é mais rápido.", "exampleEn": "The metro is faster." },
-            { "pt": "o trem", "en": "train", "pos": "noun", "gender": "m", "example": "O trem sai da plataforma dois.", "exampleEn": "The train leaves from platform two." },
-            { "pt": "o ponto de ônibus", "en": "bus stop", "pos": "noun", "gender": "m", "example": "O ponto fica ali.", "exampleEn": "The stop is over there." },
-            { "pt": "a passagem", "en": "ticket / fare", "pos": "noun", "gender": "f", "example": "Quanto é a passagem?", "exampleEn": "How much is the fare?" },
-            { "pt": "o cartão de transporte", "en": "transit card", "pos": "noun", "gender": "m", "example": "Recarrego o cartão no app.", "exampleEn": "I top up the card in the app." },
-            { "pt": "a baldeação", "en": "transfer (between lines)", "pos": "noun", "gender": "f", "example": "Precisa fazer baldeação na Sé.", "exampleEn": "You need to change lines at Sé." },
-            { "pt": "o aplicativo", "en": "app / rideshare app", "pos": "noun", "gender": "m", "example": "Vou chamar um aplicativo.", "exampleEn": "I'll call a rideshare." },
-            { "pt": "o táxi", "en": "taxi", "pos": "noun", "gender": "m", "example": "Tem táxi na saída.", "exampleEn": "There are taxis at the exit." },
-            { "pt": "descer", "en": "to get off / go down", "pos": "verb", "example": "Desço na próxima.", "exampleEn": "I get off at the next one." },
-            { "pt": "pegar", "en": "to take (transport)", "pos": "verb", "example": "Pego duas conduções.", "exampleEn": "I take two buses/trains." },
-            { "pt": "atrasado / atrasada", "en": "late / delayed", "pos": "adjective", "example": "O ônibus está atrasado.", "exampleEn": "The bus is late." },
-            { "pt": "lotado / lotada", "en": "crowded", "pos": "adjective", "example": "O metrô está lotado.", "exampleEn": "The metro is packed." },
-            { "pt": "a catraca", "en": "turnstile", "pos": "noun", "gender": "f", "example": "Passa o cartão na catraca.", "exampleEn": "Tap the card at the turnstile." }
+            {
+              "pt": "o ônibus",
+              "en": "bus",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Pego o ônibus às sete.",
+              "exampleEn": "I take the bus at seven."
+            },
+            {
+              "pt": "o metrô",
+              "en": "metro / subway",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O metrô é mais rápido.",
+              "exampleEn": "The metro is faster."
+            },
+            {
+              "pt": "o trem",
+              "en": "train",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O trem sai da plataforma dois.",
+              "exampleEn": "The train leaves from platform two."
+            },
+            {
+              "pt": "o ponto de ônibus",
+              "en": "bus stop",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O ponto fica ali.",
+              "exampleEn": "The stop is over there."
+            },
+            {
+              "pt": "a passagem",
+              "en": "ticket / fare",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Quanto é a passagem?",
+              "exampleEn": "How much is the fare?"
+            },
+            {
+              "pt": "o cartão de transporte",
+              "en": "transit card",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Recarrego o cartão no app.",
+              "exampleEn": "I top up the card in the app."
+            },
+            {
+              "pt": "a baldeação",
+              "en": "transfer (between lines)",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Precisa fazer baldeação na Sé.",
+              "exampleEn": "You need to change lines at Sé."
+            },
+            {
+              "pt": "o aplicativo",
+              "en": "app / rideshare app",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Vou chamar um aplicativo.",
+              "exampleEn": "I'll call a rideshare."
+            },
+            {
+              "pt": "o táxi",
+              "en": "taxi",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Tem táxi na saída.",
+              "exampleEn": "There are taxis at the exit."
+            },
+            {
+              "pt": "descer",
+              "en": "to get off / go down",
+              "pos": "verb",
+              "example": "Desço na próxima.",
+              "exampleEn": "I get off at the next one."
+            },
+            {
+              "pt": "pegar",
+              "en": "to take (transport)",
+              "pos": "verb",
+              "example": "Pego duas conduções.",
+              "exampleEn": "I take two buses/trains."
+            },
+            {
+              "pt": "atrasado / atrasada",
+              "en": "late / delayed",
+              "pos": "adjective",
+              "example": "O ônibus está atrasado.",
+              "exampleEn": "The bus is late."
+            },
+            {
+              "pt": "lotado / lotada",
+              "en": "crowded",
+              "pos": "adjective",
+              "example": "O metrô está lotado.",
+              "exampleEn": "The metro is packed."
+            },
+            {
+              "pt": "a catraca",
+              "en": "turnstile",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Passa o cartão na catraca.",
+              "exampleEn": "Tap the card at the turnstile."
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Pedindo informação",
           "items": [
-            { "pt": "Com licença, como eu chego na Avenida Paulista?", "en": "Excuse me, how do I get to Avenida Paulista?" },
-            { "pt": "Que ônibus vai para o centro?", "en": "Which bus goes downtown?" },
-            { "pt": "Preciso fazer baldeação?", "en": "Do I need to change lines?" },
-            { "pt": "Onde eu desço para o museu?", "en": "Where do I get off for the museum?" },
-            { "pt": "Quanto tempo leva?", "en": "How long does it take?" },
-            { "pt": "Dá para ir a pé?", "en": "Can I walk there?" }
+            {
+              "pt": "Com licença, como eu chego na Avenida Paulista?",
+              "en": "Excuse me, how do I get to Avenida Paulista?"
+            },
+            {
+              "pt": "Que ônibus vai para o centro?",
+              "en": "Which bus goes downtown?"
+            },
+            {
+              "pt": "Preciso fazer baldeação?",
+              "en": "Do I need to change lines?"
+            },
+            {
+              "pt": "Onde eu desço para o museu?",
+              "en": "Where do I get off for the museum?"
+            },
+            {
+              "pt": "Quanto tempo leva?",
+              "en": "How long does it take?"
+            },
+            {
+              "pt": "Dá para ir a pé?",
+              "en": "Can I walk there?"
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Saber, conhecer e pronomes",
+          "items": [
+            {
+              "pt": "Eu ___ falar inglês.",
+              "en": "I know how to speak English.",
+              "answer": "sei",
+              "note": "Habilidade = saber + infinitivo."
+            },
+            {
+              "pt": "Você ___ o Rio de Janeiro?",
+              "en": "Do you know Rio de Janeiro?",
+              "answer": "conhece",
+              "choices": [
+                "sabe",
+                "conhece",
+                "sei"
+              ]
+            },
+            {
+              "pt": "Me ___ o sal, por favor.",
+              "en": "Pass me the salt, please.",
+              "answer": "passa"
+            },
+            {
+              "pt": "Eu ___ ligo amanhã.",
+              "en": "I'll call you tomorrow.",
+              "answer": "te"
+            },
+            {
+              "pt": "Vou chamar ___.",
+              "en": "I'll call them.",
+              "answer": "eles",
+              "answers": [
+                "eles"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza o trajeto",
+          "items": [
+            {
+              "pt": "Pego o ônibus todo dia.",
+              "en": "I take the bus every day.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "Preciso fazer baldeação?",
+              "en": "Do I need to change lines?",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Onde eu desço para o museu?",
+              "en": "Where do I get off for the museum?",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -696,39 +2195,87 @@
           "questions": [
             {
               "q": "Complete como um brasileiro: 'Eu encontrei ___ no metrô.' (ela)",
-              "choices": ["a", "ela", "lhe", "se"],
+              "choices": [
+                "a",
+                "ela",
+                "lhe",
+                "se"
+              ],
               "answer": 1,
               "why": "Spoken Brazilian uses the subject pronoun as object: 'encontrei ela'."
             },
             {
               "q": "'Do you know how to drive?' = ?",
-              "choices": ["Você conhece dirigir?", "Você sabe dirigir?", "Você sabe o carro?", "Você conhece dirigir bem?"],
+              "choices": [
+                "Você conhece dirigir?",
+                "Você sabe dirigir?",
+                "Você sabe o carro?",
+                "Você conhece dirigir bem?"
+              ],
               "answer": 1,
               "why": "Skills use saber + infinitive."
             },
             {
               "q": "'Você conhece a Bahia?' pergunta sobre:",
-              "choices": ["a fact", "familiarity with a place", "a skill", "a plan"],
+              "choices": [
+                "a fact",
+                "familiarity with a place",
+                "a skill",
+                "a plan"
+              ],
               "answer": 1,
               "why": "Conhecer = familiarity with places and people."
             },
             {
               "q": "O que é 'baldeação'?",
-              "choices": ["A ticket", "A transfer between lines", "A delay", "A turnstile"],
+              "choices": [
+                "A ticket",
+                "A transfer between lines",
+                "A delay",
+                "A turnstile"
+              ],
               "answer": 1,
               "why": "Changing lines or vehicles."
             },
             {
               "q": "Como dizer 'I'll call you' de forma natural?",
-              "choices": ["Eu te ligo.", "Eu ligo-te.", "Eu lhe ligo a você.", "Eu ligo você."],
+              "choices": [
+                "Eu te ligo.",
+                "Eu ligo-te.",
+                "Eu lhe ligo a você.",
+                "Eu ligo você."
+              ],
               "answer": 0,
               "why": "Proclitic 'te' before the verb is the spoken norm."
             },
             {
               "q": "'O metrô está lotado' significa:",
-              "choices": ["The metro is late", "The metro is crowded", "The metro is closed", "The metro is clean"],
+              "choices": [
+                "The metro is late",
+                "The metro is crowded",
+                "The metro is closed",
+                "The metro is clean"
+              ],
               "answer": 1,
               "why": "Lotado = packed."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "No transporte",
+          "items": [
+            {
+              "pt": "Eu pego o metrô todo dia e faço baldeação na estação da Sé.",
+              "en": "I take the metro every day and change lines at Sé station."
+            },
+            {
+              "pt": "Com licença, que ônibus vai para o centro?",
+              "en": "Excuse me, which bus goes downtown?"
+            },
+            {
+              "pt": "Eu não conheço essa parte da cidade, mas sei que o museu fica perto.",
+              "en": "I don't know this part of the city, but I know the museum is nearby."
             }
           ]
         }
@@ -751,90 +2298,436 @@
           "title": "Contrações faladas",
           "explain": "Speech compresses constantly. These forms are not slang — they are how everyone talks, including on television. Learn to recognise them, and use them once you're comfortable; the full forms always remain correct.",
           "table": {
-            "head": ["full", "spoken", "example"],
+            "head": [
+              "full",
+              "spoken",
+              "example"
+            ],
             "rows": [
-              ["estou", "tô", "Tô em casa."],
-              ["está", "tá", "Tá chovendo."],
-              ["estava", "tava", "Tava frio ontem."],
-              ["você", "cê", "Cê vai?"],
-              ["para", "pra", "Vou pra casa."],
-              ["para o", "pro", "Vou pro trabalho."],
-              ["para a", "pra", "Vou pra praia."],
-              ["em um / em uma", "num / numa", "Tô num bar."],
-              ["de um / de uma", "dum / duma", "Volto dum treino."],
-              ["não", "num (before verb, casual)", "Num sei."]
+              [
+                "estou",
+                "tô",
+                "Tô em casa."
+              ],
+              [
+                "está",
+                "tá",
+                "Tá chovendo."
+              ],
+              [
+                "estava",
+                "tava",
+                "Tava frio ontem."
+              ],
+              [
+                "você",
+                "cê",
+                "Cê vai?"
+              ],
+              [
+                "para",
+                "pra",
+                "Vou pra casa."
+              ],
+              [
+                "para o",
+                "pro",
+                "Vou pro trabalho."
+              ],
+              [
+                "para a",
+                "pra",
+                "Vou pra praia."
+              ],
+              [
+                "em um / em uma",
+                "num / numa",
+                "Tô num bar."
+              ],
+              [
+                "de um / de uma",
+                "dum / duma",
+                "Volto dum treino."
+              ],
+              [
+                "não",
+                "num (before verb, casual)",
+                "Num sei."
+              ]
             ]
           },
           "examples": [
-            { "pt": "Cê tá em casa?", "en": "Are you home?" },
-            { "pt": "Tô indo pro trabalho.", "en": "I'm on my way to work." },
-            { "pt": "Num sei, pergunta pra ela.", "en": "Dunno, ask her." }
+            {
+              "pt": "Cê tá em casa?",
+              "en": "Are you home?"
+            },
+            {
+              "pt": "Tô indo pro trabalho.",
+              "en": "I'm on my way to work."
+            },
+            {
+              "pt": "Num sei, pergunta pra ela.",
+              "en": "Dunno, ask her."
+            }
           ],
           "mistakes": [
-            { "wrong": "Tô ir pra casa.", "right": "Tô indo pra casa. / Vou pra casa.", "why": "'Tô' is 'estou' — it needs a gerund, not an infinitive." },
-            { "wrong": "Vou pra o mercado.", "right": "Vou pro mercado.", "why": "pra + o contracts to pro." }
+            {
+              "wrong": "Tô ir pra casa.",
+              "right": "Tô indo pra casa. / Vou pra casa.",
+              "why": "'Tô' is 'estou' — it needs a gerund, not an infinitive."
+            },
+            {
+              "wrong": "Vou pra o mercado.",
+              "right": "Vou pro mercado.",
+              "why": "pra + o contracts to pro."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Tempo e estações",
           "items": [
-            { "pt": "o tempo", "en": "the weather / time", "pos": "noun", "gender": "m", "example": "Como está o tempo?", "exampleEn": "How's the weather?" },
-            { "pt": "o calor", "en": "the heat", "pos": "noun", "gender": "m", "example": "Que calor!", "exampleEn": "It's so hot!" },
-            { "pt": "o frio", "en": "the cold", "pos": "noun", "gender": "m", "example": "Está frio hoje.", "exampleEn": "It's cold today." },
-            { "pt": "a chuva", "en": "the rain", "pos": "noun", "gender": "f", "example": "A chuva não para.", "exampleEn": "The rain won't stop." },
-            { "pt": "o sol", "en": "the sun", "pos": "noun", "gender": "m", "example": "Tem sol na praia.", "exampleEn": "It's sunny at the beach." },
-            { "pt": "nublado", "en": "cloudy", "pos": "adjective", "example": "Hoje está nublado.", "exampleEn": "Today it's cloudy." },
-            { "pt": "úmido", "en": "humid", "pos": "adjective", "example": "O ar está úmido.", "exampleEn": "The air is humid." },
-            { "pt": "o verão", "en": "summer", "pos": "noun", "gender": "m", "example": "No verão chove à tarde.", "exampleEn": "In summer it rains in the afternoon." },
-            { "pt": "o inverno", "en": "winter", "pos": "noun", "gender": "m", "example": "O inverno aqui é curto.", "exampleEn": "Winter here is short." },
-            { "pt": "o outono", "en": "autumn", "pos": "noun", "gender": "m", "example": "No outono fica mais fresco.", "exampleEn": "In autumn it gets cooler." },
-            { "pt": "a primavera", "en": "spring", "pos": "noun", "gender": "f", "example": "Na primavera tudo floresce.", "exampleEn": "In spring everything blooms." },
-            { "pt": "o guarda-chuva", "en": "umbrella", "pos": "noun", "gender": "m", "example": "Leva o guarda-chuva.", "exampleEn": "Take the umbrella." }
+            {
+              "pt": "o tempo",
+              "en": "the weather / time",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Como está o tempo?",
+              "exampleEn": "How's the weather?"
+            },
+            {
+              "pt": "o calor",
+              "en": "the heat",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Que calor!",
+              "exampleEn": "It's so hot!"
+            },
+            {
+              "pt": "o frio",
+              "en": "the cold",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Está frio hoje.",
+              "exampleEn": "It's cold today."
+            },
+            {
+              "pt": "a chuva",
+              "en": "the rain",
+              "pos": "noun",
+              "gender": "f",
+              "example": "A chuva não para.",
+              "exampleEn": "The rain won't stop."
+            },
+            {
+              "pt": "o sol",
+              "en": "the sun",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Tem sol na praia.",
+              "exampleEn": "It's sunny at the beach."
+            },
+            {
+              "pt": "nublado",
+              "en": "cloudy",
+              "pos": "adjective",
+              "example": "Hoje está nublado.",
+              "exampleEn": "Today it's cloudy."
+            },
+            {
+              "pt": "úmido",
+              "en": "humid",
+              "pos": "adjective",
+              "example": "O ar está úmido.",
+              "exampleEn": "The air is humid."
+            },
+            {
+              "pt": "o verão",
+              "en": "summer",
+              "pos": "noun",
+              "gender": "m",
+              "example": "No verão chove à tarde.",
+              "exampleEn": "In summer it rains in the afternoon."
+            },
+            {
+              "pt": "o inverno",
+              "en": "winter",
+              "pos": "noun",
+              "gender": "m",
+              "example": "O inverno aqui é curto.",
+              "exampleEn": "Winter here is short."
+            },
+            {
+              "pt": "o outono",
+              "en": "autumn",
+              "pos": "noun",
+              "gender": "m",
+              "example": "No outono fica mais fresco.",
+              "exampleEn": "In autumn it gets cooler."
+            },
+            {
+              "pt": "a primavera",
+              "en": "spring",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Na primavera tudo floresce.",
+              "exampleEn": "In spring everything blooms."
+            },
+            {
+              "pt": "o guarda-chuva",
+              "en": "umbrella",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Leva o guarda-chuva.",
+              "exampleEn": "Take the umbrella."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Hobbies e tempo livre",
           "items": [
-            { "pt": "jogar futebol", "en": "to play football", "pos": "expression", "example": "Jogo futebol no domingo.", "exampleEn": "I play football on Sundays." },
-            { "pt": "ir à praia", "en": "to go to the beach", "pos": "expression", "example": "Vou à praia todo verão.", "exampleEn": "I go to the beach every summer." },
-            { "pt": "assistir série", "en": "to watch a series", "pos": "expression", "example": "Assisto série com legenda em português.", "exampleEn": "I watch series with Portuguese subtitles." },
-            { "pt": "tocar violão", "en": "to play guitar", "pos": "expression", "example": "Ele toca violão muito bem.", "exampleEn": "He plays guitar very well." },
-            { "pt": "correr", "en": "to run", "pos": "verb", "example": "Corro no parque de manhã.", "exampleEn": "I run in the park in the morning." },
-            { "pt": "nadar", "en": "to swim", "pos": "verb", "example": "Nado duas vezes por semana.", "exampleEn": "I swim twice a week." },
-            { "pt": "sair com os amigos", "en": "to go out with friends", "pos": "expression", "example": "Saio com os amigos na sexta.", "exampleEn": "I go out with friends on Friday." },
-            { "pt": "dançar", "en": "to dance", "pos": "verb", "example": "A gente dança forró.", "exampleEn": "We dance forró." },
-            { "pt": "ler", "en": "to read", "pos": "verb", "example": "Leio antes de dormir.", "exampleEn": "I read before sleeping." },
-            { "pt": "a resenha", "en": "review / recap", "pos": "noun", "gender": "f", "example": "Vi a resenha no YouTube.", "exampleEn": "I watched the review on YouTube." }
+            {
+              "pt": "jogar futebol",
+              "en": "to play football",
+              "pos": "expression",
+              "example": "Jogo futebol no domingo.",
+              "exampleEn": "I play football on Sundays."
+            },
+            {
+              "pt": "ir à praia",
+              "en": "to go to the beach",
+              "pos": "expression",
+              "example": "Vou à praia todo verão.",
+              "exampleEn": "I go to the beach every summer."
+            },
+            {
+              "pt": "assistir série",
+              "en": "to watch a series",
+              "pos": "expression",
+              "example": "Assisto série com legenda em português.",
+              "exampleEn": "I watch series with Portuguese subtitles."
+            },
+            {
+              "pt": "tocar violão",
+              "en": "to play guitar",
+              "pos": "expression",
+              "example": "Ele toca violão muito bem.",
+              "exampleEn": "He plays guitar very well."
+            },
+            {
+              "pt": "correr",
+              "en": "to run",
+              "pos": "verb",
+              "example": "Corro no parque de manhã.",
+              "exampleEn": "I run in the park in the morning."
+            },
+            {
+              "pt": "nadar",
+              "en": "to swim",
+              "pos": "verb",
+              "example": "Nado duas vezes por semana.",
+              "exampleEn": "I swim twice a week."
+            },
+            {
+              "pt": "sair com os amigos",
+              "en": "to go out with friends",
+              "pos": "expression",
+              "example": "Saio com os amigos na sexta.",
+              "exampleEn": "I go out with friends on Friday."
+            },
+            {
+              "pt": "dançar",
+              "en": "to dance",
+              "pos": "verb",
+              "example": "A gente dança forró.",
+              "exampleEn": "We dance forró."
+            },
+            {
+              "pt": "ler",
+              "en": "to read",
+              "pos": "verb",
+              "example": "Leio antes de dormir.",
+              "exampleEn": "I read before sleeping."
+            },
+            {
+              "pt": "a resenha",
+              "en": "review / recap",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Vi a resenha no YouTube.",
+              "exampleEn": "I watched the review on YouTube."
+            }
           ]
         },
         {
           "type": "vocab",
           "title": "Celular e internet",
           "items": [
-            { "pt": "o celular", "en": "mobile phone", "pos": "noun", "gender": "m", "example": "Meu celular descarregou.", "exampleEn": "My phone died." },
-            { "pt": "a recarga", "en": "top-up (credit)", "pos": "noun", "gender": "f", "example": "Fiz uma recarga de vinte reais.", "exampleEn": "I topped up twenty reais." },
-            { "pt": "o chip", "en": "SIM card", "pos": "noun", "gender": "m", "example": "Preciso de um chip novo.", "exampleEn": "I need a new SIM card." },
-            { "pt": "o wi-fi", "en": "wi-fi", "pos": "noun", "gender": "m", "example": "Qual é a senha do wi-fi?", "exampleEn": "What's the wi-fi password?" },
-            { "pt": "a senha", "en": "password", "pos": "noun", "gender": "f", "example": "Esqueci a senha.", "exampleEn": "I forgot the password." },
-            { "pt": "o aplicativo / o app", "en": "application", "pos": "noun", "gender": "m", "example": "Baixa o app do banco.", "exampleEn": "Download the bank app." },
-            { "pt": "mandar mensagem", "en": "to send a message", "pos": "expression", "example": "Te mando mensagem depois.", "exampleEn": "I'll message you later." },
-            { "pt": "ligar", "en": "to call", "pos": "verb", "example": "Ele ligou três vezes.", "exampleEn": "He called three times." },
-            { "pt": "cair a conexão", "en": "for the connection to drop", "pos": "expression", "example": "Caiu a conexão no meio da call.", "exampleEn": "The connection dropped mid-call." },
-            { "pt": "sem sinal", "en": "no signal", "pos": "expression", "example": "Aqui não tem sinal.", "exampleEn": "There's no signal here." }
+            {
+              "pt": "o celular",
+              "en": "mobile phone",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Meu celular descarregou.",
+              "exampleEn": "My phone died."
+            },
+            {
+              "pt": "a recarga",
+              "en": "top-up (credit)",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Fiz uma recarga de vinte reais.",
+              "exampleEn": "I topped up twenty reais."
+            },
+            {
+              "pt": "o chip",
+              "en": "SIM card",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Preciso de um chip novo.",
+              "exampleEn": "I need a new SIM card."
+            },
+            {
+              "pt": "o wi-fi",
+              "en": "wi-fi",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Qual é a senha do wi-fi?",
+              "exampleEn": "What's the wi-fi password?"
+            },
+            {
+              "pt": "a senha",
+              "en": "password",
+              "pos": "noun",
+              "gender": "f",
+              "example": "Esqueci a senha.",
+              "exampleEn": "I forgot the password."
+            },
+            {
+              "pt": "o aplicativo / o app",
+              "en": "application",
+              "pos": "noun",
+              "gender": "m",
+              "example": "Baixa o app do banco.",
+              "exampleEn": "Download the bank app."
+            },
+            {
+              "pt": "mandar mensagem",
+              "en": "to send a message",
+              "pos": "expression",
+              "example": "Te mando mensagem depois.",
+              "exampleEn": "I'll message you later."
+            },
+            {
+              "pt": "ligar",
+              "en": "to call",
+              "pos": "verb",
+              "example": "Ele ligou três vezes.",
+              "exampleEn": "He called three times."
+            },
+            {
+              "pt": "cair a conexão",
+              "en": "for the connection to drop",
+              "pos": "expression",
+              "example": "Caiu a conexão no meio da call.",
+              "exampleEn": "The connection dropped mid-call."
+            },
+            {
+              "pt": "sem sinal",
+              "en": "no signal",
+              "pos": "expression",
+              "example": "Aqui não tem sinal.",
+              "exampleEn": "There's no signal here."
+            }
           ]
         },
         {
           "type": "phrases",
           "title": "Conversa de elevador",
           "items": [
-            { "pt": "Nossa, que calor! Tá insuportável.", "en": "Wow, so hot! It's unbearable." },
-            { "pt": "Vai chover mais tarde, né?", "en": "It's going to rain later, right?" },
-            { "pt": "Você curte praia ou montanha?", "en": "Are you into beach or mountains?" },
-            { "pt": "No fim de semana eu jogo bola com os amigos.", "en": "At the weekend I play football with friends." },
-            { "pt": "Me manda o link do grupo do WhatsApp.", "en": "Send me the WhatsApp group link." },
-            { "pt": "Tô sem internet, depois eu vejo.", "en": "I have no internet, I'll check later." }
+            {
+              "pt": "Nossa, que calor! Tá insuportável.",
+              "en": "Wow, so hot! It's unbearable."
+            },
+            {
+              "pt": "Vai chover mais tarde, né?",
+              "en": "It's going to rain later, right?"
+            },
+            {
+              "pt": "Você curte praia ou montanha?",
+              "en": "Are you into beach or mountains?"
+            },
+            {
+              "pt": "No fim de semana eu jogo bola com os amigos.",
+              "en": "At the weekend I play football with friends."
+            },
+            {
+              "pt": "Me manda o link do grupo do WhatsApp.",
+              "en": "Send me the WhatsApp group link."
+            },
+            {
+              "pt": "Tô sem internet, depois eu vejo.",
+              "en": "I have no internet, I'll check later."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Contrações e tempo",
+          "items": [
+            {
+              "pt": "___ chovendo lá fora.",
+              "en": "It's raining outside.",
+              "answer": "Está",
+              "answers": [
+                "Está",
+                "está",
+                "Tá",
+                "tá"
+              ]
+            },
+            {
+              "pt": "Vou ___ casa agora.",
+              "en": "I'm going home now.",
+              "answer": "pra"
+            },
+            {
+              "pt": "Vou ___ trabalho de ônibus.",
+              "en": "I go to work by bus.",
+              "answer": "pro"
+            },
+            {
+              "pt": "No verão faz muito ___ no Rio.",
+              "en": "In summer it's very hot in Rio.",
+              "answer": "calor"
+            },
+            {
+              "pt": "Leva o ___ porque vai chover.",
+              "en": "Take the umbrella because it's going to rain.",
+              "answer": "guarda-chuva"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza a conversa",
+          "items": [
+            {
+              "pt": "Tá muito calor hoje, né?",
+              "en": "It's very hot today, isn't it?",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "No fim de semana eu jogo bola com os amigos.",
+              "en": "At the weekend I play football with friends.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Tô num bar com os amigos.",
+              "en": "I'm at a bar with friends.",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -843,33 +2736,76 @@
           "questions": [
             {
               "q": "'Tá chovendo' significa:",
-              "choices": ["It's sunny", "It's raining", "It's cold", "It's windy"],
+              "choices": [
+                "It's sunny",
+                "It's raining",
+                "It's cold",
+                "It's windy"
+              ],
               "answer": 1,
               "why": "tá = está; chover = to rain."
             },
             {
               "q": "Contração de 'para o':",
-              "choices": ["pra", "pro", "num", "dum"],
+              "choices": [
+                "pra",
+                "pro",
+                "num",
+                "dum"
+              ],
               "answer": 1,
               "why": "pra + o → pro."
             },
             {
               "q": "'Estou num bar' é a forma falada de:",
-              "choices": ["Estou em um bar.", "Estou no bar.", "Estou de um bar.", "Estou para um bar."],
+              "choices": [
+                "Estou em um bar.",
+                "Estou no bar.",
+                "Estou de um bar.",
+                "Estou para um bar."
+              ],
               "answer": 0,
               "why": "num = em + um."
             },
             {
               "q": "Qual estação vem depois do outono?",
-              "choices": ["o verão", "o inverno", "a primavera", "o tempo"],
+              "choices": [
+                "o verão",
+                "o inverno",
+                "a primavera",
+                "o tempo"
+              ],
               "answer": 1,
               "why": "outono → inverno."
             },
             {
               "q": "'Meu celular descarregou' = ?",
-              "choices": ["My phone was stolen", "My phone ran out of battery", "My phone broke", "My phone got wet"],
+              "choices": [
+                "My phone was stolen",
+                "My phone ran out of battery",
+                "My phone broke",
+                "My phone got wet"
+              ],
               "answer": 1,
               "why": "Descarregar = lose charge."
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "title": "Papo de elevador",
+          "items": [
+            {
+              "pt": "Tá calor hoje, né? Vou pra praia mais tarde.",
+              "en": "It's hot today, right? I'm going to the beach later."
+            },
+            {
+              "pt": "No fim de semana eu jogo futebol e assisto série com legenda.",
+              "en": "At the weekend I play football and watch series with subtitles."
+            },
+            {
+              "pt": "Tô sem internet em casa, então te mando mensagem amanhã.",
+              "en": "I have no internet at home, so I'll message you tomorrow."
             }
           ]
         }
@@ -891,16 +2827,91 @@
           "pt": "No sábado eu acordo às oito e tomo café com a minha família. Depois eu me arrumo e pego o metrô para o centro, porque vou encontrar um amigo na feira. A gente almoça num restaurante por quilo perto da praça. Está calor, então tomamos uma limonada. À tarde começou a chover e nós corremos para o ponto de ônibus. O ônibus estava lotado, mas eu desci na estação certa. À noite eu tô cansado, mas feliz: foi um dia bom.",
           "en": "On Saturday I wake up at eight and have breakfast with my family. Then I get ready and take the metro downtown, because I'm going to meet a friend at the market. We have lunch at a by-the-kilo restaurant near the square. It's hot, so we have a lemonade. In the afternoon it started to rain and we ran to the bus stop. The bus was packed, but I got off at the right station. At night I'm tired but happy: it was a good day.",
           "glossary": [
-            { "pt": "me arrumo", "en": "I get ready" },
-            { "pt": "a feira", "en": "street market" },
-            { "pt": "por quilo", "en": "sold by weight" },
-            { "pt": "lotado", "en": "packed" },
-            { "pt": "desci", "en": "I got off" }
+            {
+              "pt": "me arrumo",
+              "en": "I get ready"
+            },
+            {
+              "pt": "a feira",
+              "en": "street market"
+            },
+            {
+              "pt": "por quilo",
+              "en": "sold by weight"
+            },
+            {
+              "pt": "lotado",
+              "en": "packed"
+            },
+            {
+              "pt": "desci",
+              "en": "I got off"
+            }
           ],
           "questions": [
-            { "q": "A que horas ele acorda?", "a": "Às oito." },
-            { "q": "Por que ele vai para o centro?", "a": "Para encontrar um amigo na feira." },
-            { "q": "O que eles fazem quando começa a chover?", "a": "Correm para o ponto de ônibus." }
+            {
+              "q": "A que horas ele acorda?",
+              "a": "Às oito."
+            },
+            {
+              "q": "Por que ele vai para o centro?",
+              "a": "Para encontrar um amigo na feira."
+            },
+            {
+              "q": "O que eles fazem quando começa a chover?",
+              "a": "Correm para o ponto de ônibus."
+            }
+          ]
+        },
+        {
+          "type": "fill",
+          "title": "Complete o sábado",
+          "items": [
+            {
+              "pt": "No sábado eu ___ às oito.",
+              "en": "On Saturday I wake up at eight.",
+              "answer": "acordo"
+            },
+            {
+              "pt": "A gente ___ num restaurante por quilo.",
+              "en": "We have lunch at a by-the-kilo restaurant.",
+              "answer": "almoça",
+              "answers": [
+                "almoça",
+                "almoçamos"
+              ]
+            },
+            {
+              "pt": "O ônibus ___ lotado.",
+              "en": "The bus was packed.",
+              "answer": "estava"
+            },
+            {
+              "pt": "Vou ___ o metrô para o centro.",
+              "en": "I'm going to take the metro downtown.",
+              "answer": "pegar"
+            }
+          ]
+        },
+        {
+          "type": "translate",
+          "title": "Traduza o dia",
+          "items": [
+            {
+              "pt": "Vou pegar o metrô para o centro.",
+              "en": "I'm going to take the metro downtown.",
+              "direction": "en-pt"
+            },
+            {
+              "pt": "Desculpa, eu pedi sem cebola.",
+              "en": "Sorry, I asked without onion.",
+              "direction": "pt-en"
+            },
+            {
+              "pt": "Onde eu desço para a praça?",
+              "en": "Where do I get off for the square?",
+              "direction": "en-pt"
+            }
           ]
         },
         {
@@ -909,37 +2920,67 @@
           "questions": [
             {
               "q": "Qual frase usa o reflexivo corretamente?",
-              "choices": ["Eu me levanto às seis.", "Eu levanto-me às seis na fala.", "Eu me acordo às seis.", "Eu levanto me às seis."],
+              "choices": [
+                "Eu me levanto às seis.",
+                "Eu levanto-me às seis na fala.",
+                "Eu me acordo às seis.",
+                "Eu levanto me às seis."
+              ],
               "answer": 0,
               "why": "Proclitic pronoun, and 'levantar-se' is reflexive while 'acordar' is not."
             },
             {
               "q": "Complete: '___ estudando português.'",
-              "choices": ["Tô", "Tá", "Tem", "Fui"],
+              "choices": [
+                "Tô",
+                "Tá",
+                "Tem",
+                "Fui"
+              ],
               "answer": 0,
               "why": "tô = estou, first person."
             },
             {
               "q": "Qual é o futuro falado de 'I'm going to travel'?",
-              "choices": ["Vou viajar.", "Viajarei.", "Viajava.", "Vou viajando."],
+              "choices": [
+                "Vou viajar.",
+                "Viajarei.",
+                "Viajava.",
+                "Vou viajando."
+              ],
               "answer": 0,
               "why": "ir + infinitive."
             },
             {
               "q": "Escolha a frase correta sobre conhecimento:",
-              "choices": ["Eu conheço falar inglês.", "Eu sei falar inglês.", "Eu sei o João.", "Eu conheço que ele vem."],
+              "choices": [
+                "Eu conheço falar inglês.",
+                "Eu sei falar inglês.",
+                "Eu sei o João.",
+                "Eu conheço que ele vem."
+              ],
               "answer": 1,
               "why": "Skills = saber + infinitive."
             },
             {
               "q": "Como pedir a conta de forma educada?",
-              "choices": ["A conta, por favor.", "Me dá a conta agora.", "Quero pagar já.", "Garçom, vem cá."],
+              "choices": [
+                "A conta, por favor.",
+                "Me dá a conta agora.",
+                "Quero pagar já.",
+                "Garçom, vem cá."
+              ],
               "answer": 0,
               "why": "'Por favor' keeps it polite."
             },
             {
               "q": "Qual é o comparativo irregular de 'grande'?",
-              "choices": ["mais grande", "grandíssimo", "maior", "tão grande"],
+              "choices": [
+                "mais grande",
+                "grandíssimo",
+                "maior",
+                "tão grande"
+              ],
               "answer": 2,
               "why": "grande → maior."
             }
@@ -955,9 +2996,18 @@
           "type": "speak",
           "title": "Roleplay final",
           "items": [
-            { "pt": "Bom dia! Quanto custa essa camiseta?", "en": "Good morning! How much is this T-shirt?" },
-            { "pt": "Vou pegar o metrô e descer na estação da praça.", "en": "I'm going to take the metro and get off at the square station." },
-            { "pt": "Está chovendo, então eu vou ficar em casa hoje.", "en": "It's raining, so I'm going to stay home today." }
+            {
+              "pt": "Bom dia! Quanto custa essa camiseta?",
+              "en": "Good morning! How much is this T-shirt?"
+            },
+            {
+              "pt": "Vou pegar o metrô e descer na estação da praça.",
+              "en": "I'm going to take the metro and get off at the square station."
+            },
+            {
+              "pt": "Está chovendo, então eu vou ficar em casa hoje.",
+              "en": "It's raining, so I'm going to stay home today."
+            }
           ]
         },
         {

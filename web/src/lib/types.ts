@@ -15,6 +15,11 @@ export type Item = {
   word?: string;
   ipa?: string;
   tip?: string;
+  /* fill and translate */
+  answer?: string;
+  answers?: string[];
+  choices?: string[];
+  direction?: string;
 };
 
 export type Question = { q: string; choices?: string[]; answer?: number; why?: string };
