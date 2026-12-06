@@ -58,6 +58,26 @@ jobs:
             echo "::error::no build.log was produced"
           fi
 
+      # The data layer is what everything else depends on, so read its errors first.
+      - name: Report data layer errors
+        if: failure()
+        run: |
+          if [ -f build.log ]; then
+            grep "^e: .*/falabrasil/data/" build.log | head -10 | while IFS= read -r l; do
+              echo "::error::$(printf '%s' "$l" | tr -d '\r' | cut -c1-500)"
+            done
+            echo "data error count: $(grep -c "^e: .*/falabrasil/data/" build.log || true)"
+          fi
+
+      - name: Report screen errors
+        if: failure()
+        run: |
+          if [ -f build.log ]; then
+            grep "^e: .*/falabrasil/\(LessonBlocks\|Screens\|MainActivity\)\.kt" build.log | head -10 | while IFS= read -r l; do
+              echo "::error::$(printf '%s' "$l" | tr -d '\r' | cut -c1-500)"
+            done
+          fi
+
       - name: Upload APK
         if: always()
         uses: actions/upload-artifact@v4
