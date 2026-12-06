@@ -7,7 +7,7 @@ import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.List
+import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Star
@@ -91,7 +91,7 @@ private data class TabSpec(val label: String, val icon: ImageVector, val screen:
 
 private val Tabs = listOf(
     TabSpec("Início", Icons.Filled.Home, Screen.Home),
-    TabSpec("Curso", Icons.Filled.List, Screen.CourseMap),
+    TabSpec("Curso", Icons.Filled.Menu, Screen.CourseMap),
     TabSpec("Revisar", Icons.Filled.Refresh, Screen.Review),
     TabSpec("Sons", Icons.Filled.PlayArrow, Screen.Lab),
     TabSpec("Extra", Icons.Filled.Star, Screen.Library),
@@ -144,13 +144,13 @@ fun AppRoot() {
             LoadingScreen(modifier)
         } else {
             when (current) {
-                Screen.Home -> HomeScreen(modifier, progress, speechReady = speaker.hasBrazilian, onOpen = ::push)
+                Screen.Home -> HomeScreen(modifier, progress, speechReady = speaker.hasBrazilian, onOpen = { push(it) })
                 Screen.CourseMap -> CourseMapScreen(modifier, progress, onOpenStage = { push(Screen.StageView(it)) })
                 is Screen.StageView -> StageScreen(
                     modifier = modifier,
                     stageId = current.stageId,
                     progress = progress,
-                    onBack = ::pop,
+                    onBack = { pop() },
                     onOpenLesson = { push(Screen.LessonView(current.stageId, it)) },
                 )
                 is Screen.LessonView -> LessonScreen(
@@ -159,13 +159,13 @@ fun AppRoot() {
                     lessonId = current.lessonId,
                     progress = progress,
                     speaker = speaker,
-                    onBack = ::pop,
+                    onBack = { pop() },
                 )
                 Screen.Review -> ReviewScreen(modifier, progress, speaker)
                 Screen.Lab -> LabScreen(modifier, speaker)
                 Screen.Library -> LibraryScreen(modifier, speaker)
-                Screen.ProgressView -> ProgressScreen(modifier, progress, speaker, onBack = ::pop)
-                Screen.Settings -> SettingsScreen(modifier, progress, speaker, onBack = ::pop)
+                Screen.ProgressView -> ProgressScreen(modifier, progress, speaker, onBack = { pop() })
+                Screen.Settings -> SettingsScreen(modifier, progress, speaker, onBack = { pop() })
             }
         }
     }
